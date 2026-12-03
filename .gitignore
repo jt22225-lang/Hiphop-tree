@@ -1,21 +1,26 @@
+# Dependencies
 node_modules/
-.DS_Store
-build/
-*.lock
 
 # Environment files — never commit secrets
 .env
-.env.local
-.env.production
-.env.development
-hiphop-tree-frontend/.env.local
-hiphop-tree-frontend/.env.production
-hiphop-tree-backend/.env
+.env.*
+!.env.example
 
-# Build caches
+# Build output
+build/
 .cache/
+
+# Notebooks
+*.ipynb
+.ipynb_checkpoints/
+
+# Claude Code local config
+.claude/
+CLAUDE.md
+
+# Misc
+.DS_Store
+.vercel
 *.pack
 *.pack.old
 *.eslintcache
-.vercel
-.env*
