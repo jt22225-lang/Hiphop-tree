@@ -3,6 +3,30 @@ import ShortestPathGame from './ShortestPathGame';
 import GameResults from './GameResults';
 import './GameModeManager.css';
 
+// Uses the same undirected links the game offers as moves, so "connected" here means winnable there
+function areConnected(graphData, fromId, toId) {
+  const neighbours = new Map();
+  for (const r of graphData.relationships) {
+    if (!neighbours.has(r.source)) neighbours.set(r.source, []);
+    if (!neighbours.has(r.target)) neighbours.set(r.target, []);
+    neighbours.get(r.source).push(r.target);
+    neighbours.get(r.target).push(r.source);
+  }
+  const seen = new Set([fromId]);
+  const queue = [fromId];
+  while (queue.length > 0) {
+    const id = queue.shift();
+    if (id === toId) return true;
+    for (const next of neighbours.get(id) || []) {
+      if (!seen.has(next)) {
+        seen.add(next);
+        queue.push(next);
+      }
+    }
+  }
+  return false;
+}
+
 /**
  * GameModeManager - Orchestrates the entire game flow
  * Responsibilities:
@@ -41,13 +65,19 @@ function GameModeManager({
       .slice(0, 8);
   }, [searchInput, graphData, selectedArtists]);
 
+  const pairConnected = useMemo(() => (
+    selectedArtists.length === 2 && graphData
+      ? areConnected(graphData, selectedArtists[0], selectedArtists[1])
+      : true
+  ), [graphData, selectedArtists]);
+
   const handleSelectArtist = (artist) => {
     const newSelection = [...selectedArtists, artist.id];
     setSelectedArtists(newSelection);
     setSearchInput('');
 
-    // Auto-start game when 2 artists selected
-    if (newSelection.length === 2) {
+    // Auto-start game when 2 connected artists are selected
+    if (newSelection.length === 2 && areConnected(graphData, newSelection[0], newSelection[1])) {
       setTimeout(() => {
         setGamePhase('playing');
         setUserPath([]);
@@ -61,7 +91,7 @@ function GameModeManager({
   };
 
   const handleStartGame = () => {
-    if (selectedArtists.length === 2) {
+    if (selectedArtists.length === 2 && pairConnected) {
       setGamePhase('playing');
       setUserPath([]);
       setUserHops(0);
@@ -190,11 +220,17 @@ function GameModeManager({
             )}
           </div>
 
+          {selectedArtists.length === 2 && !pairConnected && (
+            <div className="game-error">
+              No connection yet between {artist1?.name} and {artist2?.name}. Remove one and pick another artist.
+            </div>
+          )}
+
           {/* Start Button */}
           <button
             className="game-btn game-btn-primary"
             onClick={handleStartGame}
-            disabled={selectedArtists.length !== 2}
+            disabled={selectedArtists.length !== 2 || !pairConnected}
           >
             Start Challenge
           </button>
