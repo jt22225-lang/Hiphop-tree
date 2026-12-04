@@ -162,7 +162,7 @@ app.get('/api/cache-artist-images', (req, res) => {
 // ── GET /api/wiki-image/:name ───────────────────────────────
 // Stale-while-revalidate: serve cache instantly, refresh in background
 app.get('/api/wiki-image/:name', async (req, res) => {
-  const name    = decodeURIComponent(req.params.name);
+  const name    = req.params.name;
   const nameKey = name.toLowerCase();
 
   // 1. Check cache
@@ -461,8 +461,8 @@ async function fetchWikidataArtist(name) {
 // Returns family ties, influences, collective memberships, hometown
 // Accepts optional artistId query param to use stored Wikidata ID from graph.json
 app.get('/api/wikidata/artist/:name', async (req, res) => {
-  const name    = decodeURIComponent(req.params.name);
-  const artistId = req.query.artistId ? decodeURIComponent(req.query.artistId) : null;
+  const name    = req.params.name;
+  const artistId = req.query.artistId || null;
   const nameKey = artistId || name.toLowerCase();
 
   // Try to get Wikidata ID from graph.json if artistId provided
@@ -553,7 +553,7 @@ app.get('/api/wikidata/artist/:name', async (req, res) => {
 // ── GET /api/wikidata/collective/:name ──────────────────────
 // Returns all members of a collective/group from Wikidata
 app.get('/api/wikidata/collective/:name', async (req, res) => {
-  const name = decodeURIComponent(req.params.name);
+  const name = req.params.name;
   try {
     const query = `
       SELECT ?memberLabel ?member WHERE {
@@ -696,8 +696,8 @@ async function fetchWikiBio(pageTitle) {
 // Wikipedia intro extract — replaces broken Genius bio
 // Accepts optional artistId query param to use stored Wikipedia URL from graph.json
 app.get('/api/wiki-bio/:name', async (req, res) => {
-  const name    = decodeURIComponent(req.params.name);
-  const artistId = req.query.artistId ? decodeURIComponent(req.query.artistId) : null;
+  const name    = req.params.name;
+  const artistId = req.query.artistId || null;
   const nameKey = artistId || name.toLowerCase();
 
   // Try to get Wikipedia page title from graph.json if artistId provided
@@ -776,7 +776,7 @@ app.get('/api/wiki-bio/:name', async (req, res) => {
 // ── GET /api/genius/artist/:name ───────────────────────────
 // Fetch artist bio from Genius, with cache fallback
 app.get('/api/genius/artist/:name', async (req, res) => {
-  const name    = decodeURIComponent(req.params.name);
+  const name    = req.params.name;
   const nameKey = name.toLowerCase();
 
   // 1. Check cache for bio first (useful when Genius API is flaky)
@@ -851,7 +851,7 @@ async function fetchAndCacheGeniusBio(name, nameKey, res) {
 // Think of this as a reverse-lookup: start at the producer,
 // follow the release graph, arrive at every performer orbit.
 app.get('/api/wikidata/producer-credits/:name', async (req, res) => {
-  const name    = decodeURIComponent(req.params.name);
+  const name    = req.params.name;
   const nameKey = `producer_credits_${name.toLowerCase()}`;
 
   // Check cache
