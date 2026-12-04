@@ -10,6 +10,9 @@ const { handleProxyImage } = require('./lib/image-proxy');
 const { fetchAndCacheArtistImages, getLocalCache } = require('./artist-image-fetcher');
 const { dijkstra } = require('./algorithms/dijkstra');
 
+// Public batch routes accept at most this many entries; the frontend sends chunks of 20
+const MAX_BATCH_SIZE = 50;
+
 function identityFor(id, name) {
   const artist = (id && graphData.artists.find(a => a.id === id))
     || graphData.artists.find(a => a.name.toLowerCase() === String(name).toLowerCase());
@@ -207,6 +210,7 @@ app.get('/api/wiki-image/:name', async (req, res) => {
 app.post('/api/wiki-image-batch', async (req, res) => {
   const artists = req.body?.artists;
   if (!Array.isArray(artists)) return res.status(400).json({ error: 'Expected { artists: [...] }' });
+  if (artists.length > MAX_BATCH_SIZE) return res.status(400).json({ error: `At most ${MAX_BATCH_SIZE} artists per request` });
 
   const results = {};
 
@@ -271,6 +275,7 @@ app.post('/api/wiki-image-batch', async (req, res) => {
 app.post('/api/artist-images', async (req, res) => {
   const ids = req.body?.ids;
   if (!Array.isArray(ids)) return res.status(400).json({ error: 'Expected { ids: [...] }' });
+  if (ids.length > MAX_BATCH_SIZE) return res.status(400).json({ error: `At most ${MAX_BATCH_SIZE} ids per request` });
 
   const images = {};
 
