@@ -69,19 +69,11 @@ export default function AudioPreviewPlayer({ audioMeta, onDismiss }) {
     const audio = audioRef.current;
     if (!audio || !currentUrl) return;
 
-    // DEBUG: Log what's being loaded
-    console.log('[AudioPreviewPlayer] Loading track:\n' + JSON.stringify({
-      trackName: audioMeta?.track_name || 'UNKNOWN',
-      currentUrl: currentUrl.substring(0, 100) + '...',
-      urlIndex,
-    }, null, 2));
-
     audio.src    = currentUrl;
     audio.volume = volume;
 
     audio.play()
       .then(() => {
-        console.log('[AudioPreviewPlayer] Now playing: ' + audioMeta?.track_name);
         setIsPlaying(true);
         startProgressTracking(audio);
       })
@@ -137,7 +129,6 @@ export default function AudioPreviewPlayer({ audioMeta, onDismiss }) {
       setUrlIndex(nextIndex);  // triggers the useEffect above
     } else {
       console.warn('[AudioPreviewPlayer] All preview URLs failed — showing fallback buttons');
-      console.log('[AudioPreviewPlayer] URLs attempted:\n' + JSON.stringify(previewUrls.map(u => u.substring(0, 80) + '...'), null, 2));
       setIsPlaying(false);
       setAllFailed(true);
       cancelAnimationFrame(progressRaf.current);

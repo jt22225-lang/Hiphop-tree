@@ -53,11 +53,9 @@ export default function WikidataPanel({ artist, graphData, apiUrl }) {
         const parsed = JSON.parse(cached);
         // Check expiry (30 days = 2592000000 ms)
         if (parsed.timestamp && Date.now() - parsed.timestamp < 30 * 24 * 60 * 60 * 1000) {
-          console.log(`[WIKIDATA] Cache hit for ${artist.name} (${artist.id})`);
           return parsed.data;
         } else {
           localStorage.removeItem(getCacheKey());
-          console.log(`[WIKIDATA] Cache expired for ${artist.name} (${artist.id})`);
         }
       }
     } catch (e) {
@@ -74,7 +72,6 @@ export default function WikidataPanel({ artist, graphData, apiUrl }) {
         timestamp: Date.now()
       };
       localStorage.setItem(getCacheKey(), JSON.stringify(cacheWithExpiry));
-      console.log(`[WIKIDATA] Cached data for ${artist.name} (${artist.id}), expires in 30 days`);
     } catch (e) {
       console.warn('[WIKIDATA] Cache write failed:', e.message);
     }
@@ -108,7 +105,6 @@ export default function WikidataPanel({ artist, graphData, apiUrl }) {
     setOpen(true);
     setFromCache(false);
     try {
-      console.log(`[WIKIDATA] Fetching for ${artist.name} (${artist.id})...`);
       // Pass artist ID to use stored Wikidata ID from graph.json
       const res = await axios.get(
         `${apiUrl}/wikidata/artist/${encodeURIComponent(artist.name)}?artistId=${encodeURIComponent(artist.id)}`
@@ -118,7 +114,6 @@ export default function WikidataPanel({ artist, graphData, apiUrl }) {
         setData(res.data);
         // Cache the data with no expiration (indefinite storage)
         setCacheData(res.data);
-        console.log(`[WIKIDATA] Fresh fetch for ${artist.name} (${artist.id})`);
       }
     } catch (e) {
       const errorMsg = e.response?.data?.error || e.message || 'Wikidata lookup failed';
