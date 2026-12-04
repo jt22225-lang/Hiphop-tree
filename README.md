@@ -21,10 +21,10 @@ An interactive knowledge graph that maps relationships between hip-hop artists a
 
 | Layer | Technology |
 |---|---|
-| Frontend | React 18, Cytoscape.js (WebGL renderer) |
+| Frontend | React 18, Cytoscape.js (canvas renderer) with the cytoscape-cola physics layout |
 | Pathfinding | Dijkstra's algorithm (custom implementation) |
 | Backend | Node.js / Express REST API |
-| External APIs | Spotify, Genius, Wikidata (SPARQL), Wikipedia |
+| External APIs | Wikipedia, Wikidata (SPARQL), Genius; iTunes Search and Spotify in one-shot data scripts only |
 | Data | JSON graph (`graph.json`) — no database required for local dev |
 | Hosting | Vercel (frontend), Render (backend) |
 
