@@ -25,7 +25,7 @@ export default function HistorySlider({ activeYear, onChange, activeCount, total
   const handleKey = useCallback((e) => {
     if (e.key === 'ArrowLeft')  onChange(Math.max(MIN_YEAR, activeYear - 1));
     if (e.key === 'ArrowRight') onChange(Math.min(MAX_YEAR, activeYear + 1));
-  }, [activeYear, onChange]);
+  }, [activeYear, onChange, MIN_YEAR, MAX_YEAR]);
 
   return (
     <div className="hs-container" role="region" aria-label="History Slider">
