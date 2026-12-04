@@ -133,7 +133,10 @@ export function getYearRange(graphData) {
   }
 
   const minYear = Math.floor(Math.min(...allYears) / 10) * 10;
-  const maxYear = Math.ceil(Math.max(...allYears) / 10) * 10;
+  // Round up to the decade but never past the current year, and never below the newest data year
+  const newestDataYear = Math.max(...allYears);
+  const decadeEnd = Math.ceil(newestDataYear / 10) * 10;
+  const maxYear = Math.max(Math.min(decadeEnd, new Date().getFullYear()), newestDataYear);
 
   return { minYear, maxYear };
 }
