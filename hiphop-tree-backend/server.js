@@ -264,8 +264,8 @@ app.post('/api/wiki-image-batch', async (req, res) => {
 
 // ── POST /api/artist-images ─────────────────────────────────
 // Accepts { ids: ["artist-id-1", "artist-id-2", ...] }
-// Looks up name + wikidataId from graph, runs multi-strategy image
-// resolution (Wikipedia → Wikidata P18 → Google), caches results.
+// Looks up the stored identity in graph.json and resolves the image from the
+// stored Wikipedia article, then Wikidata P18 for the stored ID; caches results.
 // Returns { images: { [artistId]: url | null } }
 app.post('/api/artist-images', async (req, res) => {
   const ids = req.body?.ids;
