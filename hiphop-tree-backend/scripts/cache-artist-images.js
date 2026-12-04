@@ -56,7 +56,7 @@ async function main() {
         processArtist(a).catch(err => {
           console.error(`\n[ERROR] ${a.id}: ${err.message}`);
           process.stdout.write('E');
-          return 'error';
+          return 'errors';
         })
       )
     );
