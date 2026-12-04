@@ -9,8 +9,8 @@
  *
  * Fallback chain:
  *   1. cachedImageUrl (from App.js prefetch cache)
- *   2. Wikipedia pageimages API (by artist name)
- *   3. Wikimedia Commons image search (by Wikidata ID)
+ *   2. Wikipedia pageimages API (stored article only; skipped without one)
+ *   3. Wikimedia Commons image via Wikidata P18 (stored Wikidata ID)
  *   4. CSS initial avatar (always succeeds)
  */
 
@@ -50,7 +50,7 @@ export function getAvatarColors(artist, isLegend, isDeepCut) {
 async function fetchWikipediaImage(artistName) {
   try {
     const encoded = encodeURIComponent(artistName);
-    const url = `https://en.wikipedia.org/w/api.php?action=query&titles=${encoded}&prop=pageimages&format=json&pithumbsize=300&origin=*`;
+    const url = `https://en.wikipedia.org/w/api.php?action=query&titles=${encoded}&prop=pageimages&format=json&pithumbsize=300&redirects=1&origin=*`;
     const res  = await fetch(url, { signal: AbortSignal.timeout(5000) });
     if (!res.ok) return null;
     const data  = await res.json();
@@ -172,9 +172,13 @@ export function useArtistImage(artist, cachedImageUrl) {
         }
       }
 
-      // ── Step 3: query Wikipedia pageimages by name ──
-      if (!cancelled) {
-        const wikiImg = await fetchWikipediaImage(artist.name);
+      // ── Step 3: query Wikipedia pageimages for the stored article ──
+      // Never by name: a bare name can land on another topic (Lute → the instrument).
+      const storedTitle = artist.metadata?.wikipediaUrl
+        ? decodeURIComponent(artist.metadata.wikipediaUrl.split('/wiki/')[1] || '')
+        : '';
+      if (!cancelled && storedTitle) {
+        const wikiImg = await fetchWikipediaImage(storedTitle);
         if (wikiImg && !cancelled && mountedRef.current) {
           setState({ imageUrl: wikiImg, status: 'loaded' });
           return;
