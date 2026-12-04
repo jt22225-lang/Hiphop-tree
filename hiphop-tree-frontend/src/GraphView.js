@@ -775,18 +775,12 @@ export default function GraphView({
         // These are fiber-optic cables cutting through the spiderweb:
         // thick, glowing, sitting on top of everything else.
         // width:6 triples the line weight vs normal edges.
-        // shadow-blur/color creates the neon orange glow halo.
         // z-index:999 floats them above all nodes and edges.
         {
           selector: 'edge[?hasAudio]',
           style: {
             'width':           14,  // Phase 9: stays above 10px mentor baseline
             'line-style':      'solid',
-            'shadow-blur':     15,
-            'shadow-color':    '#FF8C00',
-            'shadow-opacity':  1,
-            'shadow-offset-x': 0,
-            'shadow-offset-y': 0,
             'z-index':         999,
             'opacity':         1,
           }
