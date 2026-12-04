@@ -984,6 +984,7 @@ export default function GraphView({
     // after layout (camera-fit state confirmed, no animation drift).
     // Producers stay locked until user drags them (dragstart handler unlocks).
     layout.on('layoutstop', () => {
+      if (cy.destroyed()) return;
       if (perimeterCount > 0) {
         cy.nodes().forEach(node => {
           const id = node.id();
@@ -1295,6 +1296,8 @@ export default function GraphView({
       window.stopCurrentLayout = null;
       // Must match the addEventListener signature exactly to find and remove the listener
       window.removeEventListener('wheel', handleWheel, { capture: true });
+      // Stop Cola first: its animation loop outlives cy.destroy() and would fit a dead instance
+      layout.stop();
       cy.destroy();
       cyInstance.current = null;
     };
