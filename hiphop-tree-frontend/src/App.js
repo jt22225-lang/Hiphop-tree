@@ -7,9 +7,6 @@ import HistorySlider from './HistorySlider';
 import LandingPage from './LandingPage';
 import AudioPreviewPlayer from './AudioPreviewPlayer';
 import Logo from './Logo';
-
-// Lazy-load GameModeManager (~245 lines) only when needed
-const GameModeManager = lazy(() => import('./GameModeManager'));
 import {
   generateEraMarkers,
   getYearRange,
@@ -19,6 +16,9 @@ import {
 } from './timelineUtils';
 import { perfMonitor } from './performanceMonitor';
 import './App.css';
+
+// Lazy-load GameModeManager (~245 lines) only when needed
+const GameModeManager = lazy(() => import('./GameModeManager'));
 
 // Auto-detect API URL based on environment
 const API = process.env.REACT_APP_API_URL ||
