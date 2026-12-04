@@ -24,6 +24,15 @@ function identityFor(id, name) {
 }
 
 const app = express();
+
+// Express 4 ignores rejected promises from async handlers, which would crash Node;
+// route them to the error handler below. app.get(setting) with one argument is untouched.
+const catchAsync = handler => (req, res, next) => Promise.resolve(handler(req, res, next)).catch(next);
+for (const method of ['get', 'post']) {
+  const register = app[method].bind(app);
+  app[method] = (path, ...handlers) =>
+    handlers.length === 0 ? register(path) : register(path, ...handlers.map(catchAsync));
+}
 const PORT = process.env.PORT || 5001;
 
 // ── Middleware ──────────────────────────────────────────────
@@ -971,6 +980,14 @@ app.get('/api/dijkstra', (req, res) => {
 });
 
 // ── Start Server ────────────────────────────────────────────
+app.use((err, req, res, next) => {
+  if (res.headersSent) return next(err);
+  if (err.type === 'entity.parse.failed') return res.status(400).json({ error: 'Invalid JSON body' });
+  if (err.type === 'entity.too.large') return res.status(413).json({ error: 'Request body too large' });
+  console.error(`[ERROR] ${req.method} ${req.path}:`, err.message);
+  return res.status(500).json({ error: 'Internal server error' });
+});
+
 app.listen(PORT, () => {
   console.log(`\n🎤 HipHopTree backend running on http://localhost:${PORT}`);
   console.log(`   Health:  http://localhost:${PORT}/health`);
