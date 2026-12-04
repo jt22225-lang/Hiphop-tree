@@ -32,7 +32,6 @@ const LEGEND_IDS = new Set([
 const LEGEND_GOLD    = '#FFD700';
 const PRODUCER_COLOR = '#FFD700';  // Yellow — marks producers who form the perimeter ring
 const DEEP_CUT_COLOR = '#a855f7';  // Vinyl purple — distinct from gold Legend status
-const DEEP_CUT_GLOW  = 'rgba(168, 85, 247, 0.4)';
 
 const TYPE_COLORS = {
   collaborative: '#f97316',
@@ -67,7 +66,6 @@ const PRODUCER_PERIMETER_IDS = new Set([
   // punch is already in LEGEND_IDS — listed here for clarity
 ]);
 
-const LEGEND_EDGE_LEN      = 110;  // kept for reference — legend edges unified at 150px in Phase 13
 
 // ── Hidden Artists ───────────────────────────────────────────
 // Temporary exclusions — artists not yet ready for display.
@@ -862,7 +860,6 @@ export default function GraphView({
     let lastRingPanY = null;
     let ringRedrawScheduled = false;
     let currentZoom = null;
-    let currentPan = null;
 
     const drawEpochRings = () => {
       ringRedrawScheduled = false;
@@ -918,7 +915,6 @@ export default function GraphView({
       lastRingPanX = pan.x;
       lastRingPanY = pan.y;
       currentZoom = zoom;
-      currentPan = pan;
 
       // Schedule redraw in next frame if not already scheduled
       if (!ringRedrawScheduled) {
@@ -1297,7 +1293,7 @@ export default function GraphView({
     };
   }, [data, filter]); // eslint-disable-line
 
-  {/* tabIndex={-1}: makes the div programmatically focusable (cy.container().focus() works)
-       without adding it to the keyboard tab order. */}
+  // tabIndex={-1}: makes the div programmatically focusable (cy.container().focus() works)
+  // without adding it to the keyboard tab order.
   return <div ref={containerRef} id="cy" className="graph-container" tabIndex={-1} />;
 }
