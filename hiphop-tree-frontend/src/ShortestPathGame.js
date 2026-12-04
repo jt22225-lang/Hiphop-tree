@@ -54,7 +54,8 @@ function ShortestPathGame({
     relationships.forEach(r => {
       const neighborId = r.source === currentArtistId ? r.target : r.source;
 
-      // Skip if already visited (except if it's the target)
+      // Skip the start artist and anything already visited (the target always stays available)
+      if (neighborId === artist1Id) return;
       if (neighborId !== artist2Id && userPath.some(p => p.to === neighborId)) {
         return;
       }
@@ -76,7 +77,7 @@ function ShortestPathGame({
       if (b.artistId === artist2Id) return 1;
       return 0;
     });
-  }, [graphData, currentArtistId, userPath, artist2Id]);
+  }, [graphData, currentArtistId, userPath, artist1Id, artist2Id]);
 
   // Handle clicking a next artist
   const handleSelectNextArtist = useCallback((nextArtistId, relation) => {
