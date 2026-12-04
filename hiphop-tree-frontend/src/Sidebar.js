@@ -187,7 +187,16 @@ function CulturalImpactCard({ impact }) {
   return null;
 }
 
-export default function Sidebar({
+// Guards here so SidebarPanel's hooks always run in the same order
+export default function Sidebar(props) {
+  if (!props.artist || !props.artist.id) {
+    console.error('[Sidebar] Missing artist data');
+    return null;
+  }
+  return <SidebarPanel {...props} />;
+}
+
+function SidebarPanel({
   artist,
   graphData,
   apiUrl,
@@ -211,12 +220,6 @@ export default function Sidebar({
   // Debug logging for KRS-One
   if (artist?.id === 'krs-one') {
     console.log('[Sidebar] Rendering KRS-One', { isLegend: artist.isLegend, metadata: artist.metadata });
-  }
-
-  // Safety check - don't render if no artist
-  if (!artist || !artist.id) {
-    console.error('[Sidebar] Missing artist data');
-    return null;
   }
 
   // Ref for scroll-to-top on artist jump
