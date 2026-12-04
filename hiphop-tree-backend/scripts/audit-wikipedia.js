@@ -8,7 +8,21 @@ const fs = require('fs');
 const graphPath = process.argv[2] ? path.resolve(process.argv[2]) : path.join(__dirname, '../graph.json');
 const graphData = JSON.parse(fs.readFileSync(graphPath, 'utf-8'));
 
-function fetchJson(url) {
+const RATE_LIMIT_RETRIES = 3;
+const MAX_RETRY_AFTER_S = 60;
+
+async function fetchJson(url) {
+  for (let attempt = 0; ; attempt++) {
+    const result = await fetchJsonOnce(url);
+    if (!result?.rateLimited) return result;
+    if (attempt >= RATE_LIMIT_RETRIES) return null;
+    const waitS = Math.min(result.retryAfter > 0 ? result.retryAfter : 5 * 2 ** attempt, MAX_RETRY_AFTER_S);
+    console.warn(`[RATE LIMITED] waiting ${waitS}s before retry ${attempt + 1}/${RATE_LIMIT_RETRIES}`);
+    await new Promise(resolve => setTimeout(resolve, waitS * 1000));
+  }
+}
+
+function fetchJsonOnce(url) {
   return new Promise((resolve, reject) => {
     const urlObj = new URL(url);
     const options = {
@@ -20,11 +34,10 @@ function fetchJson(url) {
       let data = '';
       res.on('data', chunk => data += chunk);
       res.on('end', () => {
-        // Handle rate limiting with Retry-After
         if (res.statusCode === 429) {
-          const retryAfter = res.headers['retry-after'];
+          const retryAfter = Number(res.headers['retry-after']);
           console.warn(`[RATE LIMITED] Status 429, Retry-After: ${retryAfter || 'not specified'}`);
-          resolve(null);
+          resolve({ rateLimited: true, retryAfter });
           return;
         }
 
