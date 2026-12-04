@@ -23,6 +23,25 @@ function identityFor(id, name) {
   };
 }
 
+// Lookup routes only serve artists in graph.json: match ?artistId, then the path segment as an id or exact name
+function findKnownArtist(nameOrId, artistId) {
+  if (artistId) return graphData.artists.find(a => a.id === artistId) || null;
+  const key = String(nameOrId).toLowerCase();
+  return graphData.artists.find(a => a.id === key || a.name.toLowerCase() === key) || null;
+}
+
+// Stored identity only; null means no article or item was chosen on purpose, so nothing is looked up
+function wikiTitleFor(artist) {
+  const match = artist.metadata?.wikipediaUrl?.match(/\/wiki\/(.+)$/);
+  return match ? decodeURIComponent(match[1]) : null;
+}
+function wikidataIdFor(artist) {
+  const qid = artist.metadata?.wikidataId;
+  return /^Q\d+$/.test(qid || '') ? qid : null;
+}
+
+const notFound = (res, name) => res.status(404).json({ error: `Unknown artist "${name}"` });
+
 const app = express();
 
 // Express 4 ignores rejected promises from async handlers, which would crash Node;
@@ -326,38 +345,6 @@ const WD_HEADERS = {
   'Pragma':          'no-cache',
 };
 
-async function getWikidataId(name, retries = 3) {
-  try {
-    await wdThrottle.throttle();
-    const res = await axios.get('https://www.wikidata.org/w/api.php', {
-      params: { action:'wbsearchentities', search:name, language:'en', format:'json', limit:5, type:'item' },
-      headers: { 'User-Agent': 'HipHopTree/1.0' },
-      timeout: 8000,
-    });
-    return res.data.search?.[0]?.id || null;
-  } catch (err) {
-    // Handle rate limiting (429) with exponential backoff
-    if (err.response?.status === 429 && retries > 0) {
-      const retryAfter = parseInt(err.response.headers['retry-after'] || '3', 10);
-      const delay = Math.min(retryAfter * 1000, 15000); // Cap at 15 seconds
-      console.warn(`[WD] Rate limited (429) on ID lookup — retrying in ${delay}ms (${retries} retries left)`);
-
-      // Wait before retrying
-      await new Promise(resolve => setTimeout(resolve, delay));
-      return getWikidataId(name, retries - 1);
-    }
-
-    // Rate limited and out of retries — return null instead of erroring
-    if (err.response?.status === 429) {
-      console.warn('[WD] Rate limited (429) on ID lookup — giving up');
-      return null;
-    }
-
-    // Other errors — throw
-    throw err;
-  }
-}
-
 async function sparqlQuery(query, retries = 5, delayMultiplier = 1) {
   try {
     await wdThrottle.throttle();
@@ -464,30 +451,24 @@ async function fetchWikidataArtistByQid(qid) {
   }
 }
 
-// ── Fetch Wikidata using artist name search ──────────────────────
-async function fetchWikidataArtist(name) {
-  const qid = await getWikidataId(name);
-  if (!qid) return null;
-
-  return fetchWikidataArtistByQid(qid);
-}
-
 // ── GET /api/wikidata/artist/:name ──────────────────────────
-// Returns family ties, influences, collective memberships, hometown
-// Accepts optional artistId query param to use stored Wikidata ID from graph.json
+// Returns family ties, influences, collective memberships, hometown for a graph artist
+// (:name is an artist id or exact name; ?artistId wins). Unknown artists get 404; no stored ID gets an empty result.
 app.get('/api/wikidata/artist/:name', async (req, res) => {
-  const name    = req.params.name;
-  const artistId = req.query.artistId || null;
-  const nameKey = artistId || name.toLowerCase();
+  const artist = findKnownArtist(req.params.name, req.query.artistId);
+  if (!artist) return notFound(res, req.query.artistId || req.params.name);
 
-  // Try to get Wikidata ID from graph.json if artistId provided
-  let qid = null;
-  if (artistId) {
-    const artist = graphData.artists.find(a => a.id === artistId);
-    if (artist?.metadata?.wikidataId) {
-      qid = artist.metadata.wikidataId;
-      console.log(`[WD] Using stored Wikidata ID for ${artistId}: ${qid}`);
-    }
+  const name    = artist.name;
+  const nameKey = artist.id;
+  const qid     = wikidataIdFor(artist);
+
+  if (!qid) {
+    console.log(`[WD] No stored Wikidata ID for ${artist.id} — returning empty`);
+    return res.json({
+      name, qid: '', wikidataUrl: '', source: 'none',
+      relative: [], child: [], father: [], mother: [], spouse: [],
+      influenced_by: [], member_of: [], hometown: [], record_label: [], genre: [],
+    });
   }
 
   // 1. Check cache
@@ -497,29 +478,23 @@ app.get('/api/wikidata/artist/:name', async (req, res) => {
       console.log(`[WD] ♻️  Stale cache for "${name}" — refreshing in background`);
       setImmediate(async () => {
         try {
-          const result = qid
-            ? await fetchWikidataArtistByQid(qid)
-            : await fetchWikidataArtist(name);
+          const result = await fetchWikidataArtistByQid(qid);
           if (result) await setCached(nameKey, name, { wikidata: result.grouped, wikidata_id: result.qid });
         } catch (e) { console.warn('[WD] Background refresh failed:', e.message); }
       });
     } else {
       console.log(`[WD] ⚡ Cache hit for "${name}"`);
     }
-    const cachedQid = cached.wikidata_id || qid || '';
-    return res.json({ name, qid: cachedQid, wikidataUrl: `https://www.wikidata.org/wiki/${cachedQid}`, source: 'cache', ...cached.wikidata });
+    return res.json({ name, qid, wikidataUrl: `https://www.wikidata.org/wiki/${qid}`, source: 'cache', ...cached.wikidata });
   }
 
   // 2. Cache miss — fetch live
   try {
-    // Use stored QID if available, otherwise search by name
-    const result = qid
-      ? await fetchWikidataArtistByQid(qid)
-      : await fetchWikidataArtist(name);
+    const result = await fetchWikidataArtistByQid(qid);
 
     // Return empty but valid response if no data found (includes rate-limited case)
     if (!result) {
-      console.log(`[WD] ⚠️  No data for "${name}" (${qid || 'searched by name'}) (may be rate-limited or not on Wikidata)`);
+      console.log(`[WD] ⚠️  No data for "${name}" (${qid}) (may be rate-limited)`);
       return res.json({
         name,
         qid: qid || '',
@@ -566,14 +541,19 @@ app.get('/api/wikidata/artist/:name', async (req, res) => {
 });
 
 // ── GET /api/wikidata/collective/:name ──────────────────────
-// Returns all members of a collective/group from Wikidata
+// Returns all members of a graph collective from Wikidata, using its stored Wikidata ID
 app.get('/api/wikidata/collective/:name', async (req, res) => {
-  const name = req.params.name;
+  const group = findKnownArtist(req.params.name, req.query.artistId);
+  if (!group) return notFound(res, req.query.artistId || req.params.name);
+
+  const name = group.name;
+  const qid  = wikidataIdFor(group);
+  if (!qid) return res.json({ collective: name, qid: '', members: [] });
+
   try {
     const query = `
       SELECT ?memberLabel ?member WHERE {
-        ?group rdfs:label "${name}"@en .
-        ?member wdt:P463 ?group .
+        ?member wdt:P463 wd:${qid} .
         SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
       }
     `;
@@ -583,8 +563,8 @@ app.get('/api/wikidata/collective/:name', async (req, res) => {
       uri:  b.member.value,
     })).filter(m => m.name && !m.name.startsWith('Q'));
 
-    console.log(`[WD] Collective "${name}": ${members.length} members`);
-    res.json({ collective: name, members });
+    console.log(`[WD] Collective "${name}" (${qid}): ${members.length} members`);
+    res.json({ collective: name, qid, members });
   } catch (err) {
     console.error(`[WD] Collective error:`, err.message);
     res.status(500).json({ error: 'Wikidata collective query failed' });
@@ -596,12 +576,14 @@ app.get('/api/wikidata/collective/:name', async (req, res) => {
 app.get('/api/proxy-image', handleProxyImage);
 
 // ── Wikipedia bio fetcher ───────────────────────────────────
+// Reads only the stored article title; a missing page returns null rather than searching for a substitute
 async function fetchWikiBio(pageTitle) {
   try {
     const response = await axios.get('https://en.wikipedia.org/w/api.php', {
       params: {
         action:      'query',
         titles:      pageTitle,
+        redirects:   1,
         prop:        'extracts',
         exintro:     true,
         explaintext: true,
@@ -613,48 +595,7 @@ async function fetchWikiBio(pageTitle) {
     });
     const pages = response.data?.query?.pages;
     const page  = pages ? Object.values(pages)[0] : null;
-
-    // If page not found via direct title match, try Wikipedia search
-    if (!page?.extract) {
-      console.log(`[WIKI-BIO] Direct title match failed for "${pageTitle}" — trying search API`);
-      const searchRes = await axios.get('https://en.wikipedia.org/w/api.php', {
-        params: {
-          action: 'query',
-          list: 'search',
-          srsearch: pageTitle,
-          format: 'json',
-          origin: '*',
-        },
-        headers: { 'User-Agent': 'HipHopTree/1.0 (https://hiphoptree.com) Node.js' },
-        timeout: 10000,
-      });
-
-      const searchResults = searchRes.data?.query?.search || [];
-      if (searchResults.length === 0) return null;
-
-      // Retry with the first search result's title
-      const firstResultTitle = searchResults[0].title;
-      console.log(`[WIKI-BIO] Found via search: "${firstResultTitle}"`);
-
-      const retryRes = await axios.get('https://en.wikipedia.org/w/api.php', {
-        params: {
-          action: 'query',
-          titles: firstResultTitle,
-          prop: 'extracts',
-          exintro: true,
-          explaintext: true,
-          format: 'json',
-          origin: '*',
-        },
-        headers: { 'User-Agent': 'HipHopTree/1.0 (https://hiphoptree.com) Node.js' },
-        timeout: 10000,
-      });
-
-      const retryPages = retryRes.data?.query?.pages;
-      const retryPage = retryPages ? Object.values(retryPages)[0] : null;
-      if (!retryPage?.extract) return null;
-      return retryPage.extract.replace(/==+[^=]+==/g, '').replace(/\n{3,}/g, '\n\n').trim();
-    }
+    if (!page?.extract) return null;
 
     // Strip any stray section headers and tidy whitespace
     return page.extract.replace(/==+[^=]+==/g, '').replace(/\n{3,}/g, '\n\n').trim();
@@ -665,28 +606,20 @@ async function fetchWikiBio(pageTitle) {
 }
 
 // ── GET /api/wiki-bio/:name ─────────────────────────────────
-// Wikipedia intro extract — replaces broken Genius bio
-// Accepts optional artistId query param to use stored Wikipedia URL from graph.json
+// Wikipedia intro extract for a graph artist's stored article
+// (:name is an artist id or exact name; ?artistId wins). Unknown artists get 404; no stored URL gets about: null.
 app.get('/api/wiki-bio/:name', async (req, res) => {
-  const name    = req.params.name;
-  const artistId = req.query.artistId || null;
-  const nameKey = artistId || name.toLowerCase();
+  const artist = findKnownArtist(req.params.name, req.query.artistId);
+  if (!artist) return notFound(res, req.query.artistId || req.params.name);
 
-  // Try to get Wikipedia page title from graph.json if artistId provided
-  let pageTitle = name;
-  let wikiUrl = `https://en.wikipedia.org/wiki/${encodeURIComponent(name.replace(/ /g, '_'))}`;
+  const name      = artist.name;
+  const nameKey   = artist.id;
+  const pageTitle = wikiTitleFor(artist);
+  const wikiUrl   = pageTitle ? artist.metadata.wikipediaUrl : null;
 
-  if (artistId) {
-    const artist = graphData.artists.find(a => a.id === artistId);
-    if (artist?.metadata?.wikipediaUrl) {
-      // Extract page title from URL: https://en.wikipedia.org/wiki/Page_Title → Page_Title
-      const matches = artist.metadata.wikipediaUrl.match(/\/wiki\/(.+)$/);
-      if (matches && matches[1]) {
-        pageTitle = decodeURIComponent(matches[1]);
-        wikiUrl = artist.metadata.wikipediaUrl;
-        console.log(`[WIKI-BIO] Using stored Wikipedia URL for ${artistId}: "${pageTitle}"`);
-      }
-    }
+  if (!pageTitle) {
+    console.log(`[WIKI-BIO] No stored Wikipedia URL for ${artist.id} — returning empty`);
+    return res.json({ name, about: null, wikiUrl: null, source: 'none' });
   }
 
   // 1. Check cache
@@ -716,7 +649,7 @@ app.get('/api/wiki-bio/:name', async (req, res) => {
 
     // Return empty response instead of error so UI doesn't show error message
     if (!bio) {
-      console.log(`[WIKI-BIO] No bio found for "${pageTitle}" (${artistId || name})`);
+      console.log(`[WIKI-BIO] No bio found for "${pageTitle}" (${artist.id})`);
       return res.json({
         name,
         about:   null,
@@ -822,9 +755,15 @@ async function fetchAndCacheGeniusBio(name, nameKey, res) {
 //
 // Think of this as a reverse-lookup: start at the producer,
 // follow the release graph, arrive at every performer orbit.
+// Only graph artists, by their stored Wikidata ID; unknown artists get 404, no stored ID gets credits: [].
 app.get('/api/wikidata/producer-credits/:name', async (req, res) => {
-  const name    = req.params.name;
-  const nameKey = `producer_credits_${name.toLowerCase()}`;
+  const artist = findKnownArtist(req.params.name, req.query.artistId);
+  if (!artist) return notFound(res, req.query.artistId || req.params.name);
+
+  const name    = artist.name;
+  const nameKey = `producer_credits_${artist.id}`;
+  const qid     = wikidataIdFor(artist);
+  if (!qid) return res.json({ name, qid: '', source: 'none', credits: [] });
 
   // Check cache
   const cached = await getCached(nameKey);
@@ -832,7 +771,7 @@ app.get('/api/wikidata/producer-credits/:name', async (req, res) => {
     if (isStale(cached)) {
       setImmediate(async () => {
         try {
-          const result = await fetchProducerCredits(name);
+          const result = await fetchProducerCredits(name, qid);
           if (result) await setCached(nameKey, name, { producerCredits: result });
         } catch (e) { console.warn('[WD-PRODUCER] Background refresh failed:', e.message); }
       });
@@ -843,10 +782,9 @@ app.get('/api/wikidata/producer-credits/:name', async (req, res) => {
   }
 
   try {
-    const result = await fetchProducerCredits(name);
-    if (!result) return res.status(404).json({ error: `No Wikidata entry for producer "${name}"` });
+    const result = await fetchProducerCredits(name, qid);
     setImmediate(() => setCached(nameKey, name, { producerCredits: result }));
-    res.json({ name, source: 'fresh', credits: result });
+    res.json({ name, qid, source: 'fresh', credits: result });
   } catch (err) {
     console.error(`[WD-PRODUCER] Error for "${name}":`, err.message);
     res.status(500).json({ error: 'Producer credits query failed', detail: err.message });
@@ -859,9 +797,7 @@ app.get('/api/wikidata/producer-credits/:name', async (req, res) => {
 //   Leg B — P1040 (film/music video director, used in some entries)
 //           plus P175 (performer) link on those releases
 // Results are deduplicated and returned as { artist, release, role }.
-async function fetchProducerCredits(name) {
-  const qid = await getWikidataId(name);
-  if (!qid) return null;
+async function fetchProducerCredits(name, qid) {
 
   const query = `
     SELECT DISTINCT ?artistLabel ?releaseLabel ?role WHERE {
