@@ -130,11 +130,11 @@ app.get('/api/verify/genius', async (req, res) => {
 
   const apiKey = process.env.GENIUS_API_KEY;
   if (!apiKey || apiKey === 'your_genius_access_token_here') {
-    return res.status(503).json({ error: 'Genius API key not configured' });
+    return res.status(503).json({ error: 'GENIUS_API_KEY not set' });
   }
 
+  const query = `${artist1} ${artist2}`;
   try {
-    const query = `${artist1} ${artist2}`;
     const response = await axios.get('https://api.genius.com/search', {
       params: { q: query },
       headers: { Authorization: `Bearer ${apiKey}` },
@@ -148,8 +148,12 @@ app.get('/api/verify/genius', async (req, res) => {
 
     res.json({ query, results: hits });
   } catch (err) {
-    console.error('Genius API error:', err.message);
-    res.status(500).json({ error: 'Failed to reach Genius API' });
+    // Status and Genius's own message only; never the request headers, which carry the token
+    const status = err.response?.status;
+    const body = err.response?.data;
+    const detail = body?.meta?.message || body?.error_description || body?.error || err.message;
+    console.error(`[GENIUS] verify failed: status ${status ?? 'none'}: ${detail}`);
+    res.status(502).json({ error: 'Failed to reach Genius API', upstreamStatus: status ?? null });
   }
 });
 
