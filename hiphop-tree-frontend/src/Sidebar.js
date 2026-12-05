@@ -280,15 +280,17 @@ function SidebarPanel({
   };
 
   const verifyOnGenius = async (otherArtist) => {
+    if (loadingGenius) return; // one Genius check at a time
     setLoadingGenius(true);
     setGeniusResults(null);
     try {
       const res = await axios.get(
-        `${apiUrl}/verify/genius?artist1=${encodeURIComponent(artist.name)}&artist2=${encodeURIComponent(otherArtist.name)}`
+        `${apiUrl}/verify/genius?artist1=${encodeURIComponent(artist.id)}&artist2=${encodeURIComponent(otherArtist.id)}`
       );
       setGeniusResults(res.data);
     } catch (e) {
-      setGeniusResults({ error: e.message });
+      // The backend explains rate limits (503), unknown artists (404) and missing keys in `error`
+      setGeniusResults({ error: e.response?.data?.error || 'Could not load results' });
     }
     setLoadingGenius(false);
   };
@@ -659,7 +661,8 @@ function SidebarPanel({
                   <button
                     className="verify-btn"
                     onClick={() => verifyOnGenius(other)}
-                    title="Search collaborations on Genius"
+                    disabled={loadingGenius}
+                    title={loadingGenius ? 'Checking Genius...' : 'Search collaborations on Genius'}
                   >
                     🎤
                   </button>
@@ -677,9 +680,9 @@ function SidebarPanel({
       {(loadingGenius || geniusResults) && (
         <div className="genius-panel">
           <h4>🎤 Genius Results</h4>
-          {loadingGenius && <p>Searching Genius…</p>}
-          {geniusResults?.error && <p className="err">Could not load results</p>}
-          {geniusResults?.results?.length === 0 && <p>No results found.</p>}
+          {loadingGenius && <p>Checking Genius...</p>}
+          {geniusResults?.error && <p className="err">{geniusResults.error}</p>}
+          {geniusResults?.results?.length === 0 && <p>{geniusResults.message || 'No results found.'}</p>}
           {geniusResults?.results?.map((r, i) => (
             <a key={i} href={r.url} target="_blank" rel="noreferrer" className="genius-result">
               {r.title}

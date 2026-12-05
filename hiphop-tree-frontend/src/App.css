@@ -1520,6 +1520,8 @@ body.sidebar-open .graph-container {
   transition: background 0.15s, color 0.15s;
 }
 .verify-btn:hover { background: #333; color: #f9c642; }
+.verify-btn:disabled { opacity: 0.4; cursor: wait; }
+.verify-btn:disabled:hover { background: #222; color: #888; }
 
 /* ── Heavy Hitters / Top Collaborators section ─────────── */
 /* Think: the "Frequently Visited" panel in Google Maps —
