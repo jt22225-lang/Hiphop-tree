@@ -7,7 +7,7 @@ const graphData = require('./graph.json');
 const { getCached, setCached, isStale } = require('./cache');
 const { fetchWikiImage } = require('./lib/image-resolver');
 const { handleProxyImage } = require('./lib/image-proxy');
-const { findCollaborations } = require('./lib/genius-results');
+const { findCollaborations, GeniusRateLimitError } = require('./lib/genius-results');
 const { fetchAndCacheArtistImages, getLocalCache } = require('./artist-image-fetcher');
 const { dijkstra } = require('./algorithms/dijkstra');
 
@@ -134,11 +134,22 @@ app.get('/api/verify/genius', async (req, res) => {
     return res.status(503).json({ error: 'GENIUS_API_KEY not set' });
   }
 
-  const query = `${artist1} ${artist2}`;
+  // Only graph artists (by id or stored name); Genius is searched with the stored names
+  const a1 = findKnownArtist(artist1);
+  if (!a1) return notFound(res, artist1);
+  const a2 = findKnownArtist(artist2);
+  if (!a2) return notFound(res, artist2);
+
+  const query = `${a1.name} ${a2.name}`;
   try {
-    const { results, message } = await findCollaborations(apiKey, artist1, artist2);
-    res.json(message ? { query, results, message } : { query, results });
+    const result = await findCollaborations(apiKey, a1.name, a2.name);
+    res.json({ query, ...result });
   } catch (err) {
+    if (err instanceof GeniusRateLimitError) {
+      console.warn(`[GENIUS] rate limited after retries; Retry-After ${err.retryAfterSeconds}s`);
+      res.set('Retry-After', String(err.retryAfterSeconds));
+      return res.status(503).json({ error: 'Genius is rate-limiting requests; try again shortly', retryAfter: err.retryAfterSeconds });
+    }
     // Status and Genius's own message only; never the request headers, which carry the token
     const status = err.response?.status;
     const body = err.response?.data;
