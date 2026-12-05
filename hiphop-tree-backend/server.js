@@ -7,6 +7,7 @@ const graphData = require('./graph.json');
 const { getCached, setCached, isStale } = require('./cache');
 const { fetchWikiImage } = require('./lib/image-resolver');
 const { handleProxyImage } = require('./lib/image-proxy');
+const { findCollaborations } = require('./lib/genius-results');
 const { fetchAndCacheArtistImages, getLocalCache } = require('./artist-image-fetcher');
 const { dijkstra } = require('./algorithms/dijkstra');
 
@@ -121,7 +122,7 @@ app.get('/api/artist/:id', (req, res) => {
 });
 
 // ── GET /api/verify/genius?artist1=X&artist2=Y ──────────────
-// Search Genius API for evidence of collaboration
+// Songs on Genius credited to both artists (see lib/genius-results.js)
 app.get('/api/verify/genius', async (req, res) => {
   const { artist1, artist2 } = req.query;
   if (!artist1 || !artist2) {
@@ -135,18 +136,8 @@ app.get('/api/verify/genius', async (req, res) => {
 
   const query = `${artist1} ${artist2}`;
   try {
-    const response = await axios.get('https://api.genius.com/search', {
-      params: { q: query },
-      headers: { Authorization: `Bearer ${apiKey}` },
-    });
-
-    const hits = response.data.response.hits.slice(0, 5).map(h => ({
-      title: h.result.full_title,
-      url: h.result.url,
-      thumbnail: h.result.song_art_image_thumbnail_url,
-    }));
-
-    res.json({ query, results: hits });
+    const { results, message } = await findCollaborations(apiKey, artist1, artist2);
+    res.json(message ? { query, results, message } : { query, results });
   } catch (err) {
     // Status and Genius's own message only; never the request headers, which carry the token
     const status = err.response?.status;
