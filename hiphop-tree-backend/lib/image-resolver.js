@@ -41,7 +41,8 @@ async function httpGet(url, config) {
 
 async function fetchWikiImageByTitle(title) {
   const res = await httpGet('https://en.wikipedia.org/w/api.php', {
-    params: { action: 'query', titles: title, prop: 'pageimages', format: 'json', pithumbsize: 300, redirects: 1 },
+    // 120 px: the width the image proxy serves (2× the 64 px sidebar avatar; a standard Wikimedia step)
+    params: { action: 'query', titles: title, prop: 'pageimages', format: 'json', pithumbsize: 120, redirects: 1 },
     headers: { 'Accept': 'application/json' },
   });
   const pages = res?.data?.query?.pages;
@@ -59,7 +60,7 @@ async function fetchP18Image(wikidataId) {
   if (!claims?.length) return null;
   const filename = claims[0]?.mainsnak?.datavalue?.value;
   if (!filename) return null;
-  return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(filename.replace(/ /g, '_'))}?width=300`;
+  return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(filename.replace(/ /g, '_'))}?width=120`;
 }
 
 // Resolves only from the artist's stored identity: never guesses by name.

@@ -90,6 +90,39 @@ function isAllowedUrl(raw) {
     && !url.username && !url.password;
 }
 
+// ── Thumbnail width ─────────────────────────────────────────
+// The largest regular display of an artist image is the 64 CSS px sidebar avatar (graph nodes are
+// 3–14 CSS px at the fitted view), so 2× is 128 px. Wikimedia only renders its standard widths
+// (120 works, 128 returns 400), so every image is fetched at 120 px: 330px thumbnails are re-sized
+// and full-size originals become thumbnails. No re-encoding happens here.
+const THUMB_WIDTH = 120;
+const THUMB_PATH = /^(\/wikipedia\/[^/]+\/thumb\/[0-9a-f]\/[0-9a-f]{2}\/[^/]+)\/(\d+)px-([^/]+)$/;
+const ORIGINAL_PATH = /^(\/wikipedia\/[^/]+)\/([0-9a-f])\/([0-9a-f]{2})\/([^/]+)$/;
+const sizedFailed = new Set(); // sized URLs Wikimedia refused (e.g. original narrower than 120 px)
+
+function sizedThumbnailUrl(raw) {
+  const url = new URL(raw);
+  if (url.hostname === 'commons.wikimedia.org' && url.searchParams.has('width')) {
+    if (Number(url.searchParams.get('width')) <= THUMB_WIDTH) return raw;
+    url.searchParams.set('width', String(THUMB_WIDTH));
+    return url.toString();
+  }
+  if (url.hostname !== 'upload.wikimedia.org' && url.hostname !== 'thumb.wikimedia.org') return raw;
+  const thumb = url.pathname.match(THUMB_PATH);
+  if (thumb) {
+    if (Number(thumb[2]) <= THUMB_WIDTH) return raw;
+    return `https://${url.hostname}${thumb[1]}/${THUMB_WIDTH}px-${thumb[3]}`;
+  }
+  const original = url.pathname.match(ORIGINAL_PATH);
+  if (original) {
+    const [, base, a, ab, file] = original;
+    // Wikimedia renders SVG thumbnails as PNG and TIFF thumbnails as JPEG
+    const suffix = /\.svg$/i.test(file) ? '.png' : /\.tiff?$/i.test(file) ? '.jpg' : '';
+    return `https://${url.hostname}${base}/thumb/${a}/${ab}/${file}/${THUMB_WIDTH}px-${file}${suffix}`;
+  }
+  return raw;
+}
+
 function retryAfterMs(header, attempt) {
   const seconds = Number(header);
   let ms;
@@ -171,22 +204,13 @@ function sendBusy(res, waitMs) {
   return res.status(503).json({ error: 'Image host is rate limiting; retry later' });
 }
 
-async function handleProxyImage(req, res) {
-  const { url } = req.query;
-  if (typeof url !== 'string' || !url) return res.status(400).json({ error: 'No url provided' });
-  if (!isAllowedUrl(url)) return res.status(403).json({ error: 'Host not allowed' });
-
+// Cache hit, negative-cache hit or a (coalesced) upstream load for one upstream URL
+async function getImage(url) {
   const cached = imageCache.get(url);
-  if (cached) {
-    stats.cacheHits++;
-    return sendImage(req, res, cached);
-  }
+  if (cached) { stats.cacheHits++; return { entry: cached }; }
 
   const blockedUntil = rateLimitedUntil.get(url);
-  if (blockedUntil > Date.now()) {
-    stats.negativeHits++;
-    return sendBusy(res, blockedUntil - Date.now());
-  }
+  if (blockedUntil > Date.now()) { stats.negativeHits++; return { busyMs: blockedUntil - Date.now(), status: 429 }; }
   rateLimitedUntil.delete(url);
 
   let pending = inFlight.get(url);
@@ -196,9 +220,25 @@ async function handleProxyImage(req, res) {
     pending = loadImage(url).finally(() => inFlight.delete(url));
     inFlight.set(url, pending);
   }
+  return pending;
+}
+
+async function handleProxyImage(req, res) {
+  const { url } = req.query;
+  if (typeof url !== 'string' || !url) return res.status(400).json({ error: 'No url provided' });
+  if (!isAllowedUrl(url)) return res.status(403).json({ error: 'Host not allowed' });
+
+  // Ask for the 120 px thumbnail; if Wikimedia refuses that size, serve the URL as given
+  const sized = sizedThumbnailUrl(url);
+  const useSized = sized !== url && !sizedFailed.has(sized);
 
   try {
-    const result = await pending;
+    let result = await getImage(useSized ? sized : url);
+    if (useSized && result.failStatus >= 400 && result.failStatus < 500) {
+      if (sizedFailed.size >= 5000) sizedFailed.clear();
+      sizedFailed.add(sized);
+      result = await getImage(url);
+    }
     if (result.entry) return sendImage(req, res, result.entry);
     if (result.busyMs !== undefined) {
       console.warn(`[PROXY-IMAGE] Upstream ${result.status} after retries for ${url}`);
@@ -217,4 +257,4 @@ function getProxyStats() {
   return { ...stats, upstream: { ...stats.upstream }, cachedBytes: imageCache.bytes, cachedImages: imageCache.map.size };
 }
 
-module.exports = { handleProxyImage, isAllowedUrl, getProxyStats };
+module.exports = { handleProxyImage, isAllowedUrl, getProxyStats, sizedThumbnailUrl, THUMB_WIDTH };
