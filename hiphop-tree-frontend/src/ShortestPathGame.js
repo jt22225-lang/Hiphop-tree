@@ -2,7 +2,11 @@ import React, { useState, useEffect, useCallback } from 'react';
 import axios from 'axios';
 import './ShortestPathGame.css';
 
-const API = process.env.REACT_APP_API_URL || 'http://localhost:5001/api';
+// Same resolution as App.js: env var, else localhost in development, else the Render API
+const API = process.env.REACT_APP_API_URL ||
+  (typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
+    ? 'http://localhost:5001/api'
+    : 'https://hiphop-tree.onrender.com/api');
 
 /**
  * ShortestPathGame - Active game play component

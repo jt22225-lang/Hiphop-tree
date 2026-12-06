@@ -213,6 +213,8 @@ function SidebarPanel({
   const [bio, setBio]               = useState(null);
   const [bioLoading, setBioLoading] = useState(false);
   const [bioError, setBioError]     = useState(null);
+  const [bioUnavailable, setBioUnavailable] = useState(false); // Wikipedia outage (503), not a missing bio
+  const [bioAttempt, setBioAttempt] = useState(0);              // bumped by the retry button
   const [geniusResults, setGeniusResults] = useState(null);
   const [loadingGenius, setLoadingGenius] = useState(false);
   const [expanded, setExpanded]     = useState(false);
@@ -241,11 +243,17 @@ function SidebarPanel({
     }
   }, [artist.id]);
 
+  // Per-artist panel state resets on every artist jump
   useEffect(() => {
-    setBio(null);
-    setBioError(null);
     setExpanded(false);
     setGeniusResults(null);
+  }, [artist.id]);
+
+  useEffect(() => {
+    let cancelled = false;
+    setBio(null);
+    setBioError(null);
+    setBioUnavailable(false);
     setBioLoading(false);
 
     // If artist has stored Wikipedia URL, fetch from API
@@ -253,16 +261,20 @@ function SidebarPanel({
       setBioLoading(true);
       // Pass artist ID to use stored Wikipedia URL from graph.json
       axios.get(`${apiUrl}/wiki-bio/${encodeURIComponent(artist.name)}?artistId=${encodeURIComponent(artist.id)}`)
-        .then(res => { setBio(res.data); setBioLoading(false); })
+        .then(res => { if (!cancelled) setBio(res.data); })
         .catch(err => {
-          setBioError(err.response?.data?.error || 'No biography found');
-          setBioLoading(false);
-        });
+          if (cancelled) return;
+          // 503 { status: "unavailable" } is a temporary Wikipedia outage; anything else is a real error
+          if (err.response?.status === 503 && err.response.data?.status === 'unavailable') setBioUnavailable(true);
+          else setBioError(err.response?.data?.error || 'No biography found');
+        })
+        .finally(() => { if (!cancelled) setBioLoading(false); });
     } else if (artist.bio) {
       // Show stored bio from graph.json when no Wikipedia URL
       setBio({ about: artist.bio });
     }
-  }, [artist.name, artist.id, artist.metadata?.wikipediaUrl, artist.bio, apiUrl]);
+    return () => { cancelled = true; };
+  }, [artist.name, artist.id, artist.metadata?.wikipediaUrl, artist.bio, apiUrl, bioAttempt]);
 
   // Get ALL connections (not filtered by year — year filter is visual only)
   const connections = graphData?.relationships?.filter(
@@ -494,6 +506,15 @@ function SidebarPanel({
           <p className="bio-error">{bioError}</p>
         )}
 
+        {bioUnavailable && !bioLoading && (
+          <div className="bio-unavailable">
+            <p className="bio-error">Temporarily unavailable, try again shortly</p>
+            <button className="read-more-btn" onClick={() => setBioAttempt(n => n + 1)}>
+              Try again ↻
+            </button>
+          </div>
+        )}
+
         {bio?.about && !bioLoading && (() => {
           const text   = bio.about.trim();
           const isLong = text.length > BIO_PREVIEW_LENGTH;
@@ -512,7 +533,7 @@ function SidebarPanel({
           );
         })()}
 
-        {!bio?.about && !bioLoading && !bioError && (
+        {!bio?.about && !bioLoading && !bioError && !bioUnavailable && (
           <p className="bio-empty">No biography found.</p>
         )}
       </div>

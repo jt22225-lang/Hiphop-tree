@@ -19,6 +19,21 @@ const MENTORSHIP_KEYS = ['influenced_by'];
 const COLLECTIVE_KEYS = ['member_of'];
 const INFO_KEYS       = ['hometown','record_label','genre'];
 
+// v2: earlier builds also saved empty results produced by Wikidata outages for 30 days.
+// Those older keys are ignored and swept once per page load.
+const CACHE_PREFIX = 'wikidata_v2_';
+let oldEntriesRemoved = false;
+function removeOldCacheEntries() {
+  if (oldEntriesRemoved) return;
+  oldEntriesRemoved = true;
+  const stale = [];
+  for (let i = 0; i < localStorage.length; i++) {
+    const key = localStorage.key(i);
+    if (key && key.startsWith('wikidata_') && !key.startsWith(CACHE_PREFIX)) stale.push(key);
+  }
+  stale.forEach(key => localStorage.removeItem(key));
+}
+
 export default function WikidataPanel({ artist, graphData, apiUrl }) {
   const [data, setData]       = useState(null);
   const [loading, setLoading] = useState(false);
@@ -33,21 +48,13 @@ export default function WikidataPanel({ artist, graphData, apiUrl }) {
   // Cache key includes wikidataId to invalidate when ID changes
   const getCacheKey = () => {
     const wikidataId = artist.metadata?.wikidataId || 'none';
-    return `wikidata_${artist.id}_${wikidataId}`;
+    return `${CACHE_PREFIX}${artist.id}_${wikidataId}`;
   };
 
   // Load from localStorage cache with expiry check
   const getCachedData = () => {
     try {
-      // Clean up legacy keys without wikidataId suffix (old format: wikidata_<id>, new format: wikidata_<id>_Q...)
-      for (let i = 0; i < localStorage.length; i++) {
-        const key = localStorage.key(i);
-        if (key && key.startsWith('wikidata_') && !key.includes('_Q')) {
-          // Legacy key without Q-number suffix - remove it
-          localStorage.removeItem(key);
-        }
-      }
-
+      removeOldCacheEntries();
       const cached = localStorage.getItem(getCacheKey());
       if (cached) {
         const parsed = JSON.parse(cached);
@@ -100,7 +107,8 @@ export default function WikidataPanel({ artist, graphData, apiUrl }) {
       return;
     }
 
-    // Cache miss — fetch from API
+    // Cache miss — fetch from API (clicking again after an outage is the retry, so clear the old error)
+    setError(null);
     setLoading(true);
     setOpen(true);
     setFromCache(false);
@@ -112,8 +120,8 @@ export default function WikidataPanel({ artist, graphData, apiUrl }) {
 
       if (res.data) {
         setData(res.data);
-        // Cache the data with no expiration (indefinite storage)
-        setCacheData(res.data);
+        // Only real answers are kept; the backend answers outages with 503, which lands in catch
+        if (res.data.source === 'fresh' || res.data.source === 'cache') setCacheData(res.data);
       }
     } catch (e) {
       const errorMsg = e.response?.data?.error || e.message || 'Wikidata lookup failed';
