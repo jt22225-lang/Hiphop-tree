@@ -11,6 +11,7 @@ require('dotenv').config({ path: require('path').join(__dirname, '../.env') });
 const graphData   = require('../graph.json');
 const { getCached, setCached } = require('../cache');
 const { fetchWikiImage }       = require('../lib/image-resolver');
+const { cacheKeyFor }          = require('../lib/cache-key');
 
 const CONCURRENCY = 3;   // parallel artists per batch
 const DELAY_MS    = 250; // ms between batches (polite rate-limiting)
@@ -18,8 +19,8 @@ const DELAY_MS    = 250; // ms between batches (polite rate-limiting)
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 async function processArtist(artist) {
-  const nameKey = artist.name.toLowerCase();
-  const cached  = await getCached(nameKey);
+  const nameKey = cacheKeyFor(artist.name, artist.id); // same row as the bio and Wikidata routes
+  const cached  = await getCached(nameKey, 'image_url');
 
   if (cached?.image_url) {
     process.stdout.write('·');

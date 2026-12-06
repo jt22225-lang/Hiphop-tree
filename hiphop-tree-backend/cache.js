@@ -73,23 +73,32 @@ function getClient() {
 /**
  * Read a cached row. Returns the row (with a non-enumerable `layer` of 'memory' or 'supabase'),
  * or null on a miss.
+ * @param {string} nameKey — cache key (graph artist id; see lib/cache-key.js)
+ * @param {string} [field] — the column the caller needs. A memory row written by another route may
+ *   lack it, so in that case Supabase is asked and the two rows are merged.
  */
-async function getCached(nameKey) {
+async function getCached(nameKey, field) {
   const fromMemory = memoryGet(nameKey);
-  if (fromMemory) return withLayer(fromMemory, 'memory');
+  if (fromMemory && (!field || fromMemory[field] != null)) return withLayer(fromMemory, 'memory');
 
   const sb = getClient();
-  if (!sb) return null;
+  if (!sb) return fromMemory ? withLayer(fromMemory, 'memory') : null;
   try {
     const { data, error } = await sb.from('artist_cache').select('*').eq('id', nameKey).maybeSingle();
-    if (error) { logSupabaseError('read', error.message); return null; }
-    if (!data) return null;
-    memorySet(nameKey, data);
-    return withLayer(data, 'supabase');
+    if (error) { logSupabaseError('read', error.message); return fromMemory ? withLayer(fromMemory, 'memory') : null; }
+    if (!data) return fromMemory ? withLayer(fromMemory, 'memory') : null;
+    // Supabase has every column; memory may hold newer values whose Supabase write is still in flight
+    const merged = { ...data, ...definedFields(fromMemory) };
+    memorySet(nameKey, merged);
+    return withLayer(merged, 'supabase');
   } catch (e) {
     logSupabaseError('read', e.message);
-    return null;
+    return fromMemory ? withLayer(fromMemory, 'memory') : null;
   }
+}
+
+function definedFields(row) {
+  return Object.fromEntries(Object.entries(row || {}).filter(([, value]) => value != null));
 }
 
 function withLayer(row, layer) {

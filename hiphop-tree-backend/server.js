@@ -5,6 +5,7 @@ const cors = require('cors');
 const axios = require('axios');
 const graphData = require('./graph.json');
 const { getCached, setCached, isStale } = require('./cache');
+const { cacheKeyFor } = require('./lib/cache-key');
 const { fetchWikiImage } = require('./lib/image-resolver');
 const { handleProxyImage } = require('./lib/image-proxy');
 const { findCollaborations, GeniusRateLimitError } = require('./lib/genius-results');
@@ -170,11 +171,14 @@ app.post('/api/wiki-image-batch', async (req, res) => {
   // This reduces batch time from ~500ms to ~100-150ms
 
   // Step 1: Check all cache entries in parallel (fast, no I/O delay)
+  // One cache row per artist, keyed by graph id (lib/cache-key.js); results are keyed by the id sent,
+  // or by that resolved id when only a name was sent
   const cacheCheckPromises = artists
-    .filter(({ id, name }) => id && name)
+    .filter(entry => entry && entry.name)
     .map(async ({ id, name }) => {
-      const cached = await getCached(name.toLowerCase());
-      return { id, name, cached };
+      const key = cacheKeyFor(name, id);
+      const cached = await getCached(key, 'image_url');
+      return { id: id || key, key, name, cached };
     });
 
   const cacheResults = await Promise.all(cacheCheckPromises);
@@ -182,11 +186,11 @@ app.post('/api/wiki-image-batch', async (req, res) => {
   const errors = [];
 
   // Step 2: Separate cached from uncached (in-memory operation, O(n))
-  cacheResults.forEach(({ id, name, cached }) => {
+  cacheResults.forEach(({ id, key, name, cached }) => {
     if (cached?.image_url) {
       results[id] = cached.image_url;
     } else {
-      uncached.push({ id, name });
+      uncached.push({ id, key, name });
     }
   });
 
@@ -196,13 +200,13 @@ app.post('/api/wiki-image-batch', async (req, res) => {
     const CONCURRENCY = 2;
     for (let i = 0; i < uncached.length; i += CONCURRENCY) {
       const slice = uncached.slice(i, i + CONCURRENCY);
-      await Promise.all(slice.map(async ({ id, name }) => {
+      await Promise.all(slice.map(async ({ id, key, name }) => {
         try {
           const img = await fetchWikiImage(identityFor(id, name));
           if (img) {
             results[id] = img;
             // Cache asynchronously without blocking
-            setCached(name.toLowerCase(), name, { image_url: img }).catch(e =>
+            setCached(key, name, { image_url: img }).catch(e =>
               console.error(`[BATCH] Cache write failed for "${name}":`, e.message)
             );
           }
@@ -324,7 +328,7 @@ app.get('/api/wikidata/artist/:name', async (req, res) => {
   if (!artist) return notFound(res, req.query.artistId || req.params.name);
 
   const name    = artist.name;
-  const nameKey = artist.id;
+  const nameKey = cacheKeyFor(artist.name, artist.id); // graph id
   const qid     = wikidataIdFor(artist);
 
   if (!qid) {
@@ -339,7 +343,7 @@ app.get('/api/wikidata/artist/:name', async (req, res) => {
   const wikidataUrl = `https://www.wikidata.org/wiki/${qid}`;
 
   // 1. Cache (memory, then Supabase). Only successful answers are ever stored, including "no claims".
-  const cached = await getCached(nameKey);
+  const cached = await getCached(nameKey, 'wikidata');
   if (cached?.wikidata) {
     if (isStale(cached)) {
       setImmediate(async () => {
@@ -407,7 +411,7 @@ app.get('/api/wiki-bio/:name', async (req, res) => {
   if (!artist) return notFound(res, req.query.artistId || req.params.name);
 
   const name      = artist.name;
-  const nameKey   = artist.id;
+  const nameKey   = cacheKeyFor(artist.name, artist.id); // graph id
   const pageTitle = wikiTitleFor(artist);
   const wikiUrl   = pageTitle ? artist.metadata.wikipediaUrl : null;
 
@@ -416,7 +420,7 @@ app.get('/api/wiki-bio/:name', async (req, res) => {
   }
 
   // 1. Cache (memory, then Supabase). bio "" means Wikipedia confirmed there is no intro.
-  const cached = await getCached(nameKey);
+  const cached = await getCached(nameKey, 'bio');
   if (typeof cached?.bio === 'string') {
     if (isStale(cached)) {
       setImmediate(async () => {
