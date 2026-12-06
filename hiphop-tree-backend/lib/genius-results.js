@@ -12,7 +12,9 @@ const MAX_CALLS = 10; // 2 artist lookups + 4 pages for each catalog
 const MAX_RETRIES = 2;
 const MAX_RETRY_WAIT_MS = 10000;
 const CACHE_MAX_BYTES = 10 * 1024 * 1024;
-const CACHE_TTL_MS = 24 * 60 * 60 * 1000;
+const FOUND_TTL_MS = 24 * 60 * 60 * 1000;
+// "Not found" and "no collaboration" answers can change as Genius adds pages, so they expire sooner
+const EMPTY_TTL_MS = 60 * 60 * 1000;
 const TRANSLATION_WORDS = /translation|traduc|romaniz/i;
 
 class GeniusRateLimitError extends Error {
@@ -22,11 +24,10 @@ class GeniusRateLimitError extends Error {
   }
 }
 
-// Least-recently-used cache bounded by the approximate size of the stored JSON
+// Least-recently-used cache bounded by the approximate size of the stored JSON; each entry has its own TTL
 class JsonLru {
-  constructor(maxBytes, ttlMs) {
+  constructor(maxBytes) {
     this.maxBytes = maxBytes;
-    this.ttlMs = ttlMs;
     this.bytes = 0;
     this.map = new Map();
   }
@@ -34,19 +35,19 @@ class JsonLru {
     const entry = this.map.get(key);
     if (!entry) return null;
     this.map.delete(key);
-    if (Date.now() - entry.storedAt > this.ttlMs) {
+    if (Date.now() > entry.expiresAt) {
       this.bytes -= entry.size;
       return null;
     }
     this.map.set(key, entry);
     return entry.value;
   }
-  set(key, value) {
+  set(key, value, ttlMs) {
     const size = Buffer.byteLength(JSON.stringify(value)) + key.length;
     if (size > this.maxBytes) return;
     const existing = this.map.get(key);
     if (existing) { this.bytes -= existing.size; this.map.delete(key); }
-    this.map.set(key, { value, size, storedAt: Date.now() });
+    this.map.set(key, { value, size, expiresAt: Date.now() + ttlMs });
     this.bytes += size;
     while (this.bytes > this.maxBytes) {
       const [oldestKey, oldest] = this.map.entries().next().value;
@@ -56,7 +57,7 @@ class JsonLru {
   }
 }
 
-const cache = new JsonLru(CACHE_MAX_BYTES, CACHE_TTL_MS);
+const cache = new JsonLru(CACHE_MAX_BYTES);
 
 // "Dr. Dre" → "drdre", "Beyoncé" → "beyonce", "Lil' Wayne" → "lilwayne"
 function normalizeName(name) {
@@ -175,7 +176,8 @@ async function findCollaborations(apiKey, name1, name2) {
   if (cached) return { ...cached, source: 'cache', geniusCalls: 0 };
 
   const { complete, calls, body } = await searchGenius(apiKey, name1, name2);
-  if (complete) cache.set(key, body); // errors throw before this; a run cut short by the call cap is not stored
+  // Errors and 429s throw before this, and a run cut short by the call cap is not stored
+  if (complete) cache.set(key, body, body.results.length > 0 ? FOUND_TTL_MS : EMPTY_TTL_MS);
   return { ...body, source: 'fresh', geniusCalls: calls };
 }
 
