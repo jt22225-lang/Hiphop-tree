@@ -657,15 +657,18 @@ function SidebarPanel({
                   >
                     🔍
                   </button>
-                  {/* 🎤 — Genius verify: search collab evidence */}
-                  <button
-                    className="verify-btn"
-                    onClick={() => verifyOnGenius(other)}
-                    disabled={loadingGenius}
-                    title={loadingGenius ? 'Checking Genius...' : 'Search collaborations on Genius'}
-                  >
-                    🎤
-                  </button>
+                  {/* 🎤 — Genius verify: search collab evidence. Collective rows are memberships, labels
+                      and crews (member_of / co_founded / signed_to), not songs, so there is nothing to verify */}
+                  {rel.type !== 'collective' && (
+                    <button
+                      className="verify-btn"
+                      onClick={() => verifyOnGenius(other)}
+                      disabled={loadingGenius}
+                      title={loadingGenius ? 'Checking Genius...' : 'Search collaborations on Genius'}
+                    >
+                      🎤
+                    </button>
+                  )}
                 </div>
               </div>
             );
