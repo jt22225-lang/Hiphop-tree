@@ -1,100 +1,129 @@
 /**
- * cache.js — Supabase stale-while-revalidate cache helpers
+ * cache.js — two-layer stale-while-revalidate cache
  *
- * Cache key: artist name lowercased (e.g. "kendrick lamar")
- * TTL: 7 days — after that, cached data is still returned instantly
- *      but a background refresh is triggered for the next user.
+ * Layer 1: in-process memory (Map, 7-day TTL, LRU size cap). Always on, so a Supabase outage
+ *          degrades to memory instead of no cache at all.
+ * Layer 2: Supabase artist_cache table (see supabase-schema.sql). Survives restarts and deploys.
+ *          Disabled when SUPABASE_URL / SUPABASE_ANON_KEY are absent.
  *
- * If SUPABASE_URL / SUPABASE_ANON_KEY are not set the server still
- * starts normally — all cache calls become no-ops and every request
- * falls through to live fetching as before.
+ * Keys: artist id for bio/Wikidata rows, lowercased name for image rows.
+ * stale_at (7 days) marks when a row should be refreshed in the background; the row is still served.
+ * Callers must only store successful upstream answers, never failures.
  */
 
 const { createClient } = require('@supabase/supabase-js');
 
 const STALE_DAYS = 7;
+const MEMORY_TTL_MS = STALE_DAYS * 86_400 * 1000;
+const MEMORY_MAX_ENTRIES = 2000; // ~237 artists × (id row + name row), with headroom
+const ERROR_LOG_INTERVAL_MS = 60 * 1000;
 
-// Lazy-init: only create the client if both env vars are present and valid
+// ── Layer 1: memory ─────────────────────────────────────────
+const memory = new Map(); // key → { row, expiresAt }; Map order doubles as LRU order
+
+function memoryGet(key) {
+  const entry = memory.get(key);
+  if (!entry) return null;
+  memory.delete(key);
+  if (Date.now() > entry.expiresAt) return null;
+  memory.set(key, entry); // most recently used goes last
+  return entry.row;
+}
+
+function memorySet(key, row) {
+  memory.delete(key);
+  memory.set(key, { row, expiresAt: Date.now() + MEMORY_TTL_MS });
+  while (memory.size > MEMORY_MAX_ENTRIES) memory.delete(memory.keys().next().value);
+}
+
+// ── Rate-limited Supabase error logging ─────────────────────
+// One line per minute per kind, with a count of what was suppressed in between
+const errorLog = {};
+function logSupabaseError(kind, message) {
+  const now = Date.now();
+  const state = errorLog[kind] || (errorLog[kind] = { lastAt: 0, suppressed: 0 });
+  if (now - state.lastAt < ERROR_LOG_INTERVAL_MS) { state.suppressed++; return; }
+  const extra = state.suppressed ? ` (${state.suppressed} more since last report)` : '';
+  console.warn(`[CACHE] Supabase ${kind} error: ${message}${extra}`);
+  state.lastAt = now;
+  state.suppressed = 0;
+}
+
+// ── Layer 2: Supabase ───────────────────────────────────────
 let _supabase = null;
 function getClient() {
   if (_supabase) return _supabase;
 
   const url = process.env.SUPABASE_URL;
   const key = process.env.SUPABASE_ANON_KEY;
-
-  if (
-    !url || !key ||
-    url  === 'your_supabase_project_url_here' ||
-    key  === 'your_supabase_anon_key_here'
-  ) {
-    return null; // cache disabled — server still runs fine
+  if (!url || !key || url === 'your_supabase_project_url_here' || key === 'your_supabase_anon_key_here') {
+    return null; // Supabase layer off; memory layer still works
   }
 
   try {
     _supabase = createClient(url, key);
     console.log('[CACHE] ✅ Supabase connected');
   } catch (e) {
-    console.warn('[CACHE] Could not init Supabase:', e.message);
+    logSupabaseError('init', e.message);
     return null;
   }
   return _supabase;
 }
 
 /**
- * Read a cached row by artist name key.
- * Returns the row, or null if not found / cache disabled.
+ * Read a cached row. Returns the row (with a non-enumerable `layer` of 'memory' or 'supabase'),
+ * or null on a miss.
  */
 async function getCached(nameKey) {
+  const fromMemory = memoryGet(nameKey);
+  if (fromMemory) return withLayer(fromMemory, 'memory');
+
   const sb = getClient();
   if (!sb) return null;
-
   try {
-    const { data, error } = await sb
-      .from('artist_cache')
-      .select('*')
-      .eq('id', nameKey)
-      .maybeSingle();
-
-    if (error) {
-      console.warn('[CACHE] Read error:', error.message);
-      return null;
-    }
-    return data || null;
+    const { data, error } = await sb.from('artist_cache').select('*').eq('id', nameKey).maybeSingle();
+    if (error) { logSupabaseError('read', error.message); return null; }
+    if (!data) return null;
+    memorySet(nameKey, data);
+    return withLayer(data, 'supabase');
   } catch (e) {
-    console.warn('[CACHE] Read exception:', e.message);
+    logSupabaseError('read', e.message);
     return null;
   }
 }
 
+function withLayer(row, layer) {
+  const copy = { ...row };
+  Object.defineProperty(copy, 'layer', { value: layer, enumerable: false });
+  return copy;
+}
+
 /**
- * Write / update a cached row.
- * @param {string} nameKey  — lowercased artist name (cache key)
- * @param {string} name     — display name (original casing)
- * @param {object} fields   — any of: { image_url, bio, wikidata, wikidata_id }
+ * Write / update a cached row: memory immediately, Supabase in the same call.
+ * @param {string} nameKey — cache key
+ * @param {string} name    — display name
+ * @param {object} fields  — any of: { image_url, bio, wikidata, wikidata_id }
  */
 async function setCached(nameKey, name, fields) {
+  const updated_at = new Date().toISOString();
+  const stale_at = new Date(Date.now() + MEMORY_TTL_MS).toISOString();
+  const previous = memory.get(nameKey)?.row || {};
+  memorySet(nameKey, { ...previous, id: nameKey, name, updated_at, stale_at, ...fields });
+
   const sb = getClient();
   if (!sb) return;
-
   try {
-    const stale_at = new Date(Date.now() + STALE_DAYS * 86_400 * 1000).toISOString();
-
     const { error } = await sb
       .from('artist_cache')
-      .upsert(
-        { id: nameKey, name, updated_at: new Date().toISOString(), stale_at, ...fields },
-        { onConflict: 'id' }
-      );
-
-    if (error) console.warn('[CACHE] Write error:', error.message);
-    else       console.log(`[CACHE] ✅ Saved "${name}"`);
+      .upsert({ id: nameKey, name, updated_at, stale_at, ...fields }, { onConflict: 'id' });
+    if (error) logSupabaseError('write', error.message);
   } catch (e) {
-    console.warn('[CACHE] Write exception:', e.message);
+    logSupabaseError('write', e.message);
   }
 }
 
 /**
- * Returns true if the cached row has passed its TTL and needs refreshing.
+ * Returns true if the cached row has passed stale_at and should be refreshed in the background.
  */
 function isStale(row) {
   if (!row || !row.stale_at) return true;

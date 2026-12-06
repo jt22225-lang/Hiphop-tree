@@ -8,6 +8,17 @@ const { getCached, setCached, isStale } = require('./cache');
 const { fetchWikiImage } = require('./lib/image-resolver');
 const { handleProxyImage } = require('./lib/image-proxy');
 const { findCollaborations, GeniusRateLimitError } = require('./lib/genius-results');
+const { withRetry, UpstreamUnavailableError } = require('./lib/upstream');
+
+// 503 for a Wikipedia/Wikidata outage; the client should show "temporarily unavailable" and offer a retry
+function sendUnavailable(res, err) {
+  res.set('Retry-After', String(err.retryAfterSeconds));
+  return res.status(503).json({
+    status: 'unavailable',
+    error: 'Temporarily unavailable, try again shortly',
+    retryAfter: err.retryAfterSeconds,
+  });
+}
 const { dijkstra } = require('./algorithms/dijkstra');
 
 // Public batch routes accept at most this many entries; the frontend sends chunks of 20
@@ -204,8 +215,9 @@ app.post('/api/wiki-image-batch', async (req, res) => {
   }
 
   const resolveCount = Object.keys(results).length;
-  console.log(`[BATCH] Resolved ${resolveCount}/${artists.length} images (${uncached.length} fetched, ${resolveCount - uncached.length} from cache, ${errors.length} upstream errors)`);
-  res.json({ results, count: resolveCount, errors });
+  const fromCache = cacheResults.length - uncached.length;
+  console.log(`[BATCH] Resolved ${resolveCount}/${artists.length} images (${fromCache} from cache, ${uncached.length} fetched, ${errors.length} upstream errors)`);
+  res.json({ results, count: resolveCount, fromCache, fetched: uncached.length, errors });
 });
 
 // ── Wikidata helpers ────────────────────────────────────────
@@ -218,8 +230,9 @@ const WD_HEADERS = {
   'Pragma':          'no-cache',
 };
 
-async function sparqlQuery(query, retries = 5, delayMultiplier = 1) {
-  try {
+// 429/5xx/timeouts are retried with Retry-After; still failing → UpstreamUnavailableError, never empty results
+async function sparqlQuery(query) {
+  return withRetry('WD', async () => {
     await wdThrottle.throttle();
     const res = await axios.get(SPARQL, {
       params: { query, format:'json' },
@@ -227,28 +240,7 @@ async function sparqlQuery(query, retries = 5, delayMultiplier = 1) {
       timeout: 12000,
     });
     return res.data.results.bindings;
-  } catch (err) {
-    // Handle rate limiting (429) with exponential backoff
-    if (err.response?.status === 429 && retries > 0) {
-      const retryAfter = parseInt(err.response.headers['retry-after'] || '5', 10);
-      const baseDelay = retryAfter * 1000 * delayMultiplier;
-      const delay = Math.min(baseDelay, 30000); // Cap at 30 seconds
-      console.warn(`[WD] Rate limited (429) — retrying in ${delay}ms (${retries} retries left) with multiplier ${delayMultiplier}`);
-
-      // Wait before retrying with exponential backoff
-      await new Promise(resolve => setTimeout(resolve, delay));
-      return sparqlQuery(query, retries - 1, delayMultiplier * 1.5);
-    }
-
-    // Rate limited and out of retries — return empty results instead of erroring
-    if (err.response?.status === 429) {
-      console.warn('[WD] Rate limited (429) and out of retries — returning empty results');
-      return [];
-    }
-
-    // Other errors — throw
-    throw err;
-  }
+  });
 }
 
 // ── Wikidata artist fetcher (used by endpoint + background refresh) ─
@@ -344,72 +336,34 @@ app.get('/api/wikidata/artist/:name', async (req, res) => {
     });
   }
 
-  // 1. Check cache
+  const wikidataUrl = `https://www.wikidata.org/wiki/${qid}`;
+
+  // 1. Cache (memory, then Supabase). Only successful answers are ever stored, including "no claims".
   const cached = await getCached(nameKey);
   if (cached?.wikidata) {
     if (isStale(cached)) {
-      console.log(`[WD] ♻️  Stale cache for "${name}" — refreshing in background`);
       setImmediate(async () => {
         try {
           const result = await fetchWikidataArtistByQid(qid);
-          if (result) await setCached(nameKey, name, { wikidata: result.grouped, wikidata_id: result.qid });
-        } catch (e) { console.warn('[WD] Background refresh failed:', e.message); }
+          await setCached(nameKey, name, { wikidata: result.grouped, wikidata_id: result.qid });
+        } catch (e) { console.warn('[WD] Background refresh failed (cache kept):', e.message); }
       });
-    } else {
-      console.log(`[WD] ⚡ Cache hit for "${name}"`);
     }
-    return res.json({ name, qid, wikidataUrl: `https://www.wikidata.org/wiki/${qid}`, source: 'cache', ...cached.wikidata });
+    return res.json({ name, qid, wikidataUrl, source: 'cache', cacheLayer: cached.layer, ...cached.wikidata });
   }
 
-  // 2. Cache miss — fetch live
+  // 2. Live fetch. An outage (after retries) is a 503, never an empty answer, and is not cached.
   try {
     const result = await fetchWikidataArtistByQid(qid);
-
-    // Return empty but valid response if no data found (includes rate-limited case)
-    if (!result) {
-      console.log(`[WD] ⚠️  No data for "${name}" (${qid}) (may be rate-limited)`);
-      return res.json({
-        name,
-        qid: qid || '',
-        wikidataUrl: qid ? `https://www.wikidata.org/wiki/${qid}` : '',
-        source: 'empty',
-        relative: [],
-        child: [],
-        father: [],
-        mother: [],
-        spouse: [],
-        influenced_by: [],
-        member_of: [],
-        hometown: [],
-        record_label: [],
-        genre: []
-      });
-    }
-
-    const resultQid = result.qid;
-    console.log(`[WD] ✅ Fresh fetch "${name}" (${resultQid}):`, Object.keys(result.grouped).join(', ') || 'no data');
-    setImmediate(() => setCached(nameKey, name, { wikidata: result.grouped, wikidata_id: resultQid }));
-    res.json({ name, qid: resultQid, wikidataUrl: `https://www.wikidata.org/wiki/${resultQid}`, source: 'fresh', ...result.grouped });
-
+    console.log(`[WD] ✅ Fresh fetch "${name}" (${qid}):`, Object.keys(result.grouped).join(', ') || 'no claims');
+    setCached(nameKey, name, { wikidata: result.grouped, wikidata_id: result.qid }); // memory now, Supabase in background
+    res.json({ name, qid, wikidataUrl, source: 'fresh', ...result.grouped });
   } catch (err) {
-    console.error(`[WD] Error for "${name}":`, err.message);
-    // Return empty response on error instead of 500, so frontend doesn't show error message
-    res.json({
-      name,
-      qid: qid || '',
-      wikidataUrl: qid ? `https://www.wikidata.org/wiki/${qid}` : '',
-      source: 'error',
-      relative: [],
-      child: [],
-      father: [],
-      mother: [],
-      spouse: [],
-      influenced_by: [],
-      member_of: [],
-      hometown: [],
-      record_label: [],
-      genre: []
-    });
+    if (err instanceof UpstreamUnavailableError) {
+      console.warn(`[WD] Unavailable for "${name}" (${qid}): ${err.message}`);
+      return sendUnavailable(res, err);
+    }
+    throw err; // unexpected → 500 JSON from the error handler
   }
 });
 
@@ -418,38 +372,36 @@ app.get('/api/wikidata/artist/:name', async (req, res) => {
 app.get('/api/proxy-image', handleProxyImage);
 
 // ── Wikipedia bio fetcher ───────────────────────────────────
-// Reads only the stored article title; a missing page returns null rather than searching for a substitute
+// Reads only the stored article title, never a search substitute.
+// Returns the extract, or null when the article genuinely has none (missing page or no intro).
+// 429/5xx/timeouts are retried with Retry-After; still failing → UpstreamUnavailableError.
 async function fetchWikiBio(pageTitle) {
-  try {
-    const response = await axios.get('https://en.wikipedia.org/w/api.php', {
-      params: {
-        action:      'query',
-        titles:      pageTitle,
-        redirects:   1,
-        prop:        'extracts',
-        exintro:     true,
-        explaintext: true,
-        format:      'json',
-        origin:      '*',
-      },
-      headers: { 'User-Agent': 'HipHopTree/1.0 (https://hiphoptree.com) Node.js' },
-      timeout: 10000,
-    });
-    const pages = response.data?.query?.pages;
-    const page  = pages ? Object.values(pages)[0] : null;
-    if (!page?.extract) return null;
+  const response = await withRetry('WIKI-BIO', () => axios.get('https://en.wikipedia.org/w/api.php', {
+    params: {
+      action:      'query',
+      titles:      pageTitle,
+      redirects:   1,
+      prop:        'extracts',
+      exintro:     true,
+      explaintext: true,
+      format:      'json',
+      origin:      '*',
+    },
+    headers: { 'User-Agent': 'HipHopTree/1.0 (https://hiphoptree.com) Node.js' },
+    timeout: 10000,
+  }));
+  const pages = response.data?.query?.pages;
+  const page  = pages ? Object.values(pages)[0] : null;
+  if (!page?.extract) return null;
 
-    // Strip any stray section headers and tidy whitespace
-    return page.extract.replace(/==+[^=]+==/g, '').replace(/\n{3,}/g, '\n\n').trim();
-  } catch (err) {
-    console.error(`[WIKI-BIO] Error fetching bio for "${pageTitle}":`, err.message);
-    return null;
-  }
+  // Strip any stray section headers and tidy whitespace
+  return page.extract.replace(/==+[^=]+==/g, '').replace(/\n{3,}/g, '\n\n').trim();
 }
 
 // ── GET /api/wiki-bio/:name ─────────────────────────────────
 // Wikipedia intro extract for a graph artist's stored article
 // (:name is an artist id or exact name; ?artistId wins). Unknown artists get 404; no stored URL gets about: null.
+// A genuinely missing bio is cached as bio "" and answered 200 about: null; an outage is 503 and never cached.
 app.get('/api/wiki-bio/:name', async (req, res) => {
   const artist = findKnownArtist(req.params.name, req.query.artistId);
   if (!artist) return notFound(res, req.query.artistId || req.params.name);
@@ -460,63 +412,35 @@ app.get('/api/wiki-bio/:name', async (req, res) => {
   const wikiUrl   = pageTitle ? artist.metadata.wikipediaUrl : null;
 
   if (!pageTitle) {
-    console.log(`[WIKI-BIO] No stored Wikipedia URL for ${artist.id} — returning empty`);
     return res.json({ name, about: null, wikiUrl: null, source: 'none' });
   }
 
-  // 1. Check cache
+  // 1. Cache (memory, then Supabase). bio "" means Wikipedia confirmed there is no intro.
   const cached = await getCached(nameKey);
-  if (cached?.bio) {
+  if (typeof cached?.bio === 'string') {
     if (isStale(cached)) {
       setImmediate(async () => {
         try {
           const bio = await fetchWikiBio(pageTitle);
-          if (bio) await setCached(nameKey, name, { bio });
-        } catch (e) { console.warn('[WIKI-BIO] Background refresh failed:', e.message); }
+          await setCached(nameKey, name, { bio: bio || '' });
+        } catch (e) { console.warn('[WIKI-BIO] Background refresh failed (cache kept):', e.message); }
       });
-    } else {
-      console.log(`[WIKI-BIO] ⚡ Cache hit for "${name}"`);
     }
-    return res.json({
-      name,
-      about:   cached.bio,
-      wikiUrl,
-      source:  'cache',
-    });
+    return res.json({ name, about: cached.bio || null, wikiUrl, source: 'cache', cacheLayer: cached.layer });
   }
 
-  // 2. Cache miss — fetch live
+  // 2. Live fetch
   try {
     const bio = await fetchWikiBio(pageTitle);
-
-    // Return empty response instead of error so UI doesn't show error message
-    if (!bio) {
-      console.log(`[WIKI-BIO] No bio found for "${pageTitle}" (${artist.id})`);
-      return res.json({
-        name,
-        about:   null,
-        wikiUrl,
-        source:  'empty',
-      });
-    }
-
-    console.log(`[WIKI-BIO] ✅ Fresh fetch for "${pageTitle}"`);
-    setImmediate(() => setCached(nameKey, name, { bio }));
-    res.json({
-      name,
-      about:   bio,
-      wikiUrl,
-      source:  'fresh',
-    });
+    setCached(nameKey, name, { bio: bio || '' }); // memory now, Supabase in background
+    if (!bio) console.log(`[WIKI-BIO] No intro on Wikipedia for "${pageTitle}" (${artist.id})`);
+    res.json({ name, about: bio, wikiUrl, source: bio ? 'fresh' : 'empty' });
   } catch (err) {
-    console.error(`[WIKI-BIO] Error for "${pageTitle}":`, err.message);
-    // Return empty response on error instead of 500
-    res.json({
-      name,
-      about:   null,
-      wikiUrl,
-      source:  'error',
-    });
+    if (err instanceof UpstreamUnavailableError) {
+      console.warn(`[WIKI-BIO] Unavailable for "${pageTitle}": ${err.message}`);
+      return sendUnavailable(res, err);
+    }
+    throw err; // unexpected → 500 JSON from the error handler
   }
 });
 
