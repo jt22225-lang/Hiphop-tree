@@ -4,8 +4,8 @@ const express = require('express');
 const cors = require('cors');
 const axios = require('axios');
 const graphData = require('./graph.json');
-const { getCached, setCached, isStale } = require('./cache');
-const { cacheKeyFor } = require('./lib/cache-key');
+const { getCached, setCached, isStale, getTransient, setTransient } = require('./cache');
+const { cacheKeyFor, isGraphId } = require('./lib/cache-key');
 const { fetchWikiImage } = require('./lib/image-resolver');
 const { handleProxyImage } = require('./lib/image-proxy');
 const { findCollaborations, GeniusRateLimitError } = require('./lib/genius-results');
@@ -22,18 +22,8 @@ function sendUnavailable(res, err) {
 }
 const { dijkstra } = require('./algorithms/dijkstra');
 
-// Public batch routes accept at most this many entries; the frontend sends chunks of 20
-const MAX_BATCH_SIZE = 50;
-
-function identityFor(id, name) {
-  const artist = (id && graphData.artists.find(a => a.id === id))
-    || graphData.artists.find(a => a.name.toLowerCase() === String(name).toLowerCase());
-  return {
-    name,
-    wikipediaUrl: artist?.metadata?.wikipediaUrl || null,
-    wikidataId: artist?.metadata?.wikidataId || null,
-  };
-}
+// /api/wiki-image-batch accepts at most this many entries: App.js prefetches in chunks of 20 (CHUNK)
+const MAX_BATCH_SIZE = 20;
 
 // Lookup routes only serve artists in graph.json: match ?artistId, then the path segment as an id or exact name
 function findKnownArtist(nameOrId, artistId) {
@@ -158,70 +148,67 @@ app.get('/api/verify/genius', async (req, res) => {
 });
 
 // ── POST /api/wiki-image-batch ──────────────────────────────
-// Accepts { artists: [{id, name, wikidataId?}] }
-// Returns { results: { [artistId]: imageUrl }, count }
+// Accepts { artists: [{ id?, name }] }, at most MAX_BATCH_SIZE entries (the frontend sends chunks of 20).
+// Returns { results: { [id]: imageUrl }, count, fromCache, fetched, unknown, errors }.
+// Graph artists are cached in memory and Supabase under their graph id, with their stored name and
+// identity, so request input never reaches a row. Names outside graph.json are looked up the same way
+// (the resolver never guesses, so they get no image) and cached in memory only: 1 hour, capped.
 app.post('/api/wiki-image-batch', async (req, res) => {
   const artists = req.body?.artists;
   if (!Array.isArray(artists)) return res.status(400).json({ error: 'Expected { artists: [...] }' });
   if (artists.length > MAX_BATCH_SIZE) return res.status(400).json({ error: `At most ${MAX_BATCH_SIZE} artists per request` });
 
+  // Resolve each entry once; duplicates in one request collapse to one lookup
+  const entries = new Map(); // cache key → { ids: [response keys], artist | null, name }
+  for (const entry of artists) {
+    if (!entry || typeof entry.name !== 'string' || !entry.name.trim()) continue;
+    const key = cacheKeyFor(entry.name, entry.id);
+    const artist = isGraphId(key) ? graphData.artists.find(a => a.id === key) : null;
+    const responseId = typeof entry.id === 'string' && entry.id ? entry.id : key;
+    const existing = entries.get(key);
+    if (existing) { if (!existing.ids.includes(responseId)) existing.ids.push(responseId); continue; }
+    entries.set(key, { ids: [responseId], artist, name: artist ? artist.name : entry.name.trim() });
+  }
+
   const results = {};
-
-  // OPTIMIZED: Pre-filter cache lookups in parallel, then only fetch uncached
-  // This reduces batch time from ~500ms to ~100-150ms
-
-  // Step 1: Check all cache entries in parallel (fast, no I/O delay)
-  // One cache row per artist, keyed by graph id (lib/cache-key.js); results are keyed by the id sent,
-  // or by that resolved id when only a name was sent
-  const cacheCheckPromises = artists
-    .filter(entry => entry && entry.name)
-    .map(async ({ id, name }) => {
-      const key = cacheKeyFor(name, id);
-      const cached = await getCached(key, 'image_url');
-      return { id: id || key, key, name, cached };
-    });
-
-  const cacheResults = await Promise.all(cacheCheckPromises);
-  const uncached = [];
   const errors = [];
+  const uncached = [];
+  let fromCache = 0;
+  const unknown = [...entries.values()].filter(e => !e.artist).length;
 
-  // Step 2: Separate cached from uncached (in-memory operation, O(n))
-  cacheResults.forEach(({ id, key, name, cached }) => {
+  // 1. Cache: graph artists from memory/Supabase, unknown names from the transient memory layer only
+  await Promise.all([...entries].map(async ([key, entry]) => {
+    const cached = entry.artist ? await getCached(key, 'image_url') : getTransient(key, 'image_url');
     if (cached?.image_url) {
-      results[id] = cached.image_url;
+      entry.ids.forEach(id => { results[id] = cached.image_url; });
+      fromCache++;
     } else {
-      uncached.push({ id, key, name });
+      uncached.push([key, entry]);
     }
-  });
+  }));
 
-  // Step 3: Only fetch uncached artists (reduce API load by 60-80%)
-  if (uncached.length > 0) {
-    // Wikipedia and Wikidata answer 429 above low concurrency
-    const CONCURRENCY = 2;
-    for (let i = 0; i < uncached.length; i += CONCURRENCY) {
-      const slice = uncached.slice(i, i + CONCURRENCY);
-      await Promise.all(slice.map(async ({ id, key, name }) => {
-        try {
-          const img = await fetchWikiImage(identityFor(id, name));
-          if (img) {
-            results[id] = img;
-            // Cache asynchronously without blocking
-            setCached(key, name, { image_url: img }).catch(e =>
-              console.error(`[BATCH] Cache write failed for "${name}":`, e.message)
-            );
-          }
-        } catch (e) {
-          console.warn(`[BATCH] Upstream error for "${name}":`, e.message);
-          errors.push(id);
-        }
-      }));
-    }
+  // 2. Fetch the rest; Wikipedia and Wikidata answer 429 above low concurrency
+  const CONCURRENCY = 2;
+  for (let i = 0; i < uncached.length; i += CONCURRENCY) {
+    await Promise.all(uncached.slice(i, i + CONCURRENCY).map(async ([key, entry]) => {
+      try {
+        const img = await fetchWikiImage(entry.artist
+          ? { name: entry.artist.name, wikipediaUrl: entry.artist.metadata?.wikipediaUrl || null, wikidataId: entry.artist.metadata?.wikidataId || null }
+          : { name: entry.name, wikipediaUrl: null, wikidataId: null });
+        if (!img) return;
+        entry.ids.forEach(id => { results[id] = img; });
+        if (entry.artist) setCached(key, entry.artist.name, { image_url: img }); // memory now, Supabase in background
+        else setTransient(key, entry.name, { image_url: img });
+      } catch (e) {
+        console.warn(`[BATCH] Upstream error for "${entry.name}":`, e.message);
+        errors.push(...entry.ids);
+      }
+    }));
   }
 
   const resolveCount = Object.keys(results).length;
-  const fromCache = cacheResults.length - uncached.length;
-  console.log(`[BATCH] Resolved ${resolveCount}/${artists.length} images (${fromCache} from cache, ${uncached.length} fetched, ${errors.length} upstream errors)`);
-  res.json({ results, count: resolveCount, fromCache, fetched: uncached.length, errors });
+  console.log(`[BATCH] Resolved ${resolveCount}/${artists.length} images (${fromCache} from cache, ${uncached.length} fetched, ${unknown} not in graph, ${errors.length} upstream errors)`);
+  res.json({ results, count: resolveCount, fromCache, fetched: uncached.length, unknown, errors });
 });
 
 // ── Wikidata helpers ────────────────────────────────────────

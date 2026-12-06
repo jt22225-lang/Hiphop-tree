@@ -15,8 +15,12 @@ const { createClient } = require('@supabase/supabase-js');
 
 const STALE_DAYS = 7;
 const MEMORY_TTL_MS = STALE_DAYS * 86_400 * 1000;
-const MEMORY_MAX_ENTRIES = 2000; // ~237 artists × (id row + name row), with headroom
+const MEMORY_MAX_ENTRIES = 2000; // one row per graph artist (237), with headroom
 const ERROR_LOG_INTERVAL_MS = 60 * 1000;
+// Lookups for names outside graph.json: memory only, short-lived and capped, so arbitrary request
+// input can neither reach Supabase nor push real artists out of the main memory layer
+const TRANSIENT_TTL_MS = 60 * 60 * 1000;
+const TRANSIENT_MAX_ENTRIES = 500;
 
 // ── Layer 1: memory ─────────────────────────────────────────
 const memory = new Map(); // key → { row, expiresAt }; Map order doubles as LRU order
@@ -35,6 +39,27 @@ function memorySet(key, row) {
   memory.set(key, { row, expiresAt: Date.now() + MEMORY_TTL_MS });
   while (memory.size > MEMORY_MAX_ENTRIES) memory.delete(memory.keys().next().value);
 }
+
+// ── Transient layer: names that are not graph artists ───────
+const transient = new Map(); // key → { row, expiresAt }; LRU order, hard cap TRANSIENT_MAX_ENTRIES
+
+function getTransient(key, field) {
+  const entry = transient.get(key);
+  if (!entry) return null;
+  transient.delete(key);
+  if (Date.now() > entry.expiresAt) return null;
+  transient.set(key, entry);
+  return field && entry.row[field] == null ? null : withLayer(entry.row, 'transient');
+}
+
+function setTransient(key, name, fields) {
+  const previous = transient.get(key)?.row || {};
+  transient.delete(key);
+  transient.set(key, { row: { ...previous, id: key, name, ...fields }, expiresAt: Date.now() + TRANSIENT_TTL_MS });
+  while (transient.size > TRANSIENT_MAX_ENTRIES) transient.delete(transient.keys().next().value);
+}
+
+const cacheSizes = () => ({ memory: memory.size, transient: transient.size });
 
 // ── Rate-limited Supabase error logging ─────────────────────
 // One line per minute per kind, with a count of what was suppressed in between
@@ -139,4 +164,4 @@ function isStale(row) {
   return new Date(row.stale_at) < new Date();
 }
 
-module.exports = { getCached, setCached, isStale };
+module.exports = { getCached, setCached, isStale, getTransient, setTransient, cacheSizes, TRANSIENT_MAX_ENTRIES };
