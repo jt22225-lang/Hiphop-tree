@@ -7,6 +7,7 @@ import HistorySlider from './HistorySlider';
 import LandingPage from './LandingPage';
 import AudioPreviewPlayer from './AudioPreviewPlayer';
 import Logo from './Logo';
+import { LEGEND_IDS } from './architect-ids';
 import {
   generateEraMarkers,
   getYearRange,
@@ -30,15 +31,7 @@ const API = process.env.REACT_APP_API_URL ||
     ? 'http://localhost:5001/api'
     : 'https://hiphop-tree.onrender.com/api');
 
-// ── Legend IDs (mirrored here for flagDeepCuts) ──────────────
-const LEGEND_IDS = new Set([
-  'dr-dre',      // Founding producer, Death Row & Aftermath founder, G-funk pioneer
-  'dj-premier', 'the-alchemist', 'j-dilla', 'madlib',
-  'kanye-west', 'pharrell-williams', 'pete-rock', 'sounwave', 'mf-doom',
-  'rza', 'asap-yams', 'snoop-dogg',
-  'punch',       // TDE President — architect of the entire TDE catalog
-  'krs-one',     // The Teacher — Pioneer of conscious hip-hop and keeper of hip-hop culture
-]);
+// Verified Architects: one shared list (src/architect-ids.js), also used by GraphView and Sidebar
 
 // ── Deep Cut Detector ────────────────────────────────────────
 // Scans the full connections array and flags artists who are:

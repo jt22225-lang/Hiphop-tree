@@ -5,6 +5,8 @@ import cola from 'cytoscape-cola';
 import DEFAULT_LAYOUT from './layout-positions.json';
 // Hidden artists: shared with scripts/check-layout.js, which checks the layout covers every visible artist
 import HIDDEN_IDS from './hidden-artist-ids.json';
+// Verified Architects: one list shared with App.js (Deep Cut detection) and Sidebar.js
+import { LEGEND_IDS } from './architect-ids';
 
 // Guard against double-registration during React Strict Mode / HMR re-evaluation.
 // cytoscape throws internally if the same extension is registered twice, which
@@ -12,26 +14,8 @@ import HIDDEN_IDS from './hidden-artist-ids.json';
 try { cytoscape.use(cola); } catch (_) { /* already registered — safe to ignore */ }
 
 // ── Legend / Verified Architects ────────────────────────────
-// These nodes are gravity wells in the simulation — all edges
-// connecting to them are shorter, pulling collaborators into orbit.
-const LEGEND_IDS = new Set([
-  'dr-dre',       // Founding producer — Death Row & Aftermath founder, G-funk pioneer, mentor to Eminem, 50 Cent, Kendrick
-  'dj-premier',
-  'the-alchemist',
-  'j-dilla',
-  'madlib',
-  'kanye-west',
-  'pharrell-williams',
-  'pete-rock',
-  'sounwave',
-  'mf-doom',
-  'rza',          // Wu-Tang architect — produced 36 Chambers and the entire golden-era Wu catalog
-  'asap-yams',    // A$AP Mob creative director — redefined what a rap collective's A&R can be
-  'mannie-fresh', // The Architect of New Orleans — built Cash Money's entire sonic identity from the ground up
-  'snoop-dogg',   // G-Funk icon — co-defined the West Coast sound on The Chronic and Doggystyle
-  'punch',        // TDE President — A&R architect of Kendrick, SZA, Schoolboy Q, Isaiah Rashad, Doechii
-  'krs-one',      // The Teacher — Pioneer of conscious hip-hop and keeper of hip-hop culture
-]);
+// LEGEND_IDS (src/architect-ids.js): gravity wells in the simulation — all edges connecting to them
+// are shorter, pulling collaborators into orbit.
 
 const LEGEND_GOLD    = '#FFD700';
 const PRODUCER_COLOR = '#FFD700';  // Yellow — marks producers who form the perimeter ring

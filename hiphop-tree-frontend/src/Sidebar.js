@@ -2,26 +2,9 @@ import React, { useEffect, useRef, useState } from 'react';
 import axios from 'axios';
 import WikidataPanel from './WikidataPanel';
 import { useArtistImage, getAvatarColors } from './useArtistImage';
+import { LEGEND_IDS } from './architect-ids';
 
-// The same set as GraphView — determines who gets the crown treatment
-const LEGEND_IDS = new Set([
-  'dr-dre',       // Founding producer — Death Row & Aftermath founder, G-funk pioneer
-  'dj-premier',
-  'the-alchemist',
-  'j-dilla',
-  'madlib',
-  'kanye-west',
-  'pharrell-williams',
-  'pete-rock',
-  'sounwave',
-  'mf-doom',
-  'rza',
-  'asap-yams',
-  'mannie-fresh', // The Architect of New Orleans — built Cash Money's entire sonic identity
-  'snoop-dogg',   // G-Funk icon — co-defined the West Coast sound on The Chronic and Doggystyle
-  'punch',        // TDE President — A&R architect
-  'krs-one',      // The Teacher — Pioneer of conscious hip-hop and keeper of hip-hop culture
-]);
+// Verified Architects (crown treatment): LEGEND_IDS from src/architect-ids.js, shared with GraphView and App
 
 // ── Verified Architect Badge ─────────────────────────────────
 function VerifiedArchitectBadge() {
