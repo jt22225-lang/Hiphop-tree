@@ -7,6 +7,12 @@ import DEFAULT_LAYOUT from './layout-positions.json';
 import HIDDEN_IDS from './hidden-artist-ids.json';
 // Verified Architects: one list shared with App.js (Deep Cut detection) and Sidebar.js
 import { LEGEND_IDS } from './architect-ids';
+// Colours, widths and sizes shared with the legend bar and popover (GraphLegend.js)
+import {
+  LEGEND_GOLD, PRODUCER_COLOR, DEEP_CUT_COLOR, SELECTED_COLOR, COLLECTIVE_GLOW_COLOR, PLACEHOLDER_FILL,
+  PHOTO_BACKGROUND, FALLBACK_EDGE_COLOR, TYPE_COLORS, ERA_COLORS, NODE_SIZE, NODE_BORDER, PULSE, EDGE,
+  STATE_OPACITY, edgeWidth,
+} from './graph-styles';
 
 // Guard against double-registration during React Strict Mode / HMR re-evaluation.
 // cytoscape throws internally if the same extension is registered twice, which
@@ -17,28 +23,8 @@ try { cytoscape.use(cola); } catch (_) { /* already registered — safe to ignor
 // LEGEND_IDS (src/architect-ids.js): gravity wells in the simulation — all edges connecting to them
 // are shorter, pulling collaborators into orbit.
 
-const LEGEND_GOLD    = '#FFD700';
-const PRODUCER_COLOR = '#FFD700';  // Yellow — marks producers who form the perimeter ring
-const DEEP_CUT_COLOR = '#a855f7';  // Vinyl purple — distinct from gold Legend status
-
-const TYPE_COLORS = {
-  collaborative: '#f97316',
-  // Mentorship edges use a brighter cyan to make the flow animation pop
-  mentorship:    '#22d3ee',
-  collective:    '#a855f7',
-  familial:      '#4ade80',
-};
-
-const ERA_COLORS = {
-  '80s':   '#a855f7',
-  '90s':   '#e11d48',
-  '2000s': '#f97316',
-  '2010s': '#22d3ee',
-  default: '#6b7280',
-};
-
-const MIN_SIZE     = 50;   // Phase 10: proportional base — 50px floor for artists
-const LEGEND_BOOST = 20;   // legends = ~70px base + BOOST; hubs fixed at 80px in getSize
+const MIN_SIZE     = NODE_SIZE.min;
+const LEGEND_BOOST = NODE_SIZE.legendBoost;
 
 // ── Producer Perimeter ───────────────────────────────────────
 // All nodes that are Legends OR have role='producer' are initially
@@ -82,10 +68,10 @@ const EPOCH_RADII = {
 
 // Ring boundaries drawn as concentric dashed lines on the background canvas
 const EPOCH_RING_DEFS = [
-  { boundary: 800,  color: '#a855f7', label: 'The Genesis',    years: '1979–89' },
-  { boundary: 1800, color: '#e11d48', label: 'The Golden Era', years: '1990–99' },
-  { boundary: 2800, color: '#f97316', label: 'The Blog Era',   years: '2000–09' },
-  { boundary: 4500, color: '#22d3ee', label: 'Streaming Era',  years: '2010–' },
+  { boundary: 800,  color: ERA_COLORS['80s'], label: 'The Genesis',    years: '1979–89' },
+  { boundary: 1800, color: ERA_COLORS['90s'], label: 'The Golden Era', years: '1990–99' },
+  { boundary: 2800, color: ERA_COLORS['2000s'], label: 'The Blog Era',   years: '2000–09' },
+  { boundary: 4500, color: ERA_COLORS['2010s'], label: 'Streaming Era',  years: '2010–' },
 ];
 
 // ── Precomputed layout ───────────────────────────────────────
@@ -193,9 +179,9 @@ export default function GraphView({
         node.style('background-fit',     'cover');
         node.style('background-clip',    'node');
         node.style('background-opacity', 1);
-        node.style('background-color',   '#1a1a1a');
+        node.style('background-color',   PHOTO_BACKGROUND);
         const isLegend = node.data('isLegend');
-        node.style('border-width',   isLegend ? 4 : 3);
+        node.style('border-width',   isLegend ? NODE_BORDER.legend : NODE_BORDER.photo);
         node.style('border-color',   isLegend ? LEGEND_GOLD : node.data('color'));
         node.style('border-opacity', 1);
       };
@@ -380,9 +366,9 @@ export default function GraphView({
     const collectiveIds = new Set((data.collectives || []).map(c => c.id));
 
     const getSize = id => {
-      if (collectiveIds.has(id)) return 80;   // collective hub: 80px fixed plate
+      if (collectiveIds.has(id)) return NODE_SIZE.hub;   // collective hub: 80px fixed plate
       // No MAX_SIZE cap — high-degree nodes breathe freely up to 40px above base
-      const base = Math.round(MIN_SIZE + ((degrees[id] || 0) / maxDeg) * 40);
+      const base = Math.round(MIN_SIZE + ((degrees[id] || 0) / maxDeg) * NODE_SIZE.degreeRange);
       return LEGEND_IDS.has(id) ? base + LEGEND_BOOST : base;
     };
 
@@ -439,13 +425,7 @@ export default function GraphView({
       // member_of/mentorship: 10px — structural bonds, heavy rope
       // collaborative: 8px — creative links, still prominent
       // collective/familial: scaled by strength, min 4px
-      const edgeWidth = r.subtype === 'member_of'
-        ? 10
-        : r.type === 'mentorship'
-          ? 10
-          : r.type === 'collaborative'
-            ? 8
-            : Math.max(4, r.strength * (isLegendEdge ? 8 : 5));
+      const width = edgeWidth(r, isLegendEdge);
 
       // Edge label: use explicit label field if present, otherwise derive from subtype
       const edgeLabel = r.label || r.subtype?.replace(/_/g, ' ');
@@ -459,8 +439,8 @@ export default function GraphView({
           subtype:       r.subtype || null,
           year:          r.year || null,
           label:         edgeLabel,
-          color:         TYPE_COLORS[r.type] || '#6b7280',
-          width:         edgeWidth,
+          color:         TYPE_COLORS[r.type] || FALLBACK_EDGE_COLOR,
+          width,
           isLegendEdge,
           isMentorEdge,
           // Sonic Link: forward audio_metadata so tap handler can read it
@@ -555,7 +535,7 @@ export default function GraphView({
             // This shows immediately on mount and whenever the Wikipedia proxy
             // returns a 502/404 — prevents nodes from appearing as blank white
             // circles while waiting for the real photo to load.
-            'background-image':       "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23374151'/%3E%3C/svg%3E",
+            'background-image':       `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23${PLACEHOLDER_FILL.slice(1)}'/%3E%3C/svg%3E`,
             'background-fit':         'cover',
             'background-clip':        'node',
             'label':                  'data(label)',
@@ -569,9 +549,9 @@ export default function GraphView({
             'text-margin-y':          6,
             'text-outline-color':     '#000000',
             'text-outline-width':     3,  // Phase 8: 3px stroke pops labels at galaxy zoom
-            'border-width':           2,
+            'border-width':           NODE_BORDER.base,
             'border-color':           'data(color)',
-            'border-opacity':         0.6,
+            'border-opacity':         NODE_BORDER.baseOpacity,
             // Labels for lower-weight nodes disappear when zoomed far out;
             // Legends and producers always remain readable.
             'min-zoomed-font-size':   'data(fontSize)',
@@ -586,7 +566,7 @@ export default function GraphView({
         {
           selector: 'node[?isLegend]',
           style: {
-            'border-width':          4,
+            'border-width':          NODE_BORDER.legend,
             'border-color':          LEGEND_GOLD,
             'border-opacity':        1,
             'font-size':             15,
@@ -607,7 +587,7 @@ export default function GraphView({
         {
           selector: 'node[?isDeepCut]',
           style: {
-            'border-width':        3,
+            'border-width':        NODE_BORDER.deepCut,
             'border-color':        DEEP_CUT_COLOR,
             'border-opacity':      1,
             'overlay-color':       DEEP_CUT_COLOR,
@@ -623,7 +603,7 @@ export default function GraphView({
         {
           selector: 'node[?isHub]',
           style: {
-            'border-width':         5,           // Phase 9: 5px gold border
+            'border-width':         NODE_BORDER.hub, // Phase 9: 5px gold border
             'border-color':         LEGEND_GOLD, // gold frame = label identity
             'border-opacity':       1,
             'border-style':         'solid',
@@ -638,7 +618,7 @@ export default function GraphView({
         {
           selector: 'edge[?isLegendEdge]',
           style: {
-            'opacity':     0.75,
+            'opacity':     EDGE.legendOpacity,
             'line-style':  'solid',
           }
         },
@@ -651,9 +631,9 @@ export default function GraphView({
           selector: 'edge[?isMentorEdge]',
           style: {
             'line-style':         'dashed',
-            'line-dash-pattern':  [10, 5],
+            'line-dash-pattern':  EDGE.mentorDash,
             'line-dash-offset':   0,
-            'opacity':            0.85,
+            'opacity':            EDGE.mentorOpacity,
             'width':              'data(width)',
           }
         },
@@ -664,30 +644,30 @@ export default function GraphView({
         // the ghost of a future connection.
         {
           selector: '.year-faded',
-          style: { 'opacity': 0.06 }
+          style: { 'opacity': STATE_OPACITY.yearFaded }
         },
         {
           selector: '.year-active',
-          style: { 'opacity': 0.55 }
+          style: { 'opacity': EDGE.opacity }
         },
         // Active mentorship edges get higher opacity
         {
           selector: 'edge[?isMentorEdge].year-active',
-          style: { 'opacity': 0.85 }
+          style: { 'opacity': EDGE.mentorOpacity }
         },
 
         {
           selector: 'node:selected',
           style: {
-            'border-width':   5,
-            'border-color':   '#ffffff',
+            'border-width':   NODE_BORDER.selected,
+            'border-color':   SELECTED_COLOR,
             'border-opacity': 1,
           }
         },
         // ── Click-based focus ───────────────────────────────
         {
           selector: '.faded',
-          style: { 'opacity': 0.1, 'transition-property': 'opacity', 'transition-duration': '0.25s' }
+          style: { 'opacity': STATE_OPACITY.faded, 'transition-property': 'opacity', 'transition-duration': '0.25s' }
         },
         {
           selector: '.highlighted',
@@ -702,7 +682,7 @@ export default function GraphView({
         {
           selector: '.collective-dim',
           style: {
-            'opacity':              0.07,
+            'opacity':              STATE_OPACITY.collectiveDim,
             'transition-property':  'opacity',
             'transition-duration':  '0.35s',
             'transition-timing-function': 'ease-out',
@@ -712,8 +692,8 @@ export default function GraphView({
           selector: '.collective-glow',
           style: {
             'opacity':              1,
-            'overlay-opacity':      0.18,
-            'overlay-color':        '#f97316',
+            'overlay-opacity':      STATE_OPACITY.collectiveGlow,
+            'overlay-color':        COLLECTIVE_GLOW_COLOR,
             'overlay-padding':      6,
             'transition-property':  'opacity overlay-opacity',
             'transition-duration':  '0.35s',
@@ -746,7 +726,7 @@ export default function GraphView({
         {
           selector: '.hover-faded',
           style: {
-            'opacity':              0.08,
+            'opacity':              STATE_OPACITY.hoverFaded,
             'transition-property':  'opacity',
             'transition-duration':  '0.18s',
             'transition-timing-function': 'ease-out',
@@ -766,11 +746,11 @@ export default function GraphView({
           style: {
             'line-color':              'data(color)',
             'target-arrow-color':      'data(color)',
-            'target-arrow-shape':      'triangle',
-            'arrow-scale':             1.2,
+            'target-arrow-shape':      EDGE.arrowShape,
+            'arrow-scale':             EDGE.arrowScale,
             'curve-style':             'bezier',
             'width':                   'data(width)',
-            'opacity':                 0.55,
+            'opacity':                 EDGE.opacity,
             'label':                   'data(label)',
             'font-size':               24,  // Phase 9: legible at galaxy scale
             'font-weight':             600,
@@ -794,7 +774,7 @@ export default function GraphView({
         {
           selector: 'edge[?hasAudio]',
           style: {
-            'width':           14,  // Phase 9: stays above 10px mentor baseline
+            'width':           EDGE.audioWidth,  // Phase 9: stays above 10px mentor baseline
             'line-style':      'solid',
             'z-index':         999,
             'opacity':         1,
@@ -1113,7 +1093,7 @@ export default function GraphView({
     const legendNodes  = cy.nodes('[?isLegend]');
 
     const runPulse = () => {
-      const targetOpacity = pulseExpanding ? 0.22 : 0;
+      const targetOpacity = pulseExpanding ? PULSE.legendOpacity : 0;
       legendNodes.animate(
         { style: { 'overlay-opacity': targetOpacity } },
         { duration: 950, easing: 'ease-in-out', complete: () => { pulseExpanding = !pulseExpanding; } }
@@ -1130,7 +1110,7 @@ export default function GraphView({
 
     if (deepCutNodes.length > 0) {
       const runDcPulse = () => {
-        const targetOpacity = dcPulseExpanding ? 0.18 : 0;
+        const targetOpacity = dcPulseExpanding ? PULSE.deepCutOpacity : 0;
         deepCutNodes.animate(
           { style: { 'overlay-opacity': targetOpacity } },
           { duration: 1400, easing: 'ease-in-out', complete: () => { dcPulseExpanding = !dcPulseExpanding; } }

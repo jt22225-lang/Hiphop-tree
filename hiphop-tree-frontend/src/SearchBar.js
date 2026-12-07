@@ -22,8 +22,8 @@ export default function SearchBar({ onSearch }) {
       </form>
 
       {/* ── Sonic Link discovery tooltip ── */}
-      <span className="search-audio-tip" title="Glowing orange lines have 30-second audio previews attached">
-        🎵 <span className="search-audio-tip__text">Tip: Glowing orange lines contain audio previews.</span>
+      <span className="search-audio-tip" title="Thick, bright lines have a 30-second song preview attached: click one to play it">
+        🎵 <span className="search-audio-tip__text">Tip: Thick, bright lines have a song preview you can play.</span>
       </span>
     </div>
   );

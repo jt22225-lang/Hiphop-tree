@@ -8,6 +8,7 @@ import LandingPage from './LandingPage';
 import AudioPreviewPlayer from './AudioPreviewPlayer';
 import Logo from './Logo';
 import { LEGEND_IDS } from './architect-ids';
+import { LegendBar, LegendInfo } from './GraphLegend';
 import {
   generateEraMarkers,
   getYearRange,
@@ -391,20 +392,6 @@ export default function App() {
       <header className="header">
         <Logo />
         <SearchBar onSearch={handleSearch} />
-        <div className="filters">
-          {['all','collaborative','mentorship','collective','familial'].map(f => (
-            <button
-              key={f}
-              className={`filter-btn ${filter === f ? 'active' : ''}`}
-              onClick={() => setFilter(f)}
-            >
-              {f === 'all'
-                ? `All (${graphData?.relationships?.length ?? '…'})`
-                : `${f.charAt(0).toUpperCase() + f.slice(1)} (${counts[f] || 0})`}
-            </button>
-          ))}
-        </div>
-
         {/* ── Game Mode toggle button ── */}
         <button
           className={`game-toggle-btn ${gameActive ? 'game-toggle-active' : ''}`}
@@ -457,6 +444,11 @@ export default function App() {
             perfMonitor.report();
           }}
         />
+        )}
+
+        {/* ── "i": How to read the graph — only once the graph is showing, never in the game ── */}
+        {overlayDone && isGraphVisible && !gameActive && (
+          <LegendInfo eras={sortErasChronologically(allEras)} />
         )}
 
         {gameActive && graphData && (
@@ -514,26 +506,16 @@ export default function App() {
         onDismiss={() => setCurrentAudioMeta(null)}
       />
 
+      {/* ── Legend + connection filter (the bar is the filter: same filter state as before) ── */}
       {!gameActive && (
-        <div className="legend">
-          <span className="legend-title">Relationships:</span>
-          <span className="legend-item"><span className="dot collaborative" /><span>Collaboration</span><span className="legend-count">{counts.collaborative || 0}</span></span>
-          <span className="legend-item"><span className="dot mentorship" /><span>Mentorship</span><span className="legend-count">{counts.mentorship || 0}</span></span>
-          <span className="legend-item"><span className="dot collective" /><span>Collective</span><span className="legend-count">{counts.collective || 0}</span></span>
-          <span className="legend-item"><span className="dot familial" /><span>Family</span><span className="legend-count">{counts.familial || 0}</span></span>
-          <span className="legend-divider" />
-          <span className="legend-title">Era:</span>
-          {sortErasChronologically(allEras).map(era => (
-            <span key={era} className="legend-item">
-              <span className={`dot ${era.toLowerCase()}`} />
-              <span>{era}</span>
-              {eraArtistCounts[era] && <span className="legend-count">{eraArtistCounts[era]}</span>}
-            </span>
-          ))}
-          <span className="legend-divider" />
-          <span className="legend-item"><span className="dot legend" /><span>♛ Verified Architect</span></span>
-          <span className="legend-item"><span className="dot deep-cut" /><span>💿 Deep Cut</span></span>
-        </div>
+        <LegendBar
+          filter={filter}
+          onFilter={setFilter}
+          counts={counts}
+          total={graphData?.relationships?.length ?? '…'}
+          eras={sortErasChronologically(allEras)}
+          eraCounts={eraArtistCounts}
+        />
       )}
 
     </div>
