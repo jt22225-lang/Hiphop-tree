@@ -2617,3 +2617,60 @@ body.sidebar-open .graph-container {
 @keyframes spin {
   to { transform: rotate(360deg); }
 }
+
+/* ══════════════════════════════════════════════════════════════
+   GRAPH LOADING OVERLAY · after "Enter the archive"
+   Covers the first layout (the graph wrapper stays at opacity 0),
+   sits just under the dissolving landing page (z 500), and fades
+   out in step with the graph fade-in (.app-graph-fade: 1.2s, 0.3s
+   delay). Only transform/opacity animate, so the spinner keeps
+   turning on the compositor while the layout busies the main thread.
+   ══════════════════════════════════════════════════════════════ */
+.graph-loading-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 24px 16px;
+  text-align: center;
+  background: #0a0a0a;
+  opacity: 1;
+  transition: opacity 1.2s ease 0.3s;
+}
+.graph-loading-overlay-leaving {
+  opacity: 0;
+  pointer-events: none;
+}
+.graph-loading-overlay .lp-eyebrow {
+  margin-bottom: 0;
+}
+.graph-loading-tagline {
+  font-size: clamp(28px, 5vw, 52px);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  color: #ffffff;
+}
+.graph-loading-tagline-sub {
+  display: block;
+  font-size: clamp(20px, 3.4vw, 38px);
+  font-weight: 700;
+  color: #cccccc;
+  letter-spacing: -0.5px;
+}
+.graph-loading-overlay .spinner {
+  will-change: transform;
+}
+.graph-loading-status {
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #777;
+}
+@media (prefers-reduced-motion: reduce) {
+  .graph-loading-overlay .spinner { animation-duration: 2.4s; }
+}

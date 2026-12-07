@@ -103,6 +103,38 @@ const EPOCH_RING_DEFS = [
   { boundary: 4500, color: '#22d3ee', label: 'Streaming Era',  years: '2010–' },
 ];
 
+// ── Saved layout ─────────────────────────────────────────────
+// The node positions from the last completed "All" layout, so a return visit skips the ~4 s
+// WebCoLa run. Reused only for the same graph cache version and only if every node has a position.
+const POSITIONS_KEY = 'hiphoptree-layout-positions';
+
+function loadSavedPositions(version, nodeIds) {
+  try {
+    const saved = JSON.parse(localStorage.getItem(POSITIONS_KEY) || 'null');
+    if (!saved || saved.version !== version || !saved.positions) return null;
+    for (const id of nodeIds) {
+      const p = saved.positions[id];
+      if (!Array.isArray(p) || !Number.isFinite(p[0]) || !Number.isFinite(p[1])) return null;
+    }
+    return saved.positions;
+  } catch {
+    return null; // storage blocked or corrupt entry → normal layout
+  }
+}
+
+function savePositions(version, cy) {
+  try {
+    const positions = {};
+    cy.nodes().forEach(node => {
+      const { x, y } = node.position();
+      positions[node.id()] = [Math.round(x * 10) / 10, Math.round(y * 10) / 10];
+    });
+    localStorage.setItem(POSITIONS_KEY, JSON.stringify({ version, savedAt: Date.now(), positions }));
+  } catch {
+    // storage full or blocked: the next visit simply runs the layout again
+  }
+}
+
 export default function GraphView({
   data,
   filter,
@@ -115,9 +147,12 @@ export default function GraphView({
   onCollectiveReset,   // ← called when user taps the background to exit focus
   onLinkAudio,         // ← (audioMeta | null) => void — Sonic Link callback
   onLayoutComplete,    // ← callback when Cola layout finishes
+  layoutVersion,       // ← graph cache version; saved node positions are only reused for the same one
 }) {
   const containerRef         = useRef(null);
   const cyInstance           = useRef(null);
+  const artistImagesRef      = useRef(artistImages); // latest images, re-applied after a rebuild
+  const firstLayoutDoneRef   = useRef(false);        // first layout settled → images may be applied
   const pulseRef             = useRef(null);
   const mentorFlowRef        = useRef(null);   // rAF handle for marching ants
   const dashOffsetRef        = useRef(0);       // persists offset across restarts
@@ -166,10 +201,12 @@ export default function GraphView({
   // On success → apply as Cytoscape background-image.
   // On failure → generate a role-colored initial avatar via canvas
   //              so no node ever shows a broken state.
-  useEffect(() => {
-    const cy = cyInstance.current;
-    if (!cy) return;
-    Object.entries(artistImages).forEach(([id, url]) => {
+  // Images go on once the first layout has settled (the graph is invisible before that, so styling
+  // them earlier only slows the layout), and again after every rebuild (filter change), which
+  // creates fresh nodes that would otherwise fall back to the grey placeholder.
+  const applyImages = (cy, images) => {
+    if (!cy || cy.destroyed()) return;
+    Object.entries(images).forEach(([id, url]) => {
       if (!url) return;
       const node = cy.$(`#${id}`);
       if (!node.length) return;
@@ -178,6 +215,7 @@ export default function GraphView({
       img.crossOrigin = 'anonymous';
 
       img.onload = () => {
+        if (cy.destroyed()) return; // a rebuild replaced this instance while the image loaded
         node.style('background-image',   `url(${url})`);
         node.style('background-fit',     'cover');
         node.style('background-clip',    'node');
@@ -190,6 +228,7 @@ export default function GraphView({
       };
 
       img.onerror = () => {
+        if (cy.destroyed()) return;
         // Bulletproof fallback: stamp the initial onto a role-colored disc
         const dataUrl = makeInitialAvatar(node.data('label'), node.data('color'));
         node.style('background-image',   `url(${dataUrl})`);
@@ -200,7 +239,12 @@ export default function GraphView({
 
       img.src = url;
     });
-  }, [artistImages]);
+  };
+
+  useEffect(() => {
+    artistImagesRef.current = artistImages;
+    if (firstLayoutDoneRef.current) applyImages(cyInstance.current, artistImages);
+  }, [artistImages]); // eslint-disable-line
 
   // ── Marching Ants helper ─────────────────────────────────
   // Extracted so both the main rebuild and the collective-focus
@@ -923,8 +967,27 @@ export default function GraphView({
       }
     });
 
-    // ── Run Cola physics layout ──────────────────────────────
-    const layout = cy.layout({
+    // ── Layout: saved positions, or Cola physics ─────────────
+    // The "All" graph reuses the positions saved after its last completed layout (same graph cache
+    // version, every node present): no WebCoLa run and no settling animation. Filtered graphs, a new
+    // version or any missing node run Cola exactly as before.
+    const savedPositions = filter === 'all'
+      ? loadSavedPositions(layoutVersion, cy.nodes().map(n => n.id()))
+      : null;
+    let stoppedEarly = false;   // stopCurrentLayout() cut the run short → don't save that state
+    let layoutFinished = false; // layoutstop handled; later stop() calls must do nothing
+    let imagesApplied = false; // once per Cytoscape instance
+    const applyImagesOnce = () => {
+      if (imagesApplied) return;
+      imagesApplied = true;
+      applyImages(cy, artistImagesRef.current);
+    };
+    const layout = savedPositions ? cy.layout({
+      name:    'preset',
+      positions: node => ({ x: savedPositions[node.id()][0], y: savedPositions[node.id()][1] }),
+      fit:     false,   // fit() runs on layoutstop, as for Cola
+      animate: false,
+    }) : cy.layout({
       name:              'cola',
       // animate:true runs each physics iteration via requestAnimationFrame,
       // keeping the main thread free. animate:false blocked for up to 10s.
@@ -974,7 +1037,10 @@ export default function GraphView({
     // after layout (camera-fit state confirmed, no animation drift).
     // Producers stay locked until user drags them (dragstart handler unlocks).
     layout.on('layoutstop', () => {
-      if (cy.destroyed()) return;
+      // Once per layout: a preset layout emits layoutstop again on every stop() call, and the fit()
+      // below fires 'viewport' → stopCurrentLayout() → stop(), which would loop forever
+      if (cy.destroyed() || layoutFinished) return;
+      layoutFinished = true;
       if (perimeterCount > 0) {
         cy.nodes().forEach(node => {
           const id = node.id();
@@ -983,6 +1049,16 @@ export default function GraphView({
             node.lock();  // Re-lock producers to maintain ring topology
           }
         });
+      }
+
+      // Save the finished "All" layout for the next visit (not one restored from storage, not one
+      // cut short by stopCurrentLayout, not a filtered graph)
+      if (!savedPositions && !stoppedEarly && filter === 'all') savePositions(layoutVersion, cy);
+
+      // First settled layout: put the images on now that the graph is about to be shown
+      if (!firstLayoutDoneRef.current) {
+        firstLayoutDoneRef.current = true;
+        applyImagesOnce();
       }
 
       // Re-measure container (position:absolute children can miss the initial
@@ -1052,7 +1128,11 @@ export default function GraphView({
     // Expose layout.stop() on window so the search handler (App.js) can
     // terminate an in-flight Cola simulation before animating the camera.
     // Calling stop() after layoutstop is a harmless no-op.
-    window.stopCurrentLayout = () => layout.stop();
+    window.stopCurrentLayout = () => {
+      if (layoutFinished) return; // nothing running; stop() on a finished preset layout re-emits layoutstop
+      stoppedEarly = true;
+      layout.stop();
+    };
 
     // Force Cytoscape to re-measure the container dimensions before layout runs.
     // Without this, if the DOM hasn't fully painted (common on first mount with
@@ -1262,6 +1342,10 @@ export default function GraphView({
 
     cyInstance.current = cy;
     cyRef.current      = cy;
+
+    // A rebuild after the first layout (filter change) creates fresh nodes: re-apply the stored
+    // images straight away instead of leaving grey placeholders until another image batch arrives
+    if (firstLayoutDoneRef.current) applyImagesOnce();
 
     return () => {
       if (zoomRaf) cancelAnimationFrame(zoomRaf);

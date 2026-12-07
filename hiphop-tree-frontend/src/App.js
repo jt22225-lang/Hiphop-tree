@@ -20,6 +20,10 @@ import './App.css';
 // Lazy-load GameModeManager (~245 lines) only when needed
 const GameModeManager = lazy(() => import('./GameModeManager'));
 
+// Graph cache version: bump it whenever graph.json changes. It invalidates the localStorage graph
+// cache (check and store below) and the saved node positions in GraphView.
+const GRAPH_CACHE_VERSION = '18';
+
 // Auto-detect API URL based on environment
 const API = process.env.REACT_APP_API_URL ||
   (typeof window !== 'undefined' && (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1')
@@ -105,8 +109,6 @@ export default function App() {
   const [yearRange, setYearRange]       = useState({ minYear: 2020, maxYear: 2024 });
   const [allEras, setAllEras]           = useState({});
   const [eraArtistCounts, setEraArtistCounts] = useState({});
-  // Track when graph is fully rendered (not just data fetched)
-  const [graphReady, setGraphReady]      = useState(false);
   const cyRef = useRef(null);
 
   // ── Sonic Link handler ───────────────────────────────────────
@@ -129,6 +131,11 @@ export default function App() {
   const [isLandingVisible, setIsLandingVisible] = useState(true);
   const [isDissolving, setIsDissolving]         = useState(false);
   const [isGraphVisible, setIsGraphVisible]     = useState(false);
+  // hasEntered: "Enter the archive" was clicked. Only then is Cytoscape mounted, the layout run and
+  // the images fetched; /api/graph itself is fetched during the landing page so the data is ready.
+  const [hasEntered, setHasEntered]             = useState(false);
+  const [overlayDone, setOverlayDone]           = useState(false);
+  const imagesRequestedRef                      = useRef(false);
 
   // ── Game Mode state ───────────────────────────────────────────
   const [gameActive, setGameActive] = useState(false);
@@ -190,12 +197,10 @@ export default function App() {
     const cacheTimestamp = localStorage.getItem('hiphoptree-cache-timestamp');
     const cacheVersion = localStorage.getItem('hiphoptree-cache-version');
     const cacheMaxAge = 24 * 60 * 60 * 1000; // 24 hours
-    const EXPECTED_CACHE_VERSION = '18'; // Bumped to invalidate cache, fixed 9 disambiguation artists with correct URLs and IDs
-
     if (
       cachedGraph &&
       cacheTimestamp &&
-      cacheVersion === EXPECTED_CACHE_VERSION &&
+      cacheVersion === GRAPH_CACHE_VERSION &&
       Date.now() - parseInt(cacheTimestamp) < cacheMaxAge
     ) {
       // Use cached data
@@ -223,7 +228,7 @@ export default function App() {
         try {
           localStorage.setItem('hiphoptree-graph-cache', JSON.stringify(res.data));
           localStorage.setItem('hiphoptree-cache-timestamp', Date.now().toString());
-          localStorage.setItem('hiphoptree-cache-version', '18');
+          localStorage.setItem('hiphoptree-cache-version', GRAPH_CACHE_VERSION);
         } catch (e) {
           console.warn('[Cache] Failed to cache graph:', e.message);
         }
@@ -236,7 +241,6 @@ export default function App() {
           : 'Cannot reach backend. Make sure it is running.';
         setError(msg);
         setLoading(false);
-        setGraphReady(false);
       });
   }, []); // eslint-disable-line
 
@@ -246,7 +250,7 @@ export default function App() {
 
     setGraphData(data);
     setLoading(false);
-    prefetchImages(data);
+    // Images are fetched after "Enter the archive" (see the effect below), not during the landing page
 
     // Compute dynamic timeline data from the loaded graph
     const markers = generateEraMarkers(data);
@@ -266,8 +270,7 @@ export default function App() {
     perfMonitor.mark('process-complete');
     perfMonitor.measure('data-processing-time', 'process-start', 'process-complete');
 
-    // Keep loading state until graph actually renders
-    // (Cytoscape layout will set graphReady when done)
+    // The graph fades in when GraphView reports its first layout (onLayoutComplete)
   };
 
   const handleNodeSelect = useCallback((artist) => {
@@ -312,15 +315,31 @@ export default function App() {
   // Phase 1 (0ms)    — trigger CSS blur+fade on LandingPage
   //                    + begin graph fade-in simultaneously
   // Phase 2 (1500ms) — unmount LandingPage (DOM gone, perf clean)
+  // Enter: dissolve the landing page and mount the graph. The graph fades in (isGraphVisible) only
+  // when its first layout has settled; until then the loading overlay shows the tagline.
   const handleEnterArchive = useCallback(() => {
     setIsDissolving(true);    // start landing page exit animation
-    setIsGraphVisible(true);  // start graph fade-in simultaneously
+    setHasEntered(true);      // mount Cytoscape + start the layout and image fetches
 
     setTimeout(() => {
       setIsLandingVisible(false); // fully unmount once CSS transition ends
       setIsDissolving(false);
     }, 1500);
   }, []);
+
+  // Images: fetched once, after Enter, as soon as the graph data is available
+  useEffect(() => {
+    if (!hasEntered || !graphData || imagesRequestedRef.current) return;
+    imagesRequestedRef.current = true;
+    prefetchImages(graphData);
+  }, [hasEntered, graphData]); // eslint-disable-line
+
+  // The loading overlay fades out with the graph fade-in, then unmounts
+  useEffect(() => {
+    if (!isGraphVisible) return;
+    const t = setTimeout(() => setOverlayDone(true), 1500);
+    return () => clearTimeout(t);
+  }, [isGraphVisible]);
 
   const handleSearch = useCallback(async (query) => {
     if (!query) return;
@@ -424,9 +443,10 @@ export default function App() {
       </header>
 
       <main className="main">
-        {graphData && (
+        {graphData && hasEntered && (
         <GraphView
           data={graphData}
+          layoutVersion={GRAPH_CACHE_VERSION}
           filter={filter}
           artistImages={artistImages}
           onNodeSelect={handleNodeSelect}
@@ -440,7 +460,7 @@ export default function App() {
             perfMonitor.mark('layout-complete');
             perfMonitor.measure('graph-render-time', 'process-complete', 'layout-complete');
             perfMonitor.measure('total-load-time', 'page-start', 'layout-complete');
-            setGraphReady(true);
+            setIsGraphVisible(true); // fade the graph in once the layout has settled
             perfMonitor.report();
           }}
         />
@@ -523,24 +543,35 @@ export default function App() {
         </div>
       )}
 
-      {/* ── Loading / error overlays (inside graph view) ── */}
-      {(loading || !graphReady) && !isLandingVisible && (
-        <div className="splash splash-overlay">
+    </div>
+
+      {/* ── After Enter, until the first layout settles: on-brand loading overlay ──
+          Outside the graph wrapper, which stays at opacity 0 until the layout is done. The spinner
+          animates on the compositor, so it keeps moving while the layout keeps the main thread busy. */}
+      {hasEntered && !overlayDone && !error && (
+        <div className={`graph-loading-overlay ${isGraphVisible ? 'graph-loading-overlay-leaving' : ''}`} role="status" aria-live="polite">
+          <p className="lp-eyebrow">
+            <span className="lp-eyebrow-dot" />
+            Interactive Archive · Live Graph Data
+            <span className="lp-eyebrow-dot" />
+          </p>
+          <h2 className="graph-loading-tagline">
+            HipHopTree<span className="lp-headline-colon">:</span>
+            <span className="graph-loading-tagline-sub">The Visual Lineage of Hip-Hop.</span>
+          </h2>
           <div className="spinner" />
-          <p>Loading the constellation…</p>
-          <small style={{ marginTop: '16px', opacity: 0.7, fontSize: '12px' }}>
-            {loading ? 'Fetching data…' : 'Rendering graph layout…'}
+          <small className="graph-loading-status">
+            {loading ? 'Fetching the archive…' : 'Drawing the constellation…'}
           </small>
         </div>
       )}
-      {error && (
+      {error && hasEntered && (
         <div className="splash splash-overlay error">
           <h2>⚠️ Backend offline</h2>
           <p>{error}</p>
           <code>cd hiphop-tree-backend && npm run dev</code>
         </div>
       )}
-    </div>
     </>
   );
 }
