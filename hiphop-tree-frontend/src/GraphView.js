@@ -1,6 +1,10 @@
 import React, { useEffect, useRef } from 'react';
 import cytoscape from 'cytoscape';
 import cola from 'cytoscape-cola';
+// Precomputed "All" layout (npm run layout, then npm run layout -- --use <seed>)
+import DEFAULT_LAYOUT from './layout-positions.json';
+// Hidden artists: shared with scripts/check-layout.js, which checks the layout covers every visible artist
+import HIDDEN_IDS from './hidden-artist-ids.json';
 
 // Guard against double-registration during React Strict Mode / HMR re-evaluation.
 // cytoscape throws internally if the same extension is registered twice, which
@@ -68,13 +72,10 @@ const PRODUCER_PERIMETER_IDS = new Set([
 
 
 // ── Hidden Artists ───────────────────────────────────────────
-// Temporary exclusions — artists not yet ready for display.
-// Modify this set to hide/show specific artists without data changes.
-// Example: UK artists pending additional region support.
-const HIDDEN_ARTIST_IDS = new Set([
-  'nines',   // UK grime artist — UK expansion planned for future
-  'knucks',  // UK artist — UK expansion planned for future
-]);
+// Temporary exclusions — artists not yet ready for display, listed in src/hidden-artist-ids.json
+// (nines and knucks: UK artists, pending the UK expansion). Un-hiding one needs a new layout:
+// npm run layout, then npm run layout -- --use <seed> (the build warns until then).
+const HIDDEN_ARTIST_IDS = new Set(HIDDEN_IDS);
 
 // ── Radial Timeline — Epoch System ──────────────────────────
 // Each era maps to a target radius band in model space.
@@ -103,36 +104,24 @@ const EPOCH_RING_DEFS = [
   { boundary: 4500, color: '#22d3ee', label: 'Streaming Era',  years: '2010–' },
 ];
 
-// ── Saved layout ─────────────────────────────────────────────
-// The node positions from the last completed "All" layout, so a return visit skips the ~4 s
-// WebCoLa run. Reused only for the same graph cache version and only if every node has a position.
-const POSITIONS_KEY = 'hiphoptree-layout-positions';
+// ── Precomputed layout ───────────────────────────────────────
+// The "All" graph starts from positions computed once by npm run layout and shipped in the bundle,
+// so no visitor waits for the ~4 s WebCoLa run. Used only when the file is for this graph cache
+// version and has a finite position for every node; otherwise Cola runs exactly as before.
+// The old per-browser saved layout (localStorage) is gone; its leftover entry is removed once.
+const OLD_POSITIONS_KEY = 'hiphoptree-layout-positions';
+try { localStorage.removeItem(OLD_POSITIONS_KEY); } catch { /* storage blocked */ }
 
-function loadSavedPositions(version, nodeIds) {
-  try {
-    const saved = JSON.parse(localStorage.getItem(POSITIONS_KEY) || 'null');
-    if (!saved || saved.version !== version || !saved.positions) return null;
-    for (const id of nodeIds) {
-      const p = saved.positions[id];
-      if (!Array.isArray(p) || !Number.isFinite(p[0]) || !Number.isFinite(p[1])) return null;
-    }
-    return saved.positions;
-  } catch {
-    return null; // storage blocked or corrupt entry → normal layout
+function precomputedPositions(version, nodeIds) {
+  // The layout generator builds with this flag so it gets a real Cola run, not the stored layout
+  if (process.env.REACT_APP_IGNORE_PRECOMPUTED_LAYOUT === 'true') return null;
+  const layout = DEFAULT_LAYOUT;
+  if (!layout || layout.graphCacheVersion !== version || !layout.positions) return null;
+  for (const id of nodeIds) {
+    const p = layout.positions[id];
+    if (!Array.isArray(p) || !Number.isFinite(p[0]) || !Number.isFinite(p[1])) return null;
   }
-}
-
-function savePositions(version, cy) {
-  try {
-    const positions = {};
-    cy.nodes().forEach(node => {
-      const { x, y } = node.position();
-      positions[node.id()] = [Math.round(x * 10) / 10, Math.round(y * 10) / 10];
-    });
-    localStorage.setItem(POSITIONS_KEY, JSON.stringify({ version, savedAt: Date.now(), positions }));
-  } catch {
-    // storage full or blocked: the next visit simply runs the layout again
-  }
+  return layout.positions;
 }
 
 export default function GraphView({
@@ -147,7 +136,7 @@ export default function GraphView({
   onCollectiveReset,   // ← called when user taps the background to exit focus
   onLinkAudio,         // ← (audioMeta | null) => void — Sonic Link callback
   onLayoutComplete,    // ← callback when Cola layout finishes
-  layoutVersion,       // ← graph cache version; saved node positions are only reused for the same one
+  layoutVersion,       // ← graph cache version; the precomputed layout is used only for the same one
 }) {
   const containerRef         = useRef(null);
   const cyInstance           = useRef(null);
@@ -967,14 +956,13 @@ export default function GraphView({
       }
     });
 
-    // ── Layout: saved positions, or Cola physics ─────────────
-    // The "All" graph reuses the positions saved after its last completed layout (same graph cache
-    // version, every node present): no WebCoLa run and no settling animation. Filtered graphs, a new
-    // version or any missing node run Cola exactly as before.
-    const savedPositions = filter === 'all'
-      ? loadSavedPositions(layoutVersion, cy.nodes().map(n => n.id()))
+    // ── Layout: precomputed positions, or Cola physics ───────
+    // The "All" graph uses the shipped positions (same graph cache version, every node present): no
+    // WebCoLa run and no settling animation. Filtered graphs, another version or any missing node run
+    // Cola exactly as before.
+    const presetPositions = filter === 'all'
+      ? precomputedPositions(layoutVersion, cy.nodes().map(n => n.id()))
       : null;
-    let stoppedEarly = false;   // stopCurrentLayout() cut the run short → don't save that state
     let layoutFinished = false; // layoutstop handled; later stop() calls must do nothing
     let imagesApplied = false; // once per Cytoscape instance
     const applyImagesOnce = () => {
@@ -982,9 +970,9 @@ export default function GraphView({
       imagesApplied = true;
       applyImages(cy, artistImagesRef.current);
     };
-    const layout = savedPositions ? cy.layout({
+    const layout = presetPositions ? cy.layout({
       name:    'preset',
-      positions: node => ({ x: savedPositions[node.id()][0], y: savedPositions[node.id()][1] }),
+      positions: node => ({ x: presetPositions[node.id()][0], y: presetPositions[node.id()][1] }),
       fit:     false,   // fit() runs on layoutstop, as for Cola
       animate: false,
     }) : cy.layout({
@@ -1050,10 +1038,6 @@ export default function GraphView({
           }
         });
       }
-
-      // Save the finished "All" layout for the next visit (not one restored from storage, not one
-      // cut short by stopCurrentLayout, not a filtered graph)
-      if (!savedPositions && !stoppedEarly && filter === 'all') savePositions(layoutVersion, cy);
 
       // First settled layout: put the images on now that the graph is about to be shown
       if (!firstLayoutDoneRef.current) {
@@ -1130,7 +1114,6 @@ export default function GraphView({
     // Calling stop() after layoutstop is a harmless no-op.
     window.stopCurrentLayout = () => {
       if (layoutFinished) return; // nothing running; stop() on a finished preset layout re-emits layoutstop
-      stoppedEarly = true;
       layout.stop();
     };
 
