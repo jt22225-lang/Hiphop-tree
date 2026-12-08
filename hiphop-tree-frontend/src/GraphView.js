@@ -10,8 +10,16 @@ import { LEGEND_IDS } from './architect-ids';
 // Colours, widths and sizes shared with the legend bar and popover (GraphLegend.js)
 import {
   LEGEND_GOLD, PRODUCER_COLOR, DEEP_CUT_COLOR, FALLBACK_EDGE_COLOR, TYPE_COLORS, ERA_COLORS, NODE_SIZE,
-  NODE_KINDS, PULSE, edgeWidth, cyStylesheet,
+  NODE_KINDS, PULSE, OVERLAY, edgeWidth, cyStylesheet,
 } from './graph-styles';
+
+// Faded nodes (selection, hover, collective focus) lose their glow: the Architect pulse is an animated
+// override, so stop it and drop it on those nodes; the stylesheet then keeps their overlay at 0
+const FADED = '.faded, .hover-faded, .collective-dim';
+const quietFadedGlows = cy => {
+  if (!OVERLAY.quietWhenFaded) return;
+  cy.nodes('[?isLegend]').filter(FADED).stop(true).removeStyle('overlay-opacity');
+};
 
 // Guard against double-registration during React Strict Mode / HMR re-evaluation.
 // cytoscape throws internally if the same extension is registered twice, which
@@ -307,6 +315,7 @@ export default function GraphView({
       inside.removeClass('collective-dim').addClass('collective-glow');
       cy.elements().not(inside).removeClass('collective-glow').addClass('collective-dim');
     });
+    quietFadedGlows(cy);
 
     // ── Selective marching ants — only within the collective ─
     const collectiveMentorEdges = memberEdges.filter('[?isMentorEdge]');
@@ -821,7 +830,7 @@ export default function GraphView({
 
     const runPulse = () => {
       const targetOpacity = pulseExpanding ? PULSE.legendOpacity : 0;
-      legendNodes.animate(
+      (OVERLAY.quietWhenFaded ? legendNodes.not(FADED) : legendNodes).animate(
         { style: { 'overlay-opacity': targetOpacity } },
         { duration: 950, easing: 'ease-in-out', complete: () => { pulseExpanding = !pulseExpanding; } }
       );
@@ -835,7 +844,7 @@ export default function GraphView({
     let dcPulseExpanding = true;
     const deepCutNodes = cy.nodes('[?isDeepCut]');
 
-    if (deepCutNodes.length > 0) {
+    if (deepCutNodes.length > 0 && !OVERLAY.deepCutTintStatic) {
       const runDcPulse = () => {
         const targetOpacity = dcPulseExpanding ? PULSE.deepCutOpacity : 0;
         deepCutNodes.animate(
@@ -876,6 +885,7 @@ export default function GraphView({
         nbhd.addClass('highlighted');
         cy.elements().not(nbhd).addClass('faded');
       });
+      quietFadedGlows(cy);
     });
 
     cy.on('tap', evt => {
@@ -918,6 +928,7 @@ export default function GraphView({
         lit.addClass('highlighted');
         cy.elements().not(lit).addClass('faded');
       });
+      quietFadedGlows(cy);
     });
 
     // ── Hover Focus Mode ──────────────────────────────────────
@@ -935,6 +946,7 @@ export default function GraphView({
         cy.elements().not(neighborhood).addClass('hover-faded');
         neighborhood.removeClass('hover-faded').addClass('hover-highlighted');
       });
+      quietFadedGlows(cy);
     });
 
     cy.on('mouseout', 'node', () => {

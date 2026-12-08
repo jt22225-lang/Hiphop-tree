@@ -15,8 +15,8 @@ const ring = kind => `${RING_WORD[kind.ringStyle || 'solid']}`;
 const VA = NODE_KINDS.architect, DC = NODE_KINDS.deepCut, PR = NODE_KINDS.producer, HUB = NODE_KINDS.hub;
 
 const ALL_MEANING = 'Show every connection (the full map).';
-const VA_MEANING = `Hand-picked producers and architects who shaped the sound; ${ring(VA)}gold ring that pulses${VA.glyph ? `, ${VA.glyph} before the name` : ''}.`;
-const DC_MEANING = `Lower-profile artist linked directly to a Verified Architect; ${ring(DC)}purple ring with a faint purple tint.`;
+const VA_MEANING = `Hand-picked producers and architects who shaped the sound; ${ring(VA)}gold ring with a faint glow behind it.`;
+const DC_MEANING = `Lower-profile artist linked directly to a Verified Architect; ${ring(DC)}purple ring with a faint glow behind it.`;
 const eraMeaning = era => `Artists who broke through in the ${era}: their photo ring is this colour.`;
 const AUDIO_LABEL = AUDIO_EDGE.underlayOpacity ? 'Glowing line' : 'Thick, bright line';
 
@@ -193,7 +193,7 @@ const LegendPopover = React.forwardRef(function LegendPopover({ eras, onClose },
           <h3>Connections</h3>
           <ul>
             {CONNECTIONS.map(c => <Row key={c.type} swatch={<EdgeSample rel={c.rel} width={40} />}><b>{c.label}</b>: {c.meaning}</Row>)}
-            <Row swatch={<EdgeSample rel={{ type: 'mentorship' }} audio width={40} />}><b>{AUDIO_LABEL}</b> (in its type's colour): has a song preview you can play; click the line.</Row>
+            <Row swatch={<EdgeSample rel={{ type: 'mentorship' }} audio width={40} />}><b>{AUDIO_LABEL}</b> (its type's colour{AUDIO_EDGE.keepDashes ? ', dashes kept' : ''}): a song preview you can play; click it.</Row>
             <Row swatch={<Glyph>→</Glyph>}>Arrows point from the first artist to the second (mentor → protégé).</Row>
           </ul>
         </section>
@@ -211,8 +211,8 @@ const LegendPopover = React.forwardRef(function LegendPopover({ eras, onClose },
         <section>
           <h3>Highlights</h3>
           <ul>
-            <Row swatch={<VerifiedArchitectSwatch />}><b>Verified Architect</b>: on a hand-picked list of producers and architects; {ring(VA)}gold ring that pulses{VA.glyph ? `, ${VA.glyph} before the name` : ''}, ♛ in the sidebar.</Row>
-            <Row swatch={<DeepCutSwatch />}><b>Deep Cut</b>: not an Architect, at or below the median number of connections, and linked directly to an Architect; {ring(DC)}purple ring with a faint purple tint, 💿 in the sidebar.</Row>
+            <Row swatch={<VerifiedArchitectSwatch />}><b>Verified Architect</b>: on a hand-picked list of producers and architects; {ring(VA)}gold ring with a faint glow behind it; ♛ in the sidebar.</Row>
+            <Row swatch={<DeepCutSwatch />}><b>Deep Cut</b>: not an Architect, at or below the median number of connections, and linked directly to an Architect; {ring(DC)}purple ring with a faint glow behind it; 💿 in the sidebar.</Row>
           </ul>
         </section>
         <section>

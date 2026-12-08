@@ -28,9 +28,9 @@ const BASE_ERA_COLORS = {
   '90s':   '#e11d48',
   '2000s': '#f97316',
   '2010s': '#22d3ee',
-  default: '#6b7280',   // also 2020s today: no 2020s entry
+  default: '#6b7280',   // era not recorded
 };
-export const ERA_COLORS = BASE_ERA_COLORS;
+export const ERA_COLORS = { ...BASE_ERA_COLORS, '2020s': '#ec4899' };
 export const eraColor = era => ERA_COLORS[era] || ERA_COLORS.default;
 
 export const NODE_SIZE = {
@@ -52,14 +52,14 @@ export const NODE_BORDER = {
 
 // Node kinds as drawn: the stylesheet rules and the legend swatches are both built from these
 export const NODE_KINDS = {
-  architect: { selector: 'node[?isLegend]', ring: LEGEND_GOLD, ringWidth: NODE_BORDER.legend,
-               ringStyle: 'solid', glyph: null },
+  architect: { selector: 'node[?isLegend]', ring: LEGEND_GOLD, ringWidth: 6,
+               ringStyle: 'double', glyph: null },
   deepCut:   { selector: 'node[?isDeepCut]', ring: DEEP_CUT_COLOR, ringWidth: NODE_BORDER.deepCut,
-               ringStyle: 'solid' },
+               ringStyle: 'dashed' },
   producer:  { selector: 'node[?isProducer][!isLegend]', ring: PRODUCER_COLOR, ringWidth: NODE_BORDER.photo,
-               ringStyle: 'solid' },
+               ringStyle: 'dotted' },
   hub:       { selector: 'node[?isHub]', ring: LEGEND_GOLD, ringWidth: NODE_BORDER.hub, ringStyle: 'solid',
-               shape: 'ellipse' },
+               shape: 'round-rectangle' },
   selected:  { selector: 'node:selected', ring: SELECTED_COLOR, ringWidth: NODE_BORDER.selected },
 };
 
@@ -77,10 +77,13 @@ export const EDGE = {
 
 // Song-preview ("Sonic Link") edges: thick and opaque; mentorship ones keep their dashes, scaled to the
 // thicker line, so type and direction stay readable
-export const AUDIO_EDGE = { width: 14, opacity: 1, keepDashes: false, mentorDash: null, underlayOpacity: 0, underlayPadding: 0 };
+export const AUDIO_EDGE = { width: 14, opacity: 1, keepDashes: true, mentorDash: [14, 7], underlayOpacity: 0, underlayPadding: 0 };
 
-// Architect glow / Deep Cut tint: Cytoscape's default square overlays; the Deep Cut tint is animated in once
-export const OVERLAY = { shape: null, deepCutTintStatic: false, quietWhenFaded: false };
+// The Architect glow and the Deep Cut tint: drawn as round glows behind the node (Cytoscape's default
+// overlay is a square), the Deep Cut tint is a fixed stylesheet value, and both go out with the rest of
+// the node when it fades (selection, hover, collective focus). GraphView keeps the Architect pulse off
+// faded nodes.
+export const OVERLAY = { shape: 'ellipse', deepCutTintStatic: true, quietWhenFaded: true };
 
 export const STATE_OPACITY = {
   faded:          0.1,   // click: everything outside the clicked artist's neighbourhood
