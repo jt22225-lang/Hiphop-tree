@@ -18,7 +18,10 @@ import {
 const FADED = '.faded, .hover-faded, .collective-dim';
 const quietFadedGlows = cy => {
   if (!OVERLAY.quietWhenFaded) return;
-  cy.nodes('[?isLegend]').filter(FADED).stop(true).removeStyle('overlay-opacity');
+  // only the Architects that are faded AND still carry the animated glow: touching the rest on every
+  // hover cost a style pass for nothing
+  const glowing = cy.nodes('[?isLegend]').filter(FADED).filter(n => n.animated() || n.numericStyle('overlay-opacity') > 0);
+  if (glowing.length) glowing.stop(true).removeStyle('overlay-opacity');
 };
 
 // Guard against double-registration during React Strict Mode / HMR re-evaluation.
