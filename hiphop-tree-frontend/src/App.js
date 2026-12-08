@@ -267,15 +267,25 @@ export default function App() {
     // The graph fades in when GraphView reports its first layout (onLayoutComplete)
   };
 
+  // Sidebar closed: no selected ring, nothing highlighted or faded
+  const clearGraphFocus = useCallback(() => {
+    const cy = cyRef.current;
+    if (!cy || cy.destroyed()) return;
+    cy.batch(() => {
+      cy.elements().removeClass('faded highlighted');
+      cy.$(':selected').unselect();
+    });
+  }, []);
+
   const handleNodeSelect = useCallback((artist) => {
     setSelected(artist);
     if (artist) {
       document.body.classList.add('sidebar-open');
     } else {
       document.body.classList.remove('sidebar-open');
-      cyRef.current?.elements().removeClass('faded highlighted');
+      clearGraphFocus();
     }
-  }, []);
+  }, [clearGraphFocus]);
 
   // ── Center & Zoom — "Google Maps" nav from sidebar ───────
   // Animates the Cytoscape viewport to center on a specific node,
@@ -472,7 +482,7 @@ export default function App() {
             artist={selected}
             graphData={graphData}
             apiUrl={API}
-            onClose={() => { setSelected(null); document.body.classList.remove('sidebar-open'); cyRef.current?.elements().removeClass('faded highlighted'); }}
+            onClose={() => { setSelected(null); document.body.classList.remove('sidebar-open'); clearGraphFocus(); }}
             deepCutIds={deepCutIds}
             activeYear={showSlider ? activeYear : null}
             artistImages={artistImages}

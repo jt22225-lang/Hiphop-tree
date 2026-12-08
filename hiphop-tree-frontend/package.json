@@ -13,10 +13,11 @@
   },
   "scripts": {
     "start": "react-scripts start",
-    "prebuild": "node scripts/check-layout.js",
+    "prebuild": "node scripts/check-layout.js && node scripts/check-legend.mjs",
     "build": "GENERATE_SOURCEMAP=false react-scripts build",
     "layout": "node scripts/generate-layout.js",
-    "check-layout": "node scripts/check-layout.js"
+    "check-layout": "node scripts/check-layout.js",
+    "check-legend": "node scripts/check-legend.mjs"
   },
   "browserslist": {
     "production": [

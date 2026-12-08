@@ -9,9 +9,8 @@ import HIDDEN_IDS from './hidden-artist-ids.json';
 import { LEGEND_IDS } from './architect-ids';
 // Colours, widths and sizes shared with the legend bar and popover (GraphLegend.js)
 import {
-  LEGEND_GOLD, PRODUCER_COLOR, DEEP_CUT_COLOR, SELECTED_COLOR, COLLECTIVE_GLOW_COLOR, PLACEHOLDER_FILL,
-  PHOTO_BACKGROUND, FALLBACK_EDGE_COLOR, TYPE_COLORS, ERA_COLORS, NODE_SIZE, NODE_BORDER, PULSE, EDGE,
-  STATE_OPACITY, edgeWidth,
+  LEGEND_GOLD, PRODUCER_COLOR, DEEP_CUT_COLOR, FALLBACK_EDGE_COLOR, TYPE_COLORS, ERA_COLORS, NODE_SIZE,
+  NODE_KINDS, PULSE, edgeWidth, cyStylesheet,
 } from './graph-styles';
 
 // Guard against double-registration during React Strict Mode / HMR re-evaluation.
@@ -165,6 +164,21 @@ export default function GraphView({
   // creates fresh nodes that would otherwise fall back to the grey placeholder.
   const applyImages = (cy, images) => {
     if (!cy || cy.destroyed()) return;
+    // Photos arrive one by one; apply them in small batches, one per animation frame: one style pass and
+    // one redraw per batch, but never so many at once (a cached repeat visit delivers ~170 together)
+    // that the frame becomes a long task
+    const PER_FRAME = 12;
+    let pending = [];
+    const flush = () => {
+      if (cy.destroyed()) { pending = []; return; }
+      const batch = pending.splice(0, PER_FRAME);
+      if (batch.length) cy.batch(() => batch.forEach(([node, d]) => node.data(d)));
+      if (pending.length) requestAnimationFrame(flush);
+    };
+    const queue = (node, d) => {
+      if (!pending.length) requestAnimationFrame(flush);
+      pending.push([node, d]);
+    };
     Object.entries(images).forEach(([id, url]) => {
       if (!url) return;
       const node = cy.$(`#${id}`);
@@ -173,27 +187,17 @@ export default function GraphView({
       const img = new window.Image();
       img.crossOrigin = 'anonymous';
 
+      // Photos go on as data, read by the stylesheet (node[photo], node[?photoOk]). Never node.style():
+      // a bypass beats every stylesheet rule, which hid the selected ring on every photo node.
       img.onload = () => {
         if (cy.destroyed()) return; // a rebuild replaced this instance while the image loaded
-        node.style('background-image',   `url(${url})`);
-        node.style('background-fit',     'cover');
-        node.style('background-clip',    'node');
-        node.style('background-opacity', 1);
-        node.style('background-color',   PHOTO_BACKGROUND);
-        const isLegend = node.data('isLegend');
-        node.style('border-width',   isLegend ? NODE_BORDER.legend : NODE_BORDER.photo);
-        node.style('border-color',   isLegend ? LEGEND_GOLD : node.data('color'));
-        node.style('border-opacity', 1);
+        queue(node, { photo: url, photoOk: true });
       };
 
       img.onerror = () => {
         if (cy.destroyed()) return;
         // Bulletproof fallback: stamp the initial onto a role-colored disc
-        const dataUrl = makeInitialAvatar(node.data('label'), node.data('color'));
-        node.style('background-image',   `url(${dataUrl})`);
-        node.style('background-fit',     'cover');
-        node.style('background-clip',    'node');
-        node.style('background-opacity', 1);
+        queue(node, { photo: makeInitialAvatar(node.data('label'), node.data('color')) });
       };
 
       img.src = url;
@@ -281,7 +285,7 @@ export default function GraphView({
 
     // ── Reset ───────────────────────────────────────────────
     if (!focusedCollective) {
-      cy.elements().removeClass('collective-dim collective-glow');
+      cy.batch(() => cy.elements().removeClass('collective-dim collective-glow'));
       // Restore full mentor-edge marching ants
       const allMentorEdges = cy.edges('[?isMentorEdge]');
       startMarchingAnts(allMentorEdges);
@@ -293,49 +297,27 @@ export default function GraphView({
     if (!collective) return;
     const memberIds = new Set(collective.members || []);
 
-    // ── Apply dim / glow to nodes ───────────────────────────
-    cy.nodes().forEach(node => {
-      if (memberIds.has(node.id())) {
-        node.removeClass('collective-dim');
-        node.addClass('collective-glow');
-      } else {
-        node.removeClass('collective-glow');
-        node.addClass('collective-dim');
-      }
-    });
-
-    // ── Apply dim / glow to edges ────────────────────────────
-    // An edge is "in the collective" if both endpoints are members,
-    // OR if at least one endpoint is — so you see the label's
-    // outward connections in context (one hop beyond).
-    const collectiveMentorEdges = [];
-    cy.edges().forEach(edge => {
-      const srcIn = memberIds.has(edge.source().id());
-      const tgtIn = memberIds.has(edge.target().id());
-      if (srcIn || tgtIn) {
-        edge.removeClass('collective-dim');
-        edge.addClass('collective-glow');
-        if (edge.data('isMentorEdge')) collectiveMentorEdges.push(edge);
-      } else {
-        edge.removeClass('collective-glow');
-        edge.addClass('collective-dim');
-      }
+    // ── Dim / glow, one batched pass over collections ───────
+    // Nodes: members glow, the rest dim. Edges: "in the collective" if at least one endpoint is a
+    // member, so you see the label's outward connections in context (one hop beyond).
+    const members = cy.nodes().filter(n => memberIds.has(n.id()));
+    const memberEdges = members.connectedEdges();
+    const inside = members.union(memberEdges);
+    cy.batch(() => {
+      inside.removeClass('collective-dim').addClass('collective-glow');
+      cy.elements().not(inside).removeClass('collective-glow').addClass('collective-dim');
     });
 
     // ── Selective marching ants — only within the collective ─
-    // Build a Cytoscape collection from the filtered mentor edges.
-    if (collectiveMentorEdges.length > 0) {
-      const filteredCollection = cy.collection(collectiveMentorEdges);
-      startMarchingAnts(filteredCollection);
-    }
+    const collectiveMentorEdges = memberEdges.filter('[?isMentorEdge]');
+    if (collectiveMentorEdges.length > 0) startMarchingAnts(collectiveMentorEdges);
 
     // ── Frame the collective ─────────────────────────────────
     // Zoom out just enough to see all members + a comfortable
     // 80px margin so nothing gets clipped at the screen edge.
-    const memberNodes = cy.nodes().filter(n => memberIds.has(n.id()));
-    if (memberNodes.length > 0) {
+    if (members.length > 0) {
       cy.animate(
-        { fit: { eles: memberNodes, padding: 80 } },
+        { fit: { eles: members, padding: 80 } },
         { duration: 750, easing: 'ease-in-out' },
       );
     }
@@ -389,6 +371,8 @@ export default function GraphView({
         data: {
           id:         a.id,
           label:      a.name,
+          // Shown under the node; Verified Architects get a glyph when the design uses one
+          displayLabel: isLegend && NODE_KINDS.architect.glyph ? `${NODE_KINDS.architect.glyph} ${a.name}` : a.name,
           era:        a.era,
           region:     a.region,
           color:      isLegend
@@ -522,265 +506,8 @@ export default function GraphView({
     const cy = cytoscape({
       container: containerRef.current,
       elements,
-      style: [
-        // ── Standard nodes ─────────────────────────────────
-        {
-          selector: 'node',
-          style: {
-            'width':                  'data(size)',
-            'height':                 'data(size)',
-            'background-color':       'data(color)',
-            'background-opacity':     1,
-            // Fallback image: a neutral dark-gray circle rendered as an inline SVG.
-            // This shows immediately on mount and whenever the Wikipedia proxy
-            // returns a 502/404 — prevents nodes from appearing as blank white
-            // circles while waiting for the real photo to load.
-            'background-image':       `data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='100'%3E%3Ccircle cx='50' cy='50' r='50' fill='%23${PLACEHOLDER_FILL.slice(1)}'/%3E%3C/svg%3E`,
-            'background-fit':         'cover',
-            'background-clip':        'node',
-            'label':                  'data(label)',
-            'color':                  '#ffffff',
-            // Weight-driven font size: high-importance nodes keep bigger labels
-            'font-size':              'data(fontSize)',
-            'font-family':            'Segoe UI, system-ui, sans-serif',
-            'font-weight':            600,
-            'text-valign':            'bottom',
-            'text-halign':            'center',
-            'text-margin-y':          6,
-            'text-outline-color':     '#000000',
-            'text-outline-width':     3,  // Phase 8: 3px stroke pops labels at galaxy zoom
-            'border-width':           NODE_BORDER.base,
-            'border-color':           'data(color)',
-            'border-opacity':         NODE_BORDER.baseOpacity,
-            // Labels for lower-weight nodes disappear when zoomed far out;
-            // Legends and producers always remain readable.
-            'min-zoomed-font-size':   'data(fontSize)',
-          }
-        },
-
-        // ── Legend / Verified Architect nodes ──────────────
-        // Gold border + outer glow shadow. The "crown" effect
-        // is achieved by the overlay-opacity pulse animation below.
-        // min-zoomed-font-size: 4 means Legend labels never hide —
-        // they're anchor points the eye needs at any zoom level.
-        {
-          selector: 'node[?isLegend]',
-          style: {
-            'border-width':          NODE_BORDER.legend,
-            'border-color':          LEGEND_GOLD,
-            'border-opacity':        1,
-            'font-size':             15,
-            'font-weight':           700,
-            'text-outline-width':    3,
-            'overlay-color':         LEGEND_GOLD,
-            'overlay-padding':       4,
-            'overlay-opacity':       0,
-            'z-index':               10,
-            'min-zoomed-font-size':  4,   // always visible regardless of zoom
-          }
-        },
-
-        // ── Deep Cut nodes — Vinyl Purple ring ─────────────
-        // Visually distinct from the gold Legend crown: this
-        // is the "hidden gem" signal — a niche connection to
-        // something huge, like finding a first-press 45.
-        {
-          selector: 'node[?isDeepCut]',
-          style: {
-            'border-width':        NODE_BORDER.deepCut,
-            'border-color':        DEEP_CUT_COLOR,
-            'border-opacity':      1,
-            'overlay-color':       DEEP_CUT_COLOR,
-            'overlay-padding':     3,
-            'overlay-opacity':     0,
-            'z-index':             5,
-          }
-        },
-
-        // ── Collective Hub nodes — label plate for the cluster ─
-        // Larger disc (120px from data.size), bold label, always-visible
-        // text so the cluster name anchors the visual neighborhood.
-        {
-          selector: 'node[?isHub]',
-          style: {
-            'border-width':         NODE_BORDER.hub, // Phase 9: 5px gold border
-            'border-color':         LEGEND_GOLD, // gold frame = label identity
-            'border-opacity':       1,
-            'border-style':         'solid',
-            'font-weight':          700,
-            'text-outline-width':   3,
-            'min-zoomed-font-size': 4,
-            'z-index':              8,
-          }
-        },
-
-        // ── Legend edges — slightly brighter, thicker ──────
-        {
-          selector: 'edge[?isLegendEdge]',
-          style: {
-            'opacity':     EDGE.legendOpacity,
-            'line-style':  'solid',
-          }
-        },
-
-        // ── Mentorship edges — dashed "flowing" line ───────
-        // The dashed pattern creates a "marching ants" look.
-        // Combined with the animated line-dash-offset, it gives
-        // a visual flow from mentor (source) → protégé (target).
-        {
-          selector: 'edge[?isMentorEdge]',
-          style: {
-            'line-style':         'dashed',
-            'line-dash-pattern':  EDGE.mentorDash,
-            'line-dash-offset':   0,
-            'opacity':            EDGE.mentorOpacity,
-            'width':              'data(width)',
-          }
-        },
-
-        // ── Year-faded edges ────────────────────────────────
-        // Edges that haven't "happened yet" in the slider year.
-        // Like looking at a map before a new highway was built —
-        // the ghost of a future connection.
-        {
-          selector: '.year-faded',
-          style: { 'opacity': STATE_OPACITY.yearFaded }
-        },
-        {
-          selector: '.year-active',
-          style: { 'opacity': EDGE.opacity }
-        },
-        // Active mentorship edges get higher opacity
-        {
-          selector: 'edge[?isMentorEdge].year-active',
-          style: { 'opacity': EDGE.mentorOpacity }
-        },
-
-        {
-          selector: 'node:selected',
-          style: {
-            'border-width':   NODE_BORDER.selected,
-            'border-color':   SELECTED_COLOR,
-            'border-opacity': 1,
-          }
-        },
-        // ── Click-based focus ───────────────────────────────
-        {
-          selector: '.faded',
-          style: { 'opacity': STATE_OPACITY.faded, 'transition-property': 'opacity', 'transition-duration': '0.25s' }
-        },
-        {
-          selector: '.highlighted',
-          style: { 'opacity': 1, 'transition-property': 'opacity', 'transition-duration': '0.25s' }
-        },
-
-        // ── Label Focus — collective dim/glow ──────────────
-        // collective-dim: everything outside the selected label
-        // collective-glow: nodes that ARE in the label
-        // Smooth 0.35s transitions so the mode feels like a
-        // spotlight slowly sweeping across a dark stage.
-        {
-          selector: '.collective-dim',
-          style: {
-            'opacity':              STATE_OPACITY.collectiveDim,
-            'transition-property':  'opacity',
-            'transition-duration':  '0.35s',
-            'transition-timing-function': 'ease-out',
-          }
-        },
-        {
-          selector: '.collective-glow',
-          style: {
-            'opacity':              1,
-            'overlay-opacity':      STATE_OPACITY.collectiveGlow,
-            'overlay-color':        COLLECTIVE_GLOW_COLOR,
-            'overlay-padding':      6,
-            'transition-property':  'opacity overlay-opacity',
-            'transition-duration':  '0.35s',
-            'transition-timing-function': 'ease-out',
-          }
-        },
-        // Nodes that are Legends AND in the collective get the gold overlay
-        {
-          selector: 'node[?isLegend].collective-glow',
-          style: {
-            'overlay-color':   LEGEND_GOLD,
-            'overlay-opacity': 0.25,
-            'overlay-padding': 8,
-          }
-        },
-        // Edges within the collective get full opacity in glow mode
-        {
-          selector: 'edge.collective-glow',
-          style: {
-            'opacity':   0.95,
-            'width':     'data(width)',
-            'overlay-opacity': 0,
-          }
-        },
-
-        // ── Hover Focus — smooth fade-to-background ─────────
-        // hover-faded → everything NOT in the hovered neighborhood
-        // hover-highlighted → the hovered node + its 1st-degree connections
-        // Transitions make it feel responsive rather than jarring.
-        {
-          selector: '.hover-faded',
-          style: {
-            'opacity':              STATE_OPACITY.hoverFaded,
-            'transition-property':  'opacity',
-            'transition-duration':  '0.18s',
-            'transition-timing-function': 'ease-out',
-          }
-        },
-        {
-          selector: '.hover-highlighted',
-          style: {
-            'opacity':              1,
-            'transition-property':  'opacity',
-            'transition-duration':  '0.18s',
-            'transition-timing-function': 'ease-out',
-          }
-        },
-        {
-          selector: 'edge',
-          style: {
-            'line-color':              'data(color)',
-            'target-arrow-color':      'data(color)',
-            'target-arrow-shape':      EDGE.arrowShape,
-            'arrow-scale':             EDGE.arrowScale,
-            'curve-style':             'bezier',
-            'width':                   'data(width)',
-            'opacity':                 EDGE.opacity,
-            'label':                   'data(label)',
-            'font-size':               24,  // Phase 9: legible at galaxy scale
-            'font-weight':             600,
-            'color':                   '#e0e0e0',
-            'text-background-color':   '#000000',
-            'text-background-opacity': 0.8,  // solid black box behind label text
-            'text-background-padding': '4px',
-            'text-rotation':           'autorotate',
-          }
-        },
-        {
-          selector: 'edge:selected',
-          style: { 'opacity': 1 }
-        },
-
-        // ── Sonic Link edges — audio-enabled ──────────────────
-        // These are fiber-optic cables cutting through the spiderweb:
-        // thick, glowing, sitting on top of everything else.
-        // width:6 triples the line weight vs normal edges.
-        // z-index:999 floats them above all nodes and edges.
-        {
-          selector: 'edge[?hasAudio]',
-          style: {
-            'width':           EDGE.audioWidth,  // Phase 9: stays above 10px mentor baseline
-            'line-style':      'solid',
-            'z-index':         999,
-            'opacity':         1,
-          }
-        },
-      ],
+      // Built in graph-styles.js (shared with the legend); see the ordering notes there
+      style: cyStylesheet(),
 
       // Layout is run separately below (after locking producer perimeter nodes).
       // Epoch positions seed the initial placement — Cola refines from there.
@@ -1139,14 +866,21 @@ export default function GraphView({
           size: node.data('size') || 40,
         });
       }
-      cy.elements().removeClass('faded highlighted');
-      node.closedNeighborhood().addClass('highlighted');
-      cy.elements().not(node.closedNeighborhood()).addClass('faded');
+      // Selected ring (also when the tap came from search or the sidebar, which emit 'tap'), then the
+      // artist + its connections stay bright and everything else, lines included, fades
+      const nbhd = node.closedNeighborhood();
+      cy.batch(() => {
+        cy.$(':selected').not(node).unselect();
+        node.select();
+        cy.elements().removeClass('faded highlighted');
+        nbhd.addClass('highlighted');
+        cy.elements().not(nbhd).addClass('faded');
+      });
     });
 
     cy.on('tap', evt => {
       if (evt.target === cy) {
-        cy.elements().removeClass('faded highlighted');
+        cy.batch(() => cy.elements().removeClass('faded highlighted'));
         onNodeSelect(null);
         // Also exit collective focus if active
         if (onCollectiveReset) onCollectiveReset();
@@ -1178,15 +912,12 @@ export default function GraphView({
       }
 
       // Highlight the tapped edge + its endpoint nodes
-      cy.elements().removeClass('faded highlighted');
-      edge.addClass('highlighted');
-      edge.source().addClass('highlighted');
-      edge.target().addClass('highlighted');
-      cy.elements()
-        .not(edge)
-        .not(edge.source())
-        .not(edge.target())
-        .addClass('faded');
+      const lit = edge.union(edge.connectedNodes());
+      cy.batch(() => {
+        cy.elements().removeClass('faded highlighted');
+        lit.addClass('highlighted');
+        cy.elements().not(lit).addClass('faded');
+      });
     });
 
     // ── Hover Focus Mode ──────────────────────────────────────
@@ -1200,14 +931,15 @@ export default function GraphView({
       containerRef.current.style.cursor = 'pointer';
       const hoveredNode = evt.target;
       const neighborhood = hoveredNode.closedNeighborhood(); // node + its edges + their other endpoints
-      cy.elements().addClass('hover-faded');
-      neighborhood.removeClass('hover-faded');
-      neighborhood.addClass('hover-highlighted');
+      cy.batch(() => {
+        cy.elements().not(neighborhood).addClass('hover-faded');
+        neighborhood.removeClass('hover-faded').addClass('hover-highlighted');
+      });
     });
 
     cy.on('mouseout', 'node', () => {
       containerRef.current.style.cursor = 'default';
-      cy.elements().removeClass('hover-faded hover-highlighted');
+      cy.batch(() => cy.elements().removeClass('hover-faded hover-highlighted'));
     });
 
     // ── Zoom-responsive node scaling ──────────────────────────

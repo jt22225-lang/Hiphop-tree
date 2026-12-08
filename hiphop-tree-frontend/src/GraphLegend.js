@@ -3,71 +3,80 @@
 // from the graph. Static: nothing here touches Cytoscape or the network.
 import React, { useEffect, useRef, useState } from 'react';
 import {
-  LEGEND_GOLD, PRODUCER_COLOR, DEEP_CUT_COLOR, PLACEHOLDER_FILL, PHOTO_BACKGROUND, COLLECTIVE_GLOW_COLOR,
-  TYPE_COLORS, ERA_COLORS, NODE_BORDER, PULSE, EDGE, STATE_OPACITY, edgeWidth,
+  LEGEND_GOLD, PLACEHOLDER_FILL, PHOTO_BACKGROUND, COLLECTIVE_GLOW_COLOR, TYPE_COLORS, ERA_COLORS,
+  NODE_BORDER, NODE_KINDS, PULSE, EDGE, AUDIO_EDGE, STATE_OPACITY, CONNECTIONS, edgeWidth, eraColor,
 } from './graph-styles';
 
-// Connection types in bar order, with the representative edge each sample is drawn from
-export const CONNECTIONS = [
-  { type: 'collaborative', label: 'Collaboration', rel: { type: 'collaborative' },
-    meaning: 'Featured on or produced each other\'s music.' },
-  { type: 'mentorship', label: 'Mentorship', rel: { type: 'mentorship' },
-    meaning: 'Signed, discovered, mentored or influenced; dashes flow toward the protégé.' },
-  { type: 'collective', label: 'Collective', rel: { type: 'collective', subtype: 'member_of' },
-    meaning: 'Same crew, group or label (member of, co-founded, signed to).' },
-  { type: 'familial', label: 'Family', rel: { type: 'familial', strength: 1 },
-    meaning: 'Family ties: siblings and cousins.' },
-];
+export { CONNECTIONS };
+
+// Words for the ring styles the stylesheet uses, so the text follows graph-styles.js too
+const RING_WORD = { solid: '', double: 'double ', dashed: 'dashed ', dotted: 'dotted ' };
+const ring = kind => `${RING_WORD[kind.ringStyle || 'solid']}`;
+const VA = NODE_KINDS.architect, DC = NODE_KINDS.deepCut, PR = NODE_KINDS.producer, HUB = NODE_KINDS.hub;
 
 const ALL_MEANING = 'Show every connection (the full map).';
-const VA_MEANING = 'Hand-picked producers and architects who shaped the sound; gold ring that pulses.';
-const DC_MEANING = 'Lower-profile artist linked directly to a Verified Architect; purple ring.';
+const VA_MEANING = `Hand-picked producers and architects who shaped the sound; ${ring(VA)}gold ring that pulses${VA.glyph ? `, ${VA.glyph} before the name` : ''}.`;
+const DC_MEANING = `Lower-profile artist linked directly to a Verified Architect; ${ring(DC)}purple ring with a faint purple tint.`;
 const eraMeaning = era => `Artists who broke through in the ${era}: their photo ring is this colour.`;
-const eraColor = era => ERA_COLORS[era] || ERA_COLORS.default;
+const AUDIO_LABEL = AUDIO_EDGE.underlayOpacity ? 'Glowing line' : 'Thick, bright line';
 
 // ── Swatches ─────────────────────────────────────────────────
 const SAMPLE_SCALE = 0.32; // model px → swatch px
 
 export function EdgeSample({ rel, color, audio = false, width = 30 }) {
-  const w = (audio ? EDGE.audioWidth : edgeWidth(rel, false)) * SAMPLE_SCALE;
-  const dashed = !audio && rel.type === 'mentorship';
+  const w = (audio && AUDIO_EDGE.width ? AUDIO_EDGE.width : edgeWidth(rel, false)) * SAMPLE_SCALE;
+  const dashed = rel.type === 'mentorship' && (!audio || AUDIO_EDGE.keepDashes);
+  const pattern = (audio && AUDIO_EDGE.mentorDash) || EDGE.mentorDash;
+  const glow = audio && AUDIO_EDGE.underlayOpacity;
   const c = color || TYPE_COLORS[rel.type];
   const end = width - 8;
   return (
     <svg className="lg-edge-sample" width={width} height="14" viewBox={`0 0 ${width} 14`} aria-hidden="true" focusable="false">
+      {glow ? <line x1="2" y1="7" x2={end} y2="7" stroke={c} strokeOpacity={AUDIO_EDGE.underlayOpacity}
+        strokeWidth={w + AUDIO_EDGE.underlayPadding * 2 * SAMPLE_SCALE} strokeLinecap="round" /> : null}
       <line x1="2" y1="7" x2={end} y2="7" stroke={c} strokeWidth={w}
         className={dashed ? 'lg-ants' : undefined}
-        strokeDasharray={dashed ? EDGE.mentorDash.map(d => d * SAMPLE_SCALE * 1.4).join(' ') : undefined} />
+        strokeDasharray={dashed ? pattern.map(d => d * SAMPLE_SCALE * 1.4).join(' ') : undefined} />
       {EDGE.arrowShape === 'triangle' && <path d={`M${end - 1} 2.5 L${width - 1} 7 L${end - 1} 11.5 Z`} fill={c} />}
     </svg>
   );
 }
 
-// A node as it looks on the graph: photo (stand-in silhouette) with its ring, or a plain dot
-export function NodeSwatch({ ring, ringWidth = NODE_BORDER.photo, ringOpacity = 1, glow, tint, plain = false, size = 22 }) {
+// A node as it looks on the graph: photo (stand-in silhouette) with its ring, or a plain dot.
+// ringStyle and shape follow NODE_KINDS (double / dashed / dotted rings, rounded-square hubs).
+export function NodeSwatch({ ring: ringColor, ringWidth = NODE_BORDER.photo, ringOpacity = 1, ringStyle = 'solid',
+  shape = 'ellipse', glow, tint, plain = false, fill = PLACEHOLDER_FILL, size = 22 }) {
   const c = size / 2;
   const r = c - 3;
   const sw = Math.max(1.25, ringWidth * 0.5);
+  const Outline = ({ rr = r, ...p }) => (shape === 'round-rectangle'
+    ? <rect x={c - rr} y={c - rr} width={rr * 2} height={rr * 2} rx={rr * 0.35} {...p} />
+    : <circle cx={c} cy={c} r={rr} {...p} />);
+  const dash = ringStyle === 'dashed' ? `${sw * 2.2} ${sw * 1.3}` : ringStyle === 'dotted' ? `0.1 ${sw * 1.9}` : undefined;
+  const ringEl = ringStyle === 'double'
+    ? <><Outline fill="none" stroke={ringColor} strokeWidth={sw * 0.45} /><Outline rr={r - sw * 0.9} fill="none" stroke={ringColor} strokeWidth={sw * 0.45} /></>
+    : <Outline fill="none" stroke={ringColor} strokeOpacity={ringOpacity} strokeWidth={sw} strokeDasharray={dash} strokeLinecap={ringStyle === 'dotted' ? 'round' : undefined} />;
   return (
     <svg className="lg-node-swatch" width={size} height={size} viewBox={`0 0 ${size} ${size}`} aria-hidden="true" focusable="false">
       {glow && <circle cx={c} cy={c} r={r + 1.5} fill="none" stroke={glow} strokeOpacity={Math.min(1, PULSE.legendOpacity * 3)} strokeWidth="3" />}
       {plain ? (
-        <circle cx={c} cy={c} r={r} fill={PLACEHOLDER_FILL} stroke={ring} strokeOpacity={ringOpacity} strokeWidth={sw} />
+        <><Outline fill={fill} />{ringEl}</>
       ) : (
         <>
-          <circle cx={c} cy={c} r={r} fill={PHOTO_BACKGROUND} />
+          <Outline fill={PHOTO_BACKGROUND} />
           <circle cx={c} cy={c - r * 0.22} r={r * 0.36} fill="#8b8f98" />
           <path d={`M${c - r * 0.72} ${c + r * 0.82} Q${c} ${c + r * 0.05} ${c + r * 0.72} ${c + r * 0.82} Z`} fill="#8b8f98" />
-          {tint && <circle cx={c} cy={c} r={r} fill={tint} fillOpacity={PULSE.deepCutOpacity} />}
-          <circle cx={c} cy={c} r={r} fill="none" stroke={ring} strokeWidth={sw} />
+          {tint && <Outline fill={tint} fillOpacity={PULSE.deepCutOpacity} />}
+          {ringEl}
         </>
       )}
     </svg>
   );
 }
 
-export const VerifiedArchitectSwatch = props => <NodeSwatch ring={LEGEND_GOLD} ringWidth={NODE_BORDER.legend} glow={LEGEND_GOLD} {...props} />;
-export const DeepCutSwatch = props => <NodeSwatch ring={DEEP_CUT_COLOR} ringWidth={NODE_BORDER.deepCut} tint={DEEP_CUT_COLOR} {...props} />;
+const kindProps = kind => ({ ring: kind.ring, ringWidth: kind.ringWidth, ringStyle: kind.ringStyle, shape: kind.shape });
+export const VerifiedArchitectSwatch = props => <NodeSwatch {...kindProps(VA)} glow={LEGEND_GOLD} {...props} />;
+export const DeepCutSwatch = props => <NodeSwatch {...kindProps(DC)} tint={DC.ring} {...props} />;
 
 const Check = () => (
   <svg className="lg-check" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true" focusable="false">
@@ -184,7 +193,7 @@ const LegendPopover = React.forwardRef(function LegendPopover({ eras, onClose },
           <h3>Connections</h3>
           <ul>
             {CONNECTIONS.map(c => <Row key={c.type} swatch={<EdgeSample rel={c.rel} width={40} />}><b>{c.label}</b>: {c.meaning}</Row>)}
-            <Row swatch={<EdgeSample rel={{ type: 'collaborative' }} audio width={40} />}><b>Thick, bright line</b> (in its type's colour): has a song preview you can play; click the line.</Row>
+            <Row swatch={<EdgeSample rel={{ type: 'mentorship' }} audio width={40} />}><b>{AUDIO_LABEL}</b> (in its type's colour): has a song preview you can play; click the line.</Row>
             <Row swatch={<Glyph>→</Glyph>}>Arrows point from the first artist to the second (mentor → protégé).</Row>
           </ul>
         </section>
@@ -192,26 +201,27 @@ const LegendPopover = React.forwardRef(function LegendPopover({ eras, onClose },
           <h3>Nodes</h3>
           <ul>
             <Row swatch={<NodeSwatch ring={ERA_COLORS['2010s']} />}>Each circle is an artist; the photo ring shows their era ({eras.join(', ')}).</Row>
-            <Row swatch={<NodeSwatch ring={ERA_COLORS['90s']} ringWidth={NODE_BORDER.base} ringOpacity={NODE_BORDER.baseOpacity} plain />}>Plain grey dot: no photo available (or still loading).</Row>
-            <Row swatch={<NodeSwatch ring={ERA_COLORS.default} />}>Grey ring: 2020s, or era not recorded.</Row>
+            <Row swatch={<NodeSwatch ring={ERA_COLORS['90s']} fill={ERA_COLORS['90s']} ringWidth={NODE_BORDER.base} ringOpacity={NODE_BORDER.baseOpacity} plain />}>Solid dot in the era colour: no photo available.</Row>
+            <Row swatch={<NodeSwatch ring={ERA_COLORS.default} />}>Grey ring: {ERA_COLORS['2020s'] ? 'era not recorded' : '2020s, or era not recorded'}.</Row>
             <Row swatch={<span className="lg-sizes"><NodeSwatch ring={ERA_COLORS['90s']} size={14} /><NodeSwatch ring={ERA_COLORS['90s']} size={22} /></span>}>Bigger circle = more connections.</Row>
-            <Row swatch={<NodeSwatch ring={PRODUCER_COLOR} />}>Gold ring without the pulse: a producer, placed on the outer ring.</Row>
-            <Row swatch={<NodeSwatch ring={LEGEND_GOLD} ringWidth={NODE_BORDER.hub} plain size={26} />}>Large circle with a thick gold frame: a collective or label hub (e.g. TDE).</Row>
+            <Row swatch={<NodeSwatch {...kindProps(PR)} />}>{PR.ringStyle === 'solid' ? 'Plain gold ring, no pulse' : `${ring(PR)[0].toUpperCase()}${ring(PR).slice(1)}gold ring`}: a producer, placed on the outer ring.</Row>
+            <Row swatch={<NodeSwatch {...kindProps(HUB)} plain fill={ERA_COLORS['90s']} size={26} />}>{HUB.shape === 'round-rectangle' ? 'Rounded square' : 'Large circle'} with a thick gold frame: a collective or label hub (e.g. TDE).</Row>
           </ul>
         </section>
         <section>
           <h3>Highlights</h3>
           <ul>
-            <Row swatch={<VerifiedArchitectSwatch />}><b>Verified Architect</b>: on a hand-picked list of producers and architects; gold ring that pulses, ♛ in the sidebar.</Row>
-            <Row swatch={<DeepCutSwatch />}><b>Deep Cut</b>: not an Architect, at or below the median number of connections, and linked directly to an Architect; purple ring, 💿 in the sidebar.</Row>
+            <Row swatch={<VerifiedArchitectSwatch />}><b>Verified Architect</b>: on a hand-picked list of producers and architects; {ring(VA)}gold ring that pulses{VA.glyph ? `, ${VA.glyph} before the name` : ''}, ♛ in the sidebar.</Row>
+            <Row swatch={<DeepCutSwatch />}><b>Deep Cut</b>: not an Architect, at or below the median number of connections, and linked directly to an Architect; {ring(DC)}purple ring with a faint purple tint, 💿 in the sidebar.</Row>
           </ul>
         </section>
         <section>
           <h3>States</h3>
           <ul>
-            <Row swatch={<span className="lg-state lg-state-focus"><NodeSwatch ring={ERA_COLORS['2010s']} size={16} /><span style={{ opacity: STATE_OPACITY.faded * 3 }}><NodeSwatch ring={ERA_COLORS['90s']} size={16} /></span></span>}>Click an artist: it and its direct connections stay bright, other artists fade. Hovering does the same.</Row>
-            <Row swatch={<span className="lg-state"><span className="lg-glow" style={{ background: COLLECTIVE_GLOW_COLOR }} /><NodeSwatch ring={ERA_COLORS['2010s']} size={16} /></span>}>Collective focus (a badge in the sidebar): members glow orange, everyone else dims. Click the background to exit.</Row>
-            <Row swatch={<span style={{ opacity: STATE_OPACITY.yearFaded * 4 }}><EdgeSample rel={{ type: 'collaborative' }} /></span>}>Timeline on: connections after the chosen year turn into faint ghosts.</Row>
+            <Row swatch={<NodeSwatch {...kindProps(NODE_KINDS.selected)} ringStyle="solid" />}>Click an artist: white ring; it and its lines stay bright, everything else fades.</Row>
+            <Row swatch={<span className="lg-state lg-state-focus"><NodeSwatch ring={ERA_COLORS['2010s']} size={16} /><span style={{ opacity: STATE_OPACITY.faded * 3 }}><NodeSwatch ring={ERA_COLORS['90s']} size={16} /></span></span>}>Hovering does the same, without the ring.</Row>
+            <Row swatch={<span className="lg-state"><span className="lg-glow" style={{ background: COLLECTIVE_GLOW_COLOR }} /><NodeSwatch ring={ERA_COLORS['2010s']} size={16} /></span>}>Collective focus (a badge in the sidebar): members glow orange; other artists and lines dim. Click the background to exit.</Row>
+            <Row swatch={<span style={{ opacity: STATE_OPACITY.yearFaded * 4 }}><EdgeSample rel={{ type: 'collaborative' }} /></span>}>Timeline on: connections after the chosen year fade to ghosts.</Row>
           </ul>
         </section>
         <section>
