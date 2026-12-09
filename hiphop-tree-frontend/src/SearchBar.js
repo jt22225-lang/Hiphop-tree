@@ -1,5 +1,7 @@
 import React, { useState } from 'react';
 
+// Header search: Enter or the button runs onSearch (App's /api/search → fly to the first match).
+// (The song-preview tip lives in the "i" popover.)
 export default function SearchBar({ onSearch }) {
   const [value, setValue] = useState('');
 
@@ -9,22 +11,22 @@ export default function SearchBar({ onSearch }) {
   };
 
   return (
-    <div className="search-wrap">
-      <form className="search-form" onSubmit={handleSubmit}>
+    <div className="search-wrap hdr-search">
+      <form className="search-form" role="search" aria-label="Search artists" onSubmit={handleSubmit}>
+        <label htmlFor="artist-search" className="visually-hidden">Artist name</label>
         <input
+          id="artist-search"
           className="search-input"
           type="text"
           placeholder="Search artist…"
+          autoComplete="off"
           value={value}
           onChange={e => setValue(e.target.value)}
         />
-        <button type="submit" className="search-btn">🔍</button>
+        <button type="submit" className="search-btn" aria-label="Search" title="Search">
+          <span aria-hidden="true">🔍</span>
+        </button>
       </form>
-
-      {/* ── Sonic Link discovery tooltip ── */}
-      <span className="search-audio-tip" title="Thick, bright lines have a 30-second song preview attached: click one to play it">
-        🎵 <span className="search-audio-tip__text">Tip: Thick, bright lines have a song preview you can play.</span>
-      </span>
     </div>
   );
 }

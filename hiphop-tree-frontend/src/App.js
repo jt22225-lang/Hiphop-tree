@@ -400,36 +400,53 @@ export default function App() {
       {/* ── Main App — fades in as landing dissolves ──────── */}
       <div className={`app app-graph-fade ${isGraphVisible ? 'app-graph-visible' : ''}`}>
       <header className="header">
-        <Logo />
+        <div className="hdr-inner">
+        <div className="hdr-logo"><Logo /></div>
+
         <SearchBar onSearch={handleSearch} />
-        {/* ── Game Mode toggle button ── */}
-        <button
-          className={`game-toggle-btn ${gameActive ? 'game-toggle-active' : ''}`}
-          onClick={() => {
-            setGameActive(!gameActive);
-            if (selected) setSelected(null);
-          }}
-          title="Shortest Path Challenge"
-        >
-          🎮 {gameActive ? 'Exit Game' : 'Game Mode'}
-        </button>
 
-        {/* ── History Slider toggle button ── */}
-        <button
-          className={`slider-toggle-btn ${showSlider ? 'slider-toggle-active' : ''}`}
-          onClick={() => setShowSlider(s => !s)}
-          title="Toggle Evolution of a Legend timeline"
-        >
-          📼 {showSlider ? 'Hide' : 'Timeline'}
-          {showSlider && <span className="slider-year-chip">{activeYear}</span>}
-        </button>
+        <div className="hdr-actions">
+          {/* ── Game Mode toggle ── */}
+          <button
+            type="button"
+            className={`hdr-btn game-toggle-btn ${gameActive ? 'game-toggle-active' : ''}`}
+            onClick={() => {
+              setGameActive(!gameActive);
+              if (selected) setSelected(null);
+            }}
+            title="Shortest Path Challenge"
+            aria-label="Game Mode: Shortest Path Challenge"
+            aria-pressed={gameActive}
+          >
+            <span className="hdr-icon" aria-hidden="true">🎮</span>
+            <span className="hdr-label">{gameActive ? 'Exit Game' : <>Game<span className="hdr-label-long"> Mode</span></>}</span>
+          </button>
 
-        {/* ── Deep Cut count indicator ── */}
-        {deepCutIds.size > 0 && (
-          <span className="deep-cut-count-chip" title={`${deepCutIds.size} Deep Cut artists detected`}>
-            💿 {deepCutIds.size} Deep Cuts
-          </span>
-        )}
+          {/* ── Timeline (History Slider) toggle ── */}
+          <button
+            type="button"
+            className={`hdr-btn slider-toggle-btn ${showSlider ? 'slider-toggle-active' : ''}`}
+            onClick={() => setShowSlider(s => !s)}
+            title="Toggle Evolution of a Legend timeline"
+            aria-label={showSlider ? `Timeline, ${activeYear}` : 'Timeline'}
+            aria-pressed={showSlider}
+          >
+            <span className="hdr-icon" aria-hidden="true">📼</span>
+            <span className="hdr-label">{showSlider ? 'Hide' : 'Timeline'}</span>
+            {showSlider && <span className="slider-year-chip" aria-hidden="true">{activeYear}</span>}
+          </button>
+
+          {/* ── Deep Cut count: a badge, not a control. Not focusable: its count and "Deep Cuts" are real
+                 text (read by screen readers even when the label is visually collapsed); the tooltip only
+                 repeats them ── */}
+          {deepCutIds.size > 0 && (
+            <span className="hdr-chip deep-cut-count-chip" title={`${deepCutIds.size} Deep Cut artists detected`}>
+              <span className="hdr-icon" aria-hidden="true">💿</span>
+              {deepCutIds.size}<span className="hdr-chip-label"> Deep Cuts</span>
+            </span>
+          )}
+        </div>
+        </div>
       </header>
 
       <main className="main">
