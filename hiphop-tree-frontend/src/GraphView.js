@@ -125,7 +125,8 @@ export default function GraphView({
   const mentorFlowRef        = useRef(null);   // rAF handle for marching ants
   const dashOffsetRef        = useRef(0);       // persists offset across restarts
   const activeMentorEdgesRef = useRef(null);
-  const hoverClearRef        = useRef(null);    // deferred hover clear (see the hover handlers)    // which mentor edges are currently animated
+  const hoverClearRef        = useRef(null);    // deferred hover clear (see the hover handlers)
+  const moveStopRef          = useRef(null);    // pending "view stopped moving" timer (photos back)    // which mentor edges are currently animated
 
   // ── Colored-initial canvas avatar ────────────────────────
   // Like a 45rpm label with the artist initial stamped on it —
@@ -178,17 +179,20 @@ export default function GraphView({
     // Photos arrive one by one; apply them in small batches, one per animation frame: one style pass and
     // one redraw per batch, but never so many at once (a cached repeat visit delivers ~170 together)
     // that the frame becomes a long task
-    const PER_FRAME = 12;
-    let pending = [];
+    // Each application redraws the whole graph, so apply at most every OVERVIEW.photoEveryMs, up to
+    // OVERVIEW.photosPerFlush at a time (12 per frame meant ~37 full redraws at 500 artists)
+    let pending = [], timer = null, last = 0;
     const flush = () => {
+      timer = null;
       if (cy.destroyed()) { pending = []; return; }
-      const batch = pending.splice(0, PER_FRAME);
+      last = performance.now();
+      const batch = pending.splice(0, OVERVIEW.photosPerFlush);
       if (batch.length) cy.batch(() => batch.forEach(([node, d]) => node.data(d)));
-      if (pending.length) requestAnimationFrame(flush);
+      if (pending.length) timer = setTimeout(() => requestAnimationFrame(flush), OVERVIEW.photoEveryMs);
     };
     const queue = (node, d) => {
-      if (!pending.length) requestAnimationFrame(flush);
       pending.push([node, d]);
+      if (!timer) timer = setTimeout(() => requestAnimationFrame(flush), Math.max(0, OVERVIEW.photoEveryMs - (performance.now() - last)));
     };
     Object.entries(images).forEach(([id, url]) => {
       if (!url) return;
@@ -764,12 +768,17 @@ export default function GraphView({
         console.warn('Node fit failed, attempting full fit:', e);
         cy.fit(undefined, 80);
       }
-      // Phones: fitting ~500 artists into a phone draws them at ~1px, so open zoomed in on the middle
-      // until a typical node is OVERVIEW.phoneStartNodePx (zoomed out, nodes draw at 8x their base size)
+      // Phones: fitting ~500 artists into a phone draws them at ~1px, so open zoomed in until a typical
+      // node is OVERVIEW.phoneStartNodePx (zoomed out, nodes draw at 8x their base size), centred on the
+      // best-connected Verified Architect
       if (cy.width() < OVERVIEW.narrowPx) {
         const bases = cy.nodes().map(n => n.data('size')).sort((a, b) => a - b);
         const level = OVERVIEW.phoneStartNodePx / (8 * bases[Math.floor(bases.length / 2)]);
-        if (level > cy.zoom()) cy.zoom({ level, renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } });
+        const anchor = cy.nodes('[?isLegend]').max(n => n.degree(false)).ele;
+        if (level > cy.zoom() && anchor) {
+          const p = anchor.position();
+          cy.viewport({ zoom: level, pan: { x: cy.width() / 2 - p.x * level, y: cy.height() / 2 - p.y * level } });
+        }
       }
 
       // Unlock the viewport — both zoom and pan must be explicitly re-enabled
@@ -920,6 +929,31 @@ export default function GraphView({
     // Phase 25: the moment the user touches the viewport (pan/zoom), kill any
     // still-running Cola simulation so physics can't fight the camera movement.
     cy.on('viewport', () => { window.stopCurrentLayout?.(); });
+
+    // While the view moves (pan, zoom, fly-to animations), draw plain era-coloured dots instead of photos;
+    // photos come back OVERVIEW.moveIdleMs after the last movement. Only a class: selection, highlight
+    // and fade classes are untouched.
+    // Photos come back in chunks, on-screen nodes first (one pass over every node was a long task at 500)
+    const restorePhotos = () => {
+      if (cy.destroyed() || moveStopRef.current) return;   // moving again: keep the dots
+      const ext = cy.extent();
+      const left = cy.nodes('.moving');
+      if (!left.length) return;
+      const inView = left.filter(n => { const p = n.position(); return p.x >= ext.x1 && p.x <= ext.x2 && p.y >= ext.y1 && p.y <= ext.y2; });
+      const chunk = (inView.length ? inView : left).slice(0, OVERVIEW.photosPerFrameAfterMove);
+      cy.batch(() => chunk.removeClass('moving'));
+      if (left.length > chunk.length) requestAnimationFrame(restorePhotos);
+    };
+    const setMoving = on => {
+      if (cy.destroyed()) return;
+      if (on) cy.batch(() => cy.nodes().not('.moving').addClass('moving'));
+      else requestAnimationFrame(restorePhotos);
+    };
+    cy.on('viewport', () => {
+      if (!moveStopRef.current) setMoving(true);
+      else clearTimeout(moveStopRef.current);
+      moveStopRef.current = setTimeout(() => { moveStopRef.current = null; setMoving(false); }, OVERVIEW.moveIdleMs);
+    });
 
     // ── Sonic Link — edge tap handler ─────────────────────────
     // Like finding a hidden track on a vinyl record: click a line,
@@ -1093,6 +1127,7 @@ export default function GraphView({
     return () => {
       if (zoomRaf) cancelAnimationFrame(zoomRaf);
       if (hoverClearRef.current) { clearTimeout(hoverClearRef.current); hoverClearRef.current = null; }
+      if (moveStopRef.current) { clearTimeout(moveStopRef.current); moveStopRef.current = null; }
       clearTimeout(firstPulseTimeout);
       if (pulseRef.current)      { clearInterval(pulseRef.current);           pulseRef.current      = null; }
       if (mentorFlowRef.current) { cancelAnimationFrame(mentorFlowRef.current); mentorFlowRef.current = null; }

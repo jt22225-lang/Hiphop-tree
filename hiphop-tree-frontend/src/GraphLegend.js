@@ -233,6 +233,7 @@ const LegendPopover = React.forwardRef(function LegendPopover({ eras, onClose },
             <Row swatch={<Glyph>ⓘ</Glyph>}>Era and Highlights are a key to the colours, not filters.</Row>
             <Row swatch={<Glyph>🔍</Glyph>}>Zoomed out, every artist stays at least {OVERVIEW.minNodePx}px and only Verified Architects and hubs are labelled.</Row>
             <Row swatch={<Glyph>📱</Glyph>}>On a phone the map opens zoomed in; pinch out to see all of it.</Row>
+            <Row swatch={<Glyph>↔</Glyph>}>While the map moves, photos show as coloured dots.</Row>
           </ul>
         </section>
         <section>

@@ -95,6 +95,10 @@ export const OVERVIEW = {
   labelPx:         12,   // desktop: Verified Architect and hub labels stay this big when zoomed out
   phoneStartNodePx: 16,  // phone: open zoomed in until a typical node is this big
   antsMinDashPx:   3,    // mentorship "marching ants" run only when a dash is at least this long on screen
+  moveIdleMs:      180,  // photos come back this long after the view stops moving (pan, zoom, fly-to)
+  photosPerFrameAfterMove: 120, // …this many per frame, on-screen first (all at once was one long task)
+  photoEveryMs:    250,  // photos arriving after Enter are applied at most this often…
+  photosPerFlush:  60,   // …this many at a time (each application redraws the whole graph)
 };
 
 // Era not recorded: no coloured ring at all (a grey ring read as the 2020s pink to red-green colour-blind
@@ -249,6 +253,10 @@ export function cyStylesheet() {
       style: { 'transition-duration': '0s' } },
 
     ...(OVERLAY.quietWhenFaded ? [{ selector: 'node.faded, node.hover-faded, node.collective-dim', style: { 'overlay-opacity': 0 } }] : []),
+
+    // While the view moves: plain era-coloured dots instead of photos (drawing hundreds of photos every
+    // frame made panning and zooming slow); GraphView adds .moving and removes it when the view stops
+    { selector: 'node.moving', style: { 'background-image': 'none', 'background-color': 'data(color)' } },
 
     // Connection filter: the other types are hidden, nothing moves (no layout run)
     { selector: 'edge.filtered-out', style: { 'display': 'none' } },
