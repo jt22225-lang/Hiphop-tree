@@ -3252,7 +3252,7 @@
       "name": "Da Bush Babees",
       "era": "90s",
       "region": "East Coast",
-      "weight": 2,
+      "weight": 1,
       "metadata": {
         "wikidataId": "Q1156378",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Da_Bush_Babees"
@@ -3277,7 +3277,7 @@
       "name": "Gang Starr",
       "era": "90s",
       "region": "East Coast",
-      "weight": 2,
+      "weight": 4,
       "metadata": {
         "wikidataId": "Q844524",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Gang_Starr"
@@ -3290,7 +3290,7 @@
       "era": "90s",
       "region": "East Coast",
       "role": "rapper",
-      "weight": 2,
+      "weight": 4,
       "metadata": {
         "wikidataId": "Q974795",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Guru_(rapper)"
@@ -3340,7 +3340,7 @@
       "name": "A Tribe Called Quest",
       "era": "90s",
       "region": "East Coast",
-      "weight": 2,
+      "weight": 4,
       "metadata": {
         "wikidataId": "Q300602",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/A_Tribe_Called_Quest"
@@ -3391,7 +3391,7 @@
       "era": "90s",
       "region": "East Coast",
       "role": "rapper",
-      "weight": 2,
+      "weight": 4,
       "metadata": {
         "wikidataId": "Q313138",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Redman_(rapper)"
@@ -3404,7 +3404,7 @@
       "era": "90s",
       "region": "East Coast",
       "role": "producer",
-      "weight": 2,
+      "weight": 8,
       "metadata": {
         "wikidataId": "Q1347285",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Erick_Sermon"
@@ -3576,7 +3576,7 @@
       "name": "Leaders of the New School",
       "era": "90s",
       "region": "East Coast",
-      "weight": 2,
+      "weight": 1,
       "metadata": {
         "wikidataId": "Q127259",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Leaders_of_the_New_School"
@@ -3601,7 +3601,7 @@
       "era": "90s",
       "region": "East Coast",
       "role": "rapper",
-      "weight": 2,
+      "weight": 4,
       "metadata": {
         "wikidataId": "Q1382233",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Pharoahe_Monch"
@@ -3613,7 +3613,7 @@
       "name": "Main Source",
       "era": "90s",
       "region": "East Coast",
-      "weight": 2,
+      "weight": 1,
       "metadata": {
         "wikidataId": "Q645639",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Main_Source"
@@ -3626,7 +3626,7 @@
       "era": "90s",
       "region": "East Coast",
       "role": "producer",
-      "weight": 2,
+      "weight": 8,
       "metadata": {
         "wikidataId": "Q179026",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Large_Professor"
@@ -3639,7 +3639,7 @@
       "era": "90s",
       "region": "East Coast",
       "role": "producer",
-      "weight": 2,
+      "weight": 8,
       "metadata": {
         "wikidataId": "Q716928",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Diamond_D"
@@ -3677,7 +3677,7 @@
       "era": "90s",
       "region": "East Coast",
       "role": "producer",
-      "weight": 2,
+      "weight": 8,
       "metadata": {
         "wikidataId": "Q4305279",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Buckwild_(music_producer)"
@@ -3690,7 +3690,7 @@
       "era": "90s",
       "region": "Ohio",
       "role": "producer",
-      "weight": 2,
+      "weight": 8,
       "metadata": {
         "wikidataId": "Q718856",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Hi-Tek"
@@ -3729,7 +3729,7 @@
       "era": "90s",
       "region": "East Coast",
       "role": "rapper",
-      "weight": 2,
+      "weight": 1,
       "metadata": {
         "wikidataId": "Q1138600",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Craig_Mack"
