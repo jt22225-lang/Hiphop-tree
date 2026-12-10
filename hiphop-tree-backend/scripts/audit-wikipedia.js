@@ -190,14 +190,26 @@ async function auditWikipedia() {
 
   const artistsWithWikidata = graphData.artists.filter(a => a.metadata?.wikidataId);
   const DESCRIPTION_KEYWORDS = /\b(rapper|singer|musician|producer|DJ|group|duo|label|record|executive|songwriter|band|collective|recording artist|hip[- ]hop|musical artist|production team)s?\b/i;
-  // Reviewed: slim-williams is a Cash Money co-founder whose description says "businessman";
-  // the rest are group or label nodes whose descriptions are correct
-  const REVIEWED_DESCRIPTION_EXCEPTIONS = new Set([
-    'slim-williams',
-    'wu-tang-clan', 'flatbush-zombies', 'public-enemy', 'beastie-boys', 'goodie-mob',
-    'roc-a-fella', 'suicideboys', 'griselda', 'nwa', 'cypress-hill',
-  ]);
+  // Items whose instance of (P31) is musical group (Q215380) or a subclass of it (hip hop group,
+  // musical duo, ...) are bands, not labels or companies, and pass the description checks below.
+  // Reviewed exceptions the P31 check can't settle: slim-williams is a Cash Money co-founder whose
+  // description says "businessman"; roc-a-fella and griselda are label/collective nodes whose
+  // Wikidata items are record labels, which is what those nodes stand for
+  const REVIEWED_DESCRIPTION_EXCEPTIONS = new Set(['slim-williams', 'roc-a-fella', 'griselda']);
   const ORGANISATION_DESCRIPTION = /record label|company|group/i;
+
+  // P31 values per item, then which of those classes are musical group or a subclass of it
+  const instanceOf = {};
+  for (let i = 0; i < artistsWithWikidata.length; i += 50) {
+    const ids = artistsWithWikidata.slice(i, i + 50).map(a => a.metadata.wikidataId).join('|');
+    const data = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids}&props=claims&format=json`);
+    if (!data?.entities) { issues.push(`Wikidata P31 lookup failed for batch starting at ${artistsWithWikidata[i].id}`); continue; }
+    for (const [id, entity] of Object.entries(data.entities)) {
+      instanceOf[id] = (entity.claims?.P31 || []).map(c => c.mainsnak?.datavalue?.value?.id).filter(Boolean);
+    }
+  }
+  const musicalGroupClasses = await musicalGroupSubclasses(new Set(Object.values(instanceOf).flat()), issues);
+  const isMusicalGroup = id => (instanceOf[id] || []).some(c => musicalGroupClasses.has(c));
 
   for (let i = 0; i < artistsWithWikidata.length; i += 50) {
     const batch = artistsWithWikidata.slice(i, i + 50);
@@ -220,6 +232,7 @@ async function auditWikipedia() {
       }
 
       const description = entity.descriptions?.en?.value || '';
+      if (isMusicalGroup(id)) continue;
       if (ORGANISATION_DESCRIPTION.test(description) && !REVIEWED_DESCRIPTION_EXCEPTIONS.has(artist.id)) {
         issues.push(`${artist.id} (${artist.name}, role ${artist.role || 'none'}): wikidataId ${id} describes an organisation - review: "${description}"`);
       }
@@ -242,6 +255,37 @@ async function auditWikipedia() {
   }
 
   process.exit(issues.length > 0 ? 1 : 0);
+}
+
+// Of the given Wikidata classes, the ones that are musical group (Q215380) or reach it through
+// subclass of (P279), walking up at most MAX_DEPTH levels
+async function musicalGroupSubclasses(classes, issues) {
+  const MUSICAL_GROUP = 'Q215380';
+  const MAX_DEPTH = 5;
+  const parents = {};          // class -> its P279 parents
+  let frontier = [...classes];
+  for (let depth = 0; depth < MAX_DEPTH && frontier.length; depth++) {
+    const next = new Set();
+    for (let i = 0; i < frontier.length; i += 50) {
+      const ids = frontier.slice(i, i + 50).join('|');
+      const data = await fetchJson(`https://www.wikidata.org/w/api.php?action=wbgetentities&ids=${ids}&props=claims&format=json`);
+      if (!data?.entities) { issues.push(`Wikidata P279 lookup failed for ${ids}`); continue; }
+      for (const [id, entity] of Object.entries(data.entities)) {
+        parents[id] = (entity.claims?.P279 || []).map(c => c.mainsnak?.datavalue?.value?.id).filter(Boolean);
+        parents[id].forEach(p => { if (!(p in parents)) next.add(p); });
+      }
+    }
+    frontier = [...next].filter(p => p !== MUSICAL_GROUP);
+  }
+  const memo = {};
+  const reaches = (c, seen = new Set()) => {
+    if (c === MUSICAL_GROUP) return true;
+    if (c in memo) return memo[c];
+    if (seen.has(c)) return false;
+    seen.add(c);
+    return (memo[c] = (parents[c] || []).some(p => reaches(p, seen)));
+  };
+  return new Set([...classes].filter(c => reaches(c)));
 }
 
 auditWikipedia().catch(err => {

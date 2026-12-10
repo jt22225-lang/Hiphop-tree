@@ -3210,6 +3210,670 @@
       },
       "bio": "Cypress Hill is a pioneering Los Angeles hip-hop group known for blending East Coast lyricism with West Coast aesthetics and a distinctive stoner identity. Their 1991 debut was the first hip-hop album by a Latino group to go platinum.",
       "weight": 5
+    },
+    {
+      "id": "naughty-by-nature",
+      "name": "Naughty by Nature",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q785051",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Naughty_by_Nature"
+      },
+      "bio": "Naughty by Nature is an American hip hop group formed in East Orange, New Jersey, in 1986, consisting of Treach, Vin Rock, and DJ Kay Gee."
+    },
+    {
+      "id": "group-home",
+      "name": "Group Home",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1547725",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Group_Home"
+      },
+      "bio": "Group Home is a hip hop duo, composed of members Lil' Dap and Melachi the Nutcracker. They came to prominence as members of the Gang Starr Foundation. Lil' Dap made his rhyming debut on Gang Starr's 1992 classic Daily Operation on the song \"I'm the Man\". Both members appeared on Gang Starr's critically acclaimed 1994 effort Hard to Earn, on the tracks \"Speak Ya Clout\" and \"Words from the Nutcracker\"."
+    },
+    {
+      "id": "da-youngstas",
+      "name": "Da Youngsta's",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q3011549",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Da_Youngsta%27s"
+      },
+      "bio": "Da Youngsta's is an American rap group from Philadelphia, Pennsylvania, United States, that consisted of brothers Taji \"Taj Mahal\" Goodman and Qu'ran \"Q-Ball\" Goodman (March 24, 1978), and their cousin Tarik \"Reek Geez\" Dawson (February 22, 1976). The group released four albums in four years, experiencing its greatest success with 1993's The Aftermath."
+    },
+    {
+      "id": "da-bush-babees",
+      "name": "Da Bush Babees",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1156378",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Da_Bush_Babees"
+      },
+      "bio": "Da Bush Babees is an American hip-hop trio loosely affiliated with the Native Tongues. The members of the group originally performed under the stage names Babe-B-Face Kaos (later Lee Majors), Mister Man (later King Khaliyl) and Y-Tee (later Light). The three grew up in Jamaica and Trinidad, where reggae strongly influenced their style. The group was formed in 1992 in Brooklyn, where Mister Man first saw Kaos perform."
+    },
+    {
+      "id": "mic-geronimo",
+      "name": "Mic Geronimo",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q3307944",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mic_Geronimo"
+      },
+      "bio": "Michael Craig McDermon, better known by his stage name Mic Geronimo, is an American rapper who was acquainted with Irv Gotti of Murder Inc. Gotti and his brother met Mic Geronimo at a Queens high school talent show, and Mic agreed to record a single (\"Shit's Real\"), which became a classic underground hit. Mic Geronimo landed a deal with Blunt/TVT Records and debuted with the 1995 LP The Natural."
+    },
+    {
+      "id": "gang-starr",
+      "name": "Gang Starr",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q844524",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Gang_Starr"
+      },
+      "bio": "Gang Starr were an American hip hop duo, consisting of Houston-born record producer DJ Premier and Boston-based rapper Guru. Gang Starr was active from 1985 to 2003, and is considered a widely influential MC-and-producer duo. They are recognized for being one of the pioneers of jazz rap active during the golden age of hip hop."
+    },
+    {
+      "id": "guru",
+      "name": "Guru",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q974795",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Guru_(rapper)"
+      },
+      "bio": "Keith Edward Elam (July 17, 1961 – April 19, 2010), better known by his stage name Guru, was an American rapper. He was a member of the hip-hop duo Gang Starr, along with DJ Premier. He was born in Boston."
+    },
+    {
+      "id": "the-beatnuts",
+      "name": "The Beatnuts",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1389109",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Beatnuts"
+      },
+      "bio": "The Beatnuts is an American hip hop group and production duo from New York City. Its current members are JuJu and Psycho Les. JuJu is a Dominican American from Corona and Psycho Les is a Colombian American from Jackson Heights, Queens. Although only peripheral members, they are routinely acknowledged by Q-Tip as being members of Native Tongues."
+    },
+    {
+      "id": "jeru-the-damaja",
+      "name": "Jeru the Damaja",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q693586",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Jeru_the_Damaja"
+      },
+      "bio": "Kendrick Jeru Davis, known as Jeru the Damaja, is an American rapper and record producer. He is known for his 1993 single \"Come Clean\" from his debut album, The Sun Rises in the East, ranked as one of the 100 greatest hip-hop albums of all time. He has worked extensively with Guru and DJ Premier of Gang Starr, whom he has known since he was in high school."
+    },
+    {
+      "id": "big-shug",
+      "name": "Big Shug",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q2902337",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Big_Shug"
+      },
+      "bio": "Cary Guy, better known as Big Shug, is an American rapper from Boston, Massachusetts, a co-founder of Gang Starr and a member of the Gang Starr Foundation collective."
+    },
+    {
+      "id": "a-tribe-called-quest",
+      "name": "A Tribe Called Quest",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q300602",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/A_Tribe_Called_Quest"
+      },
+      "bio": "A Tribe Called Quest was an American hip-hop group formed in Queens, New York City, in 1985, originally composed of rapper and main producer Q-Tip, rapper Phife Dawg, DJ and co-producer Ali Shaheed Muhammad, and rapper Jarobi White. A Tribe Called Quest came to prominence as members of the Native Tongues collective, which they co-founded in 1988."
+    },
+    {
+      "id": "phife-dawg",
+      "name": "Phife Dawg",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1370892",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Phife_Dawg"
+      },
+      "bio": "Malik Izaak Taylor (November 20, 1970 – March 22, 2016), known professionally as Phife Dawg (or simply Phife), was an American rapper and a member of the group A Tribe Called Quest with Q-Tip and Ali Shaheed Muhammad (and for a short time Jarobi White). He was also known as the \"Five-Foot Assassin\" and the \"Five-Footer\", because he stood at 5 feet 3 inches (1.60 m)."
+    },
+    {
+      "id": "ali-shaheed-muhammad",
+      "name": "Ali Shaheed Muhammad",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "producer",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q579206",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Ali_Shaheed_Muhammad"
+      },
+      "bio": "Ali Shaheed Muhammad is an American hip hop DJ, record producer, rapper and bass guitarist, best known as a member of A Tribe Called Quest. With Q-Tip and Phife Dawg (and sometimes Jarobi White), the group released five studio albums from 1990 to 1998 before disbanding; their final album was released in 2016."
+    },
+    {
+      "id": "de-la-soul",
+      "name": "De La Soul",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q685595",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/De_La_Soul"
+      },
+      "bio": "De La Soul ( DAY lah SOHL) is an American hip-hop group formed in the village of Amityville on Long Island, New York, in 1988. They are best known for their eclectic sampling, eccentric lyrics, and contributions to the evolution of the jazz rap and alternative hip-hop subgenres."
+    },
+    {
+      "id": "redman",
+      "name": "Redman",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q313138",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Redman_(rapper)"
+      },
+      "bio": "Reginald Noble, better known by his stage name Redman, is an American rapper and record producer. He rose to fame in the early 1990s as an artist on Def Jam Recordings. He is widely considered as one of the greatest rappers of all time within the hip hop culture."
+    },
+    {
+      "id": "erick-sermon",
+      "name": "Erick Sermon",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "producer",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1347285",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Erick_Sermon"
+      },
+      "bio": "Erick Sermon is an American rapper and producer. He is best known as one-third—alongside Parrish Smith & DJ Scratch—of 1980s/1990s hip hop group EPMD and for his production work."
+    },
+    {
+      "id": "keith-murray",
+      "name": "Keith Murray",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q185364",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Keith_Murray"
+      },
+      "bio": "Keith Omar Murray is an American rapper from New York. He is best known for being a member of the hip hop group Def Squad, which includes fellow rappers Redman and fellow Long Island native Erick Sermon. The group released their debut album, El Niño in 1998."
+    },
+    {
+      "id": "black-moon",
+      "name": "Black Moon",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q880422",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_Moon_(group)"
+      },
+      "bio": "Black Moon (backronymed as Brothers Lyrically Acting Combining Kicking Music Out On Nations) is an American underground hip hop group from Brooklyn, New York. Formed in 1992 by East Coast rappers Buckshot and 5ft and record producer DJ Evil Dee, they debuted in 1992 with the release of the single \"Who Got da Props\"."
+    },
+    {
+      "id": "buckshot",
+      "name": "Buckshot",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q259850",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Buckshot_(rapper)"
+      },
+      "bio": "Kenyatta Blake, known professionally as Buckshot, is an American rapper from Brooklyn, New York, best known as a frontman of hip-hop groups Black Moon and Boot Camp Clik. He rose to prominence with Black Moon's debut 1993 album Enta da Stage, which is critically acclaimed and influential in hip-hop. He is a founder of Duck Down Music record label with Drew \"Dru-Ha\" Friedman."
+    },
+    {
+      "id": "smif-n-wessun",
+      "name": "Smif-N-Wessun",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q2002410",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Smif-N-Wessun"
+      },
+      "bio": "Smif-N-Wessun, also known as Cocoa Brovaz and Tek-N-Steele, is an American hip hop duo from Brooklyn, New York City. It is composed of rappers Tekomin \"Tek\" Williams from Bedford–Stuyvesant and Darrell \"Steele\" Yates from Brownsville. The duo comprise one quarter of supergroup Boot Camp Clik, together with Buckshot, Heltah Skeltah and Originoo Gunn Clappaz."
+    },
+    {
+      "id": "heltah-skeltah",
+      "name": "Heltah Skeltah",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1604599",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Heltah_Skeltah"
+      },
+      "bio": "Heltah Skeltah was an American hip hop duo that consisted of rappers Jahmal \"Rock\" Bush and Sean \"Ruck\" Price. The two were also members of New York supergroup Boot Camp Clik, along with Buckshot, Smif-N-Wessun and O.G.C."
+    },
+    {
+      "id": "boot-camp-clik",
+      "name": "Boot Camp Clik",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q2335828",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Boot_Camp_Clik"
+      },
+      "bio": "Boot Camp Clik is an American hip hop supergroup from Brooklyn, New York City, which is composed of Buckshot (of Black Moon), Smif-N-Wessun (Tek and Steele), Heltah Skeltah (Rockness Monsta and Sean Price) and O.G.C. (Starang Wondah, Top Dog, and Louieville Sluggah). Most of the members are from Brownsville, but Buckshot is from Crown Heights and Tek is from Bedford-Stuyvesant."
+    },
+    {
+      "id": "onyx",
+      "name": "Onyx",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q936693",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Onyx_(hip-hop_group)"
+      },
+      "bio": "Onyx is an American hardcore hip hop group from New York City, formed in 1988 by Fredro Starr, Suavé (also known as Sonny Seeza) and the late Big DS. Sticky Fingaz joined the group in 1991. They are best known for their 1993 platinum hit single \"Slam\", which The Source magazine described as a song that introduced the art of slam dancing into hip-hop."
+    },
+    {
+      "id": "mop",
+      "name": "M.O.P.",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1052019",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/M.O.P."
+      },
+      "bio": "M.O.P. (short for Mash Out Posse) are an American hip-hop duo composed of East Coast rappers Billy Danze and Lil' Fame, best known for their song \"Ante Up.\" The group has frequently collaborated with DJ Premier. The group are part of the Gang Starr Foundation. Fame occasionally produces under the moniker Fizzy Womack and has produced tracks on every M.O.P. release since 1996's Firing Squad."
+    },
+    {
+      "id": "lords-of-the-underground",
+      "name": "Lords of the Underground",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1650969",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Lords_of_the_Underground"
+      },
+      "bio": "The Lords of the Underground (L.O.T.U.G.) is an American hip-hop trio based in Newark, New Jersey. The group is composed of Dupré Kelly (professionally known as DoItAll), Al'Terik Wardrick (professionally known as Mr. Funke) and Bruce A. Colston (professionally known as DJ Lord Jazz)."
+    },
+    {
+      "id": "brand-nubian",
+      "name": "Brand Nubian",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q897757",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Brand_Nubian"
+      },
+      "bio": "Brand Nubian is an American hip-hop group from New Rochelle, New York, composed of three emcees (Grand Puba, Sadat X and Lord Jamar), and formerly three DJs (DJ Alamo, DJ Sincere, and DJ Stud Doogie)."
+    },
+    {
+      "id": "grand-puba",
+      "name": "Grand Puba",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q250287",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Grand_Puba"
+      },
+      "bio": "Maxwell Dixon, known professionally as Grand Puba, is an American rapper and record producer, best known as a member of Brand Nubian from New Rochelle, New York. He was formerly a member of Masters of Ceremony."
+    },
+    {
+      "id": "sadat-x",
+      "name": "Sadat X",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q772762",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Sadat_X"
+      },
+      "bio": "Derek W. Murphy, better known as Sadat X, is an American rapper and educator, best known as a member of alternative hip-hop group Brand Nubian. Originally known as Derek X, Sadat takes his name from former Egyptian president Anwar Sadat."
+    },
+    {
+      "id": "das-efx",
+      "name": "Das EFX",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1167627",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Das_EFX"
+      },
+      "bio": "Das EFX is an American hip hop duo. It consists of emcees Dray and Skoob. They named themselves \"DAS\" standing for \"Dray and Skoob\" and \"EFX\" meaning \"effects\". They rose to popularity in the early 1990s due to the duo's stream of consciousness lyrical delivery, which became one of the most influential lyrical styles in hip hop music at the time; as well as their affiliation with EPMD's Hit Squad."
+    },
+    {
+      "id": "leaders-of-the-new-school",
+      "name": "Leaders of the New School",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q127259",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Leaders_of_the_New_School"
+      },
+      "bio": "Leaders of the New School (often abbreviated L.O.N.S.) was an American hip hop group from Long Island, New York, formed in 1984. The group consisted of Charlie Brown, Dinco D, Cut Monitor Milo, and Busta Rhymes. After being discovered by Dante Ross, the group signed with Elektra Records and was mentored by Public Enemy's production team, The Bomb Squad."
+    },
+    {
+      "id": "organized-konfusion",
+      "name": "Organized Konfusion",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q15069660",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Organized_Konfusion"
+      },
+      "bio": "Organized Konfusion (OK) is an alternative hip hop duo from Queens, New York, composed of Prince Po and Pharoahe Monch. They have released the albums Organized Konfusion (1991), Stress: The Extinction Agenda (1994), and The Equinox (1997)."
+    },
+    {
+      "id": "pharoahe-monch",
+      "name": "Pharoahe Monch",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1382233",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Pharoahe_Monch"
+      },
+      "bio": "Troy Donald Jamerson, better known by his stage name Pharoahe Monch, is an American rapper. He is known for his complex lyrics, intricate delivery, and internal and multisyllabic rhymes."
+    },
+    {
+      "id": "main-source",
+      "name": "Main Source",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q645639",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Main_Source"
+      },
+      "bio": "Main Source is an American East Coast hip-hop group formed in Queens, New York, in 1989. The group was founded by DJs and producers K-Cut (Kevin McKenzie) and Sir Scratch (Shawn McKenzie), alongside rapper and producer Large Professor (William Paul Mitchell). Although K-Cut and Sir Scratch were born in Toronto, Canada, they were raised in Queens, New York, where the group originated."
+    },
+    {
+      "id": "large-professor",
+      "name": "Large Professor",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "producer",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q179026",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Large_Professor"
+      },
+      "bio": "William Paul Mitchell, better known by the stage name of Large Professor (also Extra P. and Large Pro), is an American rapper and record producer. Based in New York City, he is a founding member of the underground hip-hop group Main Source, and is credited with having discovered and mentored fellow New York City-based rapper Nas. About.com ranked Large Professor at No. 13 on its Top 25 Hip-Hop Producers list."
+    },
+    {
+      "id": "diamond-d",
+      "name": "Diamond D",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "producer",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q716928",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Diamond_D"
+      },
+      "bio": "Joseph Kirkland, better known by his stage name Diamond D (or simply Diamond), is an American hip hop MC and record producer from The Bronx, New York City, and one of the founding members of the Diggin' in the Crates Crew, abbreviated as D.I.T.C."
+    },
+    {
+      "id": "oc",
+      "name": "O.C.",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q629402",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/O.C._(rapper)"
+      },
+      "bio": "Omar Gerryl Credle, better known by his stage name, O.C., is an American rapper and member of the group D.I.T.C. He has been involved with several underground hip-hop groups, namely Crooklyn Dodgers, Luv NY, and Perestroika."
+    },
+    {
+      "id": "showbiz-and-ag",
+      "name": "Showbiz and A.G.",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q2572739",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Showbiz_and_A.G."
+      },
+      "bio": "Showbiz and A.G. (also shortened as Show and AG) is an American hip-hop duo from The Bronx borough of New York City, composed of record producer Rodney \"Showbiz\" Lemay and rapper Andre \"A.G.\" Barnes."
+    },
+    {
+      "id": "buckwild",
+      "name": "Buckwild",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "producer",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q4305279",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Buckwild_(music_producer)"
+      },
+      "bio": "Anthony Best, known professionally as Buckwild, is an American hip-hop producer. Hailing from the Bronx, New York City, he is a member of Diggin' in the Crates Crew, along with Lord Finesse, Showbiz and A.G., Diamond D, Fat Joe, Big L, and O.C. He has produced numerous tracks for prominent rappers in the music industry, including The Notorious B.I.G.'s \"I Got a Story to Tell\" and Black Rob's \"Whoa!\"."
+    },
+    {
+      "id": "hi-tek",
+      "name": "Hi-Tek",
+      "era": "90s",
+      "region": "Ohio",
+      "role": "producer",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q718856",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Hi-Tek"
+      },
+      "bio": "Tony Louis Cottrell, better known as Hi-Tek, is an American rapper and music producer from Cincinnati, Ohio. He is best known for his work with Talib Kweli as the duo Reflection Eternal. His father is singer Willie Cottrell of the Willie Cottrell Band, whom Hi-Tek featured on his second album, Hi-Teknology 2."
+    },
+    {
+      "id": "mase",
+      "name": "Mase",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q126927",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mase"
+      },
+      "bio": "Mason Durell Betha, known professionally as Mase (often stylized as Ma$e), is an American rapper. Best known for his work with Sean \"Puff Daddy\" Combs's Bad Boy Records, he signed with the label in 1996 and quickly found mainstream recognition as Combs's hype man."
+    },
+    {
+      "id": "black-rob",
+      "name": "Black Rob",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q2905457",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_Rob"
+      },
+      "bio": "Robert Ross (June 8, 1968 – April 17, 2021), known professionally as Black Rob, was an American rapper who was signed to Sean \"Puffy\" Combs' Bad Boy Entertainment. He was best known for his 2000 single \"Whoa!\", which peaked at number 43 on the Billboard Hot 100."
+    },
+    {
+      "id": "craig-mack",
+      "name": "Craig Mack",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1138600",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Craig_Mack"
+      },
+      "bio": "Craig Jamieson Mack (May 10, 1970 – March 12, 2018) was an American rapper. He is best known for his tenure with Bad Boy Records, during which he released his 1994 single \"Flava in Ya Ear\" (1994), which peaked within the Billboard Hot 100's top ten. The song preceded his debut studio album Project: Funk Da World (1994), which spawned his second top 40 single, \"Get Down\"."
+    },
+    {
+      "id": "lost-boyz",
+      "name": "Lost Boyz",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1815973",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Lost_Boyz"
+      },
+      "bio": "Lost Boyz are an American hip hop group from Queens, New York, consisting of MC Mr. Cheeks, DJ Spigg Nice, Pretty Lou, and Freaky Tah,. The original line-up released two albums: Legal Drug Money (1996) and Love, Peace & Nappiness (1997). The third album, LB IV Life (1999), was finished by the three remaining group members. In the following years, Mr."
+    },
+    {
+      "id": "camp-lo",
+      "name": "Camp Lo",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q5027359",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Camp_Lo"
+      },
+      "bio": "Camp Lo is an American hip hop duo from The Bronx, New York, formed in 1995 and consisting of rappers Sonny Cheeba (Salahadeen Wilds) and Geechi Suede (Saladine Wallace). The duo is perhaps best known for their 1997 hit \"Luchini AKA This Is It\"."
+    },
+    {
+      "id": "nice-and-smooth",
+      "name": "Nice & Smooth",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q2790794",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Nice_%26_Smooth"
+      },
+      "bio": "Nice & Smooth is an East Coast hip hop duo from New York City that consists of Gregory O. \"Greg Nice\" Mays and Darryl O. \"Smooth B\" Barnes. The duo released four albums between 1989 and 1997. Their first collaborative appearance was on the single \"Dope on a Rope\"/\"Skill Trade\" on Strange Family Records in 1987."
+    },
+    {
+      "id": "cl-smooth",
+      "name": "CL Smooth",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q938592",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/CL_Smooth"
+      },
+      "bio": "Corey Brent Penn Sr., known by his stage name CL Smooth, is an American rapper."
+    },
+    {
+      "id": "nore",
+      "name": "N.O.R.E.",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q53549",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/N.O.R.E."
+      },
+      "bio": "Victor James Santiago Jr., better known by his stage names N.O.R.E. (an acronym for Nigga on the Run Eating) and Noreaga, is an American rapper and podcaster. Santiago first rose to prominence as one half of the East Coast hip-hop duo Capone-N-Noreaga, which he formed in 1995 with fellow Queens-based rapper Capone. The duo released five studio albums, briefly disbanding after their second to pursue solo careers."
+    },
+    {
+      "id": "capone-n-noreaga",
+      "name": "Capone-N-Noreaga",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q769259",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Capone-N-Noreaga"
+      },
+      "bio": "Capone-N-Noreaga (also known as C-N-N) is an American hip hop duo formed in 1995 from Queens, New York. The duo features East Coast rappers Capone and N.O.R.E."
+    },
+    {
+      "id": "tragedy-khadafi",
+      "name": "Tragedy Khadafi",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q3536463",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Tragedy_Khadafi"
+      },
+      "bio": "Percy Lee Chapman, known by his stage name Tragedy Khadafi (formerly Intelligent Hoodlum), is an American rapper and record producer. Hailing from the Queensbridge Housing Projects in Long Island City, Queens, New York City, he is documented with coining the term \"illmatic\" during his appearance on Marley Marl's album In Control, Volume 1 (1988)."
+    },
+    {
+      "id": "cormega",
+      "name": "Cormega",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q691076",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Cormega"
+      },
+      "bio": "Corey McKay, better known by his stage name Cormega, is an American rapper."
+    },
+    {
+      "id": "nature",
+      "name": "Nature",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q6003519",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Nature_(rapper)"
+      },
+      "bio": "Jermain Baxter, known professionally as Nature, is an American rapper, best known for his association with fellow New York City rapper Nas and having replaced Cormega in the original QB group the Firm."
+    },
+    {
+      "id": "foxy-brown",
+      "name": "Foxy Brown",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q242620",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Foxy_Brown_(rapper)"
+      },
+      "bio": "Inga DeCarlo Fung Marchand, known professionally as Foxy Brown, is a Trinidadian-American rapper. She signed to Def Jam Recordings and released her debut studio album Ill Na Na (1996) to critical and commercial success."
+    },
+    {
+      "id": "canibus",
+      "name": "Canibus",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q734481",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Canibus"
+      },
+      "bio": "Germaine Williams, better known by his stage name Canibus, is a Jamaican-American rapper. First having gained recognition for his freestyling abilities, he signed with Universal Records to release his debut studio album, Can-I-Bus (1998)."
     }
   ],
   "relationships": [
@@ -11449,6 +12113,3248 @@
       "sources": [
         "https://genius.com/Quavo-and-lil-baby-legends-lyrics"
       ]
+    },
+    {
+      "id": "rel_604",
+      "source": "gang-starr",
+      "target": "guru",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1986,
+      "label": "Gang Starr co-founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gang_Starr"
+      ]
+    },
+    {
+      "id": "rel_605",
+      "source": "gang-starr",
+      "target": "big-shug",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1986,
+      "label": "Gang Starr co-founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Big_Shug"
+      ]
+    },
+    {
+      "id": "rel_606",
+      "source": "gang-starr",
+      "target": "dj-premier",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1989,
+      "label": "Gang Starr",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gang_Starr"
+      ]
+    },
+    {
+      "id": "rel_607",
+      "source": "gang-starr",
+      "target": "jeru-the-damaja",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1994,
+      "label": "Gang Starr Foundation",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gang_Starr"
+      ]
+    },
+    {
+      "id": "rel_608",
+      "source": "gang-starr",
+      "target": "group-home",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1995,
+      "label": "Gang Starr Foundation",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Group_Home"
+      ]
+    },
+    {
+      "id": "rel_609",
+      "source": "gang-starr",
+      "target": "mop",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1994,
+      "label": "Gang Starr Foundation",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gang_Starr"
+      ]
+    },
+    {
+      "id": "rel_610",
+      "source": "a-tribe-called-quest",
+      "target": "q-tip",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1985,
+      "label": "A Tribe Called Quest co-founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/A_Tribe_Called_Quest"
+      ]
+    },
+    {
+      "id": "rel_611",
+      "source": "a-tribe-called-quest",
+      "target": "phife-dawg",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1985,
+      "label": "A Tribe Called Quest co-founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/A_Tribe_Called_Quest"
+      ]
+    },
+    {
+      "id": "rel_612",
+      "source": "a-tribe-called-quest",
+      "target": "ali-shaheed-muhammad",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1985,
+      "label": "A Tribe Called Quest co-founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/A_Tribe_Called_Quest"
+      ]
+    },
+    {
+      "id": "rel_613",
+      "source": "a-tribe-called-quest",
+      "target": "de-la-soul",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1988,
+      "label": "Native Tongues",
+      "sources": [
+        "https://en.wikipedia.org/wiki/De_La_Soul"
+      ]
+    },
+    {
+      "id": "rel_614",
+      "source": "black-moon",
+      "target": "buckshot",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1992,
+      "label": "Black Moon co-founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Black_Moon_(group)"
+      ]
+    },
+    {
+      "id": "rel_615",
+      "source": "boot-camp-clik",
+      "target": "buckshot",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1993,
+      "label": "Boot Camp Clik",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boot_Camp_Clik"
+      ]
+    },
+    {
+      "id": "rel_616",
+      "source": "boot-camp-clik",
+      "target": "smif-n-wessun",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1993,
+      "label": "Boot Camp Clik",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Smif-N-Wessun"
+      ]
+    },
+    {
+      "id": "rel_617",
+      "source": "boot-camp-clik",
+      "target": "heltah-skeltah",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1995,
+      "label": "Boot Camp Clik",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Heltah_Skeltah"
+      ]
+    },
+    {
+      "id": "rel_618",
+      "source": "boot-camp-clik",
+      "target": "black-moon",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1993,
+      "label": "Boot Camp Clik",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Black_Moon_(group)"
+      ]
+    },
+    {
+      "id": "rel_619",
+      "source": "brand-nubian",
+      "target": "grand-puba",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1988,
+      "label": "Brand Nubian founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brand_Nubian"
+      ]
+    },
+    {
+      "id": "rel_620",
+      "source": "brand-nubian",
+      "target": "sadat-x",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1988,
+      "label": "Brand Nubian",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Brand_Nubian"
+      ]
+    },
+    {
+      "id": "rel_621",
+      "source": "leaders-of-the-new-school",
+      "target": "busta-rhymes",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1989,
+      "label": "Leaders of the New School",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Leaders_of_the_New_School"
+      ]
+    },
+    {
+      "id": "rel_622",
+      "source": "organized-konfusion",
+      "target": "pharoahe-monch",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1987,
+      "label": "Organized Konfusion co-founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Organized_Konfusion"
+      ]
+    },
+    {
+      "id": "rel_623",
+      "source": "main-source",
+      "target": "large-professor",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1989,
+      "label": "Main Source co-founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Main_Source"
+      ]
+    },
+    {
+      "id": "rel_624",
+      "source": "large-professor",
+      "target": "nas",
+      "type": "mentorship",
+      "subtype": "discovered_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1991,
+      "label": "Discovered and mentored Nas",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Large_Professor"
+      ]
+    },
+    {
+      "id": "rel_625",
+      "source": "lord-finesse",
+      "target": "diamond-d",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1992,
+      "label": "D.I.T.C.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/D.I.T.C."
+      ]
+    },
+    {
+      "id": "rel_626",
+      "source": "lord-finesse",
+      "target": "oc",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1992,
+      "label": "D.I.T.C.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/O.C._(rapper)"
+      ]
+    },
+    {
+      "id": "rel_627",
+      "source": "lord-finesse",
+      "target": "buckwild",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1992,
+      "label": "D.I.T.C.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Buckwild_(music_producer)"
+      ]
+    },
+    {
+      "id": "rel_628",
+      "source": "lord-finesse",
+      "target": "showbiz-and-ag",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1992,
+      "label": "D.I.T.C.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Showbiz_and_A.G."
+      ]
+    },
+    {
+      "id": "rel_629",
+      "source": "nas",
+      "target": "foxy-brown",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1996,
+      "label": "The Firm",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Firm_(hip-hop_group)"
+      ]
+    },
+    {
+      "id": "rel_630",
+      "source": "nas",
+      "target": "cormega",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1996,
+      "label": "The Firm",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Firm_(hip-hop_group)"
+      ]
+    },
+    {
+      "id": "rel_631",
+      "source": "nas",
+      "target": "nature",
+      "type": "collective",
+      "subtype": "former_member",
+      "strength": 0.7,
+      "verified": true,
+      "year": 1997,
+      "label": "The Firm (replaced Cormega)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Firm_(hip-hop_group)"
+      ]
+    },
+    {
+      "id": "rel_632",
+      "source": "erick-sermon",
+      "target": "redman",
+      "type": "mentorship",
+      "subtype": "discovered_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1990,
+      "label": "Discovered by Erick Sermon of EPMD",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Redman_(rapper)"
+      ]
+    },
+    {
+      "id": "rel_633",
+      "source": "erick-sermon",
+      "target": "keith-murray",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1993,
+      "label": "Def Squad",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Def_Squad"
+      ]
+    },
+    {
+      "id": "rel_634",
+      "source": "erick-sermon",
+      "target": "das-efx",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1991,
+      "label": "Signed by EPMD to the Hit Squad",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Das_EFX"
+      ]
+    },
+    {
+      "id": "rel_635",
+      "source": "puff-daddy",
+      "target": "craig-mack",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1994,
+      "label": "Bad Boy's first signee",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Craig_Mack"
+      ]
+    },
+    {
+      "id": "rel_636",
+      "source": "puff-daddy",
+      "target": "mase",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1996,
+      "label": "Signed to Bad Boy",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mase"
+      ]
+    },
+    {
+      "id": "rel_637",
+      "source": "puff-daddy",
+      "target": "black-rob",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1996,
+      "label": "Signed to Bad Boy",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Black_Rob"
+      ]
+    },
+    {
+      "id": "rel_638",
+      "source": "mase",
+      "target": "cam-ron",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1993,
+      "label": "Children of the Corn",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mase"
+      ]
+    },
+    {
+      "id": "rel_639",
+      "source": "hi-tek",
+      "target": "talib-kweli",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1997,
+      "label": "Reflection Eternal",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hi-Tek"
+      ]
+    },
+    {
+      "id": "rel_640",
+      "source": "pete-rock",
+      "target": "cl-smooth",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1991,
+      "label": "Pete Rock & CL Smooth",
+      "sources": [
+        "https://en.wikipedia.org/wiki/CL_Smooth"
+      ]
+    },
+    {
+      "id": "rel_641",
+      "source": "lords-of-the-underground",
+      "target": "redman",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1990,
+      "label": "DJ for Lords of the Underground",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Redman_(rapper)"
+      ]
+    },
+    {
+      "id": "rel_642",
+      "source": "big-pun",
+      "target": "naughty-by-nature",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "We Could Do It (1999)",
+      "metadata": {
+        "songs": [
+          "We Could Do It"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Naughty-by-nature-we-could-do-it-lyrics"
+      ]
+    },
+    {
+      "id": "rel_643",
+      "source": "dj-premier",
+      "target": "group-home",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1995,
+      "label": "Livin’ Proof (1995)",
+      "metadata": {
+        "songs": [
+          "Livin’ Proof"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Group-home-livin-proof-lyrics"
+      ]
+    },
+    {
+      "id": "rel_644",
+      "source": "mobb-deep",
+      "target": "da-youngstas",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1995,
+      "label": "Bloodshed and War (1995)",
+      "metadata": {
+        "songs": [
+          "Bloodshed and War"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Da-youngstas-bloodshed-and-war-lyrics"
+      ]
+    },
+    {
+      "id": "rel_645",
+      "source": "mos-def",
+      "target": "da-bush-babees",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "The Love Song (1996)",
+      "metadata": {
+        "songs": [
+          "The Love Song"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Da-bush-babees-the-love-song-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "The Love Song (feat. De La Soul)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/2b/32/7f2b327f-217e-2667-36fd-3e6c7a9ef4f7/mzaf_16408860352170983541.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/4d/03/de/4d03dea9-b33a-d41d-4dbe-cb99f415d7a8/054645148665.jpg/100x100bb.jpg",
+        "itunes_track_id": 309125460,
+        "release_year": 1996,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/fe/0e/4bfe0e24-0d60-a602-a5db-4387c7c8e0c2/mzaf_10532635396640084072.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_646",
+      "source": "mic-geronimo",
+      "target": "dmx",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2001,
+      "label": "Usual Suspects (Part 2) (2001)",
+      "metadata": {
+        "songs": [
+          "Usual Suspects (Part 2)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Dmx-usual-suspects-part-2-lyrics"
+      ]
+    },
+    {
+      "id": "rel_647",
+      "source": "guru",
+      "target": "big-l",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Games (2000)",
+      "metadata": {
+        "songs": [
+          "Games"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Big-l-games-lyrics"
+      ]
+    },
+    {
+      "id": "rel_648",
+      "source": "big-pun",
+      "target": "the-beatnuts",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Off the Books (1997)",
+      "metadata": {
+        "songs": [
+          "Off the Books"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-beatnuts-off-the-books-lyrics"
+      ]
+    },
+    {
+      "id": "rel_649",
+      "source": "dj-premier",
+      "target": "jeru-the-damaja",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Me Or The Papes (1997)",
+      "metadata": {
+        "songs": [
+          "Me Or The Papes"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Jeru-the-damaja-me-or-the-papes-lyrics"
+      ]
+    },
+    {
+      "id": "rel_650",
+      "source": "fat-joe",
+      "target": "big-shug",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2012,
+      "label": "Hardbody (2012)",
+      "metadata": {
+        "songs": [
+          "Hardbody"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Big-shug-hardbody-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Hardbody (feat. Fat Joe & M.O.P.)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/9f/24/f09f248f-8a61-9fef-1d36-3170db09624a/mzaf_16462675529024130850.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ee/ba/8b/eeba8b68-f9f2-7db8-6f90-2de4409afb97/Cover.jpg/100x100bb.jpg",
+        "itunes_track_id": 534437103,
+        "release_year": 2008,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/9f/24/f09f248f-8a61-9fef-1d36-3170db09624a/mzaf_16462675529024130850.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_651",
+      "source": "q-tip",
+      "target": "phife-dawg",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "Dear Dilla (2014)",
+      "metadata": {
+        "songs": [
+          "Dear Dilla"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Phife-dawg-dear-dilla-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Dear Dilla",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/47/25/a047252d-4fe0-9017-7e1a-72c63ca8365c/mzaf_867807403685655728.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/67/a7/2c/67a72c88-2262-8137-875d-dfa5795f904c/736846749840.jpg/100x100bb.jpg",
+        "itunes_track_id": 814722644,
+        "release_year": 2014,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a0/47/25/a047252d-4fe0-9017-7e1a-72c63ca8365c/mzaf_867807403685655728.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_652",
+      "source": "ali-shaheed-muhammad",
+      "target": "kendrick-lamar",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2016,
+      "label": "untitled 06 | 06.30.2014. (2016)",
+      "metadata": {
+        "songs": [
+          "untitled 06 | 06.30.2014."
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kendrick-lamar-untitled-06-06302014-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "untitled 06 l 06.30.2014.",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/12/7c/10127cc0-2956-2a9d-9346-797314ae685a/mzaf_7577860516307728823.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/93/89/2e/93892e3d-6471-64eb-ee80-c42b95b53d29/16UMGIM10770.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1440844982,
+        "release_year": 2016,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/12/7c/10127cc0-2956-2a9d-9346-797314ae685a/mzaf_7577860516307728823.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_653",
+      "source": "mf-doom",
+      "target": "de-la-soul",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Rock Co.Kane Flow (2004)",
+      "metadata": {
+        "songs": [
+          "Rock Co.Kane Flow"
+        ]
+      },
+      "sources": [
+        "https://genius.com/De-la-soul-rock-cokane-flow-lyrics"
+      ]
+    },
+    {
+      "id": "rel_654",
+      "source": "redman",
+      "target": "wu-tang-clan",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2017,
+      "label": "People Say (2017)",
+      "metadata": {
+        "songs": [
+          "People Say"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Wu-tang-clan-people-say-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "People Say (feat. Redman)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/c2/97/59c297b4-7667-d4e5-835f-315c3ab623c0/mzaf_10287709338499156005.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c7/f0/d1/c7f0d18c-b3a6-0b08-9d2b-97f0ae09a49c/VINYL_Wu_Tang_The_Saga_Continues_by_Gift_Revolver.jpg/100x100bb.jpg",
+        "itunes_track_id": 1290865300,
+        "release_year": 2017,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/59/c2/97/59c297b4-7667-d4e5-835f-315c3ab623c0/mzaf_10287709338499156005.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_655",
+      "source": "erick-sermon",
+      "target": "dj-quik",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "U Ain’t Fresh (2000)",
+      "metadata": {
+        "songs": [
+          "U Ain’t Fresh"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Dj-quik-u-aint-fresh-lyrics"
+      ]
+    },
+    {
+      "id": "rel_656",
+      "source": "keith-murray",
+      "target": "ll-cool-j",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1995,
+      "label": "I Shot Ya (1995)",
+      "metadata": {
+        "songs": [
+          "I Shot Ya"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ll-cool-j-i-shot-ya-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "I Shot Ya",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/60/cb/5d60cb77-9916-7898-ca61-67bdafaeff1d/mzaf_15143148741218666967.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/12/90/6b/12906b2c-1988-2582-d306-e4f71a365a5d/15UMGIM29380.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1444061334,
+        "release_year": 1995,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/0d/e2/6d0de201-50ff-1f00-9786-7b2533001a98/mzaf_6976124213760279808.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_657",
+      "source": "busta-rhymes",
+      "target": "black-moon",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "The Onslaught (1999)",
+      "metadata": {
+        "songs": [
+          "The Onslaught"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Black-moon-the-onslaught-lyrics"
+      ]
+    },
+    {
+      "id": "rel_658",
+      "source": "buckshot",
+      "target": "eminem",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "Don’t Front (2014)",
+      "metadata": {
+        "songs": [
+          "Don’t Front"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Eminem-dont-front-lyrics"
+      ]
+    },
+    {
+      "id": "rel_659",
+      "source": "smif-n-wessun",
+      "target": "tupac",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "Military Minds (2002)",
+      "metadata": {
+        "songs": [
+          "Military Minds"
+        ]
+      },
+      "sources": [
+        "https://genius.com/2pac-military-minds-lyrics"
+      ]
+    },
+    {
+      "id": "rel_660",
+      "source": "method-man",
+      "target": "heltah-skeltah",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Gunz ’N Onez (Iz U Wit Me) (1998)",
+      "metadata": {
+        "songs": [
+          "Gunz ’N Onez (Iz U Wit Me)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Heltah-skeltah-gunz-n-onez-iz-u-wit-me-lyrics"
+      ]
+    },
+    {
+      "id": "rel_661",
+      "source": "boot-camp-clik",
+      "target": "tupac",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "Where There Is A Will... (2005)",
+      "metadata": {
+        "songs": [
+          "Where There Is A Will..."
+        ]
+      },
+      "sources": [
+        "https://genius.com/2pac-where-there-is-a-will-lyrics"
+      ]
+    },
+    {
+      "id": "rel_662",
+      "source": "dmx",
+      "target": "onyx",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Shut ’Em Down (1998)",
+      "metadata": {
+        "songs": [
+          "Shut ’Em Down"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Onyx-shut-em-down-lyrics"
+      ]
+    },
+    {
+      "id": "rel_663",
+      "source": "50-cent",
+      "target": "mop",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "When Death Becomes You (2005)",
+      "metadata": {
+        "songs": [
+          "When Death Becomes You"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mop-when-death-becomes-you-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "When Death Becomes U",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/38/39/d838399e-c82f-c28f-7bdb-a5762a52bef8/mzaf_1627731287304647961.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/79/5d/a7/795da779-84bc-7431-2462-5b7ff31a6479/00602498866054.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1442210349,
+        "release_year": 2005,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d8/38/39/d838399e-c82f-c28f-7bdb-a5762a52bef8/mzaf_1627731287304647961.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_664",
+      "source": "lords-of-the-underground",
+      "target": "pete-rock",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2008,
+      "label": "The Best Secret (2008)",
+      "metadata": {
+        "songs": [
+          "The Best Secret"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Pete-rock-the-best-secret-lyrics"
+      ]
+    },
+    {
+      "id": "rel_665",
+      "source": "brand-nubian",
+      "target": "beanie-sigel",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "Bread and Butter (2005)",
+      "metadata": {
+        "songs": [
+          "Bread and Butter"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Beanie-sigel-bread-and-butter-lyrics"
+      ]
+    },
+    {
+      "id": "rel_666",
+      "source": "grand-puba",
+      "target": "missy-elliott",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "My Struggles (2005)",
+      "metadata": {
+        "songs": [
+          "My Struggles"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Missy-elliott-my-struggles-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "My Struggles (feat. Mary J. Blige & Grand Puba)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/4a/dc/784adcb9-2f48-c3f9-b989-ec45814efc6e/mzaf_7726140339845608758.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/74/34/58/7434589c-4c48-5334-56b2-aa1388935851/dj.xilerauv.jpg/100x100bb.jpg",
+        "itunes_track_id": 73240560,
+        "release_year": 2005
+      }
+    },
+    {
+      "id": "rel_667",
+      "source": "sadat-x",
+      "target": "biggie",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "Come On (1999)",
+      "metadata": {
+        "songs": [
+          "Come On"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-notorious-big-come-on-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Come On (feat. Sadat X) [2005 Remaster]",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/45/7c/7b457cec-b186-2338-ea7e-2ee9082ad716/mzaf_14224345646121224533.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/d2/88/aad28833-782a-481c-49c9-3b84dbdfe2f5/603497816033.jpg/100x100bb.jpg",
+        "itunes_track_id": 1782256669,
+        "release_year": 1999,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/45/7c/7b457cec-b186-2338-ea7e-2ee9082ad716/mzaf_14224345646121224533.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_668",
+      "source": "das-efx",
+      "target": "ice-cube",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1993,
+      "label": "Check Yo Self (1993)",
+      "metadata": {
+        "songs": [
+          "Check Yo Self"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ice-cube-check-yo-self-lyrics"
+      ]
+    },
+    {
+      "id": "rel_669",
+      "source": "q-tip",
+      "target": "organized-konfusion",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1994,
+      "label": "Let’s Organize (1994)",
+      "metadata": {
+        "songs": [
+          "Let’s Organize"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Organized-konfusion-lets-organize-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Let's Organize (feat. Q-Tip)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/53/20/51/532051a1-8eab-76cc-824e-d03a6fd0c75f/mzaf_13625101688495667993.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/84/f6/f784f61e-8946-a81c-2684-5753dc85dcc1/7027.jpg/100x100bb.jpg",
+        "itunes_track_id": 1591903490,
+        "release_year": 1994,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/f1/79/c6f17903-fd4f-7f19-27f0-e5fb470d6780/mzaf_4169397031273183730.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_670",
+      "source": "talib-kweli",
+      "target": "pharoahe-monch",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "D.R.E.A.M. (2014)",
+      "metadata": {
+        "songs": [
+          "D.R.E.A.M."
+        ]
+      },
+      "sources": [
+        "https://genius.com/Pharoahe-monch-dream-lyrics"
+      ]
+    },
+    {
+      "id": "rel_671",
+      "source": "pete-rock",
+      "target": "main-source",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1991,
+      "label": "Vamos a Rapiar (1991)",
+      "metadata": {
+        "songs": [
+          "Vamos a Rapiar"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Main-source-vamos-a-rapiar-lyrics"
+      ]
+    },
+    {
+      "id": "rel_672",
+      "source": "pete-rock",
+      "target": "lost-boyz",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "The Yearn (1996)",
+      "metadata": {
+        "songs": [
+          "The Yearn"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Lost-boyz-the-yearn-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "The Yearn",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/f3/19/a1f31999-84d9-6aa9-7015-d08b5422116e/mzaf_4302913142347577489.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c4/91/37/c49137b3-a7b5-4610-25ac-311fb59e0367/00601215301021.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1440713607,
+        "release_year": 1996,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/f3/19/a1f31999-84d9-6aa9-7015-d08b5422116e/mzaf_4302913142347577489.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_673",
+      "source": "styles-p",
+      "target": "camp-lo",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2009,
+      "label": "On Smash (2009)",
+      "metadata": {
+        "songs": [
+          "On Smash"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Camp-lo-on-smash-lyrics"
+      ]
+    },
+    {
+      "id": "rel_674",
+      "source": "nice-and-smooth",
+      "target": "big-daddy-kane",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1989,
+      "label": "Pimpin’ Ain’t Easy (1989)",
+      "metadata": {
+        "songs": [
+          "Pimpin’ Ain’t Easy"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Big-daddy-kane-pimpin-aint-easy-lyrics"
+      ]
+    },
+    {
+      "id": "rel_675",
+      "source": "pharrell-williams",
+      "target": "nore",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Superthug (1998)",
+      "metadata": {
+        "songs": [
+          "Superthug"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Nore-superthug-lyrics"
+      ]
+    },
+    {
+      "id": "rel_676",
+      "source": "havoc",
+      "target": "capone-n-noreaga",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "Illegal Life (1996)",
+      "metadata": {
+        "songs": [
+          "Illegal Life"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Capone-n-noreaga-illegal-life-lyrics"
+      ]
+    },
+    {
+      "id": "rel_677",
+      "source": "tragedy-khadafi",
+      "target": "nas",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Calm Down (1997)",
+      "metadata": {
+        "songs": [
+          "Calm Down"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Capone-n-noreaga-calm-down-lyrics"
+      ]
+    },
+    {
+      "id": "rel_678",
+      "source": "canibus",
+      "target": "common",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Making a Name for Ourselves (1997)",
+      "metadata": {
+        "songs": [
+          "Making a Name for Ourselves"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Common-making-a-name-for-ourselves-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Making a Name For Ourselves (feat. Canibus)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/5c/44/0f5c4469-12fa-5c01-393a-c3d21f13f496/mzaf_4346401769928544744.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/35/15/f9/mzi.qhrsvuxt.jpg/100x100bb.jpg",
+        "itunes_track_id": 353841408,
+        "release_year": 1997,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/5c/44/0f5c4469-12fa-5c01-393a-c3d21f13f496/mzaf_4346401769928544744.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_679",
+      "source": "method-man",
+      "target": "naughty-by-nature",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "Rock & Roll (2002)",
+      "metadata": {
+        "songs": [
+          "Rock & Roll"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Naughty-by-nature-rock-and-roll-lyrics"
+      ]
+    },
+    {
+      "id": "rel_680",
+      "source": "redman",
+      "target": "naughty-by-nature",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "Rock & Roll (2002)",
+      "metadata": {
+        "songs": [
+          "Rock & Roll"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Naughty-by-nature-rock-and-roll-lyrics"
+      ]
+    },
+    {
+      "id": "rel_681",
+      "source": "naughty-by-nature",
+      "target": "eazy-e",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "Nutz on Ya Chin (1996)",
+      "metadata": {
+        "songs": [
+          "Nutz on Ya Chin"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Eazy-e-nutz-on-ya-chin-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Nutz on Ya Chin",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e7/fe/31/e7fe31af-a68f-83ac-37de-fd27e237342f/mzaf_8998718150170799437.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/99/87/53/998753bd-3b5f-d1c4-996d-842bc8532e3b/191018283346.jpg/100x100bb.jpg",
+        "itunes_track_id": 1168160337,
+        "release_year": 1996,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e7/fe/31/e7fe31af-a68f-83ac-37de-fd27e237342f/mzaf_8998718150170799437.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_682",
+      "source": "jeru-the-damaja",
+      "target": "group-home",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2010,
+      "label": "G.U.R.U. (2010)",
+      "metadata": {
+        "songs": [
+          "G.U.R.U."
+        ]
+      },
+      "sources": [
+        "https://genius.com/Group-home-guru-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "G.U.R.U.",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/89/a0/8989a02b-2378-d170-f7bc-e0a7eec8e3b5/mzaf_15152152284957859909.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/84/41/f584419e-b1c6-b1fa-6e45-09cd2774372a/885686445556_.jpg/100x100bb.jpg",
+        "itunes_track_id": 1860678395,
+        "release_year": 2010,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/10/e6/d2/10e6d294-ef33-6771-0a6c-b6f1fc1caf4c/mzaf_9662780300916570639.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_683",
+      "source": "big-shug",
+      "target": "group-home",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1995,
+      "label": "So Called Friends (1995)",
+      "metadata": {
+        "songs": [
+          "So Called Friends"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Group-home-so-called-friends-lyrics"
+      ]
+    },
+    {
+      "id": "rel_684",
+      "source": "pete-rock",
+      "target": "da-youngstas",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1993,
+      "label": "Who’s the Mic Wrecka (1993)",
+      "metadata": {
+        "songs": [
+          "Who’s the Mic Wrecka"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Da-youngstas-whos-the-mic-wrecka-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Who's the Mic Wrecka",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/18/d3/66/18d36634-498a-a144-802c-abf03905f59b/mzaf_9708818652546422576.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/18/42/ab/mzi.ojqwjpzl.jpg/100x100bb.jpg",
+        "itunes_track_id": 272493625,
+        "release_year": 1993,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/18/d3/66/18d36634-498a-a144-802c-abf03905f59b/mzaf_9708818652546422576.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_685",
+      "source": "cl-smooth",
+      "target": "da-youngstas",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1993,
+      "label": "Who’s the Mic Wrecka (1993)",
+      "metadata": {
+        "songs": [
+          "Who’s the Mic Wrecka"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Da-youngstas-whos-the-mic-wrecka-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Who's the Mic Wrecka",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/18/d3/66/18d36634-498a-a144-802c-abf03905f59b/mzaf_9708818652546422576.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/18/42/ab/mzi.ojqwjpzl.jpg/100x100bb.jpg",
+        "itunes_track_id": 272493625,
+        "release_year": 1993,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/18/d3/66/18d36634-498a-a144-802c-abf03905f59b/mzaf_9708818652546422576.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_686",
+      "source": "the-beatnuts",
+      "target": "da-youngstas",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1993,
+      "label": "Wild Child (1993)",
+      "metadata": {
+        "songs": [
+          "Wild Child"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Da-youngstas-wild-child-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Wild Child",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/a7/0c/0aa70c4e-4970-303b-795d-a21bd9c30c63/mzaf_1013827217650169615.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/18/42/ab/mzi.ojqwjpzl.jpg/100x100bb.jpg",
+        "itunes_track_id": 272493604,
+        "release_year": 1993,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0a/a7/0c/0aa70c4e-4970-303b-795d-a21bd9c30c63/mzaf_1013827217650169615.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_687",
+      "source": "q-tip",
+      "target": "da-bush-babees",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "3 MCs (1996)",
+      "metadata": {
+        "songs": [
+          "3 MCs"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Da-bush-babees-3-mcs-lyrics"
+      ]
+    },
+    {
+      "id": "rel_688",
+      "source": "ali-shaheed-muhammad",
+      "target": "da-bush-babees",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1994,
+      "label": "We Run Things (It’s Like Dat) (1994)",
+      "metadata": {
+        "songs": [
+          "We Run Things (It’s Like Dat)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Da-bush-babees-we-run-things-its-like-dat-lyrics"
+      ]
+    },
+    {
+      "id": "rel_689",
+      "source": "jay-z",
+      "target": "mic-geronimo",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Single Life (1997)",
+      "metadata": {
+        "songs": [
+          "Single Life"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mic-geronimo-single-life-lyrics"
+      ]
+    },
+    {
+      "id": "rel_690",
+      "source": "puff-daddy",
+      "target": "mic-geronimo",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Nothin’ Move But The Money (1998)",
+      "metadata": {
+        "songs": [
+          "Nothin’ Move But The Money"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mic-geronimo-nothin-move-but-the-money-lyrics"
+      ]
+    },
+    {
+      "id": "rel_691",
+      "source": "oc",
+      "target": "mic-geronimo",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1995,
+      "label": "Men Vs Many (1995)",
+      "metadata": {
+        "songs": [
+          "Men Vs Many"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mic-geronimo-men-vs-many-lyrics"
+      ]
+    },
+    {
+      "id": "rel_692",
+      "source": "guru",
+      "target": "group-home",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1995,
+      "label": "Serious Rap Shit (1995)",
+      "metadata": {
+        "songs": [
+          "Serious Rap Shit"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Group-home-serious-rap-shit-lyrics"
+      ]
+    },
+    {
+      "id": "rel_693",
+      "source": "guru",
+      "target": "sadat-x",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Games (2000)",
+      "metadata": {
+        "songs": [
+          "Games"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Big-l-games-lyrics"
+      ]
+    },
+    {
+      "id": "rel_694",
+      "source": "grand-puba",
+      "target": "the-beatnuts",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1994,
+      "label": "Are You Ready (1994)",
+      "metadata": {
+        "songs": [
+          "Are You Ready"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-beatnuts-are-you-ready-lyrics"
+      ]
+    },
+    {
+      "id": "rel_695",
+      "source": "cormega",
+      "target": "the-beatnuts",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "U Crazy (2002)",
+      "metadata": {
+        "songs": [
+          "U Crazy"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-beatnuts-u-crazy-lyrics"
+      ]
+    },
+    {
+      "id": "rel_696",
+      "source": "the-beatnuts",
+      "target": "jeru-the-damaja",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "A.R.M.E.D. (2014)",
+      "metadata": {
+        "songs": [
+          "A.R.M.E.D."
+        ]
+      },
+      "sources": [
+        "https://genius.com/Jeru-the-damaja-armed-lyrics"
+      ]
+    },
+    {
+      "id": "rel_697",
+      "source": "guru",
+      "target": "big-shug",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1995,
+      "label": "Serious Rap Shit (1995)",
+      "metadata": {
+        "songs": [
+          "Serious Rap Shit"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Group-home-serious-rap-shit-lyrics"
+      ]
+    },
+    {
+      "id": "rel_698",
+      "source": "hi-tek",
+      "target": "phife-dawg",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "D.R.U.G.S. (2000)",
+      "metadata": {
+        "songs": [
+          "D.R.U.G.S."
+        ]
+      },
+      "sources": [
+        "https://genius.com/Phife-dawg-drugs-lyrics"
+      ]
+    },
+    {
+      "id": "rel_699",
+      "source": "phife-dawg",
+      "target": "cj-fly",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2013,
+      "label": "Seek Well (2013)",
+      "metadata": {
+        "songs": [
+          "Seek Well"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Cj-fly-seek-well-lyrics"
+      ]
+    },
+    {
+      "id": "rel_700",
+      "source": "ali-shaheed-muhammad",
+      "target": "phife-dawg",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1993,
+      "label": "Where Ya At? (1993)",
+      "metadata": {
+        "songs": [
+          "Where Ya At?"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Shaquille-oneal-where-ya-at-lyrics"
+      ]
+    },
+    {
+      "id": "rel_701",
+      "source": "snoop-dogg",
+      "target": "de-la-soul",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2016,
+      "label": "Pain (2016)",
+      "metadata": {
+        "songs": [
+          "Pain"
+        ]
+      },
+      "sources": [
+        "https://genius.com/De-la-soul-pain-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Pain (feat. Snoop Dogg)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/ce/b8/f6ceb8cc-e169-4292-1d7b-e4d43f6bb882/mzaf_4931735121195723993.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/77/ba/5c/77ba5c3d-76eb-078d-9875-a8465fc99d65/5060454942412.jpg/100x100bb.jpg",
+        "itunes_track_id": 1667383538,
+        "release_year": 2016,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/ce/b8/f6ceb8cc-e169-4292-1d7b-e4d43f6bb882/mzaf_4931735121195723993.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_702",
+      "source": "common",
+      "target": "de-la-soul",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "The Bizness (1996)",
+      "metadata": {
+        "songs": [
+          "The Bizness"
+        ]
+      },
+      "sources": [
+        "https://genius.com/De-la-soul-the-bizness-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "The Bizness (feat. Common)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/68/d2/9568d2bc-227c-6c20-64df-5f721f57478e/mzaf_13347675132960787042.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/af/4d/a5/af4da557-480f-7b38-3cb0-c8811eaabe71/810098506076.png/100x100bb.jpg",
+        "itunes_track_id": 1674203679,
+        "release_year": 1996,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/68/d2/9568d2bc-227c-6c20-64df-5f721f57478e/mzaf_13347675132960787042.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_703",
+      "source": "keith-murray",
+      "target": "redman",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "Da Ill Out (1996)",
+      "metadata": {
+        "songs": [
+          "Da Ill Out"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Redman-da-ill-out-lyrics"
+      ]
+    },
+    {
+      "id": "rel_704",
+      "source": "dj-quik",
+      "target": "keith-murray",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Home Alone (1998)",
+      "metadata": {
+        "songs": [
+          "Home Alone"
+        ]
+      },
+      "sources": [
+        "https://genius.com/R-kelly-home-alone-lyrics"
+      ]
+    },
+    {
+      "id": "rel_705",
+      "source": "smif-n-wessun",
+      "target": "black-moon",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1993,
+      "label": "Black Smif-N-Wessun (1993)",
+      "metadata": {
+        "songs": [
+          "Black Smif-N-Wessun"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Black-moon-black-smif-n-wessun-lyrics"
+      ]
+    },
+    {
+      "id": "rel_706",
+      "source": "buckshot",
+      "target": "cj-fly",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2013,
+      "label": "Side (2013)",
+      "metadata": {
+        "songs": [
+          "Side"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Cj-fly-side-lyrics"
+      ]
+    },
+    {
+      "id": "rel_707",
+      "source": "buckshot",
+      "target": "smif-n-wessun",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "Military Minds (2002)",
+      "metadata": {
+        "songs": [
+          "Military Minds"
+        ]
+      },
+      "sources": [
+        "https://genius.com/2pac-military-minds-lyrics"
+      ]
+    },
+    {
+      "id": "rel_708",
+      "source": "heltah-skeltah",
+      "target": "statik-selektah",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "Heltah Selektah (2014)",
+      "metadata": {
+        "songs": [
+          "Heltah Selektah"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Statik-selektah-heltah-selektah-lyrics"
+      ]
+    },
+    {
+      "id": "rel_709",
+      "source": "heltah-skeltah",
+      "target": "erick-sermon",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2025,
+      "label": "Spectacle (2025)",
+      "metadata": {
+        "songs": [
+          "Spectacle"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Erick-sermon-spectacle-lyrics"
+      ]
+    },
+    {
+      "id": "rel_710",
+      "source": "onyx",
+      "target": "dead-prez",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2003,
+      "label": "Last Days Reloaded (2003)",
+      "metadata": {
+        "songs": [
+          "Last Days Reloaded"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Dead-prez-last-days-reloaded-lyrics"
+      ]
+    },
+    {
+      "id": "rel_711",
+      "source": "asap-ferg",
+      "target": "onyx",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "We Don’t Fuckin’ Care (2014)",
+      "metadata": {
+        "songs": [
+          "We Don’t Fuckin’ Care"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Onyx-we-dont-fuckin-care-lyrics"
+      ]
+    },
+    {
+      "id": "rel_712",
+      "source": "cormega",
+      "target": "onyx",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "The Tunnel (2014)",
+      "metadata": {
+        "songs": [
+          "The Tunnel"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Onyx-the-tunnel-lyrics"
+      ]
+    },
+    {
+      "id": "rel_713",
+      "source": "mop",
+      "target": "pharoahe-monch",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "No Mercy (1999)",
+      "metadata": {
+        "songs": [
+          "No Mercy"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Pharoahe-monch-no-mercy-lyrics"
+      ]
+    },
+    {
+      "id": "rel_714",
+      "source": "mop",
+      "target": "fat-joe",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2003,
+      "label": "Who Got Gunz (2003)",
+      "metadata": {
+        "songs": [
+          "Who Got Gunz"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Gang-starr-who-got-gunz-lyrics"
+      ]
+    },
+    {
+      "id": "rel_715",
+      "source": "lords-of-the-underground",
+      "target": "ll-cool-j",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1993,
+      "label": "(NFA) No Frontin Allowed (1993)",
+      "metadata": {
+        "songs": [
+          "(NFA) No Frontin Allowed"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ll-cool-j-nfa-no-frontin-allowed-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "(NFA) No Frontin' Allowed",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/ac/c4/53acc4aa-c21c-6f69-073d-348ddc9b499a/mzaf_1400490946073726668.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/bc/a3/d5/bca3d5eb-8525-a895-dba5-ea3e450033f9/00731452348821.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1443169434,
+        "release_year": 1993,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/ac/c4/53acc4aa-c21c-6f69-073d-348ddc9b499a/mzaf_1400490946073726668.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_716",
+      "source": "da-brat",
+      "target": "lords-of-the-underground",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "One Day (1999)",
+      "metadata": {
+        "songs": [
+          "One Day"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Lords-of-the-underground-one-day-lyrics"
+      ]
+    },
+    {
+      "id": "rel_717",
+      "source": "brand-nubian",
+      "target": "a-tribe-called-quest",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1991,
+      "label": "Georgie Porgie (1991)",
+      "metadata": {
+        "songs": [
+          "Georgie Porgie"
+        ]
+      },
+      "sources": [
+        "https://genius.com/A-tribe-called-quest-georgie-porgie-lyrics"
+      ]
+    },
+    {
+      "id": "rel_718",
+      "source": "sadat-x",
+      "target": "grand-puba",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1995,
+      "label": "Play It Cool (1995)",
+      "metadata": {
+        "songs": [
+          "Play It Cool"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Grand-puba-play-it-cool-lyrics"
+      ]
+    },
+    {
+      "id": "rel_719",
+      "source": "krs-one",
+      "target": "das-efx",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1995,
+      "label": "Represent the Real (1995)",
+      "metadata": {
+        "songs": [
+          "Represent the Real"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Das-efx-represent-the-real-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Represent The Real Hip Hop (feat. Das EFX)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/ef/7a/edef7a40-3e0a-de55-99d7-263c17cb7610/mzaf_3666153416089947004.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/01/56/9f/01569fdf-f9a0-9ad3-9612-8460f3de7967/mzi.ffogbhiq.jpg/100x100bb.jpg",
+        "itunes_track_id": 254978344,
+        "release_year": 1995,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/ef/7a/edef7a40-3e0a-de55-99d7-263c17cb7610/mzaf_3666153416089947004.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_720",
+      "source": "redman",
+      "target": "das-efx",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Rap Scholar (1998)",
+      "metadata": {
+        "songs": [
+          "Rap Scholar"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Das-efx-rap-scholar-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Rap Scholar (feat. Redman)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e3/79/f5/e379f55b-e10f-ccda-a802-2cf260ce0926/mzaf_10269498101279564333.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/10/01/fc/mzi.tdhmaezn.jpg/100x100bb.jpg",
+        "itunes_track_id": 378854179,
+        "release_year": 1998,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e3/79/f5/e379f55b-e10f-ccda-a802-2cf260ce0926/mzaf_10269498101279564333.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_721",
+      "source": "leaders-of-the-new-school",
+      "target": "a-tribe-called-quest",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1991,
+      "label": "Scenario (1991)",
+      "metadata": {
+        "songs": [
+          "Scenario"
+        ]
+      },
+      "sources": [
+        "https://genius.com/A-tribe-called-quest-scenario-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Scenario (Edit)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/05/4a/11054a8c-9d3f-df7a-96f9-1daf43fc9528/mzaf_9186902091545232132.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fe/cf/3a/fecf3a77-fb12-a64f-7a0e-63b24a211e1d/886449544363.jpg/100x100bb.jpg",
+        "itunes_track_id": 1585893043,
+        "release_year": 1991
+      }
+    },
+    {
+      "id": "rel_722",
+      "source": "oc",
+      "target": "organized-konfusion",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1991,
+      "label": "Fudge Pudge (1991)",
+      "metadata": {
+        "songs": [
+          "Fudge Pudge"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Organized-konfusion-fudge-pudge-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Fudge Pudge",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b6/d9/33/b6d93304-24f7-d1fa-c348-d34ea7c37f2a/mzaf_15229521210835818300.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5c/8a/96/5c8a96c5-beed-ceaf-8f26-fd14add5eedd/7076.jpg/100x100bb.jpg",
+        "itunes_track_id": 1591903718,
+        "release_year": 1991,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/b6/d9/33/b6d93304-24f7-d1fa-c348-d34ea7c37f2a/mzaf_15229521210835818300.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_723",
+      "source": "buckwild",
+      "target": "organized-konfusion",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1994,
+      "label": "Stress (1994)",
+      "metadata": {
+        "songs": [
+          "Stress"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Organized-konfusion-stress-lyrics"
+      ]
+    },
+    {
+      "id": "rel_724",
+      "source": "pharoahe-monch",
+      "target": "j-dilla",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2006,
+      "label": "Love (2006)",
+      "metadata": {
+        "songs": [
+          "Love"
+        ]
+      },
+      "sources": [
+        "https://genius.com/J-dilla-love-lyrics"
+      ]
+    },
+    {
+      "id": "rel_725",
+      "source": "main-source",
+      "target": "grand-puba",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1992,
+      "label": "Heavy Rhyme Experience Theme (1992)",
+      "metadata": {
+        "songs": [
+          "Heavy Rhyme Experience Theme"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-brand-new-heavies-heavy-rhyme-experience-theme-lyrics"
+      ]
+    },
+    {
+      "id": "rel_726",
+      "source": "large-professor",
+      "target": "nore",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2013,
+      "label": "Built Pyramids (2013)",
+      "metadata": {
+        "songs": [
+          "Built Pyramids"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Nore-built-pyramids-lyrics"
+      ]
+    },
+    {
+      "id": "rel_727",
+      "source": "q-tip",
+      "target": "large-professor",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "In the Sun (2002)",
+      "metadata": {
+        "songs": [
+          "In the Sun"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Large-professor-in-the-sun-lyrics"
+      ]
+    },
+    {
+      "id": "rel_728",
+      "source": "busta-rhymes",
+      "target": "diamond-d",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "This One (1997)",
+      "metadata": {
+        "songs": [
+          "This One"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Diamond-d-this-one-lyrics"
+      ]
+    },
+    {
+      "id": "rel_729",
+      "source": "brand-nubian",
+      "target": "diamond-d",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1991,
+      "label": "Show Business (1991)",
+      "metadata": {
+        "songs": [
+          "Show Business"
+        ]
+      },
+      "sources": [
+        "https://genius.com/A-tribe-called-quest-show-business-lyrics"
+      ]
+    },
+    {
+      "id": "rel_730",
+      "source": "pharoahe-monch",
+      "target": "diamond-d",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "Rap Life (2014)",
+      "metadata": {
+        "songs": [
+          "Rap Life"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Diamond-d-rap-life-lyrics"
+      ]
+    },
+    {
+      "id": "rel_731",
+      "source": "big-l",
+      "target": "oc",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Dangerous (1997)",
+      "metadata": {
+        "songs": [
+          "Dangerous"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Oc-dangerous-lyrics"
+      ]
+    },
+    {
+      "id": "rel_732",
+      "source": "diamond-d",
+      "target": "showbiz-and-ag",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1992,
+      "label": "Soul Clap (1992)",
+      "metadata": {
+        "songs": [
+          "Soul Clap"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Showbiz-and-ag-soul-clap-lyrics"
+      ]
+    },
+    {
+      "id": "rel_733",
+      "source": "dj-premier",
+      "target": "showbiz-and-ag",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2012,
+      "label": "South Bronx Shit (2012)",
+      "metadata": {
+        "songs": [
+          "South Bronx Shit"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Showbiz-and-ag-south-bronx-shit-lyrics"
+      ]
+    },
+    {
+      "id": "rel_734",
+      "source": "krs-one",
+      "target": "showbiz-and-ag",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Drop it Heavy (1998)",
+      "metadata": {
+        "songs": [
+          "Drop it Heavy"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Showbiz-and-ag-drop-it-heavy-lyrics"
+      ]
+    },
+    {
+      "id": "rel_735",
+      "source": "buckwild",
+      "target": "biggie",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "I Got A Story To Tell (1997)",
+      "metadata": {
+        "songs": [
+          "I Got A Story To Tell"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-notorious-big-i-got-a-story-to-tell-lyrics"
+      ]
+    },
+    {
+      "id": "rel_736",
+      "source": "buckwild",
+      "target": "black-rob",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Whoa! (2000)",
+      "metadata": {
+        "songs": [
+          "Whoa!"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Black-rob-whoa-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Whoa!(Amended Version)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/46/36/4b463603-cab4-2865-74e4-aaa21b90c6e8/mzaf_4310139166679440095.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ad/d5/73/add573ca-8c81-e1b1-879d-6b92cd3ef0df/603497871957.jpg/100x100bb.jpg",
+        "itunes_track_id": 1145520758,
+        "release_year": 1999,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/2d/94/19/2d94193c-7476-66d9-1937-9111cfbf4f95/mzaf_17056587597422708409.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_737",
+      "source": "common",
+      "target": "hi-tek",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Tekzilla (2000)",
+      "metadata": {
+        "songs": [
+          "Tekzilla"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Hi-tek-tekzilla-lyrics"
+      ]
+    },
+    {
+      "id": "rel_738",
+      "source": "mos-def",
+      "target": "hi-tek",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2001,
+      "label": "Get Ta Steppin’ (2001)",
+      "metadata": {
+        "songs": [
+          "Get Ta Steppin’"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Hi-tek-get-ta-steppin-lyrics"
+      ]
+    },
+    {
+      "id": "rel_739",
+      "source": "mase",
+      "target": "biggie",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Mo’ Money Mo’ Problems (1997)",
+      "metadata": {
+        "songs": [
+          "Mo’ Money Mo’ Problems"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-notorious-big-mo-money-mo-problems-lyrics"
+      ]
+    },
+    {
+      "id": "rel_740",
+      "source": "mase",
+      "target": "dmx",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Niggaz Done Started Something (1998)",
+      "metadata": {
+        "songs": [
+          "Niggaz Done Started Something"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Dmx-niggaz-done-started-something-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "N****z Done Started Something (feat. The Lox & Mase)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/f2/8c/3ef28cf2-38b7-bb2b-2215-9f323a1b3273/mzaf_3962311454830814335.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/13/34/46/13344685-5091-63b1-a1e1-d4eedd80867d/14UMGIM37102.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1434901763,
+        "release_year": 1998,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/f2/8c/3ef28cf2-38b7-bb2b-2215-9f323a1b3273/mzaf_3962311454830814335.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_741",
+      "source": "black-rob",
+      "target": "ol-dirty-bastard",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "High in the Clouds (2005)",
+      "metadata": {
+        "songs": [
+          "High in the Clouds"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ol-dirty-bastard-high-in-the-clouds-lyrics"
+      ]
+    },
+    {
+      "id": "rel_742",
+      "source": "lil-kim",
+      "target": "black-rob",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Espacio (2000)",
+      "metadata": {
+        "songs": [
+          "Espacio"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Black-rob-espacio-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Espacio (Featuring Lil' Kim & G-Dep)(Amended Version)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ab/0a/03/ab0a031b-21e5-98a3-9f35-903df3620d25/mzaf_8432572624936500656.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bd/db/f0/bddbf056-4439-c47f-e623-3c4a7666d26d/603497927692.jpg/100x100bb.jpg",
+        "itunes_track_id": 575952427,
+        "release_year": 1999,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/ab/0a/03/ab0a031b-21e5-98a3-9f35-903df3620d25/mzaf_8432572624936500656.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_743",
+      "source": "craig-mack",
+      "target": "biggie",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "Let Me Get Down (1999)",
+      "metadata": {
+        "songs": [
+          "Let Me Get Down"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-notorious-big-let-me-get-down-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Let Me Get Down (feat. G-Dep, Craig Mack & Missy \"Misdemeanor\" Elliott) [2005 Remaster]",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/18/39/231839a9-a982-310c-33cd-06fdff263417/mzaf_13864701617252986587.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/d2/88/aad28833-782a-481c-49c9-3b84dbdfe2f5/603497816033.jpg/100x100bb.jpg",
+        "itunes_track_id": 1782256682,
+        "release_year": 1999,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/18/39/231839a9-a982-310c-33cd-06fdff263417/mzaf_13864701617252986587.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_744",
+      "source": "craig-mack",
+      "target": "missy-elliott",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "Let Me Get Down (1999)",
+      "metadata": {
+        "songs": [
+          "Let Me Get Down"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-notorious-big-let-me-get-down-lyrics"
+      ]
+    },
+    {
+      "id": "rel_745",
+      "source": "lost-boyz",
+      "target": "ll-cool-j",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Wanna Get Paid (1997)",
+      "metadata": {
+        "songs": [
+          "Wanna Get Paid"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ll-cool-j-wanna-get-paid-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Wanna Get Paid (feat. Lost Boyz)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/37/c9/9f37c951-beb3-b53c-1e94-ce7af1a5ce98/mzaf_16037659767227104250.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/2c/c5/bf/2cc5bf4a-2d79-0585-0fe5-57759ed7c810/19UMGIM99461.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1486658578,
+        "release_year": 1997,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/37/c9/9f37c951-beb3-b53c-1e94-ce7af1a5ce98/mzaf_16037659767227104250.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_746",
+      "source": "canibus",
+      "target": "lost-boyz",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "My Crew (1997)",
+      "metadata": {
+        "songs": [
+          "My Crew"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Lost-boyz-my-crew-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "My Crew",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/bd/46/72bd468b-3aac-ac5d-c1c8-868cf23139a2/mzaf_15760382310966325047.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/89/80/ec/8980ec2e-b235-67f4-3154-62ec00a8ebfa/00601215308020.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1443754289,
+        "release_year": 1997,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/bd/46/72bd468b-3aac-ac5d-c1c8-868cf23139a2/mzaf_15760382310966325047.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_747",
+      "source": "lost-boyz",
+      "target": "mop",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Focus (1997)",
+      "metadata": {
+        "songs": [
+          "Focus"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Frankie-cutlass-focus-lyrics"
+      ]
+    },
+    {
+      "id": "rel_748",
+      "source": "camp-lo",
+      "target": "de-la-soul",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "So Good (2000)",
+      "metadata": {
+        "songs": [
+          "So Good"
+        ]
+      },
+      "sources": [
+        "https://genius.com/De-la-soul-so-good-lyrics"
+      ]
+    },
+    {
+      "id": "rel_749",
+      "source": "camp-lo",
+      "target": "rick-ross",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2016,
+      "label": "Money Dance II (2016)",
+      "metadata": {
+        "songs": [
+          "Money Dance II"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Justice-league-money-dance-ii-lyrics"
+      ]
+    },
+    {
+      "id": "rel_750",
+      "source": "mac-miller",
+      "target": "camp-lo",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2013,
+      "label": "Meagan Good (2013)",
+      "metadata": {
+        "songs": [
+          "Meagan Good"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Pete-rock-and-camp-lo-meagan-good-lyrics"
+      ]
+    },
+    {
+      "id": "rel_751",
+      "source": "dj-premier",
+      "target": "nice-and-smooth",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1992,
+      "label": "DWYCK (1992)",
+      "metadata": {
+        "songs": [
+          "DWYCK"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Gang-starr-dwyck-lyrics"
+      ]
+    },
+    {
+      "id": "rel_752",
+      "source": "guru",
+      "target": "nice-and-smooth",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1992,
+      "label": "DWYCK (1992)",
+      "metadata": {
+        "songs": [
+          "DWYCK"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Gang-starr-dwyck-lyrics"
+      ]
+    },
+    {
+      "id": "rel_753",
+      "source": "slick-rick",
+      "target": "nice-and-smooth",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1994,
+      "label": "Let’s All Get Down (1994)",
+      "metadata": {
+        "songs": [
+          "Let’s All Get Down"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Nice-and-smooth-lets-all-get-down-lyrics"
+      ]
+    },
+    {
+      "id": "rel_754",
+      "source": "cl-smooth",
+      "target": "az",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "Magic Hour (2005)",
+      "metadata": {
+        "songs": [
+          "Magic Hour"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Az-magic-hour-lyrics"
+      ]
+    },
+    {
+      "id": "rel_755",
+      "source": "cl-smooth",
+      "target": "method-man",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2006,
+      "label": "They Say (2006)",
+      "metadata": {
+        "songs": [
+          "They Say"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Method-man-they-say-lyrics"
+      ]
+    },
+    {
+      "id": "rel_756",
+      "source": "nore",
+      "target": "french-montana",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2015,
+      "label": "Off the Rip (2015)",
+      "metadata": {
+        "songs": [
+          "Off the Rip"
+        ]
+      },
+      "sources": [
+        "https://genius.com/French-montana-off-the-rip-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Off the Rip (feat. Chinx & N.O.R.E.)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/e2/5b/66e25b21-7785-e8ec-57dd-49092d9071cb/mzaf_1445768304902954482.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b2/1f/88/b21f8829-9b04-0cd1-f0c6-2a37782780a7/00602547385222.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1444876513,
+        "release_year": 2015,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/66/e2/5b/66e25b21-7785-e8ec-57dd-49092d9071cb/mzaf_1445768304902954482.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_757",
+      "source": "nore",
+      "target": "big-pun",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "You Came Up (1998)",
+      "metadata": {
+        "songs": [
+          "You Came Up"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Big-pun-you-came-up-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "You Came Up (feat. Noreaga)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8d/b4/31/8db43173-61b4-7953-9de1-88086ec3f1fd/mzaf_7279802572916127658.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/23/32/0c/23320c08-21d4-ae54-3d04-c8c301a51a00/886447087275.jpg/100x100bb.jpg",
+        "itunes_track_id": 1441329419,
+        "release_year": 2018,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/69/f8/8e69f855-28fd-f05a-2ca8-49c4c5847686/mzaf_921612819938992487.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_758",
+      "source": "tragedy-khadafi",
+      "target": "capone-n-noreaga",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "T.O.N.Y. (Top of New York) (1997)",
+      "metadata": {
+        "songs": [
+          "T.O.N.Y. (Top of New York)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Capone-n-noreaga-tony-top-of-new-york-lyrics"
+      ]
+    },
+    {
+      "id": "rel_759",
+      "source": "foxy-brown",
+      "target": "capone-n-noreaga",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Bang Bang (2000)",
+      "metadata": {
+        "songs": [
+          "Bang Bang"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Capone-n-noreaga-bang-bang-lyrics"
+      ]
+    },
+    {
+      "id": "rel_760",
+      "source": "busta-rhymes",
+      "target": "capone-n-noreaga",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Driver’s Seat (1997)",
+      "metadata": {
+        "songs": [
+          "Driver’s Seat"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Capone-n-noreaga-drivers-seat-lyrics"
+      ]
+    },
+    {
+      "id": "rel_761",
+      "source": "tragedy-khadafi",
+      "target": "cormega",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2001,
+      "label": "They Forced My Hand (2001)",
+      "metadata": {
+        "songs": [
+          "They Forced My Hand"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Cormega-they-forced-my-hand-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "They Forced My Hand",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fd/b9/36/fdb93611-6535-9962-9d10-ee66ee1e7b33/mzaf_6191631728065448756.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a1/cb/f2/mzi.mdtiyrll.tif/100x100bb.jpg",
+        "itunes_track_id": 266054191,
+        "release_year": 2007,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fd/b9/36/fdb93611-6535-9962-9d10-ee66ee1e7b33/mzaf_6191631728065448756.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_762",
+      "source": "tragedy-khadafi",
+      "target": "havoc",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Parole Violators (1997)",
+      "metadata": {
+        "songs": [
+          "Parole Violators"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Capone-n-noreaga-parole-violators-lyrics"
+      ]
+    },
+    {
+      "id": "rel_763",
+      "source": "nature",
+      "target": "50-cent",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "Too Hot (2002)",
+      "metadata": {
+        "songs": [
+          "Too Hot"
+        ]
+      },
+      "sources": [
+        "https://genius.com/50-cent-too-hot-lyrics"
+      ]
+    },
+    {
+      "id": "rel_764",
+      "source": "nature",
+      "target": "az",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Love Is Love (1998)",
+      "metadata": {
+        "songs": [
+          "Love Is Love"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Az-love-is-love-lyrics"
+      ]
+    },
+    {
+      "id": "rel_765",
+      "source": "nature",
+      "target": "dr-dre",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2015,
+      "label": "Everyday (2015)",
+      "metadata": {
+        "songs": [
+          "Everyday"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Nas-everyday-lyrics"
+      ]
+    },
+    {
+      "id": "rel_766",
+      "source": "foxy-brown",
+      "target": "nicki-minaj",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2018,
+      "label": "Coco Chanel (2018)",
+      "metadata": {
+        "songs": [
+          "Coco Chanel"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Nicki-minaj-coco-chanel-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Coco Chanel (feat. Foxy Brown)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/81/73/7681733f-beaf-e2ba-6e6a-991b8fedac11/mzaf_2689206475515303598.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/67/a7/0767a745-34c4-7ddb-512a-4af4ddb03db4/18UMGIM36519.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1398477480,
+        "release_year": 2018,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/81/73/7681733f-beaf-e2ba-6e6a-991b8fedac11/mzaf_2689206475515303598.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_767",
+      "source": "foxy-brown",
+      "target": "jay-z",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "Ain’t No Nigga (1996)",
+      "metadata": {
+        "songs": [
+          "Ain’t No Nigga"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Jay-z-aint-no-nigga-lyrics"
+      ]
+    },
+    {
+      "id": "rel_768",
+      "source": "rakim",
+      "target": "canibus",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "I’ll Buss ’Em U Punish ’Em (2000)",
+      "metadata": {
+        "songs": [
+          "I’ll Buss ’Em U Punish ’Em"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Canibus-ill-buss-em-u-punish-em-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "I'll Buss ' Em U Punish ' Em",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/54/1d/93/541d9339-8c3d-cbb1-5043-271de059fef3/mzaf_15307741423177629471.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a8/ce/54/a8ce5448-2f54-a94e-1c81-bbfa0064b4b1/00601215905526.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1442856642,
+        "release_year": 2000,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/54/1d/93/541d9339-8c3d-cbb1-5043-271de059fef3/mzaf_15307741423177629471.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_769",
+      "source": "canibus",
+      "target": "pharoahe-monch",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "Hell (1999)",
+      "metadata": {
+        "songs": [
+          "Hell"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Pharoahe-monch-hell-lyrics"
+      ]
     }
   ],
   "collectives": [
@@ -11496,7 +15402,10 @@
       "members": [
         "puff-daddy",
         "biggie",
-        "lil-kim"
+        "lil-kim",
+        "mase",
+        "black-rob",
+        "craig-mack"
       ]
     },
     {
@@ -11830,6 +15739,74 @@
       "name": "Raider Klan",
       "members": [
         "denzel-curry"
+      ]
+    },
+    {
+      "id": "ditc",
+      "name": "D.I.T.C.",
+      "members": [
+        "lord-finesse",
+        "diamond-d",
+        "big-l",
+        "oc",
+        "fat-joe",
+        "buckwild",
+        "showbiz-and-ag"
+      ]
+    },
+    {
+      "id": "the-firm",
+      "name": "The Firm",
+      "members": [
+        "nas",
+        "az",
+        "foxy-brown",
+        "cormega",
+        "nature"
+      ]
+    },
+    {
+      "id": "def-squad",
+      "name": "Def Squad",
+      "members": [
+        "erick-sermon",
+        "redman",
+        "keith-murray"
+      ]
+    },
+    {
+      "id": "boot-camp",
+      "name": "Boot Camp Clik",
+      "members": [
+        "boot-camp-clik",
+        "buckshot",
+        "black-moon",
+        "smif-n-wessun",
+        "heltah-skeltah"
+      ]
+    },
+    {
+      "id": "gang-starr-foundation",
+      "name": "Gang Starr Foundation",
+      "members": [
+        "gang-starr",
+        "guru",
+        "dj-premier",
+        "big-shug",
+        "jeru-the-damaja",
+        "group-home",
+        "mop"
+      ]
+    },
+    {
+      "id": "native-tongues",
+      "name": "Native Tongues",
+      "members": [
+        "a-tribe-called-quest",
+        "q-tip",
+        "phife-dawg",
+        "ali-shaheed-muhammad",
+        "de-la-soul"
       ]
     }
   ]
