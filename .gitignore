@@ -24,3 +24,9 @@ CLAUDE.md
 *.pack
 *.pack.old
 *.eslintcache
+
+# Phase 0 scale-test screenshots
+hiphop-tree-frontend/scale-screenshots/
+
+# Release 1 review screenshots
+hiphop-tree-frontend/release1-screenshots/

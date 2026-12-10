@@ -68,6 +68,11 @@ expect(archPhoto, 'border-width', S.NODE_KINDS.architect.ringWidth, 'Verified Ar
 // A photo must not replace a hub's frame (the legend promises a thick gold frame)
 if (!S.PHOTO_OK.includes('[!isHub]')) fail(`photo ring rule '${S.PHOTO_OK}' also matches hubs and would replace their gold frame`);
 
+// Unknown era: no ring (the popover says so); a connection filter hides lines without moving anything
+expect(S.ERA_UNKNOWN.selector, 'border-opacity', S.ERA_UNKNOWN.ringOpacity, 'unknown-era ring');
+if (idx(S.ERA_UNKNOWN.selector) > idx(S.NODE_KINDS.selected.selector)) fail('the unknown-era rule comes after node:selected, so a selected unknown-era artist would get no ring');
+expect('edge.filtered-out', 'display', 'none', 'connection filter');
+
 // ── Ordering: later rules win in Cytoscape ──
 const selected = idx(S.NODE_KINDS.selected.selector);
 for (const sel of ['node[photo]', S.PHOTO_OK, archPhoto, S.NODE_KINDS.architect.selector, S.NODE_KINDS.deepCut.selector, S.NODE_KINDS.hub.selector]) {

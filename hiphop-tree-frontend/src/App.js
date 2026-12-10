@@ -24,7 +24,7 @@ const GameModeManager = lazy(() => import('./GameModeManager'));
 
 // Graph cache version: bump it whenever graph.json changes. It invalidates the localStorage graph
 // cache (check and store below) and the saved node positions in GraphView.
-const GRAPH_CACHE_VERSION = '18';
+const GRAPH_CACHE_VERSION = '19';
 
 // Auto-detect API URL based on environment
 const API = process.env.REACT_APP_API_URL ||
@@ -152,34 +152,36 @@ export default function App() {
   // initialized before the closure that calls it is registered.
   // (Referencing a const before its declaration is a TDZ violation.)
   const prefetchImages = async (data) => {
-    // Build payload: include wikidataId from metadata when available
-    const payload = data.artists.map(a => ({
-      id:         a.id,
-      name:       a.name,
-      wikidataId: a.metadata?.wikidataId || null,
-    }));
+    // Best-connected artists first (the hubs of the map get their photos first), then in chunks of 50
+    // (the server's MAX_BATCH_SIZE), two requests at a time
+    const degree = {};
+    data.relationships.forEach(r => { degree[r.source] = (degree[r.source] || 0) + 1; degree[r.target] = (degree[r.target] || 0) + 1; });
+    const payload = [...data.artists]
+      .sort((a, b) => (degree[b.id] || 0) - (degree[a.id] || 0))
+      .map(a => ({ id: a.id, name: a.name, wikidataId: a.metadata?.wikidataId || null }));
 
-    // Process in chunks of 20 so we don't hammer the server with one giant request
-    const CHUNK = 20;
-    for (let i = 0; i < payload.length; i += CHUNK) {
-      const chunk = payload.slice(i, i + CHUNK);
-      try {
-        const res = await axios.post(`${API}/wiki-image-batch`, { artists: chunk });
-        const results = res.data?.results || {};
-        // Proxy every returned URL through the backend to avoid CORS issues
-        const proxied = {};
-        Object.entries(results).forEach(([id, url]) => {
-          proxied[id] = `${API}/proxy-image?url=${encodeURIComponent(url)}`;
-        });
-        setArtistImages(prev => ({ ...prev, ...proxied }));
-      } catch (e) {
-        console.warn('[prefetchImages] Batch chunk failed:', e.message);
+    const CHUNK = 50;
+    const PARALLEL = 2;
+    const chunks = [];
+    for (let i = 0; i < payload.length; i += CHUNK) chunks.push(payload.slice(i, i + CHUNK));
+    const worker = async () => {
+      while (chunks.length) {
+        const chunk = chunks.shift();
+        try {
+          const res = await axios.post(`${API}/wiki-image-batch`, { artists: chunk });
+          const results = res.data?.results || {};
+          // Proxy every returned URL through the backend to avoid CORS issues
+          const proxied = {};
+          Object.entries(results).forEach(([id, url]) => {
+            proxied[id] = `${API}/proxy-image?url=${encodeURIComponent(url)}`;
+          });
+          setArtistImages(prev => ({ ...prev, ...proxied }));
+        } catch (e) {
+          console.warn('[prefetchImages] Batch chunk failed:', e.message);
+        }
       }
-      // Brief pause between chunks so we don't overwhelm external APIs
-      if (i + CHUNK < payload.length) {
-        await new Promise(r => setTimeout(r, 300));
-      }
-    }
+    };
+    await Promise.all(Array.from({ length: PARALLEL }, worker));
   };
 
   // ── Graph fetch with caching and performance monitoring ─────

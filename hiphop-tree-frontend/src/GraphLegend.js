@@ -4,7 +4,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import {
   LEGEND_GOLD, PLACEHOLDER_FILL, PHOTO_BACKGROUND, COLLECTIVE_GLOW_COLOR, TYPE_COLORS, ERA_COLORS,
-  NODE_BORDER, NODE_KINDS, PULSE, EDGE, AUDIO_EDGE, STATE_OPACITY, CONNECTIONS, edgeWidth, eraColor,
+  NODE_BORDER, NODE_KINDS, PULSE, EDGE, AUDIO_EDGE, STATE_OPACITY, CONNECTIONS, OVERVIEW, ERA_UNKNOWN,
+  edgeWidth, eraColor,
 } from './graph-styles';
 
 export { CONNECTIONS };
@@ -202,7 +203,7 @@ const LegendPopover = React.forwardRef(function LegendPopover({ eras, onClose },
           <ul>
             <Row swatch={<NodeSwatch ring={ERA_COLORS['2010s']} />}>Each circle is an artist; the photo ring shows their era ({eras.join(', ')}).</Row>
             <Row swatch={<NodeSwatch ring={ERA_COLORS['90s']} fill={ERA_COLORS['90s']} ringWidth={NODE_BORDER.base} ringOpacity={NODE_BORDER.baseOpacity} plain />}>Solid dot in the era colour: no photo available.</Row>
-            <Row swatch={<NodeSwatch ring={ERA_COLORS.default} />}>Grey ring: {ERA_COLORS['2020s'] ? 'era not recorded' : '2020s, or era not recorded'}.</Row>
+            <Row swatch={<NodeSwatch ring={ERA_COLORS.default} ringOpacity={ERA_UNKNOWN.ringOpacity} />}>No ring: era not recorded.</Row>
             <Row swatch={<span className="lg-sizes"><NodeSwatch ring={ERA_COLORS['90s']} size={14} /><NodeSwatch ring={ERA_COLORS['90s']} size={22} /></span>}>Bigger circle = more connections.</Row>
             <Row swatch={<NodeSwatch {...kindProps(PR)} />}>{PR.ringStyle === 'solid' ? 'Plain gold ring, no pulse' : `${ring(PR)[0].toUpperCase()}${ring(PR).slice(1)}gold ring`}: a producer, placed on the outer ring.</Row>
             <Row swatch={<NodeSwatch {...kindProps(HUB)} plain fill={ERA_COLORS['90s']} size={26} />}>{HUB.shape === 'round-rectangle' ? 'Rounded square' : 'Large circle'} with a thick gold frame: a collective or label hub (e.g. TDE).</Row>
@@ -227,9 +228,11 @@ const LegendPopover = React.forwardRef(function LegendPopover({ eras, onClose },
         <section>
           <h3>How to use the bar</h3>
           <ul>
-            <Row swatch={<Glyph>✓</Glyph>}>Click a connection type to show only those links; the map rearranges (a few seconds).</Row>
+            <Row swatch={<Glyph>✓</Glyph>}>Click a connection type to show only those lines; nothing moves.</Row>
             <Row swatch={<Glyph>↺</Glyph>}>One type at a time: picking another replaces it. All or Reset brings back the full map.</Row>
             <Row swatch={<Glyph>ⓘ</Glyph>}>Era and Highlights are a key to the colours, not filters.</Row>
+            <Row swatch={<Glyph>🔍</Glyph>}>Zoomed out, every artist stays at least {OVERVIEW.minNodePx}px and only Verified Architects and hubs are labelled.</Row>
+            <Row swatch={<Glyph>📱</Glyph>}>On a phone the map opens zoomed in; pinch out to see all of it.</Row>
           </ul>
         </section>
         <section>

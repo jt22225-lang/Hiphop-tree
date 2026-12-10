@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // npm run layout [-- --seeds 1,2,3] [-- --no-build]     generate candidate layouts
 // npm run layout -- --use <seed>                         ship one: write src/layout-positions.json
+// npm run layout -- --restamp                            GRAPH_CACHE_VERSION bumped for a change that keeps the
+//                                                        layout (graph hash unchanged, e.g. era/bio edits): restamp
 //
 // Generate: builds the app (with REACT_APP_IGNORE_PRECOMPUTED_LAYOUT=true, so it runs Cola instead of
 // loading the shipped layout), opens it in headless Chrome, clicks Enter and lets the normal "All"
@@ -34,6 +36,7 @@ const argValue = name => (args.includes(name) ? args[args.indexOf(name) + 1] : n
 const SEEDS = (argValue('--seeds') || '1,2,3').split(',').map(s => parseInt(s, 10)).filter(Number.isFinite);
 const SKIP_BUILD = args.includes('--no-build');
 const USE = argValue('--use');
+const RESTAMP = args.includes('--restamp');
 
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
@@ -70,6 +73,23 @@ function useCandidate(seed) {
   const body = Object.entries(positions).map(([id, p]) => `    ${JSON.stringify(id)}: [${p[0]}, ${p[1]}]`).join(',\n');
   fs.writeFileSync(lib.LAYOUT_PATH, `{\n${head},\n  "positions": {\n${body}\n  }\n}\n`);
   console.log(`Wrote src/layout-positions.json from seed ${seed}: ${visible.length} artists, GRAPH_CACHE_VERSION '${version}'`);
+}
+
+// ── --restamp: the version moved but the layout still fits (same drawn artists, edges, collectives) ──
+// Rewrites only the graphCacheVersion line; refuses when the graph hash or the artist set differ.
+function restamp() {
+  const raw = fs.readFileSync(lib.LAYOUT_PATH, 'utf8'); const layout = JSON.parse(raw);
+  const graph = JSON.parse(fs.readFileSync(lib.GRAPH_PATH, 'utf8')); const hidden = lib.hiddenIds();
+  const nowHash = lib.graphHash(graph, hidden); const visible = lib.visibleIds(graph, hidden);
+  if (layout.graphHash !== nowHash) throw new Error(`layout-positions.json is for graph ${layout.graphHash}, graph.json is now ${nowHash}: the layout has to be regenerated (npm run layout)`);
+  const missing = visible.filter(id => !layout.positions[id]);
+  if (missing.length) throw new Error(`no stored position for: ${missing.join(', ')}; regenerate the layout`);
+  const version = lib.graphCacheVersion();
+  if (layout.graphCacheVersion === version) { console.log(`layout-positions.json is already stamped '${version}'`); return; }
+  const line = `  "graphCacheVersion": ${JSON.stringify(layout.graphCacheVersion)},`;
+  if (raw.split('\n').filter(l => l === line).length !== 1) throw new Error('unexpected file format; regenerate with --use');
+  fs.writeFileSync(lib.LAYOUT_PATH, raw.replace(line, `  "graphCacheVersion": ${JSON.stringify(version)},`));
+  console.log(`Restamped src/layout-positions.json '${layout.graphCacheVersion}' -> '${version}' (graph ${nowHash}, ${visible.length} artists, positions unchanged)`);
 }
 
 // ── Generate candidates ──────────────────────────────────────────────────────
@@ -224,6 +244,7 @@ async function generate() {
 }
 
 (async () => {
-  if (USE) useCandidate(parseInt(USE, 10));
+  if (RESTAMP) restamp();
+  else if (USE) useCandidate(parseInt(USE, 10));
   else await generate();
 })().catch(err => { console.error(err.message || err); process.exit(1); });

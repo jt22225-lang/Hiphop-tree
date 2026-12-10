@@ -64,7 +64,7 @@ export const NODE_KINDS = {
 };
 
 export const PULSE = {
-  legendOpacity:    0.22,  // gold overlay pulse on Verified Architects
+  legendOpacity:    0.22,  // gold glow behind Verified Architects
   deepCutOpacity:   0.18,  // purple overlay on Deep Cuts: fades in once (2.4 s after load), then stays
 };
 
@@ -83,7 +83,23 @@ export const AUDIO_EDGE = { width: 14, opacity: 1, keepDashes: true, mentorDash:
 // overlay is a square), the Deep Cut tint is a fixed stylesheet value, and both go out with the rest of
 // the node when it fades (selection, hover, collective focus). GraphView keeps the Architect pulse off
 // faded nodes.
-export const OVERLAY = { shape: 'ellipse', deepCutTintStatic: true, quietWhenFaded: true };
+// legendGlowStatic: the Architect glow is a fixed stylesheet value too. The old pulse re-animated the 16
+// Architects every second to the value they already had (invisible), restyling them every frame forever.
+export const OVERLAY = { shape: 'ellipse', deepCutTintStatic: true, legendGlowStatic: true, quietWhenFaded: true };
+
+// Overview (fitted) zoom: at 500 artists the fitted map draws nodes at a few px. These keep it legible.
+export const OVERVIEW = {
+  narrowPx:        640,  // graph width below this counts as a phone
+  minNodePx:       14,   // desktop: never draw a node smaller than this on screen
+  minNodePxPhone:  6,    // phone, pinched out: smaller, or 500 nodes would pile on top of each other
+  labelPx:         12,   // desktop: Verified Architect and hub labels stay this big when zoomed out
+  phoneStartNodePx: 16,  // phone: open zoomed in until a typical node is this big
+  antsMinDashPx:   3,    // mentorship "marching ants" run only when a dash is at least this long on screen
+};
+
+// Era not recorded: no coloured ring at all (a grey ring read as the 2020s pink to red-green colour-blind
+// viewers). Architects, producers, Deep Cuts and hubs keep their own rings.
+export const ERA_UNKNOWN = { selector: 'node[?photoOk][!era][!isLegend][!isProducer][!isDeepCut][!isHub]', ringOpacity: 0 };
 
 export const STATE_OPACITY = {
   faded:          0.1,   // click: everything outside the clicked artist's neighbourhood
@@ -157,7 +173,8 @@ export function cyStylesheet() {
       'border-width': k.architect.ringWidth, 'border-color': k.architect.ring, 'border-opacity': 1,
       ...(k.architect.ringStyle !== 'solid' ? { 'border-style': k.architect.ringStyle } : {}),
       'font-size': 15, 'font-weight': 700, 'text-outline-width': 3,
-      'overlay-color': LEGEND_GOLD, 'overlay-padding': 4, 'overlay-opacity': 0,
+      'overlay-color': LEGEND_GOLD, 'overlay-padding': 4,
+      'overlay-opacity': OVERLAY.legendGlowStatic ? PULSE.legendOpacity : 0,
       ...(OVERLAY.shape ? { 'overlay-shape': OVERLAY.shape } : {}),
       'z-index': 10, 'min-zoomed-font-size': 4,
     } },
@@ -186,6 +203,7 @@ export function cyStylesheet() {
     { selector: `${PHOTO_OK}${k.architect.selector.slice(4)}`, style: {
       'border-width': k.architect.ringWidth, 'border-color': k.architect.ring,
     } },
+    { selector: ERA_UNKNOWN.selector, style: { 'border-opacity': ERA_UNKNOWN.ringOpacity } },
     { selector: 'edge', style: {
       'line-color': 'data(color)', 'target-arrow-color': 'data(color)',
       'target-arrow-shape': EDGE.arrowShape, 'arrow-scale': EDGE.arrowScale, 'curve-style': 'bezier',
@@ -231,6 +249,9 @@ export function cyStylesheet() {
       style: { 'transition-duration': '0s' } },
 
     ...(OVERLAY.quietWhenFaded ? [{ selector: 'node.faded, node.hover-faded, node.collective-dim', style: { 'overlay-opacity': 0 } }] : []),
+
+    // Connection filter: the other types are hidden, nothing moves (no layout run)
+    { selector: 'edge.filtered-out', style: { 'display': 'none' } },
 
     // ── 4. Timeline ──
     { selector: 'edge.year-faded', style: { 'opacity': STATE_OPACITY.yearFaded } },

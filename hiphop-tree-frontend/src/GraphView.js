@@ -7,11 +7,20 @@ import DEFAULT_LAYOUT from './layout-positions.json';
 import HIDDEN_IDS from './hidden-artist-ids.json';
 // Verified Architects: one list shared with App.js (Deep Cut detection) and Sidebar.js
 import { LEGEND_IDS } from './architect-ids';
+// Outer-ring producers: one list shared with any script that needs it
+import { PRODUCER_PERIMETER_IDS } from './producer-ids';
 // Colours, widths and sizes shared with the legend bar and popover (GraphLegend.js)
 import {
   LEGEND_GOLD, PRODUCER_COLOR, DEEP_CUT_COLOR, FALLBACK_EDGE_COLOR, TYPE_COLORS, ERA_COLORS, NODE_SIZE,
-  NODE_KINDS, PULSE, OVERLAY, edgeWidth, cyStylesheet,
+  NODE_KINDS, PULSE, OVERLAY, OVERVIEW, EDGE, edgeWidth, cyStylesheet,
 } from './graph-styles';
+
+// An artist plus the lines on screen and the artists at their other ends (a connection filter hides the
+// other types; those don't count as neighbours)
+const visibleNeighbourhood = node => {
+  const lines = node.connectedEdges().not('.filtered-out');
+  return node.union(lines).union(lines.connectedNodes());
+};
 
 // Faded nodes (selection, hover, collective focus) lose their glow: the Architect pulse is an animated
 // override, so stop it and drop it on those nodes; the stylesheet then keeps their overlay at 0
@@ -37,18 +46,8 @@ const MIN_SIZE     = NODE_SIZE.min;
 const LEGEND_BOOST = NODE_SIZE.legendBoost;
 
 // ── Producer Perimeter ───────────────────────────────────────
-// All nodes that are Legends OR have role='producer' are initially
-// positioned on the outer ring as gravity wells around the central
-// rappers. All nodes are now freely draggable and can be repositioned.
-const PRODUCER_PERIMETER_IDS = new Set([
-  ...LEGEND_IDS,
-  // Additional producers in graph (non-legend but role=producer)
-  'havoc', 'q-tip', 'dj-quik', 'dj-muggs', 'daz-dillinger',
-  'dj-mustard', 'swizz-beatz', 'hit-boy', 'kal-banx', 'dj-paul',
-  'metro-boomin', 'organized-noize', '9th-wonder',
-  'daringer', 'beat-butcha',  // Griselda sonic architects
-  // punch is already in LEGEND_IDS — listed here for clarity
-]);
+// PRODUCER_PERIMETER_IDS (src/producer-ids.js): Architects + producers, pinned on the outer ring as
+// gravity wells around the rappers. All nodes stay draggable.
 
 
 // ── Hidden Artists ───────────────────────────────────────────
@@ -125,7 +124,8 @@ export default function GraphView({
   const pulseRef             = useRef(null);
   const mentorFlowRef        = useRef(null);   // rAF handle for marching ants
   const dashOffsetRef        = useRef(0);       // persists offset across restarts
-  const activeMentorEdgesRef = useRef(null);    // which mentor edges are currently animated
+  const activeMentorEdgesRef = useRef(null);
+  const hoverClearRef        = useRef(null);    // deferred hover clear (see the hover handlers)    // which mentor edges are currently animated
 
   // ── Colored-initial canvas avatar ────────────────────────
   // Like a 45rpm label with the artist initial stamped on it —
@@ -230,9 +230,18 @@ export default function GraphView({
     activeMentorEdgesRef.current = edges;
     let lastDashTime = 0;
     const DASH_MS    = 1000 / 18;  // ~18fps — gentle on CPU
+    // Every step restyles these lines and redraws the whole graph, so step only when it can be seen:
+    // a dash at least OVERVIEW.antsMinDashPx long on screen (at the fitted overview it is ~0.2px), the tab
+    // visible, and no reduced-motion preference (the dashes stay, still)
+    const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)');
+    const visible = () => {
+      const cy = edges.cy();
+      return !cy.destroyed() && !document.hidden && !reducedMotion?.matches
+        && cy.zoom() * EDGE.mentorDash[0] >= OVERVIEW.antsMinDashPx;
+    };
     const animateDash = (timestamp) => {
       if (!mentorFlowRef.current) return;
-      if (timestamp - lastDashTime >= DASH_MS) {
+      if (timestamp - lastDashTime >= DASH_MS && visible()) {
         dashOffsetRef.current -= 2;
         lastDashTime = timestamp;
         activeMentorEdgesRef.current?.style('line-dash-offset', dashOffsetRef.current);
@@ -298,8 +307,7 @@ export default function GraphView({
     if (!focusedCollective) {
       cy.batch(() => cy.elements().removeClass('collective-dim collective-glow'));
       // Restore full mentor-edge marching ants
-      const allMentorEdges = cy.edges('[?isMentorEdge]');
-      startMarchingAnts(allMentorEdges);
+      startMarchingAnts(cy.edges('[?isMentorEdge]').not('.filtered-out'));
       return;
     }
 
@@ -321,7 +329,7 @@ export default function GraphView({
     quietFadedGlows(cy);
 
     // ── Selective marching ants — only within the collective ─
-    const collectiveMentorEdges = memberEdges.filter('[?isMentorEdge]');
+    const collectiveMentorEdges = memberEdges.filter('[?isMentorEdge]').not('.filtered-out');
     if (collectiveMentorEdges.length > 0) startMarchingAnts(collectiveMentorEdges);
 
     // ── Frame the collective ─────────────────────────────────
@@ -335,7 +343,7 @@ export default function GraphView({
     }
   }, [focusedCollective, data]); // eslint-disable-line
 
-  // ── Full rebuild when data / filter changes ──────────────
+  // ── Full rebuild when the data changes (a connection filter no longer rebuilds: see below) ──
   useEffect(() => {
     if (!data || !containerRef.current) return;
 
@@ -347,7 +355,6 @@ export default function GraphView({
     const degrees = {};
     data.artists.forEach(a => { degrees[a.id] = 0; });
     data.relationships.forEach(r => {
-      if (filter !== 'all' && r.type !== filter) return;
       degrees[r.source] = (degrees[r.source] || 0) + 1;
       degrees[r.target] = (degrees[r.target] || 0) + 1;
     });
@@ -411,7 +418,6 @@ export default function GraphView({
     data.relationships.forEach(r => {
       // Skip relationships involving hidden artists
       if (HIDDEN_ARTIST_IDS.has(r.source) || HIDDEN_ARTIST_IDS.has(r.target)) return;
-      if (filter !== 'all' && r.type !== filter) return;
       const isLegendEdge    = LEGEND_IDS.has(r.source) || LEGEND_IDS.has(r.target);
       const isMentorEdge    = r.type === 'mentorship';
       // Year-based visibility on initial render
@@ -660,12 +666,9 @@ export default function GraphView({
     });
 
     // ── Layout: precomputed positions, or Cola physics ───────
-    // The "All" graph uses the shipped positions (same graph cache version, every node present): no
-    // WebCoLa run and no settling animation. Filtered graphs, another version or any missing node run
-    // Cola exactly as before.
-    const presetPositions = filter === 'all'
-      ? precomputedPositions(layoutVersion, cy.nodes().map(n => n.id()))
-      : null;
+    // The graph uses the shipped positions (same graph cache version, every node present): no WebCoLa
+    // run and no settling animation. Another version or any missing node runs Cola as before.
+    const presetPositions = precomputedPositions(layoutVersion, cy.nodes().map(n => n.id()));
     let layoutFinished = false; // layoutstop handled; later stop() calls must do nothing
     let imagesApplied = false; // once per Cytoscape instance
     const applyImagesOnce = () => {
@@ -761,6 +764,14 @@ export default function GraphView({
         console.warn('Node fit failed, attempting full fit:', e);
         cy.fit(undefined, 80);
       }
+      // Phones: fitting ~500 artists into a phone draws them at ~1px, so open zoomed in on the middle
+      // until a typical node is OVERVIEW.phoneStartNodePx (zoomed out, nodes draw at 8x their base size)
+      if (cy.width() < OVERVIEW.narrowPx) {
+        const bases = cy.nodes().map(n => n.data('size')).sort((a, b) => a - b);
+        const level = OVERVIEW.phoneStartNodePx / (8 * bases[Math.floor(bases.length / 2)]);
+        if (level > cy.zoom()) cy.zoom({ level, renderedPosition: { x: cy.width() / 2, y: cy.height() / 2 } });
+      }
+
       // Unlock the viewport — both zoom and pan must be explicitly re-enabled
       cy.autolock(false);
       cy.userZoomingEnabled(true);
@@ -838,8 +849,9 @@ export default function GraphView({
         { duration: 950, easing: 'ease-in-out', complete: () => { pulseExpanding = !pulseExpanding; } }
       );
     };
-    const firstPulseTimeout = setTimeout(runPulse, 1800);
-    pulseRef.current = setInterval(runPulse, 1000);
+    // Static glow (OVERLAY.legendGlowStatic): no timers, nothing restyled while the map sits idle
+    const firstPulseTimeout = OVERLAY.legendGlowStatic ? null : setTimeout(runPulse, 1800);
+    if (!OVERLAY.legendGlowStatic) pulseRef.current = setInterval(runPulse, 1000);
 
     // ── Deep Cut Purple Pulse Animation ───────────────────
     // Slower, subtler than the legend pulse — like a vinyl
@@ -862,8 +874,7 @@ export default function GraphView({
     // ── Mentorship "Marching Dashes" Flow Animation ───────
     // Delegated to startMarchingAnts() so the collective-focus
     // effect can seamlessly switch the target edge set.
-    const mentorEdges = cy.edges('[?isMentorEdge]');
-    startMarchingAnts(mentorEdges);
+    startMarchingAnts(cy.edges('[?isMentorEdge]'));
 
     // ── Node interactions ──────────────────────────────────
     cy.on('tap', 'node', evt => {
@@ -880,11 +891,11 @@ export default function GraphView({
       }
       // Selected ring (also when the tap came from search or the sidebar, which emit 'tap'), then the
       // artist + its connections stay bright and everything else, lines included, fades
-      const nbhd = node.closedNeighborhood();
+      const nbhd = visibleNeighbourhood(node);
       cy.batch(() => {
         cy.$(':selected').not(node).unselect();
         node.select();
-        cy.elements().removeClass('faded highlighted');
+        cy.$('.faded, .highlighted').removeClass('faded highlighted');
         nbhd.addClass('highlighted');
         cy.elements().not(nbhd).addClass('faded');
       });
@@ -893,7 +904,7 @@ export default function GraphView({
 
     cy.on('tap', evt => {
       if (evt.target === cy) {
-        cy.batch(() => cy.elements().removeClass('faded highlighted'));
+        cy.batch(() => cy.$('.faded, .highlighted').removeClass('faded highlighted'));
         onNodeSelect(null);
         // Also exit collective focus if active
         if (onCollectiveReset) onCollectiveReset();
@@ -927,7 +938,7 @@ export default function GraphView({
       // Highlight the tapped edge + its endpoint nodes
       const lit = edge.union(edge.connectedNodes());
       cy.batch(() => {
-        cy.elements().removeClass('faded highlighted');
+        cy.$('.faded, .highlighted').removeClass('faded highlighted');
         lit.addClass('highlighted');
         cy.elements().not(lit).addClass('faded');
       });
@@ -941,20 +952,37 @@ export default function GraphView({
     //
     // We use a separate class pair (hover-faded / hover-highlighted)
     // so hover and click-selection can coexist independently.
+    // Moving from one artist to the next changes only the difference between their neighbourhoods; the
+    // full fade-everything pass runs once when hovering starts and once when it ends (deferred a moment,
+    // so going straight to the next artist doesn't clear and redo the whole graph).
+    let hoverSet = null;
+    const clearHover = () => {
+      hoverClearRef.current = null;
+      if (!hoverSet || cy.destroyed()) return;
+      cy.batch(() => cy.$('.hover-faded, .hover-highlighted').removeClass('hover-faded hover-highlighted'));
+      hoverSet = null;
+    };
     cy.on('mouseover', 'node', evt => {
       containerRef.current.style.cursor = 'pointer';
-      const hoveredNode = evt.target;
-      const neighborhood = hoveredNode.closedNeighborhood(); // node + its edges + their other endpoints
+      if (hoverClearRef.current) { clearTimeout(hoverClearRef.current); hoverClearRef.current = null; }
+      const next = visibleNeighbourhood(evt.target);
       cy.batch(() => {
-        cy.elements().not(neighborhood).addClass('hover-faded');
-        neighborhood.removeClass('hover-faded').addClass('hover-highlighted');
+        if (!hoverSet) {
+          cy.elements().not(next).addClass('hover-faded');
+          next.addClass('hover-highlighted');
+        } else {
+          hoverSet.not(next).removeClass('hover-highlighted').addClass('hover-faded');
+          next.not(hoverSet).removeClass('hover-faded').addClass('hover-highlighted');
+        }
       });
+      hoverSet = next;
       quietFadedGlows(cy);
     });
 
     cy.on('mouseout', 'node', () => {
       containerRef.current.style.cursor = 'default';
-      cy.batch(() => cy.elements().removeClass('hover-faded hover-highlighted'));
+      if (hoverClearRef.current) clearTimeout(hoverClearRef.current);
+      hoverClearRef.current = setTimeout(clearHover, 120);
     });
 
     // ── Zoom-responsive node scaling ──────────────────────────
@@ -968,22 +996,43 @@ export default function GraphView({
     //   z=0.5 → target=160 → 50px nodes render at ~80px  (3.2×)
     //   z=0.2 → target=400 → capped at 8× base (400px model)
     //   z=0.05 → floor: max(50, 1600) capped at 8× base
+    // Overview legibility (OVERVIEW in graph-styles.js): never draw a node below OVERVIEW.minNodePx on
+    // screen (minNodePxPhone on a narrow graph), and on desktop keep Verified Architect and hub labels
+    // OVERVIEW.labelPx tall when zoomed out, as anchors.
+    const applyZoomSizing = () => {
+      if (cy.destroyed()) return;
+      const zoom = cy.zoom();
+      const z = Math.max(0.05, zoom);
+      const targetSize = Math.max(50, 80 / z);
+      const narrow = cy.width() < OVERVIEW.narrowPx;
+      const minModel = (narrow ? OVERVIEW.minNodePxPhone : OVERVIEW.minNodePx) / zoom;
+      const anchors = cy.nodes('[?isLegend], [?isHub]');
+      cy.batch(() => {
+        cy.nodes().forEach(node => {
+          const base = node.data('size');
+          // Cap at 8× to prevent runaway overlap at extreme zoom-out, then the on-screen minimum
+          const size = Math.max(minModel, Math.min(base * 8, Math.max(base, targetSize * (base / 50))));
+          node.style({ width: size, height: size });
+        });
+        if (!narrow && zoom < 1) {
+          anchors.style({
+            'font-size': Math.max(15, OVERVIEW.labelPx / zoom),
+            'text-outline-width': Math.max(3, 3 / zoom),
+            'text-margin-y': Math.max(6, 4 / zoom),
+          });
+        } else {
+          anchors.removeStyle('font-size text-outline-width text-margin-y');
+        }
+      });
+    };
     let zoomRaf = null;
     cy.on('zoom', () => {
       if (zoomRaf) return;  // throttle to one pass per animation frame
-      zoomRaf = requestAnimationFrame(() => {
-        zoomRaf = null;
-        const z = Math.max(0.05, cy.zoom());
-        // targetSize for a 50px base node; all others scale proportionally
-        const targetSize = Math.max(50, 80 / z);
-        cy.nodes().forEach(node => {
-          const base = node.data('size');
-          // Cap at 8× to prevent runaway overlap at extreme zoom-out
-          const newSize = Math.min(base * 8, Math.max(base, targetSize * (base / 50)));
-          node.style({ width: newSize, height: newSize });
-        });
-      });
+      zoomRaf = requestAnimationFrame(() => { zoomRaf = null; applyZoomSizing(); });
     });
+    // The first fit can happen before this handler exists (the precomputed layout stops synchronously),
+    // so size once now; on a live site nodes otherwise stayed at their ~1px base size until the first zoom
+    applyZoomSizing();
 
     // ── Phase 28: Global Wheel Listener ──────────────────────
     // Attaching to the container was reliable only when the container was
@@ -1043,6 +1092,7 @@ export default function GraphView({
 
     return () => {
       if (zoomRaf) cancelAnimationFrame(zoomRaf);
+      if (hoverClearRef.current) { clearTimeout(hoverClearRef.current); hoverClearRef.current = null; }
       clearTimeout(firstPulseTimeout);
       if (pulseRef.current)      { clearInterval(pulseRef.current);           pulseRef.current      = null; }
       if (mentorFlowRef.current) { cancelAnimationFrame(mentorFlowRef.current); mentorFlowRef.current = null; }
@@ -1054,7 +1104,19 @@ export default function GraphView({
       cy.destroy();
       cyInstance.current = null;
     };
-  }, [data, filter]); // eslint-disable-line
+  }, [data]); // eslint-disable-line
+
+  // ── Connection filter: hide the other line types; nothing moves, no layout runs ──
+  // (Declared after the rebuild so a new graph gets the current filter.)
+  useEffect(() => {
+    const cy = cyInstance.current;
+    if (!cy || cy.destroyed()) return;
+    cy.batch(() => {
+      cy.edges('.filtered-out').removeClass('filtered-out');
+      if (filter !== 'all') cy.edges().filter(e => e.data('type') !== filter).addClass('filtered-out');
+    });
+    if (!focusedCollective) startMarchingAnts(cy.edges('[?isMentorEdge]').not('.filtered-out'));
+  }, [filter, data]); // eslint-disable-line
 
   // tabIndex={-1}: makes the div programmatically focusable (cy.container().focus() works)
   // without adding it to the keyboard tab order.
