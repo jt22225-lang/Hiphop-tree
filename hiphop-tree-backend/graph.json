@@ -1594,9 +1594,14 @@
       "vault_status": "Signed Physical Copy",
       "metadata": {
         "wikidataId": "Q2113673",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Protoje"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Protoje",
+        "eraSources": [
+          "https://en.wikipedia.org/wiki/Protoje"
+        ]
       },
-      "weight": 1
+      "weight": 1,
+      "era": "2010s",
+      "region": "Caribbean"
     },
     {
       "id": "malice",
@@ -1608,9 +1613,15 @@
       "vault_status": "Signed Physical Copy",
       "metadata": {
         "wikidataId": "Q16214109",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Malice_(rapper)"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Malice_(rapper)",
+        "eraSources": [
+          "https://en.wikipedia.org/wiki/Malice_(rapper)",
+          "https://en.wikipedia.org/wiki/Clipse"
+        ]
       },
-      "weight": 1
+      "weight": 1,
+      "era": "2000s",
+      "region": "East Coast"
     },
     {
       "id": "isaiah-rashad",
@@ -1622,9 +1633,14 @@
       "vault_status": "Signed Physical Copy",
       "metadata": {
         "wikidataId": "Q16199520",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Isaiah_Rashad"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Isaiah_Rashad",
+        "eraSources": [
+          "https://en.wikipedia.org/wiki/Isaiah_Rashad"
+        ]
       },
-      "weight": 2
+      "weight": 2,
+      "era": "2010s",
+      "region": "South"
     },
     {
       "id": "knucks",
@@ -1650,9 +1666,14 @@
       "vault_status": "Signed Physical Copy",
       "metadata": {
         "wikidataId": "Q27733794",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Westside_Gunn"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Westside_Gunn",
+        "eraSources": [
+          "https://en.wikipedia.org/wiki/Westside_Gunn"
+        ]
       },
-      "weight": 3
+      "weight": 3,
+      "era": "2010s",
+      "region": "East Coast"
     },
     {
       "id": "jid",
@@ -1664,9 +1685,14 @@
       "vault_status": "Signed Physical Copy",
       "metadata": {
         "wikidataId": "Q29588830",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/JID"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/JID",
+        "eraSources": [
+          "https://en.wikipedia.org/wiki/JID"
+        ]
       },
-      "weight": 2
+      "weight": 2,
+      "era": "2010s",
+      "region": "Atlanta"
     },
     {
       "id": "top-dawg",

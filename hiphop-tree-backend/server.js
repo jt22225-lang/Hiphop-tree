@@ -22,8 +22,9 @@ function sendUnavailable(res, err) {
 }
 const { dijkstra } = require('./algorithms/dijkstra');
 
-// /api/wiki-image-batch accepts at most this many entries: App.js prefetches in chunks of 20 (CHUNK)
-const MAX_BATCH_SIZE = 20;
+// /api/wiki-image-batch accepts at most this many entries: App.js prefetches in chunks of 50 (CHUNK),
+// two requests at a time
+const MAX_BATCH_SIZE = 50;
 
 // Lookup routes only serve artists in graph.json: match ?artistId, then the path segment as an id or exact name
 function findKnownArtist(nameOrId, artistId) {
@@ -148,7 +149,7 @@ app.get('/api/verify/genius', async (req, res) => {
 });
 
 // ── POST /api/wiki-image-batch ──────────────────────────────
-// Accepts { artists: [{ id?, name }] }, at most MAX_BATCH_SIZE entries (the frontend sends chunks of 20).
+// Accepts { artists: [{ id?, name }] }, at most MAX_BATCH_SIZE entries (the frontend sends chunks of 50).
 // Returns { results: { [id]: imageUrl }, count, fromCache, fetched, unknown, errors }.
 // Graph artists are cached in memory and Supabase under their graph id, with their stored name and
 // identity, so request input never reaches a row. Names outside graph.json are looked up the same way
