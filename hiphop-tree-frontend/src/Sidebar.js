@@ -170,6 +170,19 @@ function CulturalImpactCard({ impact }) {
   return null;
 }
 
+// Short role names for a row that combines several relationships with one artist
+const ROLE_LABELS = {
+  co_founded: 'Co-founder', co_founder: 'Co-founder', member_of: 'Member', former_member: 'Former member',
+  signed_to: 'Signed', discovered_by: 'Discovered', mentored_by: 'Mentored', introduced_by: 'Introduced',
+  influenced: 'Influence', influenced_by: 'Influence', featured_on: 'Featured', produced_by: 'Producer',
+  co_produced: 'Co-producer', sibling: 'Sibling', cousin: 'Cousin', step_sibling: 'Step-sibling', rivalry: 'Rivalry',
+};
+const roleLabel = rel => ROLE_LABELS[rel.subtype]
+  || (rel.subtype ? rel.subtype.replace(/_/g, ' ') : rel.type.charAt(0).toUpperCase() + rel.type.slice(1));
+// Combined roles read in this order (Co-founder before Member), then oldest first
+const ROLE_ORDER = Object.keys(ROLE_LABELS);
+const roleRank = rel => { const i = ROLE_ORDER.indexOf(rel.subtype); return i < 0 ? ROLE_ORDER.length : i; };
+
 // Guards here so SidebarPanel's hooks always run in the same order
 export default function Sidebar(props) {
   if (!props.artist || !props.artist.id) {
@@ -297,12 +310,23 @@ function SidebarPanel({
     (c.members || []).includes(artist.id)
   );
 
-  // Group connections by type, only showing those active at the slider year
-  const grouped = activeConnections.reduce((acc, rel) => {
-    if (!acc[rel.type]) acc[rel.type] = [];
-    acc[rel.type].push(rel);
+  // Group connections by type, then one row per connected artist: a pair can hold several
+  // relationships of one type (Griselda → Westside Gunn is member_of and co_founded). Display
+  // only; graph.json keeps every relationship.
+  const rowsByType = rels => rels.reduce((acc, rel) => {
+    const otherId = rel.source === artist.id ? rel.target : rel.source;
+    const byOther = acc[rel.type] || (acc[rel.type] = new Map());
+    if (!byOther.has(otherId)) byOther.set(otherId, []);
+    byOther.get(otherId).push(rel);
     return acc;
   }, {});
+  const countRows = byType => Object.values(byType).reduce((n, m) => n + m.size, 0);
+  const grouped = rowsByType(activeConnections);
+  const activeRowCount = countRows(grouped);
+
+  // Labels, crews and other hub plates (a collective whose id is this artist's id, the same rule
+  // GraphView uses for the 80px plate) aren't people, so they get no Career Arc
+  const isHub = (graphData.collectives || []).some(c => c.id === artist.id);
 
   // ── Top Collaborators — "Heavy Hitters" ─────────────────────
   // Scans ALL relationships (not year-filtered) to find the 3 most
@@ -330,8 +354,8 @@ function SidebarPanel({
 
   const BIO_PREVIEW_LENGTH = 280;
 
-  // Count future connections (after active year)
-  const futureCount = connections.length - activeConnections.length;
+  // Count future connections (after active year), as rows
+  const futureCount = countRows(rowsByType(connections)) - activeRowCount;
 
   return (
     <aside
@@ -451,13 +475,15 @@ function SidebarPanel({
         </div>
       )}
 
-      {/* ── Role Evolution (mentor/protégé arc) ── */}
-      <RoleEvolutionCard
-        artist={artist}
-        connections={connections}
-        graphData={graphData}
-        activeYear={activeYear}
-      />
+      {/* ── Role Evolution (mentor/protégé arc): people only, not labels or crews ── */}
+      {!isHub && (
+        <RoleEvolutionCard
+          artist={artist}
+          connections={connections}
+          graphData={graphData}
+          activeYear={activeYear}
+        />
+      )}
 
       {/* ── Personal Connection Note (meeting-inspired) ── */}
       {isLegend && (
@@ -523,7 +549,7 @@ function SidebarPanel({
 
       {/* ── Connections (year-filtered) ── */}
       <div className="connections-title">
-        {activeConnections.length} Connection{activeConnections.length !== 1 ? 's' : ''}
+        {activeRowCount} Connection{activeRowCount !== 1 ? 's' : ''}
         {activeYear && activeYear < 2024 && futureCount > 0 && (
           <span className="connections-future-hint">
             {' '}· {futureCount} more after {activeYear}
@@ -531,23 +557,37 @@ function SidebarPanel({
         )}
       </div>
 
-      {Object.entries(grouped).map(([type, rels]) => (
+      {Object.entries(grouped).map(([type, byOther]) => (
         <div key={type} className="connection-group">
           <h4 style={{ color: typeColor[type] }}>
             {typeEmoji[type]} {type.charAt(0).toUpperCase() + type.slice(1)}
           </h4>
-          {rels.map(rel => {
+          {[...byOther.values()].map(rels => {
+            const rel   = rels[0];
             const other = getOtherArtist(rel);
             if (!other) return null;
             const otherIsLegend  = other.isLegend === true || LEGEND_IDS.has(other.id);
             const otherIsDeepCut = deepCutIds?.has(other.id) || false;
-            // Direction label for mentorship edges
-            const mentorDirection = rel.type === 'mentorship'
-              ? (rel.source === artist.id ? '→ Protégé' : '← Mentor')
-              : null;
+            const unique = list => [...new Set(list.filter(Boolean))];
+            // Direction label for mentorship edges (both, if the pair has one each way)
+            const mentorDirection = unique(rels.filter(r => r.type === 'mentorship')
+              .map(r => (r.source === artist.id ? '→ Protégé' : '← Mentor'))).join(' ');
+            const years  = unique(rels.map(r => r.year));
+            // One relationship: its subtype as before. Several: their roles combined, each with its
+            // year when the years differ ("Co-founder 2012 · Member 2014")
+            const roleText = rels.length === 1
+              ? rel.subtype?.replace(/_/g, ' ')
+              : unique([...rels].sort((a, b) => roleRank(a) - roleRank(b) || (a.year || 0) - (b.year || 0))
+                  .map(r => roleLabel(r) + (years.length > 1 && r.year ? ` ${r.year}` : ''))).join(' · ');
+            const labels  = unique(rels.map(r => r.label));
+            const sources = rels.flatMap(r => (r.sources || []).map(url => ({ url, rel: r })))
+              .filter((s, i, all) => all.findIndex(t => t.url === s.url) === i);
+            // ▶ plays the relationship that has a preview; 🎤 shows when any of them is a song
+            const audioRel  = rels.find(r => r.audio_metadata?.preview_url_us || r.audio_metadata?.preview_url_gb);
+            const canVerify = rels.some(r => r.type !== 'collective');
             return (
               <div
-                key={rel.id}
+                key={other.id}
                 className={`connection-item
                   ${otherIsLegend  ? 'connection-item-legend'    : ''}
                   ${otherIsDeepCut ? 'connection-item-deep-cut'  : ''}
@@ -560,17 +600,17 @@ function SidebarPanel({
                     {otherIsLegend  && <span className="conn-crown">♛</span>}
                     {otherIsDeepCut && !otherIsLegend && <span className="conn-dc">💿</span>}
                   </strong>
-                  <span className="subtype">{rel.subtype?.replace(/_/g, ' ')}</span>
+                  <span className="subtype">{roleText}</span>
                   {mentorDirection && (
                     <span className="mentor-direction">{mentorDirection}</span>
                   )}
                   <div className="rel-meta-row">
-                    {rel.label && <span className="rel-label">{rel.label}</span>}
-                    {rel.year  && <span className="rel-year">{rel.year}</span>}
+                    {labels.map(l => <span key={l} className="rel-label">{l}</span>)}
+                    {years.length === 1 && <span className="rel-year">{years[0]}</span>}
                   </div>
-                  {rel.sources && rel.sources.length > 0 && (
+                  {sources.length > 0 && (
                     <div className="source-badges">
-                      {rel.sources.map((sourceUrl, idx) => {
+                      {sources.map(({ url: sourceUrl, rel }, idx) => {
                         const isUrl = typeof sourceUrl === 'string' && sourceUrl.startsWith('http');
 
                         // Determine source name and construct link
@@ -629,25 +669,25 @@ function SidebarPanel({
                 </div>
                 <div className="connection-actions">
                   {/* ▶ — Play Connection Song: fires the Sonic Link player */}
-                  {(rel.audio_metadata?.preview_url_us || rel.audio_metadata?.preview_url_gb) && (
+                  {audioRel && (
                     <>
-                      {rel.audio_metadata.artwork_url && (
+                      {audioRel.audio_metadata.artwork_url && (
                         <img
-                          src={rel.audio_metadata.artwork_url}
-                          alt={rel.audio_metadata.track_name}
+                          src={audioRel.audio_metadata.artwork_url}
+                          alt={audioRel.audio_metadata.track_name}
                           className="connection-artwork"
                           onClick={() => {
-                            onLinkAudio && onLinkAudio(rel.audio_metadata);
+                            onLinkAudio && onLinkAudio(audioRel.audio_metadata);
                           }}
-                          title={`Play "${rel.audio_metadata.track_name}"`}
+                          title={`Play "${audioRel.audio_metadata.track_name}"`}
                         />
                       )}
                       <button
                         className="play-connection-btn"
                         onClick={() => {
-                          onLinkAudio && onLinkAudio(rel.audio_metadata);
+                          onLinkAudio && onLinkAudio(audioRel.audio_metadata);
                         }}
-                        title={`Play "${rel.audio_metadata.track_name}"`}
+                        title={`Play "${audioRel.audio_metadata.track_name}"`}
                       >
                         ▶
                       </button>
@@ -663,7 +703,7 @@ function SidebarPanel({
                   </button>
                   {/* 🎤 — Genius verify: search collab evidence. Collective rows are memberships, labels
                       and crews (member_of / co_founded / signed_to), not songs, so there is nothing to verify */}
-                  {rel.type !== 'collective' && (
+                  {canVerify && (
                     <button
                       className="verify-btn"
                       onClick={() => verifyOnGenius(other)}
