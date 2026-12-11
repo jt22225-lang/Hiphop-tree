@@ -7,6 +7,10 @@
 // Pass 2: iTunes GB storefront  → saves to audio_metadata.preview_url_gb
 //
 // Safety: edges with audio_metadata.manual_audio = true are never overwritten.
+// One recording per edge: the first match sets track id, name, artwork, year and its preview URL together;
+// the other storefront only adds its preview when iTunes returns the same track id. A different song in the
+// second pass is logged as "⚠️ … skipped" and never mixed in. Matches still need a hand-check (instrumentals,
+// remixes): this guarantees consistency, not that the first match is the right recording.
 //
 // Usage:
 //   node scripts/fetch-audio.js                      — dual-pass (US + GB)
@@ -207,7 +211,7 @@ async function runPass(graph, artistMap, country, targetField, label) {
   console.log(`\n── ${label} pass (${country}) ──────────────────────────`);
   console.log(`   Total to process: ${targets.length}`);
 
-  let found = 0, genuinelyNotFound = 0, notApplicable = 0, restricted = 0;
+  let found = 0, genuinelyNotFound = 0, notApplicable = 0, restricted = 0, mismatched = 0;
 
   for (const rel of targets) {
     const src = artistMap[rel.source];
@@ -266,20 +270,36 @@ async function runPass(graph, artistMap, country, targetField, label) {
       }
 
       const result = response.match;
+
+      // One recording per edge: track id, name, artwork, year and every preview URL must come from the same
+      // iTunes match. If the other storefront's preview is already stored, this pass may only add its own
+      // preview for the SAME recording (same iTunes track id); anything else is skipped, never mixed in.
+      const m = rel.audio_metadata;
+      const otherField = targetField === 'preview_url_us' ? 'preview_url_gb' : 'preview_url_us';
+      if (m?.[otherField]) {
+        if (!m.itunes_track_id || m.itunes_track_id !== result.track_id) {
+          console.log(`⚠️  "${result.track_name}" by ${result.artist} is not the stored recording ("${m.track_name}", id ${m.itunes_track_id ?? 'none'}) — skipped`);
+          mismatched++;
+          continue;
+        }
+        console.log(`✅ "${result.track_name}" by ${result.artist} (same recording as the stored preview)`);
+        found++;
+        if (!DRY_RUN) m[targetField] = result.preview_url;
+        continue;
+      }
+
       console.log(`✅ "${result.track_name}" by ${result.artist}`);
       found++;
-
       if (!DRY_RUN) {
-        if (!rel.audio_metadata) rel.audio_metadata = {};
-        // CRITICAL FIX: Always update track_name when updating preview_url
-        // to prevent mismatch between displayed song and actual audio.
-        // The iTunes search may find a different song on subsequent passes,
-        // so we must ensure track_name matches the preview_url.
-        rel.audio_metadata.track_name  = result.track_name;
-        rel.audio_metadata[targetField] = result.preview_url;
-        if (!rel.audio_metadata.artwork_url)     rel.audio_metadata.artwork_url     = result.artwork_url;
-        if (!rel.audio_metadata.itunes_track_id) rel.audio_metadata.itunes_track_id = result.track_id;
-        if (!rel.audio_metadata.release_year)    rel.audio_metadata.release_year    = result.release_year;
+        // First preview for this edge: every field comes from this one match (stale fields from an earlier
+        // match are replaced, not kept)
+        rel.audio_metadata = {
+          track_name:      result.track_name,
+          [targetField]:   result.preview_url,
+          artwork_url:     result.artwork_url,
+          itunes_track_id: result.track_id,
+          release_year:    result.release_year,
+        };
       }
     } catch (err) {
       if (err instanceof RateLimitError) {
@@ -295,9 +315,9 @@ async function runPass(graph, artistMap, country, targetField, label) {
   }
 
   if (!LIST_SONGS_ONLY) {
-    console.log(`   ✅ ${found}  🌐 ${restricted} restricted  ❌ ${genuinelyNotFound} not found  ⏭️  ${notApplicable} skipped (descriptor)`);
+    console.log(`   ✅ ${found}  🌐 ${restricted} restricted  ❌ ${genuinelyNotFound} not found  ⏭️  ${notApplicable} skipped (descriptor)  ⚠️  ${mismatched} other recording (skipped)`);
   }
-  return { found, restricted, genuinelyNotFound, notApplicable };
+  return { found, restricted, genuinelyNotFound, notApplicable, mismatched };
 }
 
 // ── Artwork-only backfill ─────────────────────────────────────────────────────
@@ -331,13 +351,7 @@ async function runArtworkPass(graph) {
         artworkUrl = data.results?.[0]?.artworkUrl100 ?? null;
       }
 
-      // Fallback: re-search by track name in US store
-      if (!artworkUrl && m.track_name) {
-        const term = encodeURIComponent(m.track_name);
-        const url  = `https://itunes.apple.com/search?term=${term}&media=music&entity=song&limit=4&country=US`;
-        const data = await getWithRetry(url);
-        artworkUrl = data.results?.find(r => r.previewUrl)?.artworkUrl100 ?? null;
-      }
+      // No name-search fallback: artwork from a search could belong to a different recording than the preview
 
       if (artworkUrl) {
         console.log(`✅ got artwork`);
