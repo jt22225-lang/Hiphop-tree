@@ -3874,6 +3874,658 @@
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Canibus"
       },
       "bio": "Germaine Williams, better known by his stage name Canibus, is a Jamaican-American rapper. First having gained recognition for his freestyling abilities, he signed with Universal Records to release his debut studio album, Can-I-Bus (1998)."
+    },
+    {
+      "id": "too-short",
+      "name": "Too Short",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 4,
+      "metadata": {
+        "wikidataId": "Q158223",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Too_Short"
+      },
+      "bio": "Todd Anthony Shaw, known professionally as Too Short (stylized as Too $hort), is an American rapper. A pioneer of West Coast hip-hop, Shaw was among the first acts to receive recognition in the genre during the late 1980s. His lyrics were often based on pimping and promiscuity, but also drug culture and street survival; exemplified respectively in his most popular singles \"Blow the Whistle\" and \"The Ghetto\"."
+    },
+    {
+      "id": "e-40",
+      "name": "E-40",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 4,
+      "metadata": {
+        "wikidataId": "Q162634",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/E-40"
+      },
+      "bio": "Earl Tywone Stevens, better known by his stage name E-40, is an American rapper. Stevens is a founding member of the rap group the Click and the founder of Sick Wid It Records. He has released 27 studio albums to date, appeared on numerous movie soundtracks, and has also done guest appearances on a host of other rap albums."
+    },
+    {
+      "id": "mac-dre",
+      "name": "Mac Dre",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1368449",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mac_Dre"
+      },
+      "bio": "Andre Louis Hicks (July 5, 1970 – November 1, 2004), known professionally as Mac Dre, also known as \"Furl\" was an American rapper, songwriter, and record producer from Vallejo, California. He was an instrumental figure in the emergence of hyphy, a cultural movement in the Bay Area hip-hop scene that emerged in the early 2000s."
+    },
+    {
+      "id": "spice-1",
+      "name": "Spice 1",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 4,
+      "metadata": {
+        "wikidataId": "Q1277055",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Spice_1"
+      },
+      "bio": "Robert Lee Greene Jr., better known by his stage name Spice 1, is an American rapper from Hayward, California. He began releasing albums in 1991, where he gained popularity as a pioneer of the San Francisco Bay Area hip-hop scene. Spice 1 released six albums under Jive Records along with one greatest hits album. Three of them, Spice 1, 187 He Wrote and AmeriKKKa's Nightmare, were certified gold."
+    },
+    {
+      "id": "digital-underground",
+      "name": "Digital Underground",
+      "era": "90s",
+      "region": "West Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q605778",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Digital_Underground"
+      },
+      "bio": "Digital Underground is an American alternative hip-hop group from Oakland, California. The group was formed in 1987 by Digital Underground's leader and mainstay Gregory \"Shock G\" Jacobs, alongside Tampa hip-hop radio deejay Kenneth \"Kenny-K\" Waters and Jimi \"Chopmaster J\" Dright of Berkeley, California. Heavily influenced by the various funk bands of the 1970s, Digital Underground sampled such music frequently."
+    },
+    {
+      "id": "shock-g",
+      "name": "Shock G",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q922830",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Shock_G"
+      },
+      "bio": "Gregory Edward Jacobs, known professionally as Shock G and by his alter ego Humpty Hump, was an American rapper and musician who was best known as the lead vocalist of the hip-hop group Digital Underground. He was responsible for Digital Underground's \"The Humpty Dance\", 2Pac's breakthrough single \"I Get Around\", and he was a co-producer of 2Pac's debut solo album 2Pacalypse Now (1991)."
+    },
+    {
+      "id": "mc-eiht",
+      "name": "MC Eiht",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q531913",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/MC_Eiht"
+      },
+      "bio": "Aaron Bernard Tyler, better known by his stage name MC Eiht, is an American rapper and actor. Many of his songs are based on his life in Compton, California. His stage name was partly inspired by the numeral in KRS-One's name. He chose Eiht for its links to \"hood culture\", including Olde English 800 (8 Ball) and .38 caliber firearms."
+    },
+    {
+      "id": "comptons-most-wanted",
+      "name": "Compton's Most Wanted",
+      "era": "90s",
+      "region": "West Coast",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q1122058",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Compton%27s_Most_Wanted"
+      },
+      "bio": "Compton's Most Wanted (C.M.W.) is an American gangsta rap group and part of the early West Coast hip-hop scene. The leaders of the group are MC Eiht and Tha Chill."
+    },
+    {
+      "id": "above-the-law",
+      "name": "Above the Law",
+      "era": "90s",
+      "region": "West Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q323178",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Above_the_Law_(group)"
+      },
+      "bio": "Above the Law was an American hip-hop group from Pomona, California, founded in 1989 by Cold 187um, KMG the Illustrator, Laylaw, Go Mack, and DJ Total K-Oss."
+    },
+    {
+      "id": "the-doc",
+      "name": "The D.O.C.",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q502998",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/The_D.O.C."
+      },
+      "bio": "Tracy Lynn Curry, better known by his stage name the D.O.C., is an American rapper, songwriter, and record producer. Along with his solo career, he was a member of the Southern hip-hop group Fila Fresh Crew, and later co-wrote for and collaborated with the gangsta rap group N.W.A and Eazy-E. He has also worked with record producer Dr."
+    },
+    {
+      "id": "nate-dogg",
+      "name": "Nate Dogg",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q47159",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Nate_Dogg"
+      },
+      "bio": "Nathaniel Dwayne Hale (August 19, 1969 – March 15, 2011), known professionally as Nate Dogg, was an American singer, rapper, and songwriter. He gained recognition for providing soulful choruses and other guest vocals on several hip-hop songs between 1992 and 2007, earning him the honorific title \"King of Hooks\"."
+    },
+    {
+      "id": "the-lady-of-rage",
+      "name": "The Lady of Rage",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q963740",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Lady_of_Rage"
+      },
+      "bio": "Robin Yvette Allen, known professionally as The Lady of Rage, is an American rapper, singer and actress known for her collaborations with several other Death Row Records artists, including Dr. Dre and Snoop Dogg on the albums The Chronic and Doggystyle. The Lady of Rage has been described as \"one of the most skillful female MCs\" with a \"mastery of flow\" and \"hard-core lyrics\"."
+    },
+    {
+      "id": "rbx",
+      "name": "RBX",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1041341",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/RBX"
+      },
+      "bio": "Eric Dwayne Collins, better known by his stage name RBX (standing for \"Reality Born Unknown\"), is an American rapper from Long Beach, California."
+    },
+    {
+      "id": "wc",
+      "name": "WC",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q443065",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/WC_(rapper)"
+      },
+      "bio": "William LaShawn Calhoun Jr., known professionally as WC, is an American rapper and actor. He originally was a rapper of the group Low Profile and later formed his group WC and the Maad Circle, who first succeeded with the single \"Ain't A Damn Thang Changed\". He later started a solo career and has released four solo albums."
+    },
+    {
+      "id": "mack-10",
+      "name": "Mack 10",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q445417",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mack_10"
+      },
+      "bio": "Dedrick D'Mon Rolison, known professionally as Mack 10, is an American rapper, songwriter, record producer, and record executive. He was a member of hip hop supergroup Westside Connection along with WC and Ice Cube and has sold nearly 11 million records between his solo and group works. His stage name is a reference to the Ingram MAC-10 submachine gun."
+    },
+    {
+      "id": "westside-connection",
+      "name": "Westside Connection",
+      "era": "90s",
+      "region": "West Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1143920",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Westside_Connection"
+      },
+      "bio": "Westside Connection was an American hip-hop supergroup formed by Ice Cube, Mack 10, and WC. The group's debut album, Bow Down, reached the number two position on the Billboard 200 in 1996 and was certified platinum that same year."
+    },
+    {
+      "id": "xzibit",
+      "name": "Xzibit",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q189078",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Xzibit"
+      },
+      "bio": "Alvin Nathaniel Joiner, better known by his stage name Xzibit, is an American rapper, actor, television presenter, radio personality, and record executive. He began his musical career in 1992, and signed with Loud Records, an imprint of RCA Records to release his debut studio album, At the Speed of Life (1996). Its lead single, \"Paparazzi\", peaked at number 83 on the Billboard Hot 100."
+    },
+    {
+      "id": "the-pharcyde",
+      "name": "The Pharcyde",
+      "era": "90s",
+      "region": "West Coast",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q1856396",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/The_Pharcyde"
+      },
+      "bio": "The Pharcyde is an American hip-hop group, formed in South Central Los Angeles in 1991. The original four members of the group are Imani (Emandu Wilcox), Slimkid3 (Trevant Hardson), Bootie Brown (Romye Robinson), and Fatlip (Derrick Stewart). DJ Mark Luv was the group's first disc jockey (DJ), followed by producer J-Swift and then J Dilla."
+    },
+    {
+      "id": "del-the-funky-homosapien",
+      "name": "Del the Funky Homosapien",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q608452",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Del_the_Funky_Homosapien"
+      },
+      "bio": "Teren Delvon Jones, better known by his stage name Del the Funky Homosapien (sometimes stylized as Del tha Funkee Homosapien) or Sir DZL, is an American rapper."
+    },
+    {
+      "id": "souls-of-mischief",
+      "name": "Souls of Mischief",
+      "era": "90s",
+      "region": "West Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1516678",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Souls_of_Mischief"
+      },
+      "bio": "Souls of Mischief is a hip hop group from Oakland, California, that is also part of the hip hop collective Hieroglyphics. The Souls of Mischief formed in 1991 and is composed of rappers A-Plus, Opio, Phesto, and Tajai."
+    },
+    {
+      "id": "devin-the-dude",
+      "name": "Devin the Dude",
+      "era": "90s",
+      "region": "Houston",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1206920",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Devin_the_Dude"
+      },
+      "bio": "Devin Charles Copeland, better known by his stage name Devin the Dude, is an American rapper. In 2025, he co-created Coughee by Devin the Dude, a hemp and cannabis-culture brand."
+    },
+    {
+      "id": "bone-thugs-n-harmony",
+      "name": "Bone Thugs-n-Harmony",
+      "era": "90s",
+      "region": "Cleveland",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q4444669",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Bone_Thugs-n-Harmony"
+      },
+      "bio": "Bone Thugs-n-Harmony is an American hip-hop group formed in 1991 in Cleveland, Ohio. Consisting of rappers Bizzy Bone, Wish Bone, Layzie Bone, Krayzie Bone, and Flesh-n-Bone, Bone Thugs-n-Harmony are known for helping pioneer the chopper rap style and the use of rap-singing in popular music. They are frequently cited as one of the greatest rap groups."
+    },
+    {
+      "id": "krayzie-bone",
+      "name": "Krayzie Bone",
+      "era": "90s",
+      "region": "Cleveland",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q529555",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Krayzie_Bone"
+      },
+      "bio": "Anthony Henderson, better known as Krayzie Bone, is an American rapper. He is a member of the hip-hop group Bone Thugs-n-Harmony."
+    },
+    {
+      "id": "twista",
+      "name": "Twista",
+      "era": "90s",
+      "region": "Chicago",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q448638",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Twista"
+      },
+      "bio": "Carl Terrell Mitchell, better known by his stage name Twista (originally Tung Twista), is an American rapper. He is best known for his chopper style of rapping and for once holding the title of fastest English-speaking rapper in the world according to Guinness World Records in 1992, being able to pronounce 598 syllables in 55 seconds."
+    },
+    {
+      "id": "do-or-die",
+      "name": "Do or Die",
+      "era": "90s",
+      "region": "Chicago",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q2398582",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Do_or_Die_(group)"
+      },
+      "bio": "Do or Die is an American hip-hop trio originally from the East Garfield Park neighborhood on the West Side of Chicago, consisting of N.A.R.D., Belo Zero, and AK-47. The group experienced mainstream success with the platinum single \"Po Pimp\", which peaked at #22 on the Billboard Hot 100."
+    },
+    {
+      "id": "8ball-and-mjg",
+      "name": "8Ball & MJG",
+      "era": "90s",
+      "region": "South",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1360723",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/8Ball_%26_MJG"
+      },
+      "bio": "8Ball & MJG is an American hip hop duo from Orange Mound, Memphis, Tennessee. They met at Ridgeway Middle School in 1984. In 1993, the duo released their debut album Comin' Out Hard. They went on to release On the Outside Looking In (1994), On Top of the World (1995), In Our Lifetime (1999), Space Age 4 Eva (2000), Living Legends (2004), Ridin High (2007) and Ten Toes Down (2010)."
+    },
+    {
+      "id": "project-pat",
+      "name": "Project Pat",
+      "era": "90s",
+      "region": "South",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q593741",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Project_Pat"
+      },
+      "bio": "Patrick Earl Houston, known professionally as Project Pat, is an American rapper from Memphis, Tennessee. He is the older brother of Juicy J, the co-founder of Three 6 Mafia. Houston was formerly a member of the hip-hop group the Kaze, joining in 1998, the same year that their debut album Kamakazie Timez Up was released."
+    },
+    {
+      "id": "gangsta-boo",
+      "name": "Gangsta Boo",
+      "era": "90s",
+      "region": "South",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q301988",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Gangsta_Boo"
+      },
+      "bio": "Lola Chantrelle Mitchell (August 7, 1979 – January 1, 2023), known professionally as Gangsta Boo, was an American rapper. She rose to prominence as a member of Three 6 Mafia, which she joined at the age of 14; after releasing six albums, she left the group and its record label after the release of her second solo album Both Worlds *69 (2001) due to financial disputes and issues regarding promotion of the album."
+    },
+    {
+      "id": "lord-infamous",
+      "name": "Lord Infamous",
+      "era": "90s",
+      "region": "South",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q975612",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Lord_Infamous"
+      },
+      "bio": "Ricky Terrell Dunigan (November 17, 1973 – December 20, 2013), known professionally as Lord Infamous, was an American rapper from Memphis, Tennessee. He was the nephew of DJ Paul and one of the co-founders of Three 6 Mafia. His lyrics touched on macabre subjects such as Satanism, mass murder, and torture, along with more traditional themes such as sex and drug use."
+    },
+    {
+      "id": "dj-screw",
+      "name": "DJ Screw",
+      "era": "90s",
+      "region": "Houston",
+      "role": "producer",
+      "weight": 8,
+      "metadata": {
+        "wikidataId": "Q743478",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/DJ_Screw"
+      },
+      "bio": "Robert Earl Davis Jr. (July 20, 1971 – November 16, 2000), better known by his stage name DJ Screw, was an American hip hop DJ based in Houston, Texas, and best known as the creator of the chopped and screwed DJ technique. He was a central and influential figure in the Houston hip hop community and was the leader of Houston's Screwed Up Click."
+    },
+    {
+      "id": "fat-pat",
+      "name": "Fat Pat",
+      "era": "90s",
+      "region": "Houston",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1397912",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Fat_Pat"
+      },
+      "bio": "Patrick Lamark Hawkins (December 4, 1970 – February 3, 1998), better known by his stage name Fat Pat (also known as Mr. Fat Pat), was an American rapper from Houston, Texas, who was a member of DEA (Dead End Alliance) with his brother John \"Big Hawk\" Hawkins, DJ Screw, and Kay-K, all original members of the Screwed Up Click (S.U.C.)."
+    },
+    {
+      "id": "lil-keke",
+      "name": "Lil' Keke",
+      "era": "90s",
+      "region": "Houston",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1824899",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Lil%27_Keke"
+      },
+      "bio": "Marcus Lakee Edwards, better known by his stage name Lil' Keke, is an American rapper and original member of the Southern hip hop collective Screwed Up Click."
+    },
+    {
+      "id": "big-hawk",
+      "name": "Big Hawk",
+      "era": "90s",
+      "region": "Houston",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q858908",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Big_Hawk"
+      },
+      "bio": "John Edward Hawkins (November 15, 1969 – May 1, 2006), better known by his stage names Big Hawk and H.A.W.K., was an American rapper from Houston, Texas and a founding member of the late DJ Screw's rap group the Screwed Up Click."
+    },
+    {
+      "id": "z-ro",
+      "name": "Z-Ro",
+      "era": "2000s",
+      "region": "Houston",
+      "role": "rapper",
+      "weight": 4,
+      "metadata": {
+        "wikidataId": "Q135794",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Z-Ro"
+      },
+      "bio": "Joseph Wayne McVey, better known by his stage names Z-Ro and the Mo City Don, is an American rapper from Houston, Texas. He was named one of America's most underrated rappers by The New York Times in 2007."
+    },
+    {
+      "id": "paul-wall",
+      "name": "Paul Wall",
+      "era": "2000s",
+      "region": "Houston",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q709640",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Paul_Wall"
+      },
+      "bio": "Paul Michael Slayton, better known by his stage name Paul Wall, is an American rapper and DJ. He was an early signee of the Houston-based record label Swishahouse in the late 1990s, through which he met labelmate Chamillionaire and released several albums, including the collaborative Get Ya Mind Correct (2002)."
+    },
+    {
+      "id": "slim-thug",
+      "name": "Slim Thug",
+      "era": "2000s",
+      "region": "Houston",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q512592",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Slim_Thug"
+      },
+      "bio": "Stayve Jerome Thomas, better known by his stage name Slim Thug, is an American rapper. He gained mainstream attention for his guest performance alongside Paul Wall on Mike Jones' 2004 single \"Still Tippin'\"."
+    },
+    {
+      "id": "chamillionaire",
+      "name": "Chamillionaire",
+      "era": "2000s",
+      "region": "Houston",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q299132",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Chamillionaire"
+      },
+      "bio": "Hakeem Temidayo Seriki, better known by his stage name Chamillionaire, is an American rapper and businessman. He began his career in Houston's hip hop scene in the late 1990s. He was briefly signed with the local record label Swishahouse until forming the hip hop duo The Color Changin’ Click with labelmate Paul Wall in 2002."
+    },
+    {
+      "id": "mike-jones",
+      "name": "Mike Jones",
+      "era": "2000s",
+      "region": "Houston",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q954623",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mike_Jones_(rapper)"
+      },
+      "bio": "Michael Allen Jones is an American rapper. Born and raised in Houston, he signed with the local record label Swishahouse in the early 2000s, and rose to mainstream recognition with his 2004 single, \"Still Tippin'\" (featuring Slim Thug and Paul Wall). The song entered the Billboard Hot 100 and was followed by his 2005 single, \"Back Then\", which peaked at number 22 on the chart."
+    },
+    {
+      "id": "willie-d",
+      "name": "Willie D",
+      "era": "90s",
+      "region": "Houston",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q3244998",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Willie_D"
+      },
+      "bio": "William James Dennis is an American rapper from Houston, Texas. He emerged as a member of the hip hop group Geto Boys, which he formed in 1986 alongside fellow Houston rappers Scarface and Bushwick Bill. He signed with the regionally-based label Rap-A-Lot Records to release his albums Controversy (1989) and I'm Goin' Out Lika Soldier (1992), the latter of which entered the Billboard 200."
+    },
+    {
+      "id": "bushwick-bill",
+      "name": "Bushwick Bill",
+      "era": "90s",
+      "region": "Houston",
+      "role": "rapper",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q607978",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Bushwick_Bill"
+      },
+      "bio": "Richard William Stephen Shaw (December 8, 1966 – June 9, 2019), better known by his stage name Bushwick Bill, was a Jamaican rapper. He was a member of the Texas hip hop group Geto Boys, a group he originally joined as a breakdancer in 1986 as Little Billy. He went on to become one third of the most popular incarnation of the group, alongside Willie D and Scarface."
+    },
+    {
+      "id": "lil-jon",
+      "name": "Lil Jon",
+      "era": "2000s",
+      "region": "Atlanta",
+      "role": "producer",
+      "weight": 8,
+      "metadata": {
+        "wikidataId": "Q294449",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Lil_Jon"
+      },
+      "bio": "Jonathan H. Smith, better known by his stage name Lil Jon, is an American rapper and record producer. Regarded as a progenitor of the club-oriented hip-hop subgenre crunk, his production and voice presence were instrumental in the genre's commercial breakthrough in the early 2000s. He was also the frontman of the group Lil Jon & the East Side Boyz, with whom he has released five albums."
+    },
+    {
+      "id": "ying-yang-twins",
+      "name": "Ying Yang Twins",
+      "era": "2000s",
+      "region": "Atlanta",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q942668",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Ying_Yang_Twins"
+      },
+      "bio": "The Ying Yang Twins are an American hip hop duo consisting of Kaine and D-Roc. Despite the name, the duo are not twins, brothers, or even related. They debuted in 2000 and rose to mainstream popularity in 2003 collaborating with Britney Spears on \"(I Got That) Boom Boom\" from her album In the Zone (2003) and with Lil Jon on \"Get Low\"."
+    },
+    {
+      "id": "young-dro",
+      "name": "Young Dro",
+      "era": "2000s",
+      "region": "Atlanta",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q177736",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Young_Dro"
+      },
+      "bio": "D'Juan Montrel Hart, better known by his stage name Young Dro, is an American rapper. Best known for his association with fellow Atlanta-based rapper T.I., Dro signed with his label, Grand Hustle, an imprint of Atlantic Records in 2003."
+    },
+    {
+      "id": "pastor-troy",
+      "name": "Pastor Troy",
+      "era": "2000s",
+      "region": "Atlanta",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q2056297",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Pastor_Troy"
+      },
+      "bio": "Micah LeVar Troy, known professionally as Pastor Troy, is an American rapper from Augusta, Georgia. He is best known for his 2002 single \"Are We Cuttin'\" (featuring Ms. Jade), which entered the Billboard Hot 100."
+    },
+    {
+      "id": "trick-daddy",
+      "name": "Trick Daddy",
+      "era": "2000s",
+      "region": "Florida",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q919386",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Trick_Daddy"
+      },
+      "bio": "Maurice Samuel Young, known professionally as Trick Daddy, is an American rapper. He is best known for his 2004 single \"Let's Go\" (featuring Twista and Lil Jon), which peaked at number seven on the Billboard Hot 100. The album of which it preceded, Thug Matrimony: Married to the Streets (2004) peaked at number two on the Billboard 200 albums chart; both of which remain his most successful releases to date."
+    },
+    {
+      "id": "trina",
+      "name": "Trina",
+      "era": "2000s",
+      "region": "Florida",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q257150",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Trina"
+      },
+      "bio": "Katrina Laverne Kearse is an American rapper. She gained recognition for her collaborations on fellow Florida-based rapper Trick Daddy's 1998-2001 singles \"Nann Nigga\", \"Shut Up\", and \"Take It to da House\". She signed with the Miami-based label Slip-N-Slide Records to release her debut album, Da Baddest Bitch (2000), which spawned her first Billboard Hot 100 entry as a lead artist, \"Pull Over\"."
+    },
+    {
+      "id": "plies",
+      "name": "Plies",
+      "era": "2000s",
+      "region": "Florida",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q361649",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Plies_(rapper)"
+      },
+      "bio": "Algernod Lanier Washington, better known by his stage name Plies, is an American rapper. Born in Fort Myers, Florida, Plies was a wide receiver on the Miami University (Ohio) football team from 1995 to 1997. After a brief transfer to University of Central Florida, he dropped out and embarked on a musical career."
+    },
+    {
+      "id": "boosie-badazz",
+      "name": "Boosie Badazz",
+      "era": "2000s",
+      "region": "South",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q166454",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Boosie_Badazz"
+      },
+      "bio": "Torence Ivy Hatch Jr., better known by his stage name Boosie BadAzz or simply Boosie (formerly Lil' Boosie), is an American rapper. Hatch began rapping in the 1990s as a member of the Southern hip hop collective Concentration Camp, eventually pursuing a solo career in 2000 with the release of his debut album Youngest of da Camp."
+    },
+    {
+      "id": "webbie",
+      "name": "Webbie",
+      "era": "2000s",
+      "region": "South",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q2605514",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Webbie"
+      },
+      "bio": "Webster Gradney Jr., known professionally as Webbie, is an American rapper. Gradney began his rap career in the early 2000s, first appearing on Lil Boosie's albums before releasing his debut album with him, Ghetto Stories. He has been signed to the independent Trill Entertainment label since 2003."
+    },
+    {
+      "id": "tru",
+      "name": "TRU",
+      "era": "90s",
+      "region": "New Orleans",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1317079",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/TRU_(group)"
+      },
+      "bio": "TRU (an abbreviation of The Real Untouchables) was an American hip hop group, with members from New Orleans, Louisiana and Richmond, California, active from 1989 to 2005. Between 1992 and 1997 the band dwindled from a dozen members to just the main three brothers and rappers Master P, C-Murder, and Silkk the Shocker."
+    },
+    {
+      "id": "fiend",
+      "name": "Fiend",
+      "era": "90s",
+      "region": "New Orleans",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q5447245",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Fiend_(rapper)"
+      },
+      "bio": "Richard Anthony Jones, better known by his stage name Fiend (or International Jones), is an American rapper from New Orleans, Louisiana. His debut album, I Won't Be Denied (1995), was released by the local record label Big Boy Records. He signed with its competitor, Master P's No Limit Records, to release the follow-up album, There's One in Every Family (1998)."
     }
   ],
   "relationships": [
@@ -15355,6 +16007,3368 @@
       "sources": [
         "https://genius.com/Pharoahe-monch-hell-lyrics"
       ]
+    },
+    {
+      "id": "rel_770",
+      "source": "digital-underground",
+      "target": "shock-g",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1987,
+      "label": "Digital Underground co-founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Digital_Underground"
+      ]
+    },
+    {
+      "id": "rel_771",
+      "source": "digital-underground",
+      "target": "tupac",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Digital Underground member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Digital_Underground"
+      ]
+    },
+    {
+      "id": "rel_772",
+      "source": "comptons-most-wanted",
+      "target": "mc-eiht",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "label": "Compton's Most Wanted founding member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Compton%27s_Most_Wanted"
+      ]
+    },
+    {
+      "id": "rel_773",
+      "source": "eazy-e",
+      "target": "above-the-law",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "year": 1989,
+      "label": "Signed to Ruthless Records (1989)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Above_the_Law_(group)"
+      ]
+    },
+    {
+      "id": "rel_774",
+      "source": "eazy-e",
+      "target": "the-doc",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "label": "Signed to Ruthless Records",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_D.O.C."
+      ]
+    },
+    {
+      "id": "rel_775",
+      "source": "dr-dre",
+      "target": "the-doc",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1991,
+      "label": "Death Row Records co-founders (1991)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_D.O.C."
+      ]
+    },
+    {
+      "id": "rel_776",
+      "source": "snoop-dogg",
+      "target": "nate-dogg",
+      "type": "familial",
+      "subtype": "cousin",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1990,
+      "label": "Cousins; formed 213 together (1990)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nate_Dogg"
+      ]
+    },
+    {
+      "id": "rel_777",
+      "source": "snoop-dogg",
+      "target": "rbx",
+      "type": "familial",
+      "subtype": "cousin",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1992,
+      "label": "Cousins; joined Death Row together (1992)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/RBX"
+      ]
+    },
+    {
+      "id": "rel_778",
+      "source": "daz-dillinger",
+      "target": "rbx",
+      "type": "familial",
+      "subtype": "cousin",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1992,
+      "label": "Cousins; joined Death Row together (1992)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/RBX"
+      ]
+    },
+    {
+      "id": "rel_779",
+      "source": "westside-connection",
+      "target": "ice-cube",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1995,
+      "label": "Westside Connection co-founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Westside_Connection"
+      ]
+    },
+    {
+      "id": "rel_780",
+      "source": "westside-connection",
+      "target": "mack-10",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1995,
+      "label": "Westside Connection co-founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Westside_Connection"
+      ]
+    },
+    {
+      "id": "rel_781",
+      "source": "westside-connection",
+      "target": "wc",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1995,
+      "label": "Westside Connection co-founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Westside_Connection"
+      ]
+    },
+    {
+      "id": "rel_782",
+      "source": "del-the-funky-homosapien",
+      "target": "souls-of-mischief",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Hieroglyphics",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Del_the_Funky_Homosapien"
+      ]
+    },
+    {
+      "id": "rel_783",
+      "source": "ice-cube",
+      "target": "del-the-funky-homosapien",
+      "type": "familial",
+      "subtype": "cousin",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Cousins; Del wrote for Ice Cube's Da Lench Mob",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Del_the_Funky_Homosapien"
+      ]
+    },
+    {
+      "id": "rel_784",
+      "source": "eazy-e",
+      "target": "bone-thugs-n-harmony",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "year": 1993,
+      "label": "Signed to Ruthless Records (1993)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bone_Thugs-n-Harmony"
+      ]
+    },
+    {
+      "id": "rel_785",
+      "source": "bone-thugs-n-harmony",
+      "target": "krayzie-bone",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1991,
+      "label": "Bone Thugs-n-Harmony founding member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bone_Thugs-n-Harmony",
+        "https://en.wikipedia.org/wiki/Krayzie_Bone"
+      ]
+    },
+    {
+      "id": "rel_786",
+      "source": "puff-daddy",
+      "target": "8ball-and-mjg",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "year": 2004,
+      "label": "Signed to Bad Boy (Living Legends, 2004)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/8Ball_%26_MJG"
+      ]
+    },
+    {
+      "id": "rel_787",
+      "source": "juicy-j",
+      "target": "project-pat",
+      "type": "familial",
+      "subtype": "sibling",
+      "strength": 1,
+      "verified": true,
+      "year": 1999,
+      "label": "Brothers; Ghetty Green on Juicy J's Hypnotize Minds (1999)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Project_Pat"
+      ]
+    },
+    {
+      "id": "rel_788",
+      "source": "dj-paul",
+      "target": "gangsta-boo",
+      "type": "mentorship",
+      "subtype": "discovered_by",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Discovered by DJ Paul; joined Three 6 Mafia",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gangsta_Boo"
+      ]
+    },
+    {
+      "id": "rel_789",
+      "source": "dj-paul",
+      "target": "lord-infamous",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1991,
+      "label": "Three 6 Mafia co-founder",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lord_Infamous"
+      ]
+    },
+    {
+      "id": "rel_790",
+      "source": "dj-screw",
+      "target": "travis-scott",
+      "type": "mentorship",
+      "subtype": "influenced",
+      "strength": 0.85,
+      "verified": true,
+      "label": "Travis Scott cites DJ Screw as a major influence",
+      "sources": [
+        "https://en.wikipedia.org/wiki/DJ_Screw"
+      ]
+    },
+    {
+      "id": "rel_791",
+      "source": "dj-screw",
+      "target": "fat-pat",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Screwed Up Click",
+      "sources": [
+        "https://en.wikipedia.org/wiki/DJ_Screw"
+      ]
+    },
+    {
+      "id": "rel_792",
+      "source": "dj-screw",
+      "target": "lil-keke",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Screwed Up Click",
+      "sources": [
+        "https://en.wikipedia.org/wiki/DJ_Screw"
+      ]
+    },
+    {
+      "id": "rel_793",
+      "source": "dj-screw",
+      "target": "big-hawk",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Screwed Up Click",
+      "sources": [
+        "https://en.wikipedia.org/wiki/DJ_Screw"
+      ]
+    },
+    {
+      "id": "rel_794",
+      "source": "big-hawk",
+      "target": "fat-pat",
+      "type": "familial",
+      "subtype": "sibling",
+      "strength": 1,
+      "verified": true,
+      "label": "Brothers; Dead End Alliance and the Screwed Up Click",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fat_Pat"
+      ]
+    },
+    {
+      "id": "rel_795",
+      "source": "chamillionaire",
+      "target": "paul-wall",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 2002,
+      "label": "The Color Changin' Click (2002)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chamillionaire"
+      ]
+    },
+    {
+      "id": "rel_796",
+      "source": "scarface",
+      "target": "willie-d",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1986,
+      "label": "Geto Boys",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Willie_D"
+      ]
+    },
+    {
+      "id": "rel_797",
+      "source": "scarface",
+      "target": "bushwick-bill",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "year": 1986,
+      "label": "Geto Boys",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bushwick_Bill"
+      ]
+    },
+    {
+      "id": "rel_798",
+      "source": "ti",
+      "target": "young-dro",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "year": 2003,
+      "label": "Signed to Grand Hustle (2003)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Young_Dro"
+      ]
+    },
+    {
+      "id": "rel_799",
+      "source": "pimp-c",
+      "target": "boosie-badazz",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "year": 2001,
+      "label": "Signed to Trill Entertainment (2001)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boosie_Badazz"
+      ]
+    },
+    {
+      "id": "rel_800",
+      "source": "tru",
+      "target": "master-p",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1992,
+      "label": "TRU original member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/TRU_(group)"
+      ]
+    },
+    {
+      "id": "rel_801",
+      "source": "tru",
+      "target": "c-murder",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1992,
+      "label": "TRU original member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/TRU_(group)"
+      ]
+    },
+    {
+      "id": "rel_802",
+      "source": "tru",
+      "target": "silkk-the-shocker",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1992,
+      "label": "TRU original member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/TRU_(group)"
+      ]
+    },
+    {
+      "id": "rel_803",
+      "source": "master-p",
+      "target": "fiend",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "year": 1998,
+      "label": "Signed to No Limit (1998)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fiend_(rapper)"
+      ]
+    },
+    {
+      "id": "rel_804",
+      "source": "too-short",
+      "target": "kid-cudi",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2013,
+      "label": "Girls (2013)",
+      "metadata": {
+        "songs": [
+          "Girls"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kid-cudi-girls-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Girls (feat. Too $hort)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/ed/c2/66edc2f7-2d99-75b1-0c9b-837521013883/mzaf_7200430043211775094.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e4/8f/68/e48f6836-73ad-7d83-6102-655b9d8cf6a3/13UMGIM27810.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1443748681,
+        "release_year": 2013,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/ed/c2/66edc2f7-2d99-75b1-0c9b-837521013883/mzaf_7200430043211775094.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_805",
+      "source": "e-40",
+      "target": "big-sean",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "I Don’t Fuck with You (2014)",
+      "metadata": {
+        "songs": [
+          "I Don’t Fuck with You"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Big-sean-i-dont-fuck-with-you-lyrics"
+      ]
+    },
+    {
+      "id": "rel_806",
+      "source": "warren-g",
+      "target": "mac-dre",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "Fast Money (1999)",
+      "metadata": {
+        "songs": [
+          "Fast Money"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mac-dre-fast-money-lyrics"
+      ]
+    },
+    {
+      "id": "rel_807",
+      "source": "tupac",
+      "target": "spice-1",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1994,
+      "label": "Jealous Got Me Strapped (1994)",
+      "metadata": {
+        "songs": [
+          "Jealous Got Me Strapped"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Spice-1-jealous-got-me-strapped-lyrics"
+      ]
+    },
+    {
+      "id": "rel_808",
+      "source": "shock-g",
+      "target": "tupac",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1991,
+      "label": "Trapped (1991)",
+      "metadata": {
+        "songs": [
+          "Trapped"
+        ]
+      },
+      "sources": [
+        "https://genius.com/2pac-trapped-lyrics"
+      ]
+    },
+    {
+      "id": "rel_809",
+      "source": "mc-eiht",
+      "target": "kendrick-lamar",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2012,
+      "label": "m.A.A.d city (2012)",
+      "metadata": {
+        "songs": [
+          "m.A.A.d city"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kendrick-lamar-maad-city-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "m.A.A.d city (feat. MC Eiht)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/0c/69/a70c6938-1b27-caba-37c7-57e3307ae496/mzaf_5302475785148073645.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/36/86/ec/3686ec99-dec4-0a01-8b74-2d8a9a0263a7/12UMGIM52988.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1440860404,
+        "release_year": 2012,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/0c/69/a70c6938-1b27-caba-37c7-57e3307ae496/mzaf_5302475785148073645.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_810",
+      "source": "scarface",
+      "target": "comptons-most-wanted",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1992,
+      "label": "N 2 Deep (1992)",
+      "metadata": {
+        "songs": [
+          "N 2 Deep"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Comptons-most-wanted-n-2-deep-lyrics"
+      ]
+    },
+    {
+      "id": "rel_811",
+      "source": "snoop-dogg",
+      "target": "the-lady-of-rage",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1994,
+      "label": "Afro Puffs (1994)",
+      "metadata": {
+        "songs": [
+          "Afro Puffs"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-lady-of-rage-afro-puffs-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Afro Puffs",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/0a/46/080a4648-962d-33e4-21e4-b787bfe0aa41/mzaf_5456385499956520546.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/59/5c/49/595c49ca-20af-1a27-3716-fe1fe481c45e/617513535860_cover.jpg/100x100bb.jpg",
+        "itunes_track_id": 1683195638,
+        "release_year": 2005,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/0a/46/080a4648-962d-33e4-21e4-b787bfe0aa41/mzaf_5456385499956520546.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_812",
+      "source": "the-game",
+      "target": "wc",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2007,
+      "label": "West Coast Voodoo (2007)",
+      "metadata": {
+        "songs": [
+          "West Coast Voodoo"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Wc-west-coast-voodoo-lyrics"
+      ]
+    },
+    {
+      "id": "rel_813",
+      "source": "mack-10",
+      "target": "warren-g",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "I Want it All (1999)",
+      "metadata": {
+        "songs": [
+          "I Want it All"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Warren-g-i-want-it-all-lyrics"
+      ]
+    },
+    {
+      "id": "rel_814",
+      "source": "eminem",
+      "target": "xzibit",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Don’t Approach Me (2000)",
+      "metadata": {
+        "songs": [
+          "Don’t Approach Me"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Xzibit-dont-approach-me-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Don't Approach Me (feat. Eminem)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/94/64/5b946475-4d8a-8dca-61e6-eed703b7c243/mzaf_18169169982396636233.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ea/4f/48/ea4f4861-f749-3804-03a6-b904d36dfe1c/mzi.xtuhklrm.jpg/100x100bb.jpg",
+        "itunes_track_id": 267921382,
+        "release_year": 2000,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/94/64/5b946475-4d8a-8dca-61e6-eed703b7c243/mzaf_18169169982396636233.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_815",
+      "source": "the-pharcyde",
+      "target": "diamond-d",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "Hard Days (2014)",
+      "metadata": {
+        "songs": [
+          "Hard Days"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Diamond-d-hard-days-lyrics"
+      ]
+    },
+    {
+      "id": "rel_816",
+      "source": "snoop-dogg",
+      "target": "souls-of-mischief",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "There Is Only Now (2014)",
+      "metadata": {
+        "songs": [
+          "There Is Only Now"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Souls-of-mischief-there-is-only-now-lyrics"
+      ]
+    },
+    {
+      "id": "rel_817",
+      "source": "devin-the-dude",
+      "target": "dr-dre",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "Fuck You (1999)",
+      "metadata": {
+        "songs": [
+          "Fuck You"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Dr-dre-fuck-you-lyrics"
+      ]
+    },
+    {
+      "id": "rel_818",
+      "source": "krayzie-bone",
+      "target": "ice-cube",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Until We Rich (2000)",
+      "metadata": {
+        "songs": [
+          "Until We Rich"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ice-cube-until-we-rich-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Until We Rich (feat. Krayzie Bone)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/1d/44/321d4400-625e-45d6-87a4-c1460f802612/mzaf_2632289488272188624.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b4/5b/20/b45b2079-20e7-ff54-ae55-071212792031/22UMGIM15322.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1612736655,
+        "release_year": 2000,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/1d/44/321d4400-625e-45d6-87a4-c1460f802612/mzaf_2632289488272188624.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_819",
+      "source": "twista",
+      "target": "busta-rhymes",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2011,
+      "label": "Can You Keep Up? (2011)",
+      "metadata": {
+        "songs": [
+          "Can You Keep Up?"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Busta-rhymes-can-you-keep-up-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Can You Keep Up feat. Twista",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/59/2c/01592c4c-d128-3caf-5549-db299b9efce0/mzaf_11644877200666611243.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/7c/7a/be/7c7abe6f-1bc9-372f-bdb9-d4a7d1d6ac6f/886788810600.tif/100x100bb.jpg",
+        "itunes_track_id": 515550065,
+        "release_year": 2012,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/01/59/2c/01592c4c-d128-3caf-5549-db299b9efce0/mzaf_11644877200666611243.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_820",
+      "source": "scarface",
+      "target": "do-or-die",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Who Am I? (1998)",
+      "metadata": {
+        "songs": [
+          "Who Am I?"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Do-or-die-who-am-i-lyrics"
+      ]
+    },
+    {
+      "id": "rel_821",
+      "source": "pimp-c",
+      "target": "fat-pat",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2025,
+      "label": "Trill Type (2025)",
+      "metadata": {
+        "songs": [
+          "Trill Type"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Fat-pat-trill-type-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Trill Type",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/97/e7/6d97e730-e5d8-cbe0-7eb3-ef5cdf990dce/mzaf_15570980901911320086.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/b1/d3/0ab1d3a2-1271-44f1-c347-792f577b41f1/1004716.jpg/100x100bb.jpg",
+        "itunes_track_id": 1882528393,
+        "release_year": 2026,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/97/e7/6d97e730-e5d8-cbe0-7eb3-ef5cdf990dce/mzaf_15570980901911320086.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_822",
+      "source": "lil-keke",
+      "target": "bun-b",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "Draped Up (2005)",
+      "metadata": {
+        "songs": [
+          "Draped Up"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Bun-b-draped-up-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Draped Up",
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/36/0a/29360a84-e244-0d3c-11ae-fcf8dbe53edb/mzaf_14340258756748168655.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_823",
+      "source": "big-hawk",
+      "target": "killer-mike",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Dat’s What Dat Is (2004)",
+      "metadata": {
+        "songs": [
+          "Dat’s What Dat Is"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Paul-wall-dats-what-dat-is-lyrics"
+      ]
+    },
+    {
+      "id": "rel_824",
+      "source": "z-ro",
+      "target": "rick-ross",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "Blessing In Disguise (2014)",
+      "metadata": {
+        "songs": [
+          "Blessing In Disguise"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Rick-ross-blessing-in-disguise-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Blessing In Disguise (feat. Scarface & Z-Ro)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/9a/ae/e59aae2a-8493-a257-40ab-b23edb6c366d/mzaf_9318967671698684987.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6b/33/09/6b33099d-eb84-230a-d4da-c32f03e4961d/14UMGIM04890.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1443079675,
+        "release_year": 2014,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/9a/ae/e59aae2a-8493-a257-40ab-b23edb6c366d/mzaf_9318967671698684987.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_825",
+      "source": "paul-wall",
+      "target": "kanye-west",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "Drive Slow (2005)",
+      "metadata": {
+        "songs": [
+          "Drive Slow"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kanye-west-drive-slow-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Drive Slow (feat. Paul Wall & GLC)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/b9/0e/6cb90edb-c8b8-59db-d3d0-521b2b7d8a01/mzaf_12032607072244485298.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0e/90/3c/0e903c43-9d81-f91b-90f1-727a58f7fb2c/00602498824030.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1440763839,
+        "release_year": 2005,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/b9/0e/6cb90edb-c8b8-59db-d3d0-521b2b7d8a01/mzaf_12032607072244485298.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_826",
+      "source": "slim-thug",
+      "target": "biggie",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "Breakin’ Old Habits (2005)",
+      "metadata": {
+        "songs": [
+          "Breakin’ Old Habits"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-notorious-big-breakin-old-habits-lyrics"
+      ]
+    },
+    {
+      "id": "rel_827",
+      "source": "slick-rick",
+      "target": "chamillionaire",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2007,
+      "label": "Hip Hop Police (2007)",
+      "metadata": {
+        "songs": [
+          "Hip Hop Police"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Chamillionaire-hip-hop-police-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Hip Hop Police",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/9d/e5/279de501-b104-8041-846f-6e80dc102b2b/mzaf_11326230207849920861.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/0e/41/96/0e41966e-ebe0-2ee7-e814-f34b843767de/07UMGIM09534.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1445279084,
+        "release_year": 2007,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/9d/e5/279de501-b104-8041-846f-6e80dc102b2b/mzaf_11326230207849920861.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_828",
+      "source": "mike-jones",
+      "target": "mac-miller",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "Uber (2014)",
+      "metadata": {
+        "songs": [
+          "Uber"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mac-miller-uber-lyrics"
+      ]
+    },
+    {
+      "id": "rel_829",
+      "source": "tyga",
+      "target": "lil-jon",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "Bend Ova (2014)",
+      "metadata": {
+        "songs": [
+          "Bend Ova"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Lil-jon-bend-ova-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Bend Ova (feat. Tyga)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/9d/5c/fa9d5c90-6dd4-907d-0f4d-9e307ea7d1f9/mzaf_16598596931198485876.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/71/4a/3c/714a3c20-8a3e-47cf-3f61-7898321f24db/886444703994.jpg/100x100bb.jpg",
+        "itunes_track_id": 898069014,
+        "release_year": 2014
+      }
+    },
+    {
+      "id": "rel_830",
+      "source": "ying-yang-twins",
+      "target": "bun-b",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "Git It (2005)",
+      "metadata": {
+        "songs": [
+          "Git It"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Bun-b-git-it-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Git It",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/64/df/ea64dfc5-06b0-486b-8cdf-38385b2478ad/mzaf_11778589501863352270.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/98/76/2e/98762e78-6968-21a0-07fa-5b3442be1e8c/886444200288_Cover.jpg/100x100bb.jpg",
+        "itunes_track_id": 1812849720,
+        "release_year": 2005,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/64/df/ea64dfc5-06b0-486b-8cdf-38385b2478ad/mzaf_11778589501863352270.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_831",
+      "source": "pastor-troy",
+      "target": "ludacris",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "Get Off Me (1999)",
+      "metadata": {
+        "songs": [
+          "Get Off Me"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ludacris-get-off-me-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Get Off Me",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/b6/a1/0cb6a1d8-b044-ef4b-615c-ac2a26a1c58f/mzaf_12305434301776526795.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0f/f4/9a/0ff49a5d-6879-73b6-a8f3-59ab76d7355e/00602527496092.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1444167802,
+        "release_year": 2000,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/b6/a1/0cb6a1d8-b044-ef4b-615c-ac2a26a1c58f/mzaf_12305434301776526795.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_832",
+      "source": "ludacris",
+      "target": "trick-daddy",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Sugar (Gimme Some) (2004)",
+      "metadata": {
+        "songs": [
+          "Sugar (Gimme Some)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Trick-daddy-sugar-gimme-some-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Sugar (Gimme Some) [feat. Cee-Lo, Lil' Kim & Ludacris]",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/77/7a/6c777a88-70c0-24c4-a95f-8717d6775da4/mzaf_15197459700493900008.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/0c/d3/7b/0cd37baa-cbc7-bb79-5e2b-56a498e33465/s06.ofvprkvc.jpg/100x100bb.jpg",
+        "itunes_track_id": 56156436,
+        "release_year": 2005,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/77/7a/6c777a88-70c0-24c4-a95f-8717d6775da4/mzaf_15197459700493900008.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_833",
+      "source": "trina",
+      "target": "lil-wayne",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2013,
+      "label": "Wowzers (2013)",
+      "metadata": {
+        "songs": [
+          "Wowzers"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Lil-wayne-wowzers-lyrics"
+      ]
+    },
+    {
+      "id": "rel_834",
+      "source": "plies",
+      "target": "gucci-mane",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2009,
+      "label": "Wasted (2009)",
+      "metadata": {
+        "songs": [
+          "Wasted"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Gucci-mane-wasted-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Wasted (feat. Plies)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/c3/7b/b1c37b2d-8726-85f8-caf5-06d9072da82d/mzaf_16192318980997162574.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/11/9d/07119da9-29b2-d223-91e3-e2d67c3f05eb/093624974130.jpg/100x100bb.jpg",
+        "itunes_track_id": 342392501,
+        "release_year": 2009,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/c3/7b/b1c37b2d-8726-85f8-caf5-06d9072da82d/mzaf_16192318980997162574.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_835",
+      "source": "bun-b",
+      "target": "webbie",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Give Me That (2004)",
+      "metadata": {
+        "songs": [
+          "Give Me That"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Webbie-give-me-that-lyrics"
+      ]
+    },
+    {
+      "id": "rel_836",
+      "source": "too-short",
+      "target": "jay-z",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "A Week Ago (1998)",
+      "metadata": {
+        "songs": [
+          "A Week Ago"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Jay-z-a-week-ago-lyrics"
+      ]
+    },
+    {
+      "id": "rel_837",
+      "source": "shock-g",
+      "target": "too-short",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1995,
+      "label": "Funk Session (1995)",
+      "metadata": {
+        "songs": [
+          "Funk Session"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Too-short-funk-session-lyrics"
+      ]
+    },
+    {
+      "id": "rel_838",
+      "source": "too-short",
+      "target": "biggie",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "Big Booty Hoes (1999)",
+      "metadata": {
+        "songs": [
+          "Big Booty Hoes"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-notorious-big-big-booty-hoes-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Big Booty Hoes (feat. Too $hort) [2005 Remaster]",
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/f1/98/65f19858-cd50-7d1d-4902-3931472c297f/mzaf_9983673966370308822.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/d2/88/aad28833-782a-481c-49c9-3b84dbdfe2f5/603497816033.jpg/100x100bb.jpg",
+        "itunes_track_id": 1782256595,
+        "release_year": 1999
+      }
+    },
+    {
+      "id": "rel_839",
+      "source": "e-40",
+      "target": "ty-dolla-sign",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2015,
+      "label": "Saved (2015)",
+      "metadata": {
+        "songs": [
+          "Saved"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ty-dolla-sign-saved-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Saved (feat. E-40)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/b4/3f/3ab43fe7-1278-4f5a-e214-7070eda6a60e/mzaf_2809388602153071133.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/36/f1/b2/36f1b210-d939-0b3e-3273-a26edc80022c/075679766267.jpg/100x100bb.jpg",
+        "itunes_track_id": 1590024097,
+        "release_year": 2015,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/b4/3f/3ab43fe7-1278-4f5a-e214-7070eda6a60e/mzaf_2809388602153071133.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_840",
+      "source": "e-40",
+      "target": "schoolboy-q",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2016,
+      "label": "Dope Dealer (2016)",
+      "metadata": {
+        "songs": [
+          "Dope Dealer"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Schoolboy-q-dope-dealer-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Dope Dealer (feat. E-40)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/ce/9a/7ece9a1f-62b0-962f-7a7c-ec610f287229/mzaf_15692967930270320376.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1b/3c/bf/1b3cbf98-3e71-0127-de6b-1ddc4da4e15e/16UMGIM46916.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1442872528,
+        "release_year": 2016
+      }
+    },
+    {
+      "id": "rel_841",
+      "source": "gangsta-boo",
+      "target": "e-40",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2012,
+      "label": "Let’s Fuck (2012)",
+      "metadata": {
+        "songs": [
+          "Let’s Fuck"
+        ]
+      },
+      "sources": [
+        "https://genius.com/E-40-lets-fuck-lyrics"
+      ]
+    },
+    {
+      "id": "rel_842",
+      "source": "too-short",
+      "target": "mac-dre",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Out of Range (2004)",
+      "metadata": {
+        "songs": [
+          "Out of Range"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mac-dre-out-of-range-lyrics"
+      ]
+    },
+    {
+      "id": "rel_843",
+      "source": "spice-1",
+      "target": "mac-dre",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Hoez Love It (1998)",
+      "metadata": {
+        "songs": [
+          "Hoez Love It"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mac-dre-hoez-love-it-lyrics"
+      ]
+    },
+    {
+      "id": "rel_844",
+      "source": "mac-dre",
+      "target": "lil-jon",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2019,
+      "label": "Ain’t No Tellin’ (2019)",
+      "metadata": {
+        "songs": [
+          "Ain’t No Tellin’"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Lil-jon-and-mac-dre-aint-no-tellin-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Ain't No Tellin'",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/28/4e/96/284e96f1-bb2c-3b23-b85d-4003eae8ccab/mzaf_8077082724404810855.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/f9/a7/75/f9a775e0-3d5e-c410-2af5-4e1dd391a55f/19UMGIM49322.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1467271570,
+        "release_year": 2019,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/28/4e/96/284e96f1-bb2c-3b23-b85d-4003eae8ccab/mzaf_8077082724404810855.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_845",
+      "source": "mc-eiht",
+      "target": "spice-1",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1993,
+      "label": "The Murda Show (1993)",
+      "metadata": {
+        "songs": [
+          "The Murda Show"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Spice-1-the-murda-show-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "The Murda Show (with MC Eiht) [Radio Version]",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/be/30/fe/be30fec5-00dd-b2a1-e6b7-09cd4d966d10/mzaf_1113476519207168539.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ef/7c/29/ef7c2935-d7bf-bf71-5170-57a220bd0ff1/196589884879.jpg/100x100bb.jpg",
+        "itunes_track_id": 1671247186,
+        "release_year": 1993,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/be/30/fe/be30fec5-00dd-b2a1-e6b7-09cd4d966d10/mzaf_1113476519207168539.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_846",
+      "source": "e-40",
+      "target": "spice-1",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1994,
+      "label": "D-Boyz Got Love for Me (1994)",
+      "metadata": {
+        "songs": [
+          "D-Boyz Got Love for Me"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Spice-1-d-boyz-got-love-for-me-lyrics"
+      ]
+    },
+    {
+      "id": "rel_847",
+      "source": "del-the-funky-homosapien",
+      "target": "digital-underground",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "Food Fight (1996)",
+      "metadata": {
+        "songs": [
+          "Food Fight"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Digital-underground-food-fight-lyrics"
+      ]
+    },
+    {
+      "id": "rel_848",
+      "source": "krs-one",
+      "target": "digital-underground",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Cyber Teeth Tigers (1998)",
+      "metadata": {
+        "songs": [
+          "Cyber Teeth Tigers"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Digital-underground-cyber-teeth-tigers-lyrics"
+      ]
+    },
+    {
+      "id": "rel_849",
+      "source": "shock-g",
+      "target": "krs-one",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2003,
+      "label": "Smilin’ Faces (2003)",
+      "metadata": {
+        "songs": [
+          "Smilin’ Faces"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Krs-one-smilin-faces-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Smilin' Faces (feat. Shock G.)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/83/4a/fa834a98-7097-0f0e-57c6-57171f9d3831/mzaf_18006414241636640198.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9c/f9/4a/9cf94a7c-b141-8abf-5806-67dda87899b2/889466210501.jpg/100x100bb.jpg",
+        "itunes_track_id": 1528404337,
+        "release_year": 2003,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/fa/83/4a/fa834a98-7097-0f0e-57c6-57171f9d3831/mzaf_18006414241636640198.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_850",
+      "source": "mc-eiht",
+      "target": "mack-10",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Get Yo Ride On (1998)",
+      "metadata": {
+        "songs": [
+          "Get Yo Ride On"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mack-10-get-yo-ride-on-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Get Yo Ride On",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/c7/a7/36c7a7fd-685c-0a18-9be2-527e2ce2f432/mzaf_5638212536948169592.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/98/82/df/9882df2b-550c-ba69-c1c1-ce9ebf24eef4/05099950770755.jpg/100x100bb.jpg",
+        "itunes_track_id": 715639799,
+        "release_year": 1998,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/c7/a7/36c7a7fd-685c-0a18-9be2-527e2ce2f432/mzaf_5638212536948169592.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_851",
+      "source": "above-the-law",
+      "target": "tupac",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2001,
+      "label": "Words 2 My First Born (2001)",
+      "metadata": {
+        "songs": [
+          "Words 2 My First Born"
+        ]
+      },
+      "sources": [
+        "https://genius.com/2pac-words-2-my-first-born-lyrics"
+      ]
+    },
+    {
+      "id": "rel_852",
+      "source": "nwa",
+      "target": "above-the-law",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1990,
+      "label": "The Last Song (1990)",
+      "metadata": {
+        "songs": [
+          "The Last Song"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Above-the-law-the-last-song-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "The Last Song",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/59/39/d459398c-2752-733b-7d14-e45094474f67/mzaf_9337348749250767917.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/14/4f/27/mzi.okffjsem.jpg/100x100bb.jpg",
+        "itunes_track_id": 193867825,
+        "release_year": 1990,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/59/39/d459398c-2752-733b-7d14-e45094474f67/mzaf_9337348749250767917.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_853",
+      "source": "mc-ren",
+      "target": "above-the-law",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1993,
+      "label": "Process Of Elimination (Untouchakickamurdaqtion) (1993)",
+      "metadata": {
+        "songs": [
+          "Process Of Elimination (Untouchakickamurdaqtion)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Above-the-law-process-of-elimination-untouchakickamurdaqtion-lyrics"
+      ]
+    },
+    {
+      "id": "rel_854",
+      "source": "nwa",
+      "target": "the-doc",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1989,
+      "label": "The Grand Finale (1989)",
+      "metadata": {
+        "songs": [
+          "The Grand Finale"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-doc-the-grand-finale-lyrics"
+      ]
+    },
+    {
+      "id": "rel_855",
+      "source": "the-doc",
+      "target": "snoop-dogg",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1993,
+      "label": "Serial Killa (1993)",
+      "metadata": {
+        "songs": [
+          "Serial Killa"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Snoop-dogg-serial-killa-lyrics"
+      ]
+    },
+    {
+      "id": "rel_856",
+      "source": "nate-dogg",
+      "target": "westside-connection",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2003,
+      "label": "Gangsta Nation (2003)",
+      "metadata": {
+        "songs": [
+          "Gangsta Nation"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Westside-connection-gangsta-nation-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Gangsta Nation (2007 Edit)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/05/1f/51051fd4-fc2f-fac1-797d-5f7ba3ebd42b/mzaf_10693147912720065788.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/be/2c/9dbe2ca0-1cbb-45db-c66a-cb1126745d4b/13UAAIM06144.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 727497613,
+        "release_year": 2007,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/51/05/1f/51051fd4-fc2f-fac1-797d-5f7ba3ebd42b/mzaf_10693147912720065788.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_857",
+      "source": "nate-dogg",
+      "target": "eminem",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "Till I Collapse (2002)",
+      "metadata": {
+        "songs": [
+          "Till I Collapse"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Eminem-till-i-collapse-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "'Till I Collapse (feat. Nate Dogg)",
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/8f/f1/cf8ff198-b736-395b-6b3f-877048ea5384/mzaf_11538452963444220646.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_858",
+      "source": "nate-dogg",
+      "target": "50-cent",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2003,
+      "label": "21 Questions (2003)",
+      "metadata": {
+        "songs": [
+          "21 Questions"
+        ]
+      },
+      "sources": [
+        "https://genius.com/50-cent-21-questions-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "21 Questions (feat. Nate Dogg) [feat. Nate Dogg]",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/83/62/21836260-a34d-e67f-b5fd-0c5ec9523aef/mzaf_5931653268085317865.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6e/56/af/6e56af83-bdff-56c2-7c6a-b30cd0d356ce/06UMGIM08757.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1440907566,
+        "release_year": 2003,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/f1/31/02f13188-3d65-4211-8700-c719cbc53ade/mzaf_13619099421687283433.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_859",
+      "source": "the-lady-of-rage",
+      "target": "dr-dre",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1993,
+      "label": "Puffin’ On Blunts And Drankin’ Tanqueray (1993)",
+      "metadata": {
+        "songs": [
+          "Puffin’ On Blunts And Drankin’ Tanqueray"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Dr-dre-puffin-on-blunts-and-drankin-tanqueray-lyrics"
+      ]
+    },
+    {
+      "id": "rel_860",
+      "source": "rbx",
+      "target": "the-lady-of-rage",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "Batman & Robin (2002)",
+      "metadata": {
+        "songs": [
+          "Batman & Robin"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Snoop-dogg-batman-and-robin-lyrics"
+      ]
+    },
+    {
+      "id": "rel_861",
+      "source": "the-lady-of-rage",
+      "target": "kurupt",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1992,
+      "label": "Lyrical Gangbang (1992)",
+      "metadata": {
+        "songs": [
+          "Lyrical Gangbang"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Dr-dre-lyrical-gangbang-lyrics"
+      ]
+    },
+    {
+      "id": "rel_862",
+      "source": "rbx",
+      "target": "eminem",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Remember Me? (2000)",
+      "metadata": {
+        "songs": [
+          "Remember Me?"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Eminem-remember-me-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Remember Me? (feat. RBX & Sticky Fingaz)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/c1/a8/b0c1a80e-d7f1-2105-5cd7-6746853e53c3/mzaf_1682588185123594725.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ea/ac/03/eaac03e5-8e9d-847e-d5b9-af7dee6a970b/00606949063221.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1440906597,
+        "release_year": 2000,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/c1/a8/b0c1a80e-d7f1-2105-5cd7-6746853e53c3/mzaf_1682588185123594725.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_863",
+      "source": "ice-cube",
+      "target": "wc",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2011,
+      "label": "You Know Me (2011)",
+      "metadata": {
+        "songs": [
+          "You Know Me"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Wc-you-know-me-lyrics"
+      ]
+    },
+    {
+      "id": "rel_864",
+      "source": "wc",
+      "target": "scarface",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "I Ain’t the One (2002)",
+      "metadata": {
+        "songs": [
+          "I Ain’t the One"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Scarface-i-aint-the-one-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "I Ain't the One (feat. WC)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/4f/de/0f4fdedf-98f6-85ca-14e3-91c18208217b/mzaf_18055249514140316578.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/5e/19/9b5e191b-9dc1-9d91-7abc-200c1063b708/06UMGIM24084.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1452863836,
+        "release_year": 2002,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0f/4f/de/0f4fdedf-98f6-85ca-14e3-91c18208217b/mzaf_18055249514140316578.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_865",
+      "source": "mack-10",
+      "target": "ice-cube",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "You Can Do It (1999)",
+      "metadata": {
+        "songs": [
+          "You Can Do It"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ice-cube-you-can-do-it-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "You Can Do It",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/f6/03/2df60387-e696-8825-5e94-02c2560f1ca3/mzaf_17898779187040502675.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/f9/99/e7/f999e7c5-7520-4434-abfa-3f99be46834c/05099951501754.jpg/100x100bb.jpg",
+        "itunes_track_id": 715620742,
+        "release_year": 2000,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/f6/03/2df60387-e696-8825-5e94-02c2560f1ca3/mzaf_17898779187040502675.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_866",
+      "source": "xzibit",
+      "target": "dr-dre",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "What’s the Difference (1999)",
+      "metadata": {
+        "songs": [
+          "What’s the Difference"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Dr-dre-whats-the-difference-lyrics"
+      ]
+    },
+    {
+      "id": "rel_867",
+      "source": "xzibit",
+      "target": "the-game",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2006,
+      "label": "California Vacation (2006)",
+      "metadata": {
+        "songs": [
+          "California Vacation"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-game-california-vacation-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "California Vacation",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/de/1a/2bde1af7-dbbb-9895-8256-7d367110691b/mzaf_6845460854227169318.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/bf/4b/db/bf4bdbba-f2bf-3010-18ef-0b8a1f3efaa1/00602517178601.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1443159849,
+        "release_year": 2006,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/de/1a/2bde1af7-dbbb-9895-8256-7d367110691b/mzaf_6845460854227169318.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_868",
+      "source": "nate-dogg",
+      "target": "xzibit",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "My Name (2002)",
+      "metadata": {
+        "songs": [
+          "My Name"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Xzibit-my-name-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "My Name",
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/5f/e6/435fe6da-4f79-948d-df2e-6c7d85a3373f/mzaf_5847620915006246406.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/b3/d4/41/dj.zbrkzkcq.jpg/100x100bb.jpg",
+        "itunes_track_id": 190839862,
+        "release_year": 2002
+      }
+    },
+    {
+      "id": "rel_869",
+      "source": "j-dilla",
+      "target": "the-pharcyde",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.82,
+      "verified": true,
+      "year": 1995,
+      "label": "Runnin’ (1995)",
+      "metadata": {
+        "songs": [
+          "Runnin’"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-pharcyde-runnin-lyrics"
+      ]
+    },
+    {
+      "id": "rel_870",
+      "source": "el-p",
+      "target": "del-the-funky-homosapien",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Offspring (2000)",
+      "metadata": {
+        "songs": [
+          "Offspring"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Del-the-funky-homosapien-offspring-lyrics"
+      ]
+    },
+    {
+      "id": "rel_871",
+      "source": "souls-of-mischief",
+      "target": "statik-selektah",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2010,
+      "label": "Laughin’ (2010)",
+      "metadata": {
+        "songs": [
+          "Laughin’"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Statik-selektah-laughin-lyrics"
+      ]
+    },
+    {
+      "id": "rel_872",
+      "source": "ali-shaheed-muhammad",
+      "target": "souls-of-mischief",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "The Synopsis (2014)",
+      "metadata": {
+        "songs": [
+          "The Synopsis"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Souls-of-mischief-the-synopsis-lyrics"
+      ]
+    },
+    {
+      "id": "rel_873",
+      "source": "andre-3000",
+      "target": "devin-the-dude",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2007,
+      "label": "What a Job? (2007)",
+      "metadata": {
+        "songs": [
+          "What a Job?"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Devin-the-dude-what-a-job-lyrics"
+      ]
+    },
+    {
+      "id": "rel_874",
+      "source": "devin-the-dude",
+      "target": "freddie-gibbs",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2009,
+      "label": "Sumthin U Should Know (2009)",
+      "metadata": {
+        "songs": [
+          "Sumthin U Should Know"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Freddie-gibbs-sumthin-u-should-know-lyrics"
+      ]
+    },
+    {
+      "id": "rel_875",
+      "source": "devin-the-dude",
+      "target": "pimp-c",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "Everytime (2005)",
+      "metadata": {
+        "songs": [
+          "Everytime"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Pimp-c-everytime-lyrics"
+      ]
+    },
+    {
+      "id": "rel_876",
+      "source": "bone-thugs-n-harmony",
+      "target": "biggie",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Notorious Thugs (1997)",
+      "metadata": {
+        "songs": [
+          "Notorious Thugs"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-notorious-big-notorious-thugs-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Notorious Thugs (feat. Bone Thugs-N-Harmony) [2016 Remaster]",
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/40/a9/9740a932-5106-4e5e-507f-667f97231022/mzaf_8558746382582355904.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_877",
+      "source": "tupac",
+      "target": "bone-thugs-n-harmony",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Thug Luv (1997)",
+      "metadata": {
+        "songs": [
+          "Thug Luv"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Bone-thugs-n-harmony-thug-luv-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Thug Luv (feat. 2pac)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/14/34/7314347f-2a6c-2a2c-62b1-101058af082d/mzaf_2415814422102974140.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/09/1c/aa/091caa4d-5e00-9a39-65ea-501c9a47e308/696998526129.jpg/100x100bb.jpg",
+        "itunes_track_id": 1278445433,
+        "release_year": 1997,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/c2/31/73c23187-ca1e-5a10-04f7-2761b30f5c52/mzaf_15485859300764348564.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_878",
+      "source": "krayzie-bone",
+      "target": "chamillionaire",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "Ridin’ (2005)",
+      "metadata": {
+        "songs": [
+          "Ridin’"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Chamillionaire-ridin-lyrics"
+      ]
+    },
+    {
+      "id": "rel_879",
+      "source": "krayzie-bone",
+      "target": "dead-prez",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Walk Like a Warrior (2000)",
+      "metadata": {
+        "songs": [
+          "Walk Like a Warrior"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Dead-prez-walk-like-a-warrior-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Walk Like a Warrior (Clean Album Version)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/41/a5/10/mzm.dqqvudsk.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/91/11/1a/mzi.tiembvdf.jpg/100x100bb.jpg",
+        "itunes_track_id": 201275185,
+        "release_year": 2004
+      }
+    },
+    {
+      "id": "rel_880",
+      "source": "bone-thugs-n-harmony",
+      "target": "twista",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2007,
+      "label": "Ain’t No Hoes (2007)",
+      "metadata": {
+        "songs": [
+          "Ain’t No Hoes"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Twista-aint-no-hoes-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Ain't No H*es (feat. Bone Thugs N Harmony)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/f4/5c/aaf45c54-b874-2383-144c-9550b86245eb/mzaf_11015363950202306446.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/d3/2b/47/mzi.snasggpr.jpg/100x100bb.jpg",
+        "itunes_track_id": 263520642,
+        "release_year": 2007,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/aa/f4/5c/aaf45c54-b874-2383-144c-9550b86245eb/mzaf_11015363950202306446.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_881",
+      "source": "twista",
+      "target": "do-or-die",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "Po Pimp (1996)",
+      "metadata": {
+        "songs": [
+          "Po Pimp"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Do-or-die-po-pimp-lyrics"
+      ]
+    },
+    {
+      "id": "rel_882",
+      "source": "twista",
+      "target": "chance-the-rapper",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2013,
+      "label": "Cocoa Butter Kisses (2013)",
+      "metadata": {
+        "songs": [
+          "Cocoa Butter Kisses"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Chance-the-rapper-cocoa-butter-kisses-lyrics"
+      ]
+    },
+    {
+      "id": "rel_883",
+      "source": "e-40",
+      "target": "do-or-die",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Already Know (2000)",
+      "metadata": {
+        "songs": [
+          "Already Know"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Do-or-die-already-know-lyrics"
+      ]
+    },
+    {
+      "id": "rel_884",
+      "source": "dj-quik",
+      "target": "do-or-die",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "Church (2005)",
+      "metadata": {
+        "songs": [
+          "Church"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Do-or-die-church-lyrics"
+      ]
+    },
+    {
+      "id": "rel_885",
+      "source": "8ball-and-mjg",
+      "target": "mase",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "The Player Way (1997)",
+      "metadata": {
+        "songs": [
+          "The Player Way"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ma-e-the-player-way-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "The Player Way (feat. 8Ball & MJG)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/1c/57/d41c579f-5a91-987e-783e-0dbd03884166/mzaf_17153579814279434926.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/79/3d/f8/793df8a5-9d8c-0d95-5139-31a48dff4f23/075679984487.jpg/100x100bb.jpg",
+        "itunes_track_id": 587084071,
+        "release_year": 1997,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/1c/57/d41c579f-5a91-987e-783e-0dbd03884166/mzaf_17153579814279434926.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_886",
+      "source": "8ball-and-mjg",
+      "target": "pimp-c",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2006,
+      "label": "Bobby & Whitney (2006)",
+      "metadata": {
+        "songs": [
+          "Bobby & Whitney"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Pimp-c-bobby-and-whitney-lyrics"
+      ]
+    },
+    {
+      "id": "rel_887",
+      "source": "8ball-and-mjg",
+      "target": "young-buck",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "Stay Fly (2005)",
+      "metadata": {
+        "songs": [
+          "Stay Fly"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Three-6-mafia-stay-fly-lyrics"
+      ]
+    },
+    {
+      "id": "rel_888",
+      "source": "gangsta-boo",
+      "target": "project-pat",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "Ballers (1999)",
+      "metadata": {
+        "songs": [
+          "Ballers"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Project-pat-ballers-lyrics"
+      ]
+    },
+    {
+      "id": "rel_889",
+      "source": "lord-infamous",
+      "target": "project-pat",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2001,
+      "label": "So Hi (2001)",
+      "metadata": {
+        "songs": [
+          "So Hi"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Project-pat-so-hi-lyrics"
+      ]
+    },
+    {
+      "id": "rel_890",
+      "source": "project-pat",
+      "target": "21-savage",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2018,
+      "label": "good day (2018)",
+      "metadata": {
+        "songs": [
+          "good day"
+        ]
+      },
+      "sources": [
+        "https://genius.com/21-savage-good-day-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "good day",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/83/b4/8483b4ed-d0d5-ec9b-e96e-1ab621fc70c6/mzaf_9066374906743447042.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/07/94/f7/0794f7c3-0042-6aa8-022e-ae008868eb75/886447365144.jpg/100x100bb.jpg",
+        "itunes_track_id": 1447452181,
+        "release_year": 2018
+      }
+    },
+    {
+      "id": "rel_891",
+      "source": "gangsta-boo",
+      "target": "eminem",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2011,
+      "label": "Throw It Up (2011)",
+      "metadata": {
+        "songs": [
+          "Throw It Up"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Yelawolf-throw-it-up-lyrics"
+      ]
+    },
+    {
+      "id": "rel_892",
+      "source": "lord-infamous",
+      "target": "juicy-j",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "Smoke Dat Weed (2002)",
+      "metadata": {
+        "songs": [
+          "Smoke Dat Weed"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Juicy-j-smoke-dat-weed-lyrics"
+      ]
+    },
+    {
+      "id": "rel_893",
+      "source": "gangsta-boo",
+      "target": "lord-infamous",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Throw Them Thangs (1998)",
+      "metadata": {
+        "songs": [
+          "Throw Them Thangs"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Indo-g-throw-them-thangs-lyrics"
+      ]
+    },
+    {
+      "id": "rel_894",
+      "source": "fat-pat",
+      "target": "lil-keke",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "25 Lighters (1998)",
+      "metadata": {
+        "songs": [
+          "25 Lighters"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Dj-dmd-25-lighters-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "25 Lighters (clean)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/13/b5/61/13b561e9-96dc-1075-1ba4-2b39519d88fc/mzaf_6535414092081827817.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/76/7e/f9/767ef9ff-f802-7e85-fecc-6a1cd1520ce7/mzi.ppgcwjrn.tif/100x100bb.jpg",
+        "itunes_track_id": 250051129,
+        "release_year": 1998,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/13/b5/61/13b561e9-96dc-1075-1ba4-2b39519d88fc/mzaf_6535414092081827817.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_895",
+      "source": "lil-keke",
+      "target": "z-ro",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2006,
+      "label": "Let the Truth Be Told (2006)",
+      "metadata": {
+        "songs": [
+          "Let the Truth Be Told"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Z-ro-let-the-truth-be-told-lyrics"
+      ]
+    },
+    {
+      "id": "rel_896",
+      "source": "big-hawk",
+      "target": "z-ro",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Steady Ballin’ (2000)",
+      "metadata": {
+        "songs": [
+          "Steady Ballin’"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Z-ro-steady-ballin-lyrics"
+      ]
+    },
+    {
+      "id": "rel_897",
+      "source": "z-ro",
+      "target": "boosie-badazz",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2017,
+      "label": "Trust Nobody (2017)",
+      "metadata": {
+        "songs": [
+          "Trust Nobody"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Boosie-badazz-trust-nobody-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Trust Nobody",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/54/50/4d54503e-7193-d89b-7ad4-3054e206a541/mzaf_9612800731633899821.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/79/73/9f/79739f8d-f1a4-749e-0e88-425efc7b65f5/075679884374.jpg/100x100bb.jpg",
+        "itunes_track_id": 1311981230,
+        "release_year": 2017
+      }
+    },
+    {
+      "id": "rel_898",
+      "source": "paul-wall",
+      "target": "mike-jones",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Still Tippin’ (2004)",
+      "metadata": {
+        "songs": [
+          "Still Tippin’"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mike-jones-still-tippin-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Still Tippin'",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/29/07/9f2907b1-b197-39c6-dda6-78d7e71c0996/mzaf_15416512276334791572.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m06/d15/h09/s07.uefvcqer.jpg/100x100bb.jpg",
+        "itunes_track_id": 72801301,
+        "release_year": 2004,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/7d/73/c67d735c-ec78-3deb-70f4-10c2a092e856/mzaf_661055496794699069.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_899",
+      "source": "paul-wall",
+      "target": "slim-thug",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Still Tippin’ (2004)",
+      "metadata": {
+        "songs": [
+          "Still Tippin’"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mike-jones-still-tippin-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Still Tippin (Featuring Mike Jones & Slim Thug)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/b5/c6/70/b5c670aa-6bc5-0d08-14fb-28fbadd18b73/mzaf_412760547021149052.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Features/0a/c8/42/dj.fyiuwmwt.jpg/100x100bb.jpg",
+        "itunes_track_id": 160502428,
+        "release_year": 2005,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/b5/c6/70/b5c670aa-6bc5-0d08-14fb-28fbadd18b73/mzaf_412760547021149052.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_900",
+      "source": "slim-thug",
+      "target": "z-ro",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2008,
+      "label": "Call My Phone (2008)",
+      "metadata": {
+        "songs": [
+          "Call My Phone"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Z-ro-call-my-phone-lyrics"
+      ]
+    },
+    {
+      "id": "rel_901",
+      "source": "slim-thug",
+      "target": "mike-jones",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Still Tippin’ (2004)",
+      "metadata": {
+        "songs": [
+          "Still Tippin’"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mike-jones-still-tippin-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Still Tippin'",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/29/07/9f2907b1-b197-39c6-dda6-78d7e71c0996/mzaf_15416512276334791572.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m06/d15/h09/s07.uefvcqer.jpg/100x100bb.jpg",
+        "itunes_track_id": 72801301,
+        "release_year": 2004,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c6/7d/73/c67d735c-ec78-3deb-70f4-10c2a092e856/mzaf_661055496794699069.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_902",
+      "source": "ludacris",
+      "target": "chamillionaire",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2009,
+      "label": "Creepin’ (Solo) (2009)",
+      "metadata": {
+        "songs": [
+          "Creepin’ (Solo)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Chamillionaire-creepin-solo-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Creepin' (Solo) [feat. Ludacris]",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a7/36/e9/a736e99d-fba6-2e7b-d958-a8defeeda532/mzaf_1113260003234079485.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/bf/86/5c/bf865c52-ae46-c4f4-f882-3a2d5dc11b35/00602527017600.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1445127467,
+        "release_year": 2009
+      }
+    },
+    {
+      "id": "rel_903",
+      "source": "mike-jones",
+      "target": "pimp-c",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2006,
+      "label": "Pourin’ Up (2006)",
+      "metadata": {
+        "songs": [
+          "Pourin’ Up"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Pimp-c-pourin-up-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Pourin' Up",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/21/de/0621de9d-8a05-85ff-817b-4157feaaeb3b/mzaf_10481817910958767022.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/30/8c/90308c0e-cc59-c91f-019a-0eca84ecf189/886444199612_Cover.jpg/100x100bb.jpg",
+        "itunes_track_id": 1814018168,
+        "release_year": 2006,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/21/de/0621de9d-8a05-85ff-817b-4157feaaeb3b/mzaf_10481817910958767022.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_904",
+      "source": "devin-the-dude",
+      "target": "willie-d",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Pussy, Weed & Alcohol (1997)",
+      "metadata": {
+        "songs": [
+          "Pussy, Weed & Alcohol"
+        ]
+      },
+      "sources": [
+        "https://genius.com/5th-ward-boyz-pussy-weed-and-alcohol-lyrics"
+      ]
+    },
+    {
+      "id": "rel_905",
+      "source": "willie-d",
+      "target": "z-ro",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2011,
+      "label": "One Mo Time (2011)",
+      "metadata": {
+        "songs": [
+          "One Mo Time"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Z-ro-one-mo-time-lyrics"
+      ]
+    },
+    {
+      "id": "rel_906",
+      "source": "spice-1",
+      "target": "willie-d",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Gun Talk (2000)",
+      "metadata": {
+        "songs": [
+          "Gun Talk"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Willie-d-gun-talk-lyrics"
+      ]
+    },
+    {
+      "id": "rel_907",
+      "source": "bushwick-bill",
+      "target": "spice-1",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2017,
+      "label": "Strapped (2017)",
+      "metadata": {
+        "songs": [
+          "Strapped"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Spice-1-strapped-lyrics"
+      ]
+    },
+    {
+      "id": "rel_908",
+      "source": "lil-jon",
+      "target": "ying-yang-twins",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2003,
+      "label": "Salt Shaker (2003)",
+      "metadata": {
+        "songs": [
+          "Salt Shaker"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ying-yang-twins-salt-shaker-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Salt Shaker (feat. Lil Jon & the East Side Boyz)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/07/f2/2c07f2a3-f4f3-eb1c-7247-890e1573501e/mzaf_14507376588403769271.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7a/81/e2/7a81e21c-8887-0b24-685d-63c925a228e1/mzi.iagbzdjw.tif/100x100bb.jpg",
+        "itunes_track_id": 311383290,
+        "release_year": 2003,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/d7/a0/42d7a0ac-ec25-70fe-a4a8-b2d61eeef8a6/mzaf_1079721357510965632.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_909",
+      "source": "lil-jon",
+      "target": "too-short",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2003,
+      "label": "Shake That Monkey (2003)",
+      "metadata": {
+        "songs": [
+          "Shake That Monkey"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Too-short-shake-that-monkey-lyrics"
+      ]
+    },
+    {
+      "id": "rel_910",
+      "source": "trick-daddy",
+      "target": "ying-yang-twins",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2003,
+      "label": "What’s Happnin! (2003)",
+      "metadata": {
+        "songs": [
+          "What’s Happnin!"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ying-yang-twins-whats-happnin-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Whats Happnin! (feat. Trick Daddy)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/a9/77/c0a977c5-01e1-fbe1-f527-857ac0a6ffa9/mzaf_6125321708254539958.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/21/85/1f/21851f2b-80c8-eefb-82b4-fc1302ac5bd5/843436071639.jpg/100x100bb.jpg",
+        "itunes_track_id": 1596851470,
+        "release_year": 2003,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/a9/77/c0a977c5-01e1-fbe1-f527-857ac0a6ffa9/mzaf_6125321708254539958.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_911",
+      "source": "ying-yang-twins",
+      "target": "bg",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Get Wild With It (2004)",
+      "metadata": {
+        "songs": [
+          "Get Wild With It"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Bg-get-wild-with-it-lyrics"
+      ]
+    },
+    {
+      "id": "rel_912",
+      "source": "young-dro",
+      "target": "young-thug",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2015,
+      "label": "Peanut Butter Jelly (2015)",
+      "metadata": {
+        "songs": [
+          "Peanut Butter Jelly"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ti-peanut-butter-jelly-lyrics"
+      ]
+    },
+    {
+      "id": "rel_913",
+      "source": "young-dro",
+      "target": "webbie",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2008,
+      "label": "I Know (2008)",
+      "metadata": {
+        "songs": [
+          "I Know"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Webbie-i-know-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "I Know (feat. Young Dro)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/82/b8/9f82b876-310e-2cc6-a4f6-8f2c6f364640/mzaf_14332989910205448617.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/de/e5/5bdee5e5-e726-4f23-ccce-209ae992c953/75679993861.jpg/100x100bb.jpg",
+        "itunes_track_id": 6825410433,
+        "release_year": 2008,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/82/b8/9f82b876-310e-2cc6-a4f6-8f2c6f364640/mzaf_14332989910205448617.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_914",
+      "source": "gucci-mane",
+      "target": "young-dro",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2010,
+      "label": "Freeze Me (2010)",
+      "metadata": {
+        "songs": [
+          "Freeze Me"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Young-dro-freeze-me-lyrics"
+      ]
+    },
+    {
+      "id": "rel_915",
+      "source": "pastor-troy",
+      "target": "young-thug",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2025,
+      "label": "1 Hunnit (2025)",
+      "metadata": {
+        "songs": [
+          "1 Hunnit"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Keri-hilson-1-hunnit-lyrics"
+      ]
+    },
+    {
+      "id": "rel_916",
+      "source": "pastor-troy",
+      "target": "killer-mike",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2005,
+      "label": "Southern Takeover (2005)",
+      "metadata": {
+        "songs": [
+          "Southern Takeover"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Chamillionaire-southern-takeover-lyrics"
+      ]
+    },
+    {
+      "id": "rel_917",
+      "source": "pastor-troy",
+      "target": "big-boi",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2007,
+      "label": "And I Love You (2007)",
+      "metadata": {
+        "songs": [
+          "And I Love You"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Rich-boy-and-i-love-you-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "And I Love You (feat. Big Boi & Pastor Troy)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/0b/b1/050bb164-736a-7c0a-99aa-4eea2f6913cb/mzaf_7081611669699669255.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d7/b0/c2/d7b0c20a-99a7-c0c9-e646-dade2b8746f6/00602517246843.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1442955819,
+        "release_year": 2007,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/0b/b1/050bb164-736a-7c0a-99aa-4eea2f6913cb/mzaf_7081611669699669255.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_918",
+      "source": "trina",
+      "target": "trick-daddy",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Nann Nigga (1998)",
+      "metadata": {
+        "songs": [
+          "Nann Nigga"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Trick-daddy-nann-nigga-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Nann",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/7c/00/617c00d2-1951-81da-ee20-61fcd5116e7d/mzaf_17089917736403558840.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a5/b3/d9/mzi.phhkpoeb.jpg/100x100bb.jpg",
+        "itunes_track_id": 358528248,
+        "release_year": 1999,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/7c/00/617c00d2-1951-81da-ee20-61fcd5116e7d/mzaf_17089917736403558840.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_919",
+      "source": "lil-jon",
+      "target": "trick-daddy",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Let’s Go (2004)",
+      "metadata": {
+        "songs": [
+          "Let’s Go"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Trick-daddy-lets-go-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Let's Go",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/0d/36/050d3651-b376-31ed-5485-d739b82e751f/mzaf_14730758553413744902.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d6/62/93/d66293dd-e1a4-c024-c536-3fe2b7b356a8/s06.ytiyzdug.jpg/100x100bb.jpg",
+        "itunes_track_id": 27296131,
+        "release_year": 2004,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/0d/36/050d3651-b376-31ed-5485-d739b82e751f/mzaf_14730758553413744902.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_920",
+      "source": "killer-mike",
+      "target": "trina",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2008,
+      "label": "Look Back At Me (2008)",
+      "metadata": {
+        "songs": [
+          "Look Back At Me"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Trina-look-back-at-me-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Look Back At Me (feat. Killer Mike)",
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/71/ac/f471ac56-b636-cc2b-9708-97b2797bc492/mzaf_4845939666304618756.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/c1/11/30c111a0-851f-3edc-2889-a6dea39e1b38/00734257201353_Cover.jpg/100x100bb.jpg",
+        "itunes_track_id": 1741838575,
+        "release_year": 2008
+      }
+    },
+    {
+      "id": "rel_921",
+      "source": "nicki-minaj",
+      "target": "trina",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2019,
+      "label": "BAPS (2019)",
+      "metadata": {
+        "songs": [
+          "BAPS"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Trina-baps-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Baps (feat. Nicki Minaj)",
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e5/de/01/e5de01e1-1cd9-882c-d07f-547e0544ae34/mzaf_6646741776150913611.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/31/b5/88/31b58889-a00a-bf1b-7406-bbd708b86cff/194491924393.jpg/100x100bb.jpg",
+        "itunes_track_id": 1501764045,
+        "release_year": 2019
+      }
+    },
+    {
+      "id": "rel_922",
+      "source": "kodak-black",
+      "target": "plies",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2017,
+      "label": "Real Hitta (2017)",
+      "metadata": {
+        "songs": [
+          "Real Hitta"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Plies-real-hitta-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Real Hitta (feat. Kodak Black)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/9f/e2/a3/9fe2a310-3924-99ed-07f7-a57e2de63667/mzaf_3230335813365121564.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/96/cb/8c/96cb8c74-af75-c990-4164-b51e67d7f211/075679894403.jpg/100x100bb.jpg",
+        "itunes_track_id": 1234631939,
+        "release_year": 2017
+      }
+    },
+    {
+      "id": "rel_923",
+      "source": "tyga",
+      "target": "plies",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "Baking Soda (2014)",
+      "metadata": {
+        "songs": [
+          "Baking Soda"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Plies-baking-soda-lyrics"
+      ]
+    },
+    {
+      "id": "rel_924",
+      "source": "plies",
+      "target": "ludacris",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2009,
+      "label": "Nasty Girl (2009)",
+      "metadata": {
+        "songs": [
+          "Nasty Girl"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ludacris-nasty-girl-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Nasty Girl (feat. Plies)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/f6/1e/1bf61eb2-c6c8-7fb7-4dfc-4bba4ba27a05/mzaf_2241796685504752229.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/bd/d3/6a/bdd36ad0-c2f1-82b5-93a0-b32b4d5c44da/19UMGIM88159.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1486421846,
+        "release_year": 2008,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/f6/1e/1bf61eb2-c6c8-7fb7-4dfc-4bba4ba27a05/mzaf_2241796685504752229.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_925",
+      "source": "webbie",
+      "target": "boosie-badazz",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2010,
+      "label": "Betrayed (2010)",
+      "metadata": {
+        "songs": [
+          "Betrayed"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Boosie-badazz-betrayed-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Betrayed (feat. Webbie)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/17/cb/f217cbcf-a492-65c4-56b7-fe33a3380b05/mzaf_16756867804379322052.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/44/bc/9044bcfe-0b4d-d66b-09a5-c5fef00e1b16/93624969259.jpg/100x100bb.jpg",
+        "itunes_track_id": 6825409453,
+        "release_year": 2010,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/17/cb/f217cbcf-a492-65c4-56b7-fe33a3380b05/mzaf_16756867804379322052.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_926",
+      "source": "boosie-badazz",
+      "target": "tyga",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2015,
+      "label": "Pleazer (2015)",
+      "metadata": {
+        "songs": [
+          "Pleazer"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Tyga-pleazer-lyrics"
+      ]
+    },
+    {
+      "id": "rel_927",
+      "source": "webbie",
+      "target": "gucci-mane",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2011,
+      "label": "I Don’t Love Her (2011)",
+      "metadata": {
+        "songs": [
+          "I Don’t Love Her"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Gucci-mane-i-dont-love-her-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "I Don't Love Her (feat. Rocko & Webbie)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/90/56/9e9056ca-c5bf-0544-3329-a33704d407f4/mzaf_11578780534374792482.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/29/3e/ab/mzi.mpyicbhs.jpg/100x100bb.jpg",
+        "itunes_track_id": 424479098,
+        "release_year": 2011,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9e/90/56/9e9056ca-c5bf-0544-3329-a33704d407f4/mzaf_11578780534374792482.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_928",
+      "source": "mia-x",
+      "target": "tru",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1995,
+      "label": "I’m Bout It, Bout It (1995)",
+      "metadata": {
+        "songs": [
+          "I’m Bout It, Bout It"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Tru-im-bout-it-bout-it-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "I'M Bout It, Bout It",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/66/f5/c266f5af-be38-2907-e102-200fd7ec1a56/mzaf_14337694966999563883.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b5/cd/80/b5cd80a5-12f4-b1d0-b102-97f1314a49a5/00094633904156.jpg/100x100bb.jpg",
+        "itunes_track_id": 723413154,
+        "release_year": 1995,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c2/66/f5/c266f5af-be38-2907-e102-200fd7ec1a56/mzaf_14337694966999563883.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_929",
+      "source": "fiend",
+      "target": "silkk-the-shocker",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "If I Don’t Gotta (1998)",
+      "metadata": {
+        "songs": [
+          "If I Don’t Gotta"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Silkk-the-shocker-if-i-dont-gotta-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "If I Don'T Gotta",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/6d/92/64/6d9264ea-00a5-097f-90f7-c6f887ae8837/mzaf_4357339572740285665.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/54/61/bb/5461bb11-d3dd-1f87-5c13-9a548218df32/00094633903753.jpg/100x100bb.jpg",
+        "itunes_track_id": 723812554,
+        "release_year": 2005,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/6d/92/64/6d9264ea-00a5-097f-90f7-c6f887ae8837/mzaf_4357339572740285665.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_930",
+      "source": "fiend",
+      "target": "mystikal",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1998,
+      "label": "Woof (1998)",
+      "metadata": {
+        "songs": [
+          "Woof"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Snoop-dogg-woof-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Woof! (feat. Mystikal & Fiend)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/34/6a/bf346a4c-dacb-e9b0-fb75-13e5246de410/mzaf_1238356839711848715.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/bc/f9/55/bcf95544-ac2e-836b-52c1-1d8981021ed0/00094633904453.jpg/100x100bb.jpg",
+        "itunes_track_id": 713295842,
+        "release_year": 1998
+      }
+    },
+    {
+      "id": "rel_931",
+      "source": "fiend",
+      "target": "jadakiss",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2009,
+      "label": "Something Else (2009)",
+      "metadata": {
+        "songs": [
+          "Something Else"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Jadakiss-something-else-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Something Else",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8e/61/14/8e611414-6301-464e-e424-1005ba9b7c70/mzaf_16697154926091886751.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/2d/0c/73/2d0c73a3-0ba3-aafd-679e-9b94c2f1e8e1/00602527045665.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1442999388,
+        "release_year": 2009,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8e/61/14/8e611414-6301-464e-e424-1005ba9b7c70/mzaf_16697154926091886751.plus.aac.p.m4a"
+      }
     }
   ],
   "collectives": [
@@ -15393,7 +19407,10 @@
       "members": [
         "dr-dre",
         "tupac",
-        "snoop-dogg"
+        "snoop-dogg",
+        "the-doc",
+        "rbx",
+        "the-lady-of-rage"
       ]
     },
     {
@@ -15405,7 +19422,8 @@
         "lil-kim",
         "mase",
         "black-rob",
-        "craig-mack"
+        "craig-mack",
+        "8ball-and-mjg"
       ]
     },
     {
@@ -15628,14 +19646,18 @@
       "name": "Three 6 Mafia",
       "members": [
         "juicy-j",
-        "dj-paul"
+        "dj-paul",
+        "gangsta-boo",
+        "lord-infamous"
       ]
     },
     {
       "id": "geto-boys",
       "name": "Geto Boys",
       "members": [
-        "scarface"
+        "scarface",
+        "willie-d",
+        "bushwick-bill"
       ]
     },
     {
@@ -15807,6 +19829,71 @@
         "phife-dawg",
         "ali-shaheed-muhammad",
         "de-la-soul"
+      ]
+    },
+    {
+      "id": "213-group",
+      "name": "213",
+      "members": [
+        "snoop-dogg",
+        "warren-g",
+        "nate-dogg"
+      ]
+    },
+    {
+      "id": "hieroglyphics",
+      "name": "Hieroglyphics",
+      "members": [
+        "del-the-funky-homosapien",
+        "souls-of-mischief"
+      ]
+    },
+    {
+      "id": "screwed-up-click",
+      "name": "Screwed Up Click",
+      "members": [
+        "dj-screw",
+        "fat-pat",
+        "lil-keke",
+        "big-hawk"
+      ]
+    },
+    {
+      "id": "swishahouse",
+      "name": "Swishahouse",
+      "members": [
+        "paul-wall",
+        "chamillionaire",
+        "slim-thug",
+        "mike-jones"
+      ]
+    },
+    {
+      "id": "slip-n-slide",
+      "name": "Slip-n-Slide Records",
+      "members": [
+        "trick-daddy",
+        "trina",
+        "plies"
+      ]
+    },
+    {
+      "id": "trill-entertainment",
+      "name": "Trill Entertainment",
+      "members": [
+        "pimp-c",
+        "boosie-badazz",
+        "webbie"
+      ]
+    },
+    {
+      "id": "ruthless-records",
+      "name": "Ruthless Records",
+      "members": [
+        "eazy-e",
+        "above-the-law",
+        "the-doc",
+        "bone-thugs-n-harmony"
       ]
     }
   ]
