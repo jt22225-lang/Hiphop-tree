@@ -10,6 +10,7 @@ export const PRODUCER_IDS = [
   'metro-boomin', 'organized-noize', '9th-wonder',
   'daringer', 'beat-butcha',  // Griselda sonic architects
   'large-professor', 'diamond-d', 'buckwild', 'hi-tek', 'erick-sermon',  // 90s East Coast (expansion batch 1)
+  'lil-jon', 'dj-screw',  // regional scenes: crunk and chopped-and-screwed (expansion batch 2)
 ];
 
 export const PRODUCER_PERIMETER_IDS = new Set([...LEGEND_IDS, ...PRODUCER_IDS]);
