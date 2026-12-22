@@ -195,7 +195,7 @@ const LegendPopover = React.forwardRef(function LegendPopover({ eras, onClose },
           <ul>
             {CONNECTIONS.map(c => <Row key={c.type} swatch={<EdgeSample rel={c.rel} width={40} />}><b>{c.label}</b>: {c.meaning}</Row>)}
             <Row swatch={<EdgeSample rel={{ type: 'mentorship' }} audio width={40} />}><b>{AUDIO_LABEL}</b> (its type's colour{AUDIO_EDGE.keepDashes ? ', dashes kept' : ''}): a song preview you can play; click it.</Row>
-            <Row swatch={<Glyph>→</Glyph>}>Arrows point from the first artist to the second (mentor → protégé).</Row>
+            <Row swatch={<Glyph>→</Glyph>}>Arrows point from the first artist to the second (mentor → protégé). Zoomed far out they would be too small to see, so they appear once they are at least {OVERVIEW.arrowMinPx}px on screen.</Row>
           </ul>
         </section>
         <section>
@@ -231,7 +231,8 @@ const LegendPopover = React.forwardRef(function LegendPopover({ eras, onClose },
             <Row swatch={<Glyph>✓</Glyph>}>Click a connection type to show only those lines; nothing moves.</Row>
             <Row swatch={<Glyph>↺</Glyph>}>One type at a time: picking another replaces it. All or Reset brings back the full map.</Row>
             <Row swatch={<Glyph>ⓘ</Glyph>}>Era and Highlights are a key to the colours, not filters.</Row>
-            <Row swatch={<Glyph>🔍</Glyph>}>Zoomed out, every artist stays at least {OVERVIEW.minNodePx}px and only Verified Architects and hubs are labelled.</Row>
+            <Row swatch={<Glyph>🔍</Glyph>}>Zoomed out, every artist stays at least {OVERVIEW.minNodePx}px, and only Verified Architects, hubs and the clicked artist with its connections are labelled.</Row>
+            <Row swatch={<Glyph>Aa</Glyph>}>Where names would overlap, only one is shown: Verified Architects first, then hubs, then artists with bigger names and more connections. Zoom in to see the rest.</Row>
             <Row swatch={<Glyph>📱</Glyph>}>On a phone the map opens zoomed in; pinch out to see all of it.</Row>
             <Row swatch={<Glyph>↔</Glyph>}>While the map moves, photos show as coloured dots.</Row>
           </ul>

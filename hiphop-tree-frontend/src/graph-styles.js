@@ -95,11 +95,20 @@ export const OVERVIEW = {
   labelPx:         12,   // desktop: Verified Architect and hub labels stay this big when zoomed out
   phoneStartNodePx: 16,  // phone: open zoomed in until a typical node is this big
   antsMinDashPx:   3,    // mentorship "marching ants" run only when a dash is at least this long on screen
+  arrowMinPx:      2,    // arrowheads are drawn only from this size on screen (fitted overview: ~1 px, a third
+                         // of every redraw); GraphView switches them when the view stops moving
   moveIdleMs:      180,  // photos come back this long after the view stops moving (pan, zoom, fly-to)
   photosPerFrameAfterMove: 120, // …this many per frame, on-screen first (all at once was one long task)
-  photoEveryMs:    250,  // photos arriving after Enter are applied at most this often…
-  photosPerFlush:  60,   // …this many at a time (each application redraws the whole graph)
+  photoEveryMs:    1000, // photos arriving after Enter are applied at most this often…
+  photosPerFlush:  200,  // …this many at a time. Each application restyles those nodes and redraws the whole
+                         // graph (then again as their textures are cached), so few, larger batches
 };
+
+// Label collisions (GraphView): where labels would overlap, only the higher-priority one is drawn (Verified
+// Architects, then crew hubs, then weight, then connections). Worked out when the view stops moving, never per
+// frame. A drawn label's node goes above the others (shownZ), so no other node's photo can cover the label; the
+// selected artist and its neighbours always keep theirs (and are big enough to read when zoomed out).
+export const LABELS = { shownZ: 20, gapPx: 2 };
 
 // Era not recorded: no coloured ring at all (a grey ring read as the 2020s pink to red-green colour-blind
 // viewers). Architects, producers, Deep Cuts and hubs keep their own rings.
@@ -216,6 +225,8 @@ export function cyStylesheet() {
       'text-background-color': '#000000', 'text-background-opacity': 0.8, 'text-background-padding': '4px',
       'text-rotation': 'autorotate',
     } },
+    // Arrowheads smaller than OVERVIEW.arrowMinPx on screen: not drawn (GraphView sets the class by zoom)
+    { selector: 'edge.no-arrow', style: { 'target-arrow-shape': 'none' } },
     { selector: 'edge[?isLegendEdge]', style: { 'line-style': 'solid' } },
     { selector: 'edge[?isMentorEdge]', style: {
       'line-style': 'dashed', 'line-dash-pattern': EDGE.mentorDash, 'line-dash-offset': 0,
@@ -253,6 +264,12 @@ export function cyStylesheet() {
       style: { 'transition-duration': '0s' } },
 
     ...(OVERLAY.quietWhenFaded ? [{ selector: 'node.faded, node.hover-faded, node.collective-dim', style: { 'overlay-opacity': 0 } }] : []),
+
+    // Label collisions (LABELS): the selected artist and its neighbours are readable at any zoom; a label that
+    // lost to a higher-priority one is not drawn; a drawn label's node sits above the rest
+    { selector: 'node.label-focus', style: { 'min-zoomed-font-size': 4 } },
+    { selector: 'node.label-shown', style: { 'z-index': LABELS.shownZ } },
+    { selector: 'node.label-hidden', style: { 'text-opacity': 0 } },
 
     // While the view moves: plain era-coloured dots instead of photos (drawing hundreds of photos every
     // frame made panning and zooming slow); GraphView adds .moving and removes it when the view stops

@@ -11,6 +11,7 @@ export const PRODUCER_IDS = [
   'daringer', 'beat-butcha',  // Griselda sonic architects
   'large-professor', 'diamond-d', 'buckwild', 'hi-tek', 'erick-sermon',  // 90s East Coast (expansion batch 1)
   'lil-jon', 'dj-screw',  // regional scenes: crunk and chopped-and-screwed (expansion batch 2)
+  'dj-dahi',  // Kendrick, J. Cole, Drake, Big Sean, Mac Miller (first Artist Research Agent addition)
 ];
 
 export const PRODUCER_PERIMETER_IDS = new Set([...LEGEND_IDS, ...PRODUCER_IDS]);

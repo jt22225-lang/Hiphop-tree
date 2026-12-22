@@ -12,7 +12,7 @@ import { PRODUCER_PERIMETER_IDS } from './producer-ids';
 // Colours, widths and sizes shared with the legend bar and popover (GraphLegend.js)
 import {
   LEGEND_GOLD, PRODUCER_COLOR, DEEP_CUT_COLOR, FALLBACK_EDGE_COLOR, TYPE_COLORS, ERA_COLORS, NODE_SIZE,
-  NODE_KINDS, PULSE, OVERLAY, OVERVIEW, EDGE, edgeWidth, cyStylesheet,
+  NODE_KINDS, PULSE, OVERLAY, OVERVIEW, EDGE, LABELS, edgeWidth, cyStylesheet,
 } from './graph-styles';
 
 // An artist plus the lines on screen and the artists at their other ends (a connection filter hides the
@@ -41,6 +41,20 @@ try { cytoscape.use(cola); } catch (_) { /* already registered — safe to ignor
 // ── Legend / Verified Architects ────────────────────────────
 // LEGEND_IDS (src/architect-ids.js): gravity wells in the simulation — all edges connecting to them
 // are shorter, pulling collaborators into orbit.
+
+// Run fn in a new task, after anything waiting (input, paint). A message, not setTimeout(0): nested timeouts
+// wait at least 4 ms each, which adds up over ~100 slices.
+const yieldChannel = typeof MessageChannel !== 'undefined' ? new MessageChannel() : null;
+const yieldQueue = [];
+if (yieldChannel) yieldChannel.port1.onmessage = () => { const fn = yieldQueue.shift(); if (fn) fn(); };
+const yieldThen = fn => {
+  if (!yieldChannel) { setTimeout(fn, 0); return; }
+  yieldQueue.push(fn);
+  yieldChannel.port2.postMessage(0);
+};
+
+// On-screen arrowheads: model size of a collaboration line's arrowhead (Cytoscape's formula, width 8)
+const ARROW_MODEL_PX = Math.max(Math.pow(8 * 13.37, 0.9), 29) * EDGE.arrowScale;
 
 const MIN_SIZE     = NODE_SIZE.min;
 const LEGEND_BOOST = NODE_SIZE.legendBoost;
@@ -126,7 +140,9 @@ export default function GraphView({
   const dashOffsetRef        = useRef(0);       // persists offset across restarts
   const activeMentorEdgesRef = useRef(null);
   const hoverClearRef        = useRef(null);    // deferred hover clear (see the hover handlers)
-  const moveStopRef          = useRef(null);    // pending "view stopped moving" timer (photos back)    // which mentor edges are currently animated
+  const moveStopRef          = useRef(null);    // pending "view stopped moving" timer (photos back)
+  const photoQueueRef        = useRef(null);    // the photo queue of the current Cytoscape instance (applyImages)
+  const updateLabelsRef      = useRef(null);    // re-run the label collision pass (the filter changes neighbourhoods)
 
   // ── Colored-initial canvas avatar ────────────────────────
   // Like a 45rpm label with the artist initial stamped on it —
@@ -176,26 +192,30 @@ export default function GraphView({
   // creates fresh nodes that would otherwise fall back to the grey placeholder.
   const applyImages = (cy, images) => {
     if (!cy || cy.destroyed()) return;
-    // Photos arrive one by one; apply them in small batches, one per animation frame: one style pass and
-    // one redraw per batch, but never so many at once (a cached repeat visit delivers ~170 together)
-    // that the frame becomes a long task
-    // Each application redraws the whole graph, so apply at most every OVERVIEW.photoEveryMs, up to
-    // OVERVIEW.photosPerFlush at a time (12 per frame meant ~37 full redraws at 500 artists)
-    let pending = [], timer = null, last = 0;
+    // Photos arrive one by one; each application restyles the photographed nodes and redraws the whole
+    // graph, so they go on at most every OVERVIEW.photoEveryMs, up to OVERVIEW.photosPerFlush at a time.
+    // One queue per Cytoscape instance, and each photo is loaded and applied once: App passes every
+    // image so far on each batch response, and re-applying them all (each call with its own timer) meant
+    // ~17 full redraws at 500 artists.
+    let q = photoQueueRef.current;
+    if (!q || q.cy !== cy) q = photoQueueRef.current = { cy, seen: new Map(), pending: [], timer: null, last: 0 };
     const flush = () => {
-      timer = null;
-      if (cy.destroyed()) { pending = []; return; }
-      last = performance.now();
-      const batch = pending.splice(0, OVERVIEW.photosPerFlush);
+      q.timer = null;
+      if (cy.destroyed()) { q.pending = []; return; }
+      // Staged start still measuring (drawing paused): keep its first frame lean, apply after it
+      if (cy.batching()) { q.timer = setTimeout(() => requestAnimationFrame(flush), 100); return; }
+      q.last = performance.now();
+      const batch = q.pending.splice(0, OVERVIEW.photosPerFlush);
       if (batch.length) cy.batch(() => batch.forEach(([node, d]) => node.data(d)));
-      if (pending.length) timer = setTimeout(() => requestAnimationFrame(flush), OVERVIEW.photoEveryMs);
+      if (q.pending.length) q.timer = setTimeout(() => requestAnimationFrame(flush), OVERVIEW.photoEveryMs);
     };
     const queue = (node, d) => {
-      pending.push([node, d]);
-      if (!timer) timer = setTimeout(() => requestAnimationFrame(flush), Math.max(0, OVERVIEW.photoEveryMs - (performance.now() - last)));
+      q.pending.push([node, d]);
+      if (!q.timer) q.timer = setTimeout(() => requestAnimationFrame(flush), Math.max(0, OVERVIEW.photoEveryMs - (performance.now() - q.last)));
     };
     Object.entries(images).forEach(([id, url]) => {
-      if (!url) return;
+      if (!url || q.seen.get(id) === url) return;
+      q.seen.set(id, url);
       const node = cy.$(`#${id}`);
       if (!node.length) return;
 
@@ -240,7 +260,8 @@ export default function GraphView({
     const reducedMotion = window.matchMedia?.('(prefers-reduced-motion: reduce)');
     const visible = () => {
       const cy = edges.cy();
-      return !cy.destroyed() && !document.hidden && !reducedMotion?.matches
+      // (not while drawing is paused for the staged start: nothing would show, the restyle still cost)
+      return !cy.destroyed() && !cy.batching() && !document.hidden && !reducedMotion?.matches
         && cy.zoom() * EDGE.mentorDash[0] >= OVERVIEW.antsMinDashPx;
     };
     const animateDash = (timestamp) => {
@@ -525,15 +546,25 @@ export default function GraphView({
       });
     });
 
+    // Shipped positions for this graph (null: Cola runs below). Known before Cytoscape exists, so the
+    // nodes are created where they will stay.
+    const presetPositions = precomputedPositions(layoutVersion, elements.filter(el => !el.data.source).map(el => el.data.id));
+
     const cy = cytoscape({
       container: containerRef.current,
       elements,
       // Built in graph-styles.js (shared with the legend); see the ordering notes there
       style: cyStylesheet(),
 
-      // Layout is run separately below (after locking producer perimeter nodes).
-      // Epoch positions seed the initial placement — Cola refines from there.
-      layout: { name: 'preset', positions: epochPositions },
+      // Initial placement: the shipped positions, or epoch positions that seed Cola. No fit here: the
+      // fit after the layout is the one that counts, and fitting now made Cytoscape measure every node,
+      // line and label for positions about to be replaced (the longest task after Enter).
+      layout: {
+        name: 'preset', fit: false,
+        positions: presetPositions
+          ? node => ({ x: presetPositions[node.id()][0], y: presetPositions[node.id()][1] })
+          : epochPositions,
+      },
 
       // ── Zoom range for the "Galaxy" scale ─────────────────
       // Phase 27: extreme zoom extents for dramatically spread 571 artists
@@ -562,6 +593,37 @@ export default function GraphView({
       motionBlur:           false,  // disable motion blur for performance
       styleEnabled:         true,   // keep styling but optimize parsing
     });
+
+    // ── Staged start (shipped positions) ─────────────────────
+    // Cytoscape measures every node, line and label before its first frame; done in one go that was the
+    // longest task after Enter. With the shipped layout, drawing is paused (a batch: the render loop skips
+    // frames while batching) and the measuring runs in slices of a few ms, each its own short task; the
+    // graph is drawn once, with everything measured. While `starting`, the viewport handlers below stay
+    // out of it (the fit must not turn every node into a moving dot) and the graph is revealed at the end.
+    // Arrowheads under OVERVIEW.arrowMinPx on screen are not drawn (edge.no-arrow): at the fitted overview
+    // they are ~1 px and were a third of every redraw. Switched only when the view stops, never per frame.
+    let arrowsHidden = false;
+    const updateArrows = () => {
+      if (cy.destroyed()) return;
+      const hide = cy.zoom() * ARROW_MODEL_PX < OVERVIEW.arrowMinPx;
+      if (hide === arrowsHidden) return;
+      arrowsHidden = hide;
+      cy.batch(() => (hide ? cy.edges().addClass('no-arrow') : cy.edges().removeClass('no-arrow')));
+    };
+
+    const staged = !!presetPositions;
+    let starting = staged;
+    if (staged) cy.startBatch();
+    const measureInSlices = (eles, done) => {
+      let i = 0;
+      const step = () => {
+        if (cy.destroyed()) return;
+        const t = performance.now();
+        while (i < eles.length && performance.now() - t < 12) { eles.slice(i, i + 5).boundingBox(); i += 5; }
+        if (i < eles.length) yieldThen(step); else done();
+      };
+      yieldThen(step);
+    };
 
     // ── Phase 12: Producer Perimeter Prison — initial stamp ──
     // lock()      → Cola physics cannot move these nodes.
@@ -672,7 +734,6 @@ export default function GraphView({
     // ── Layout: precomputed positions, or Cola physics ───────
     // The graph uses the shipped positions (same graph cache version, every node present): no WebCoLa
     // run and no settling animation. Another version or any missing node runs Cola as before.
-    const presetPositions = precomputedPositions(layoutVersion, cy.nodes().map(n => n.id()));
     let layoutFinished = false; // layoutstop handled; later stop() calls must do nothing
     let imagesApplied = false; // once per Cytoscape instance
     const applyImagesOnce = () => {
@@ -787,7 +848,8 @@ export default function GraphView({
       cy.userPanningEnabled(true);
 
       // Signal that layout is complete for loading screen
-      if (onLayoutComplete) {
+      // (a staged start reveals the graph itself, once it is measured)
+      if (onLayoutComplete && !starting) {
         onLayoutComplete();
       }
 
@@ -845,7 +907,40 @@ export default function GraphView({
     // position:absolute children), cy records a 0×0 canvas and fit() produces
     // an invisible viewport.
     cy.resize();
-    layout.run();
+    if (!staged) layout.run();
+    else {
+      // 1. measure the nodes (sizes and labels) → 2. fit them, size nodes for that zoom → 3. measure
+      // everything again with those sizes (lines last: they need their end nodes) → 4. draw, reveal
+      measureInSlices(cy.nodes(), () => {
+        layout.run();               // preset: synchronous; layoutstop fits the measured nodes
+        applyZoomSizing();
+        updateArrows();
+        if (zoomRaf) { cancelAnimationFrame(zoomRaf); zoomRaf = null; }   // the fit's zoom: sized just now
+        cy.endBatch();              // apply the new sizes now…
+        cy.startBatch();            // …and keep drawing paused while they are measured
+        measureInSlices(cy.nodes().union(cy.edges()), () => {
+          starting = false;
+          updateLabels();           // with everything measured; its classes go on with the first frame
+          // Cytoscape draws its whole-graph layer images synchronously on the very first frame (~250 ms at
+          // 4x CPU on the real graph) and lazily, a few ms per frame, after that: start with the lazy way,
+          // the first frame then draws the elements directly. (Internal field; harmless if it's gone.)
+          // Likewise its first frame recomputes every node and line it was told about since the start, though
+          // the slices above just measured them all with the final positions and sizes: mark the measurements
+          // current for that one pass. (Internal fields too; without them it simply recomputes.)
+          try {
+            const r = cy.renderer();
+            const ltc = r?.data?.lyrTxrCache; if (ltc && 'firstGet' in ltc) ltc.firstGet = false;
+            const recalc = r?.recalculateRenderedStyle;
+            if (typeof recalc === 'function') {
+              cy.nodes().forEach(n => { if (n._private?.rstyle) n._private.rstyle.cleanConnected = true; });
+              r.recalculateRenderedStyle = function (eles) { r.recalculateRenderedStyle = recalc; return recalc.call(this, eles, true); };
+            }
+          } catch { /* other Cytoscape version */ }
+          cy.endBatch();
+          if (onLayoutComplete) onLayoutComplete();
+        });
+      });
+    }
 
     // ── Gold Pulse Animation (Legend nodes) ───────────────
     let pulseExpanding = true;
@@ -928,7 +1023,7 @@ export default function GraphView({
 
     // Phase 25: the moment the user touches the viewport (pan/zoom), kill any
     // still-running Cola simulation so physics can't fight the camera movement.
-    cy.on('viewport', () => { window.stopCurrentLayout?.(); });
+    cy.on('viewport', () => { if (!starting) window.stopCurrentLayout?.(); });
 
     // While the view moves (pan, zoom, fly-to animations), draw plain era-coloured dots instead of photos;
     // photos come back OVERVIEW.moveIdleMs after the last movement. Only a class: selection, highlight
@@ -950,9 +1045,10 @@ export default function GraphView({
       else requestAnimationFrame(restorePhotos);
     };
     cy.on('viewport', () => {
+      if (starting) return;
       if (!moveStopRef.current) setMoving(true);
       else clearTimeout(moveStopRef.current);
-      moveStopRef.current = setTimeout(() => { moveStopRef.current = null; setMoving(false); }, OVERVIEW.moveIdleMs);
+      moveStopRef.current = setTimeout(() => { moveStopRef.current = null; setMoving(false); updateArrows(); updateLabels(); }, OVERVIEW.moveIdleMs);
     });
 
     // ── Sonic Link — edge tap handler ─────────────────────────
@@ -1040,7 +1136,6 @@ export default function GraphView({
       const targetSize = Math.max(50, 80 / z);
       const narrow = cy.width() < OVERVIEW.narrowPx;
       const minModel = (narrow ? OVERVIEW.minNodePxPhone : OVERVIEW.minNodePx) / zoom;
-      const anchors = cy.nodes('[?isLegend], [?isHub]');
       cy.batch(() => {
         cy.nodes().forEach(node => {
           const base = node.data('size');
@@ -1048,25 +1143,103 @@ export default function GraphView({
           const size = Math.max(minModel, Math.min(base * 8, Math.max(base, targetSize * (base / 50))));
           node.style({ width: size, height: size });
         });
-        if (!narrow && zoom < 1) {
-          anchors.style({
-            'font-size': Math.max(15, OVERVIEW.labelPx / zoom),
-            'text-outline-width': Math.max(3, 3 / zoom),
-            'text-margin-y': Math.max(6, 4 / zoom),
-          });
-        } else {
-          anchors.removeStyle('font-size text-outline-width text-margin-y');
-        }
+        // anchors, plus the selected artist and its neighbours (label-focus)
+        sizeAnchorLabels(cy.nodes('[?isLegend], [?isHub], .label-focus'));
       });
+    };
+    // Anchor labels: OVERVIEW.labelPx tall on screen while zoomed out (desktop), the stylesheet size otherwise
+    const sizeAnchorLabels = nodes => {
+      const zoom = cy.zoom();
+      if (cy.width() >= OVERVIEW.narrowPx && zoom < 1) {
+        nodes.style({
+          'font-size': Math.max(15, OVERVIEW.labelPx / zoom),
+          'text-outline-width': Math.max(3, 3 / zoom),
+          'text-margin-y': Math.max(6, 4 / zoom),
+        });
+      } else {
+        nodes.removeStyle('font-size text-outline-width text-margin-y');
+      }
     };
     let zoomRaf = null;
     cy.on('zoom', () => {
-      if (zoomRaf) return;  // throttle to one pass per animation frame
+      if (zoomRaf || starting) return;  // throttle to one pass per animation frame
       zoomRaf = requestAnimationFrame(() => { zoomRaf = null; applyZoomSizing(); });
     });
+    // ── Label collisions (LABELS in graph-styles.js) ─────────
+    // Greedy, by priority: Verified Architects, crew hubs, weight, connections (the selected artist and its
+    // neighbours first, and always). A label is drawn unless its box overlaps a label already placed or the
+    // photo of a node already placed, or its own node would cover a placed label. Placed labels' nodes go above
+    // every other node (label-shown), so no photo can cover them. Runs when the view stops moving, the
+    // selection or filter changes, or the graph is resized; only the nodes whose state changes are touched.
+    const degreeOf = id => degrees[id] || 0;
+    const rank = new Map(cy.nodes().sort((a, b) =>
+      (b.data('isLegend') - a.data('isLegend')) || (b.data('isHub') - a.data('isHub')) ||
+      ((b.data('weight') || 0) - (a.data('weight') || 0)) || (degreeOf(b.id()) - degreeOf(a.id())) ||
+      (a.id() < b.id() ? -1 : 1)).map((n, i) => [n.id(), i]));
+    const overlaps = (a, b) => a.x1 < b.x2 && b.x1 < a.x2 && a.y1 < b.y2 && b.y1 < a.y2;
+    const LABEL_BB = { includeNodes: false, includeEdges: false, includeLabels: true, includeOverlays: false, includeUnderlays: false };
+    const BODY_BB = { includeLabels: false, includeEdges: false, includeOverlays: false, includeUnderlays: false };
+    const updateLabels = () => {
+      if (cy.destroyed()) return;
+      // 1. the selected artist and its neighbours: readable when zoomed out, like the Architects
+      const sel = cy.nodes(':selected');
+      const focus = sel.length ? visibleNeighbourhood(sel[0]).nodes() : cy.collection();
+      const oldFocus = cy.nodes('.label-focus');
+      const focusOut = oldFocus.not(focus), focusIn = focus.not(oldFocus);
+      if (focusOut.length || focusIn.length) {
+        cy.batch(() => {
+          focusOut.removeClass('label-focus').not('[?isLegend], [?isHub]').removeStyle('font-size text-outline-width text-margin-y');
+          focusIn.addClass('label-focus');
+          sizeAnchorLabels(focusIn);
+        });
+      }
+      // 2. candidates: labels Cytoscape would draw now, on or near the screen
+      const zoom = cy.zoom(), ext = cy.extent(), m = 300 / zoom;
+      const cands = cy.nodes().filter(n => {
+        const p = n.position();
+        if (p.x < ext.x1 - m || p.x > ext.x2 + m || p.y < ext.y1 - m || p.y > ext.y2 + m) return false;
+        return n.numericStyle('font-size') * zoom >= n.numericStyle('min-zoomed-font-size');
+      }).sort((a, b) => (focus.has(b) - focus.has(a)) || (rank.get(a.id()) - rank.get(b.id())));
+      // 3. place them in that order
+      const labels = [], bodies = [], shown = new Set(), g = LABELS.gapPx;
+      cands.forEach(n => {
+        const lb = n.renderedBoundingBox(LABEL_BB);
+        if (!(lb.w > 0)) return;
+        const body = n.renderedBoundingBox(BODY_BB);
+        const free = focus.has(n) || !(labels.some(b => overlaps(lb, b)) || bodies.some(b => overlaps(lb, b)) || labels.some(b => overlaps(body, b)));
+        if (!free) return;
+        labels.push({ x1: lb.x1 - g, x2: lb.x2 + g, y1: lb.y1 - g, y2: lb.y2 + g }); bodies.push(body); shown.add(n.id());
+      });
+      // 4. classes, only where they change; labels not drawn at this zoom or far off screen lose both
+      const toShow = [], toHide = [];
+      cands.forEach(n => {
+        const on = shown.has(n.id());
+        if (on ? !n.hasClass('label-shown') || n.hasClass('label-hidden') : !n.hasClass('label-hidden') || n.hasClass('label-shown')) (on ? toShow : toHide).push(n);
+      });
+      const stale = cy.nodes('.label-shown, .label-hidden').not(cands);
+      if (!toShow.length && !toHide.length && !stale.length) return;
+      cy.batch(() => {
+        toShow.forEach(n => n.removeClass('label-hidden').addClass('label-shown'));
+        toHide.forEach(n => n.removeClass('label-shown').addClass('label-hidden'));
+        stale.removeClass('label-shown label-hidden');
+      });
+    };
+    updateLabelsRef.current = updateLabels;
+    let labelsTimer = null;
+    // After the next paint: a click draws its highlight and fades first, the neighbour labels and the collision
+    // pass a frame later, so the click doesn't wait for them. requestAnimationFrame alone would still run before
+    // that paint (in the frame Cytoscape redraws in); the timeout moves the pass after it.
+    const scheduleLabels = () => {
+      if (labelsTimer || starting) return;
+      labelsTimer = requestAnimationFrame(() => setTimeout(() => { labelsTimer = null; updateLabels(); }, 0));
+    };
+    cy.on('select unselect', 'node', scheduleLabels);
+    cy.on('resize', scheduleLabels);
+
     // The first fit can happen before this handler exists (the precomputed layout stops synchronously),
     // so size once now; on a live site nodes otherwise stayed at their ~1px base size until the first zoom
-    applyZoomSizing();
+    // (a staged start sizes them itself, after its fit)
+    if (!staged) { applyZoomSizing(); updateArrows(); updateLabels(); }
 
     // ── Phase 28: Global Wheel Listener ──────────────────────
     // Attaching to the container was reliable only when the container was
@@ -1126,6 +1299,8 @@ export default function GraphView({
 
     return () => {
       if (zoomRaf) cancelAnimationFrame(zoomRaf);
+      labelsTimer = true;           // a queued label pass finds the instance destroyed and returns
+      updateLabelsRef.current = null;
       if (hoverClearRef.current) { clearTimeout(hoverClearRef.current); hoverClearRef.current = null; }
       if (moveStopRef.current) { clearTimeout(moveStopRef.current); moveStopRef.current = null; }
       clearTimeout(firstPulseTimeout);
@@ -1151,6 +1326,8 @@ export default function GraphView({
       if (filter !== 'all') cy.edges().filter(e => e.data('type') !== filter).addClass('filtered-out');
     });
     if (!focusedCollective) startMarchingAnts(cy.edges('[?isMentorEdge]').not('.filtered-out'));
+    // The selected artist's neighbours are the ones still linked by a visible line
+    if (cy.nodes(':selected').length) updateLabelsRef.current?.();
   }, [filter, data]); // eslint-disable-line
 
   // tabIndex={-1}: makes the div programmatically focusable (cy.container().focus() works)

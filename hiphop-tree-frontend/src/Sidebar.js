@@ -582,9 +582,10 @@ function SidebarPanel({
             const labels  = unique(rels.map(r => r.label));
             const sources = rels.flatMap(r => (r.sources || []).map(url => ({ url, rel: r })))
               .filter((s, i, all) => all.findIndex(t => t.url === s.url) === i);
-            // ▶ plays the relationship that has a preview; 🎤 shows when any of them is a song
+            // ▶ plays the relationship that has a preview; 🎤 shows when any of them is something the Genius check
+            // can find. It counts performer credits only, so a row of produced_by relationships alone gets no 🎤
             const audioRel  = rels.find(r => r.audio_metadata?.preview_url_us || r.audio_metadata?.preview_url_gb);
-            const canVerify = rels.some(r => r.type !== 'collective');
+            const canVerify = rels.some(r => r.type !== 'collective' && r.subtype !== 'produced_by');
             return (
               <div
                 key={other.id}
@@ -702,7 +703,8 @@ function SidebarPanel({
                     🔍
                   </button>
                   {/* 🎤 — Genius verify: search collab evidence. Collective rows are memberships, labels
-                      and crews (member_of / co_founded / signed_to), not songs, so there is nothing to verify */}
+                      and crews (member_of / co_founded / signed_to), not songs, so there is nothing to verify;
+                      producer-only rows are hidden too until the verify route counts producer credits */}
                   {canVerify && (
                     <button
                       className="verify-btn"
