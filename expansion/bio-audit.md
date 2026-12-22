@@ -1,0 +1,335 @@
+# Hand-written bio audit
+
+Audit of 22 Dec 2026. Status: fixed the same day. All 159 hand-written bios with a Wikipedia article were replaced by the article intro (Wikidata item checked against the stored one; Slim Williams now describes the Cash Money co-founder). The 8 artists with no Wikipedia link got short bios sourced to the TDE, Pro Era, Organized Noize, Dungeon Family, $uicideboy$ and Bones articles, Wikidata and Genius credits. Facts below that also appear in relationships or metadata are listed in the session report as proposals; connections are unchanged.
+
+## Wrong (contradicted by the artist's own Wikipedia article, fetched 22 Dec 2026)
+
+**Facts**
+- slim-williams: the whole bio describes a different man, Clyde "Slim" Williams (1881–1974), a promoter of the Alaska Highway. The article: Ronald "Slim" Williams (born 1964), Cash Money co-founder.
+- scarface: "born November 9, 1969". The article: born November 9, 1970.
+- tony-yayo: Thoughts of a Predicate Felon "debuted at #1". The article: "debuted at number two on the Billboard 200".
+- earthgang: "signed to Dreamville in 2019". The article: their Dreamville EP trilogy came out in 2017–2018, before Mirrorland (2019).
+- eve: "the first female artist signed to Death Row Records". The article: in 1998 she was "signed to Dr." Dre's Aftermath.
+- chronixx: "his collaboration with Protoje on 'Warrior' (2014)". The article: in February 2014 he featured on Protoje's "Who Knows".
+- joey-badass: "Burst onto the scene at 16 with 1999 (2012)". The article: born January 20, 1995; 1999 came out June 12, 2012, when he was 17.
+- juicy-j: "Kendrick Lamar sampled his production aesthetic on 'Money Trees'". Not in the article, and the Genius song page checked this session credits Money Trees to DJ Dahi alone.
+
+**Real names, birth dates and hometowns**
+- future: "Nayvadius DeMar Wilburn". The article: Nayvadius DeMun Cash (né Wilburn).
+- slick-rick: "Richard Walters". The article: Ricky Martin Lloyd Walters.
+- memphis-bleek: "Malik Thuston Cox". The article: Malik Deshawn Cox.
+- bg: "Christopher Noel Dollas". The article: Christopher Noel Dorsey.
+- denzel-curry: "Denzel Rae Donald Curry". The article: Denzel Rae Don Curry.
+- spaceghostpurrp: "Rocc Batmon (born March 20, 1991) … from Carol City". The article: Markese Money Rolle, born April 1, 1991, from Miami.
+- wifisfuneral: "Jordan Alexander Vidal (born December 31, 1996)". The article: Isaih Rivera, born March 20, 1997.
+- lord-finesse: "Robert Lamont Hall (born August 18, 1969)". The article: Robert A. Hall Jr., born February 19, 1970.
+- cozz: "Jordan Cousins". The article: Cody Rashad Osagie.
+- sir: "Elijah Melvin Christian". The article: Sir Darryl Andrew Farris.
+- bas: "Achille Bassirou Ba". The article: Abbas Hamad.
+- blueface: "Jonathan Michael Porter". The article: Johnathan Michael Porter.
+- larry-june: "Larry McDaniel". The article: Leonard Eugene Hendricks III.
+- daringer: "Benjamin Giordano". The article: Thomas Paladino.
+- statik-selektah: "William Brill". The article: Patrick Owen Baril.
+- cj-fly: "Trevis Joel Martin". The article: Chaine St. Aubin Downer Jr.
+- boldy-james: "Boldy James Lamb". The article: James Clay Jones III.
+- dom-kennedy: "Dominic Thomas". The article: Dominic Ross Hunn.
+- capitol-steez: "Jamal Telfort … Passed December 24, 2012". The article: Courtney Everald Dewar Jr., died December 23, 2012.
+- conway-the-machine: "Damon Lamar Worthy Jr.". The article: Demond Price.
+- knxwledge: "Glenn … Compton-raised". The article: Glen Earl Boothe, from New Jersey.
+- lance-skiiiwalker: "(Lance White) … Oakland-raised". The article: Lance Howard, from Chicago.
+- ray-vaughn: "Reuben Lawson … an Inglewood, California rapper". The article: Rayvon DeRay Welch, from Long Beach.
+
+## Unsupported (a specific fact the article doesn't state)
+- conway-the-machine: God Don't Make Mistakes "debuted at #3 on the Billboard 200"; and Westside Gunn's "younger brother" (the article: "paternal half-brother").
+- lil-uzi-vert: "one of the fastest-certified Diamond songs in history".
+- omen: with Dreamville "from the label's earliest days circa 2010".
+- cypress-hill: "the first hip-hop album by a Latino group to go platinum" (the article: "one of the first Latin American groups to gain mainstream recognition").
+- ski-mask-the-slump-god: "from Pompano Beach" (the article: born in Fort Lauderdale); members-only: "founded in Pompano Beach".
+- chronixx: Chronology "hit #1 in Jamaica".
+- denzel-curry: "a childhood friend of XXXTentacion".
+- zacari: "a San Diego singer".
+- russell-simmons: "the first major hip-hop businessman".
+
+## Unsupported opinions and descriptions (not in the article; listed by the automated check, not individually verified)
+- dr-dre: Dre, is an American rapper, record producer, record executive, and actor.
+- drake: Aubrey Drake Graham (born October 24, 1986), known mononymously as Drake, is a Canadian rapper, singer, and record producer from Toronto.
+- drake: He is one of the most commercially successful and influential artists of the 21st century.
+- ol-dirty-bastard: the most unpredictable voice in Wu-Tang Clan, equal parts blues holler and rap maximalism.
+- inspectah-deck: His verse on Protect Ya Neck opened 36 Chambers and remains one of the most studied bars in rap.
+- prodigy: II are universally cited as one of the greatest sixteen bars ever recorded.
+- mc-ren: the most militant voice in N.W.A alongside Ice Cube.
+- b-real: His nasal delivery is one of hip-hop's most recognizable voices.
+- da-brat: the first female rapper to achieve a solo platinum album (Funkdafied, 1994).
+- cardi-b: first female rapper to win the Grammy for Best Rap Album (Invasion of Privacy, 2018).
+- cardi-b: Bodak Yellow (2017) made her the first solo female rapper to top the Hot 100 since Lauryn Hill in 1998.
+- dave-east: Kairi Chanel (2016) was one of the year's most-downloaded mixtapes.
+- az: His debut verse on Life's a Bitch (Illmatic, 1994) is considered one of the greatest guest appearances in rap history.
+- big-l: the Harlem freestyler widely considered one of the greatest pure lyricists in rap history.
+- swizz-beatz: One of the most versatile hit-makers of two decades.
+- ty-dolla-sign: — the most in-demand melodic hook writer in hip-hop.
+- blueface: LA rapper whose deliberately off-beat flow and Thotiana (2018) viral moment made him one of the most divisive and discussed figures in recent hip-hop.
+- problem: Compton rapper and songwriter who has quietly contributed to some of the biggest West Coast records of the 2010s.
+- lupe-fiasco: Chicago rapper and one of hip-hop's most technically sophisticated lyricists.
+- isaiah-rashad: TDE's most introspective voice
+- doechii: Her Grammy win for Alligator Bites Never Heal (2024)
+- ari-lennox: R&B vocalist and the first woman signed to Dreamville (2015).
+- armani-caesar: Buffalo rapper and the first woman signed to Griselda Records (circa 2020-2021).
+- stove-god-cooks: became one of the year's most celebrated underground projects.
+- tony-yayo: South Jamaica, Queens rapper and founding G-Unit member, 50 Cent's longest-running Day 1 affiliate.
+- the-game: Compton rapper whose debut The Documentary (2005) is widely considered one of the greatest West Coast albums ever made.
+- russell-simmons: co-founder of Def Jam Recordings with Rick Rubin (1984) and the first major hip-hop businessman.
+- beastie-boys: Licensed to Ill (1986), produced by Rick Rubin, was the first rap album to reach #1 on the Billboard 200.
+- beastie-boys: is one of rap's most remarkable cultural journeys.
+- pimp-c: As one half of UGK (alongside Bun B), he created some of the most inventive and soulful Southern rap ever made.
+- juicy-j: His half of Three 6 Mafia's double-headed production engine created some of the darkest, most hypnotic rap music of the 1990s.
+- damian-marley: is one of the most celebrated hip-hop/reggae crossover albums ever made.
+- eve: Ruff Ryders' First Lady (1999) debuted at #1 on the Billboard 200, making her the third female rapper ever to do so.
+- mac-miller: His death at 26 cut short one of hip-hop's most promising late-career arcs.
+- metro-boomin: made him the most recognisable brand name in Atlanta trap production.
+- metro-boomin: His tag 'If Young Metro don't trust you I'm gon shoot you' became one of hip-hop's most quoted phrases.
+- offset: His marriage to Cardi B made him one of hip-hop's most high-profile figures beyond the music.
+- takeoff: Kirsnick Khari Ball (June 18, 1994 – November 1, 2022), known as Takeoff, was an Atlanta rapper and the youngest and most lyrically precise member of Migos.
+- takeoff: His death at 28 cut short a career that had only begun to fully realise his individual potential.
+- knxwledge: is one of the most celebrated neo-soul/hip-hop fusion albums of the decade.
+- ski-mask-the-slump-god: A co-founder of the Members Only collective alongside XXXTentacion, he is known for his energetic, rapid-fire flow.
+- lil-baby: Lil Baby (Dominique Armani Jones) is an Atlanta rapper who rose from Quality Control Music in 2017 to become one of the genre's dominant forces, with My Turn (2020) and It's Only Me (2022) c
+- dr-dre: Pioneer of West Coast G-funk and one of hip-hop's most influential architects, Dr.
+- scarface: Widely regarded as one of the greatest storytellers in hip-hop history, his influence spans generations and coasts.
+- common: Lonnie Rashid Lynn Jr.
+- common: He has also acted in Wanted (2008), Selma (2014), and Mortal Kombat (2021).
+- future: Frequent collaborator with Drake, The Weeknd, Kendrick Lamar, and Rihanna, he remains one of hip-hop's most influential figures in trap music and production.
+- raekwon: cinematic Mafioso rap elevated to art on Only Built 4 Cuban Linx… (1995).
+- raekwon: His partnership with Ghostface is the Clan's finest storytelling.
+- havoc: Kejuan Muchita
+- prodigy: His opening lines on Shook Ones Pt.
+- jadakiss: Jason Phillips
+- jadakiss: member of The Lox, razor-sharp one-liner king from Yonkers.
+- styles-p: One of the most prolific street rap voices in Yonkers.
+- styles-p: Unmatched mixtape work ethic over three decades.
+- sheek-louch: third member of The Lox.
+- sheek-louch: Booming delivery and group chemistry kept The Lox as one of the most respected NYC trios for 25+ years.
+- mc-ren: Lorenzo Patterson
+- warren-g: Helped introduce Snoop to Dre.
+- warren-g: Long Beach connector between Death Row and Aftermath eras.
+- b-real: founding MC of Cypress Hill, the first Latino rap group to go platinum.
+- sen-dog: founding member of Cypress Hill.
+- sen-dog: His aggressive lower-pitch counterpart to B-Real's flow gave Cypress Hill their call-and-response chemistry.
+- dj-muggs: production backbone of Cypress Hill.
+- dj-muggs: Psychedelic, bass-heavy beats introduced a Latin-tinged West Coast aesthetic with no precedent.
+- dj-muggs: Also produced for Nas and GZA.
+- kurupt: Ricardo Brown
+- kurupt: one half of Tha Dogg Pound with Daz Dillinger.
+- kurupt: His rapid-fire precision on Dogg Food (1995) made him one of the fastest and most technical MCs of the G-Funk era.
+- daz-dillinger: Delmar Arnaud
+- daz-dillinger: one half of Tha Dogg Pound and a co-producer on The Chronic and Doggystyle.
+- daz-dillinger: Central to the G-Funk core sound.
+- da-brat: Paved the road for female rap's second wave.
+- asap-rocky: LONG.LIVE.A$AP (2013) blended Houston aesthetics, cloud rap, and NYC swagger into something genuinely new.
+- asap-rocky: Mentored by A$AP Yams.
+- joey-badass: Jo-Vaughn Scott
+- joey-badass: co-founder of Pro Era.
+- joey-badass: Q-Tip and RZA both publicly endorsed him.
+- french-montana: Moroccan-born Bronx rapper who came up through Coke Boys and Max B, then crossed over via Bad Boy and Maybach Music.
+- pop-smoke: Bashar Jackson
+- pop-smoke: ignited Brooklyn Drill in 2019 with Welcome to the Party and Dior.
+- pop-smoke: Passed at 20 in February 2020.
+- pop-smoke: Considered the father of NYC Drill.
+- cardi-b: Belcalis Almánzar
+- action-bronson: Queens-born former chef whose vivid lyricism and Alchemist collaborations (Blue Chips, 2012) are canon in the post-millennium boom-bap revival.
+- a-boogie-wit-da-hoodie: Proves melodic rap and NYC street authenticity can coexist.
+- dave-east: David Brewster Jr.
+- dave-east: Dense Harlem narratives in the direct lineage of Nasty Nas.
+- flatbush-zombies: Brooklyn trio whose psychedelic horrorcore descends from Wu-Tang darkness and Gravediggaz mysticism.
+- flatbush-zombies: Better Off Dead (2016) is a cult classic.
+- young-ma: Dense bars, independent spirit, and openly queer identity make her a trailblazer in the NYC tradition.
+- nipsey-hussle: Ermias Asghedom
+- nipsey-hussle: founder of Marathon Collective and a Crenshaw institution.
+- dj-mustard: Dijon McFarlane
+- dj-mustard: Produced for YG, Kendrick, Drake, Travis Scott.
+- baby-keem: Hykeem Carter Jr.
+- baby-keem: — Kendrick Lamar's cousin and pgLang signee.
+- baby-keem: The Melodic Blue (2021) showcases chaotic maximalism reminiscent of early Kanye.
+- baby-keem: family ties Grammy win for Best Melodic Rap Performance.
+- yg: Keenon Jackson
+- yg: Compton's post-Kendrick flag-bearer.
+- yg: Political voice of West Coast rap via FDT (2016).
+- anderson-paak: Dre-mentored multi-instrumentalist.
+- mos-def: His verse on Mathematics (Mos Def & Talib Kweli Are Black Star) is a masterclass in political rap.
+- talib-kweli: one half of Black Star alongside Mos Def.
+- talib-kweli: Produced by Hi-Tek and J Dilla, Kweli's Reflection Eternal and Quality (2002) are underground rap cornerstones.
+- talib-kweli: Named by Kanye West as one of the greatest rappers alive.
+- az: one of Nas's closest collaborators and a classic Queensbridge voice in his own right.
+- cam-ron: Harlem's most colorful voice and the head of Dipset.
+- cam-ron: Come Home with Me (2002) and Purple Haze (2004) are certified NYC canon.
+- juelz-santana: the youngest and most melodically gifted member of Dipset.
+- juelz-santana: (2005) demonstrated an ability to blend hooks and rap flow that influenced later Harlem artists including ASAP Mob's melodic wing.
+- big-l: Cipher tapes preserve his genius.
+- dead-prez: the most politically direct hip-hop duo since Public Enemy.
+- dead-prez: Let's Get Free (2000) is a Marxist hip-hop manifesto.
+- dead-prez: A cross-coast connector: based in NYC but deeply connected to Southern Black political tradition.
+- wale: a DC rapper who bridged go-go music, East Coast lyrical tradition, and Rick Ross's Miami-rooted Maybach Music Group.
+- wale: Signed by Jay-Z early in his career and later became the most successful act on Rick Ross's MMG.
+- fabolous: His Atlantic City freestyle work ethic, Jay-Z-adjacent Def Jam positioning, and consistent mixtape output (There Is No Competition series) made him a perennial influence on NYC's modern rap
+- swizz-beatz: the Bronx-born producer who defined the DMX and early Ruff Ryders era.
+- swizz-beatz: His high-energy, minimal, sample-flipping production powered Jay-Z's On to the Next One, DMX's Party Up, Beyoncé's Ring the Alarm, and Kendrick Lamar's DNA.
+- swizz-beatz: Married to Alicia Keys.
+- ty-dolla-sign: His blend of rap and R&B singing defined the West Coast's 2010s cross-genre sound.
+- ty-dolla-sign: Credits span Kanye, Kendrick, Young Thug, and Post Malone.
+- ty-dolla-sign: His Free TC (2015) mixtape and Beach House sessions are canonical works of trap-R&B.
+- roddy-ricch: Rodrick Moore Jr.
+- roddy-ricch: Represents the bridge between Nipsey's legacy and rap's streaming generation.
+- thundercat: His relationship with Flying Lotus and Kendrick Lamar makes him the critical bridge between jazz, funk, and West Coast rap.
+- thundercat: Grammy winner alongside Kendrick for That Part.
+- freddie-gibbs: Freddie Tipton
+- freddie-gibbs: Also worked extensively with The Alchemist on Alfredo (2020).
+- boldy-james: Detroit rapper and The Alchemist's most consistent collaborator of the 2020s.
+- hit-boy: Chauncey Hollis
+- hit-boy: the LA producer behind Ni**as in Paris (Jay-Z & Kanye, 2011), Backseat Freestyle (Kendrick, 2012), A$AP Forever (A$AP Rocky), and the entirety of Nas's KING'S DISEASE trilogy.
+- hit-boy: makes him the West Coast producer most fluent in both coasts.
+- problem: Produced for and with YG, Iamsu!, Kendrick Lamar, and DJ Mustard.
+- problem: His independent work ethic mirrors the Marathon Collective ethos
+- lupe-fiasco: His skateboarding, anime, and anti-war aesthetics connected Chicago to New York underground culture in ways that predated Chance the Rapper's crossover.
+- nines: North London rapper known for his ice-cold delivery and street narratives.
+- protoje: Jamaican reggae-rap artist who bridges Rastafarian roots with modern hip-hop consciousness.
+- isaiah-rashad: Cult favourite on the strength of Cilvia Demo and The Sun's Tirade.
+- knucks: North West London rapper who fuses gritty UK street rap with classic boom-bap.
+- knucks: His Alpha Place project is regarded as a landmark in British hip-hop, with critical acclaim for his intricate lyricism and production selection.
+- knucks: Collaborated with peers like Greentea Peng on the Knucks & Greentea Peng project.
+- westside-gunn: Co-founder of Griselda Records alongside Conway the Machine and Benny the Butcher.
+- jid: Dreamville's most technically gifted rapper
+- doechii: Tampa rapper who signed to TDE/Capitol in 2022 and became the label's most volatile new energy.
+- doechii: Fluid genre-blending, theatrical live performances, and aggressive pen game make Doechii the clearest sign that TDE's next era has arrived.
+- earthgang: Olu (Johnny 'Olu' Venus) and WowGr8 (Doctur Dot)
+- earthgang: Their irreverent energy and genre elasticity make them Dreamville's most sonically adventurous act and a key bridge between the Atlanta and North Carolina scenes.
+- ari-lennox: Washington D.C.
+- lute: West 1996 (2016) introduced his blend of Southern rap geography and introspective pen
+- lute: Represents Dreamville's deep roots in the Carolinas alongside J.
+- omen: Often cited as the most 'hip-hop purist' voice on a label that bridges rap, R&B, and soul.
+- conway-the-machine: Damon Lamar Worthy Jr.
+- conway-the-machine: — Buffalo rapper and Westside Gunn's younger brother, co-founder of Griselda Records.
+- conway-the-machine: Eminem personally signing Conway to Shady was the ultimate East Coast lyricist co-sign.
+- benny-the-butcher: Jeremie Pennick
+- benny-the-butcher: Buffalo rapper, Griselda co-founder, and cousin of Westside Gunn and Conway the Machine.
+- mach-hommy: Griselda-affiliated rapper of Haitian descent whose deliberately limited releases, cryptic persona, and baroque lyricism built one of underground rap's most devoted cult followings.
+- mach-hommy: Madlib and The Alchemist are among his most prominent production collaborators.
+- armani-caesar: The Liz (2020) announced her fully formed: her delivery is assured, her bars dense with Buffalo-specific street imagery, and her aesthetic perfectly calibrated to Griselda's baroque visual l
+- rome-streetz: Bronx rapper and Griselda affiliate whose gravel-voiced street reportage sits comfortably in the label's boom-bap architecture.
+- rome-streetz: His Bronx perspective adds a crucial New York City dimension to Griselda's predominantly Buffalo story, connecting the label's sound to the East Coast tradition.
+- stove-god-cooks: Yonkers rapper signed to Griselda circa 2020.
+- stove-god-cooks: Extends Griselda's New York City reach from Buffalo into Westchester.
+- beat-butcha: Cleveland-born producer and Griselda collaborator whose cinematic, hard-hitting beats complement Daringer's more stripped-down work.
+- beat-butcha: Credits span Conway the Machine, Benny the Butcher, Westside Gunn, and Lloyd Banks.
+- beat-butcha: His production sits at the intersection of classic East Coast boom-bap and modern underground rap
+- beat-butcha: a cleaner, more expansive palette than Daringer's, but equally rooted in the sample-flipping tradition.
+- lloyd-banks: The Hunger for More (2004) debuted at #1, driven by On Fire.
+- lloyd-banks: His wordplay and multi-syllabic rhyme schemes made him the MC's MC of the G-Unit roster
+- lloyd-banks: Consistently cited by peers as one of the most technically gifted lyricists of his era.
+- tony-yayo: His Southside Queens storytelling is inseparable from G-Unit's identity
+- young-buck: Nashville rapper and G-Unit's Southern pivot.
+- young-buck: His Nashville grit and aggressive Southern delivery balanced 50's New York core.
+- the-game: Jayceon Taylor
+- rick-rubin: co-founder of Def Jam Records with Russell Simmons (1984) and one of the most consequential producers in music history.
+- rick-rubin: Produced LL Cool J's Radio (1985), Beastie Boys' Licensed to Ill (1986), and Run-DMC's Raising Hell.
+- rick-rubin: Left Def Jam to found American Recordings, going on to work with Johnny Cash, Red Hot Chili Peppers, Jay-Z, Kanye, and Kendrick Lamar.
+- russell-simmons: Managed LL Cool J, Run-DMC (his brother Run's group), and the Beastie Boys during the genre's foundational years.
+- russell-simmons: Built Rush Communications into a media empire spanning music, film, fashion (Phat Farm), and activism.
+- cj-fly: His melodic sensibility within the group's hard-knock aesthetic makes him one of Pro Era's most sonically distinct voices
+- cj-fly: bridging conscious rap and R&B-influenced delivery.
+- kirk-knight: Pro Era producer and Brooklyn rapper whose Late Knight Special (2015) remains the collective's deepest production statement.
+- kirk-knight: form the sonic backbone of much of Pro Era's catalog.
+- statik-selektah: Boston-born, New York-based DJ and producer who became the East Coast boom-bap revival's most in-demand craftsman.
+- juvenile: His 1998 album 400 Degreez, produced by Mannie Fresh, brought Southern rap to mainstream prominence and went 4x platinum.
+- krs-one: Lawrence Krisna Parker (born August 20, 1965), known as KRS-One, is a Bronx rapper and one of hip-hop's most enduring philosophical voices.
+- krs-one: With DJ Scott La Rock he formed Boogie Down Productions, whose Criminal Minded (1987) and By All Means Necessary (1988) defined East Coast hardcore.
+- krs-one: The architect of the Stop the Violence Movement and a relentless propagator of 'edutainment,' he influenced every MC who followed with his blend of street knowledge and Afrocentric thought.
+- krs-one: He mentored Leaders of the New School
+- krs-one: including Busta Rhymes.
+- big-daddy-kane: Antonio Hardy (born September 10, 1968), known as Big Daddy Kane, is a Brooklyn rapper whose influence on East Coast hip-hop is immeasurable.
+- big-daddy-kane: A member of the Juice Crew alongside Roxanne Shanté and Biz Markie, his debut Long Live the Kane (1988) set a new bar for technical MCing.
+- big-daddy-kane: Jay-Z has credited Kane as his primary vocal influence, and The Notorious B.I.G.
+- slick-rick: Richard Walters (born January 14, 1965), known as Slick Rick, is a British-American rapper from the Bronx whose storytelling ability remains unmatched in hip-hop history.
+- slick-rick: Fresh produced 'La Di Da Di' (1985), one of the most sampled songs ever recorded.
+- slick-rick: The Notorious B.I.G., Nas, and Jay-Z all cite him as their primary influence on lyrical storytelling.
+- pimp-c: The Jay-Z collaboration 'Big Pimpin'' (2000) brought UGK's sound to a global audience.
+- pimp-c: from Travis Scott to Don Trip
+- bun-b: Bernard Freeman (born March 19, 1973), known as Bun B, is the Port Arthur, Texas MC who forms one half of UGK.
+- bun-b: Where Pimp C handled production, Bun B provided some of the most technically precise verses in Southern rap
+- bun-b: After Pimp C's death in 2007, Bun B kept UGK's legacy alive through collaborations with virtually every major name in hip-hop, becoming an elder statesman of the culture.
+- juicy-j: Jordan Michael Houston (born April 5, 1975), known as Juicy J, is a Memphis rapper, producer, and co-founder of Three 6 Mafia alongside DJ Paul.
+- juicy-j: Juicy J's solo career
+- juicy-j: including Stay Trippy (2013) and the Oscar-winning 'It's Hard Out Here for a Pimp'
+- juicy-j: Kendrick Lamar sampled his production aesthetic on 'Money Trees'
+- juicy-j: every Trap producer working today owes a debt to the trippy sound he helped invent in Memphis.
+- dj-paul: Paul Beauregard (born March 9, 1977), known as DJ Paul, is a Memphis producer and co-founder of Three 6 Mafia.
+- dj-paul: built the sonic foundation of Southern rap's underground decade.
+- dj-paul: With Juicy J he produced Mystic Stylez (1995), Chapter 2: World Domination (1996), and When the Smoke Clears (2000), all of which are now recognized as defining texts of Memphis rap.
+- dj-paul: He won an Academy Award for Best Original Song at the 2006 Oscars.
+- damian-marley: Damian Robert Nesta 'Jr.
+- damian-marley: Damian is a key mentor and connector in the reggae-to-hip-hop pipeline, having directly influenced Protoje and the broader Jamaican conscious revival.
+- chronixx: His debut Chronology (2017) hit #1 in Jamaica and charted internationally, while his collaboration with Protoje on 'Warrior' (2014) became a generational anthem.
+- chronixx: His conscious lyricism and organic production approach drew direct comparisons to Damian Marley and Sizzla, and earned him respect from hip-hop artists including J.
+- chronixx: Cole and Kendrick Lamar, who have both cited his work.
+- eve: Eve Jihan Jeffers-Cooper (born November 10, 1978) is a Philadelphia rapper and the first female artist signed to Death Row Records and then Ruff Ryders Entertainment.
+- eve: Her razor-sharp delivery and unflinching NYC/Philly grit established a template for the independent, bars-first female MC
+- eve: a lineage that flows directly into Young M.A's OOOUUU era.
+- punch: Terrence Henderson, known as Punch, is the President of Top Dawg Entertainment and one of hip-hop's most important behind-the-scenes architects.
+- punch: He co-founded TDE with Anthony 'Top Dawg' Tiffith and is the A&R mind responsible for signing and developing Kendrick Lamar, Ab-Soul, Schoolboy Q, Jay Rock, Isaiah Rashad, SZA, SiR, and Doec
+- punch: Morale & The Big Steppers.
+- punch: As both an executive and an MC in his own right, Punch represents the rare Label Architect who shapes culture rather than chasing it.
+- zacari: Zacari Pacaldo is a San Diego singer and rapper signed to Top Dawg Entertainment.
+- zacari: hip-hop filtered through R&B and alternative soul
+- zacari: earned him a feature on Kendrick Lamar's 'Love' (DAMN., 2017), which introduced him to a global audience.
+- zacari: His debut album LOOP (2018) further established his identity as one of TDE's more melodic voices.
+- rick-ross: William Leonard Roberts II (born January 28, 1976), known as Rick Ross, is a Miami rapper and CEO of Maybach Music Group.
+- rick-ross: featuring 'Aston Martin Music' with Drake and 'Live Fast Die Young' with Kanye West
+- ludacris: Christopher Brian Bridges (born September 11, 1977), known as Ludacris, is an Atlanta rapper and actor who became one of Def Jam South's biggest stars.
+- ludacris: His collaborations with Missy Elliott ('Gossip Folks'), Pharrell ('Money Maker'), and Timbaland cemented his place in the 2000s hip-hop canon.
+- mac-miller: His creative friendships with Kendrick Lamar, Schoolboy Q, Ab-Soul, and Thundercat placed him at the crossroads of TDE's West Coast introspection and Pittsburgh's indie hustle.
+- asap-ferg: Darold Ferguson Jr.
+- asap-ferg: His debut Trap Lord (2013) introduced a harder, more industrial sound to the Mob's atmospheric template
+- asap-ferg: 'Plain Jane' (2017) became his biggest solo hit and confirmed his standing as the Mob's most commercially consistent member after A$AP Rocky.
+- young-thug: redefined what an Atlanta MC could sound like.
+- young-thug: He founded Young Stoner Life Records and signed Gunna, Lil Baby, and others, making him one of the most influential A&Rs of the 2010s.
+- young-thug: His stylistic DNA is audible in virtually every post-2014 Atlanta rapper.
+- lance-skiiiwalker: Lance Skiiiwalker (Lance White) is a Chicago-born, Oakland-raised singer-rapper signed to Top Dawg Entertainment.
+- lance-skiiiwalker: His falsetto-driven alternative R&B/rap hybrid
+- lance-skiiiwalker: made him one of TDE's most artistically distinct voices.
+- quavo: became one of the most imitated styles in hip-hop after 'Versace' (2013) and 'Bad and Boujee' (2016).
+- quavo: As the most prominent Migos member in terms of solo output and cross-genre collaborations (including with Drake, Cardi B, and Travis Scott), Quavo was the public face of Atlanta's trap wave
+- takeoff: Frequently cited by fans and critics as the most technically gifted of the three, his subtle melodic variations within the triplet flow distinguished him from Quavo and Offset.
+- organized-noize: are an Atlanta production trio who invented the sonic template of the Dungeon Family and Southern hip-hop's soul-influenced strain.
+- organized-noize: Their production on Outkast's Southernplayalisticadillacmuzik (1994) and Goodie Mob's Soul Food (1995) established Atlanta as a creative capital years before it became the commercial centre
+- lord-finesse: His influence on the lyrical density of mid-90s East Coast boom-bap
+- young-jeezy: His high-profile rivalry with Gucci Mane defined Atlanta's mid-2000s rap politics, while his collaboration with Jay-Z on 'Go Crazy' (2005) announced him as a national crossover force.
+- roc-a-fella: Roc-A-Fella Records was an American record label founded in 1994 by Jay-Z, Damon Dash, and Kareem 'Biggs' Burke.
+- roc-a-fella: One of the most influential labels in hip-hop history, releasing landmark albums from Jay-Z and launching the careers of Beanie Sigel, Memphis Bleek, Cam'ron, and Freeway.
+- beanie-sigel: Signed to Roc-A-Fella Records, known for his street lyricism and albums The Truth (2000) and The Reason (2001).
+- freeway: Leslie Edward Pridgen (born January 1, 1978), known professionally as Freeway, is an American rapper from Philadelphia.
+- big-gipp: Cameron Gipp, known as Big Gipp, is an American rapper and member of Goodie Mob and the Dungeon Family.
+- big-gipp: He contributed to Goodie Mob's critically acclaimed Soul Food (1995) and Still Standing (1998).
+- khujo: Willie Knighton Jr., known as Khujo Goodie, is an American rapper and member of Goodie Mob and the Dungeon Family from Atlanta.
+- khujo: Known for his gravelly delivery on Goodie Mob classics including 'Cell Therapy' (1995).
+- t-mo: Robert Barnett, known as T-Mo Goodie, is an American rapper and member of Goodie Mob and the Dungeon Family from Atlanta.
+- t-mo: He contributed to Goodie Mob's debut Soul Food (1995) and has collaborated widely within the Dungeon Family network.
+- 9th-wonder: Patrick Douthit (born November 15, 1975), known professionally as 9th Wonder, is an American record producer and DJ from Winston-Salem, North Carolina.
+- 9th-wonder: Cole, Kendrick Lamar, Jay-Z, Destiny's Child, and Nas.
+- members-only: Members Only is a hip-hop collective founded in Pompano Beach, Florida by XXXTentacion.
+- members-only: The group, which also included Ski Mask the Slump God and other Florida artists, became central to the SoundCloud rap movement of the mid-2010s.
+- raider-klan: Raider Klan (also stylized RVIDXR KLVN) is a hip-hop collective from South Florida co-founded by SpaceGhostPurrp.
+- xxxtentacion: Co-founder of the Members Only collective, he became one of SoundCloud rap's most influential and controversial figures, blending hip-hop, emo, and punk on albums 17 (2017) and ?
+- ski-mask-the-slump-god: Stokeley Clevon Goulbourne (born April 18, 1996), known as Ski Mask the Slump God, is an American rapper from Pompano Beach, Florida.
+- juice-wrld: Jarad Higgins (December 2, 1998 – December 8, 2019), known as Juice WRLD, was an American rapper and singer from Chicago, Illinois.
+- juice-wrld: His hit 'Lucid Dreams' (2018) became one of the defining tracks of the SoundCloud era, blending emo melodic rap with pop songcraft.
+- trippie-redd: Michael Lamar White IV (born June 18, 1999), known as Trippie Redd, is an American rapper and singer from Canton, Ohio.
+- lil-pump: Gazzy Garcia (born August 17, 2000), known as Lil Pump, is an American rapper from Miami, Florida.
+- lil-pump: His viral single 'Gucci Gang' (2017) became one of the fastest-growing SoundCloud tracks ever, exemplifying the minimal, bass-heavy mumble rap aesthetic.
+- smokepurpp: Omar Jeffery Pineiro (born May 15, 1997), known as Smokepurpp, is an American rapper from Miami, Florida.
+- smokepurpp: A childhood friend and collaborator of Lil Pump, he rose alongside the SoundCloud movement with his debut single 'Audi' (2017).
+- lil-yachty: A leading figure of the 2016 SoundCloud generation, he gained viral attention with 'One Night' before Drake and Quality Control amplified his profile.
+- post-malone: His 2015 SoundCloud debut 'White Iverson' went viral and launched one of hip-hop's biggest crossover careers, leading to 'Rockstar' (2017, feat.
+- post-malone: 21 Savage) and 'Sunflower' (2018).
+- playboi-carti: His self-titled debut and 'Magnolia' (2017) became touchstones of the SoundCloud rap movement
+- kodak-black: He rose through Florida's regional trap scene with 'No Flockin' (2014) and 'Tunnel Vision' (2017), representing the same South Florida SoundCloud corridor as XXXTentacion and Ski Mask.
+- griselda: Griselda Records is an American hip-hop record label founded in 2012 in Buffalo, New York by Westside Gunn and Conway the Machine.
+- cypress-hill: Cypress Hill is a pioneering Los Angeles hip-hop group known for blending East Coast lyricism with West Coast aesthetics and a distinctive stoner identity.
+- cypress-hill: Their 1991 debut was the first hip-hop album by a Latino group to go platinum.
