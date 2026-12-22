@@ -190,15 +190,17 @@ async function auditWikipedia() {
 
   const artistsWithWikidata = graphData.artists.filter(a => a.metadata?.wikidataId);
   const DESCRIPTION_KEYWORDS = /\b(rapper|singer|musician|producer|DJ|group|duo|label|record|executive|songwriter|band|collective|recording artist|hip[- ]hop|musical artist|production team)s?\b/i;
-  // Items whose instance of (P31) is musical group (Q215380) or a subclass of it (hip hop group,
-  // musical duo, ...) are bands, not labels or companies, and pass the description checks below.
+  // Items whose instance of (P31) is a group class or a subclass of one are bands, not labels or
+  // companies, and pass the description checks below. Group classes: musical group (Q215380: hip hop
+  // group, musical duo, ...), musical ensemble (Q2088357, e.g. KMD, The Click) and hip-hop collective
+  // (Q19464251), which are not subclasses of musical group on Wikidata. Record labels reach none of them.
   // Reviewed exceptions the P31 check can't settle: slim-williams is a Cash Money co-founder whose
   // description says "businessman"; roc-a-fella and griselda are label/collective nodes whose
   // Wikidata items are record labels, which is what those nodes stand for
   const REVIEWED_DESCRIPTION_EXCEPTIONS = new Set(['slim-williams', 'roc-a-fella', 'griselda']);
   const ORGANISATION_DESCRIPTION = /record label|company|group/i;
 
-  // P31 values per item, then which of those classes are musical group or a subclass of it
+  // P31 values per item, then which of those classes are a group class or a subclass of one
   const instanceOf = {};
   for (let i = 0; i < artistsWithWikidata.length; i += 50) {
     const ids = artistsWithWikidata.slice(i, i + 50).map(a => a.metadata.wikidataId).join('|');
@@ -208,8 +210,8 @@ async function auditWikipedia() {
       instanceOf[id] = (entity.claims?.P31 || []).map(c => c.mainsnak?.datavalue?.value?.id).filter(Boolean);
     }
   }
-  const musicalGroupClasses = await musicalGroupSubclasses(new Set(Object.values(instanceOf).flat()), issues);
-  const isMusicalGroup = id => (instanceOf[id] || []).some(c => musicalGroupClasses.has(c));
+  const groupClasses = await groupSubclasses(new Set(Object.values(instanceOf).flat()), issues);
+  const isGroup = id => (instanceOf[id] || []).some(c => groupClasses.has(c));
 
   for (let i = 0; i < artistsWithWikidata.length; i += 50) {
     const batch = artistsWithWikidata.slice(i, i + 50);
@@ -232,7 +234,7 @@ async function auditWikipedia() {
       }
 
       const description = entity.descriptions?.en?.value || '';
-      if (isMusicalGroup(id)) continue;
+      if (isGroup(id)) continue;
       if (ORGANISATION_DESCRIPTION.test(description) && !REVIEWED_DESCRIPTION_EXCEPTIONS.has(artist.id)) {
         issues.push(`${artist.id} (${artist.name}, role ${artist.role || 'none'}): wikidataId ${id} describes an organisation - review: "${description}"`);
       }
@@ -257,10 +259,14 @@ async function auditWikipedia() {
   process.exit(issues.length > 0 ? 1 : 0);
 }
 
-// Of the given Wikidata classes, the ones that are musical group (Q215380) or reach it through
-// subclass of (P279), walking up at most MAX_DEPTH levels
-async function musicalGroupSubclasses(classes, issues) {
-  const MUSICAL_GROUP = 'Q215380';
+// Of the given Wikidata classes, the ones that are a group class or reach one through subclass of
+// (P279), walking up at most MAX_DEPTH levels
+const GROUP_CLASSES = new Set([
+  'Q215380',    // musical group
+  'Q2088357',   // musical ensemble
+  'Q19464251',  // hip-hop collective
+]);
+async function groupSubclasses(classes, issues) {
   const MAX_DEPTH = 5;
   const parents = {};          // class -> its P279 parents
   let frontier = [...classes];
@@ -275,11 +281,11 @@ async function musicalGroupSubclasses(classes, issues) {
         parents[id].forEach(p => { if (!(p in parents)) next.add(p); });
       }
     }
-    frontier = [...next].filter(p => p !== MUSICAL_GROUP);
+    frontier = [...next].filter(p => !GROUP_CLASSES.has(p));
   }
   const memo = {};
   const reaches = (c, seen = new Set()) => {
-    if (c === MUSICAL_GROUP) return true;
+    if (GROUP_CLASSES.has(c)) return true;
     if (c in memo) return memo[c];
     if (seen.has(c)) return false;
     seen.add(c);

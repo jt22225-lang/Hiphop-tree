@@ -203,6 +203,20 @@ if (artistsWithoutWikidata.length > 0) {
   warnings.push(`${artistsWithoutWikidata.length} artists with no metadata.wikidataId`);
 }
 
+// 5c. Region must be one of the known values (or absent: the hidden UK artists have none).
+// City regions first; Midwest is for Midwest artists outside the city regions (St. Louis, Kansas City, ...)
+const KNOWN_REGIONS = [
+  'East Coast', 'West Coast', 'South', 'Midwest',
+  'Atlanta', 'Houston', 'Florida', 'New Orleans', 'Chicago', 'Detroit', 'Cleveland', 'Ohio',
+  'Toronto', 'Caribbean',
+];
+const unknownRegions = graphData.artists
+  .filter(a => a.region != null && !KNOWN_REGIONS.includes(a.region))
+  .map(a => `${a.id}: "${a.region}"`);
+if (unknownRegions.length > 0) {
+  errors.push(`Unknown region values (allowed: ${KNOWN_REGIONS.join(', ')}):\n  ${unknownRegions.join('\n  ')}`);
+}
+
 function printResults() {
   console.log();
   if (warnings.length > 0) {

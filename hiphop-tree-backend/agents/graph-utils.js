@@ -16,8 +16,9 @@ const ALLOWED_SUBTYPES = {
   familial: ['sibling', 'cousin', 'step_sibling'],
 };
 const ERAS = ['80s', '90s', '2000s', '2010s', '2020s'];
-// US regions already used in graph.json (UK, Toronto and Caribbean are left out on purpose: US only)
-const REGIONS = ['East Coast', 'West Coast', 'South', 'Atlanta', 'Houston', 'Florida', 'New Orleans', 'Chicago', 'Detroit', 'Cleveland', 'Ohio'];
+// US regions (validate-graph.js KNOWN_REGIONS; Toronto and Caribbean are left out on purpose: US only).
+// Midwest is for Midwest artists outside the city regions (St. Louis, Kansas City, ...)
+const REGIONS = ['East Coast', 'West Coast', 'South', 'Midwest', 'Atlanta', 'Houston', 'Florida', 'New Orleans', 'Chicago', 'Detroit', 'Cleveland', 'Ohio'];
 const ROLES = ['rapper', 'producer', 'executive', 'group'];
 
 // Read fresh every time: review.js writes graph.json while the process runs
