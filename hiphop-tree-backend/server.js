@@ -2,14 +2,15 @@
 require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
-const axios = require('axios');
 const graphData = require('./graph.json');
 const { getCached, setCached, isStale, getTransient, setTransient } = require('./cache');
 const { cacheKeyFor, isGraphId } = require('./lib/cache-key');
 const { fetchWikiImage } = require('./lib/image-resolver');
 const { handleProxyImage } = require('./lib/image-proxy');
 const { findCollaborations, GeniusRateLimitError } = require('./lib/genius-results');
-const { withRetry, UpstreamUnavailableError } = require('./lib/upstream');
+const { UpstreamUnavailableError } = require('./lib/upstream');
+const { fetchWikidataArtistByQid } = require('./lib/wikidata');
+const { fetchWikiBio } = require('./lib/wikipedia');
 
 // 503 for a Wikipedia/Wikidata outage; the client should show "temporarily unavailable" and offer a retry
 function sendUnavailable(res, err) {
@@ -61,27 +62,6 @@ const PORT = process.env.PORT || 5001;
 app.use(cors());
 app.use(express.json());
 
-// ── Request Throttle for Wikidata ──────────────────────────
-// Limits concurrent requests to 1 per 500ms to avoid rate limiting
-class RequestThrottle {
-  constructor(minIntervalMs = 500) {
-    this.minIntervalMs = minIntervalMs;
-    this.lastRequestTime = 0;
-  }
-
-  async throttle() {
-    const now = Date.now();
-    const timeSinceLastRequest = now - this.lastRequestTime;
-    if (timeSinceLastRequest < this.minIntervalMs) {
-      const delay = this.minIntervalMs - timeSinceLastRequest;
-      await new Promise(resolve => setTimeout(resolve, delay));
-    }
-    this.lastRequestTime = Date.now();
-  }
-}
-
-const wdThrottle = new RequestThrottle(2000); // One request every 2 seconds (Wikidata is strict)
-
 // ── Health Check ────────────────────────────────────────────
 app.get('/health', (req, res) => {
   res.json({
@@ -123,15 +103,17 @@ app.get('/api/verify/genius', async (req, res) => {
     return res.status(503).json({ error: 'GENIUS_API_KEY not set' });
   }
 
-  // Only graph artists (by id or stored name); Genius is searched with the stored names
+  // Only graph artists (by id or stored name). Genius is searched with each artist's Genius name:
+  // metadata.geniusName when Genius credits them under another name (DJ Dahi is "Dahi" there), else the stored name
   const a1 = findKnownArtist(artist1);
   if (!a1) return notFound(res, artist1);
   const a2 = findKnownArtist(artist2);
   if (!a2) return notFound(res, artist2);
 
-  const query = `${a1.name} ${a2.name}`;
+  const geniusName = a => a.metadata?.geniusName || a.name;
+  const query = `${geniusName(a1)} ${geniusName(a2)}`;
   try {
-    const result = await findCollaborations(apiKey, a1.name, a2.name);
+    const result = await findCollaborations(apiKey, geniusName(a1), geniusName(a2));
     res.json({ query, ...result });
   } catch (err) {
     if (err instanceof GeniusRateLimitError) {
@@ -212,102 +194,6 @@ app.post('/api/wiki-image-batch', async (req, res) => {
   res.json({ results, count: resolveCount, fromCache, fetched: uncached.length, unknown, errors });
 });
 
-// ── Wikidata helpers ────────────────────────────────────────
-const SPARQL = 'https://query.wikidata.org/sparql';
-const WD_HEADERS = {
-  'User-Agent':      'HipHopTree/1.0 (https://hiphoptree.com) Node.js',
-  'Accept':          'application/sparql-results+json',
-  'Accept-Language': 'en-US,en;q=0.9',
-  'Cache-Control':   'no-cache',
-  'Pragma':          'no-cache',
-};
-
-// 429/5xx/timeouts are retried with Retry-After; still failing → UpstreamUnavailableError, never empty results
-async function sparqlQuery(query) {
-  return withRetry('WD', async () => {
-    await wdThrottle.throttle();
-    const res = await axios.get(SPARQL, {
-      params: { query, format:'json' },
-      headers: WD_HEADERS,
-      timeout: 12000,
-    });
-    return res.data.results.bindings;
-  });
-}
-
-// ── Wikidata artist fetcher (used by endpoint + background refresh) ─
-const WD_PROPS = [
-  { claim: 'P1038', key: 'relative'     },
-  { claim: 'P40',   key: 'child'        },
-  { claim: 'P22',   key: 'father'       },
-  { claim: 'P25',   key: 'mother'       },
-  { claim: 'P26',   key: 'spouse'       },
-  { claim: 'P737',  key: 'influenced_by'},
-  { claim: 'P463',  key: 'member_of'    },
-  { claim: 'P19',   key: 'hometown'     },
-  { claim: 'P264',  key: 'record_label' },
-  { claim: 'P136',  key: 'genre'        },
-];
-
-// ── Fetch Wikidata using direct QID ──────────────────────
-async function fetchWikidataArtistByQid(qid) {
-  if (!qid) {
-    console.log('[WD] ⚠️  No QID provided to fetchWikidataArtistByQid');
-    return null;
-  }
-
-  try {
-    // Build property list for VALUES clause
-    const propList = WD_PROPS.map(p => `wdt:${p.claim}`).join(' ');
-
-    const query = `
-      SELECT ?pred ?value ?valueLabel WHERE {
-        VALUES ?pred { ${propList} }
-        wd:${qid} ?pred ?value .
-        SERVICE wikibase:label {
-          bd:serviceParam wikibase:language "en" .
-          ?value rdfs:label ?valueLabel .
-        }
-      }
-      LIMIT 500
-    `;
-
-    console.log(`[WD] Querying SPARQL for QID ${qid}...`);
-    const bindings = await sparqlQuery(query);
-    console.log(`[WD] SPARQL returned ${bindings.length} bindings for QID ${qid}`);
-
-    // Map predicate URIs to keys
-    const predToKey = {};
-    WD_PROPS.forEach(p => {
-      predToKey[`http://www.wikidata.org/prop/direct/${p.claim}`] = p.key;
-    });
-
-    const grouped = {};
-    bindings.forEach(b => {
-      const predUri = b.pred.value;
-      const key = predToKey[predUri];
-      if (!key) return;
-
-      const val = b.valueLabel?.value || b.value.value;
-      const uri = b.value.value;
-
-      // Skip if value is just a QID number (not resolved to a label)
-      if (val.startsWith('Q') && /^Q\d+$/.test(val)) return;
-
-      if (!grouped[key]) grouped[key] = [];
-      if (!grouped[key].find(x => x.name === val)) grouped[key].push({ name: val, uri });
-    });
-
-    const totalItems = Object.values(grouped).reduce((sum, arr) => sum + arr.length, 0);
-    console.log(`[WD] Grouped into ${Object.keys(grouped).length} categories with ${totalItems} total items for QID ${qid}`);
-
-    return { qid, grouped };
-  } catch (err) {
-    console.error(`[WD] Error fetching data for QID ${qid}:`, err.message);
-    throw err;
-  }
-}
-
 // ── GET /api/wikidata/artist/:name ──────────────────────────
 // Returns family ties, influences, collective memberships, hometown for a graph artist
 // (:name is an artist id or exact name; ?artistId wins). Unknown artists get 404; no stored ID gets an empty result.
@@ -362,33 +248,6 @@ app.get('/api/wikidata/artist/:name', async (req, res) => {
 // ── GET /api/proxy-image?url=<encoded> ─────────────────────
 // Proxies allowlisted Wikimedia images so the graph canvas can draw them (see lib/image-proxy.js)
 app.get('/api/proxy-image', handleProxyImage);
-
-// ── Wikipedia bio fetcher ───────────────────────────────────
-// Reads only the stored article title, never a search substitute.
-// Returns the extract, or null when the article genuinely has none (missing page or no intro).
-// 429/5xx/timeouts are retried with Retry-After; still failing → UpstreamUnavailableError.
-async function fetchWikiBio(pageTitle) {
-  const response = await withRetry('WIKI-BIO', () => axios.get('https://en.wikipedia.org/w/api.php', {
-    params: {
-      action:      'query',
-      titles:      pageTitle,
-      redirects:   1,
-      prop:        'extracts',
-      exintro:     true,
-      explaintext: true,
-      format:      'json',
-      origin:      '*',
-    },
-    headers: { 'User-Agent': 'HipHopTree/1.0 (https://hiphoptree.com) Node.js' },
-    timeout: 10000,
-  }));
-  const pages = response.data?.query?.pages;
-  const page  = pages ? Object.values(pages)[0] : null;
-  if (!page?.extract) return null;
-
-  // Strip any stray section headers and tidy whitespace
-  return page.extract.replace(/==+[^=]+==/g, '').replace(/\n{3,}/g, '\n\n').trim();
-}
 
 // ── GET /api/wiki-bio/:name ─────────────────────────────────
 // Wikipedia intro extract for a graph artist's stored article

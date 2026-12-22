@@ -10,6 +10,7 @@
     "cache-artist-images": "node scripts/cache-artist-images.js"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
     "@supabase/supabase-js": "^2.102.1",
     "axios": "^1.8.0",
     "cors": "^2.8.5",
