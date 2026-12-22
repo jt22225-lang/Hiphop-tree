@@ -1,5 +1,7 @@
 # Phase 0 candidate list (proposal, not researched)
 
+Batch order (Dec 2026): batches 1 and 2 shipped; batch 3 = 2010s–2020s US, batch 4 = US gaps (new list, replaces the UK batch), batch 5 = 80s pioneers, women in hip-hop and producers. The UK batch is postponed until after launch. Target after batch 5: 341 + 56 + 49 + 51 = 497 artists (495 drawn; Nines and Knucks stay hidden).
+
 Every name below was checked against the Wikipedia and Wikidata APIs on 2026-12-10: the page exists, is not a disambiguation page, and its Wikidata item is a musician, group, producer or DJ. "Expected links" are hypotheses for the batch phase, not facts. ⚑ = title corrected after the first check.
 
 ## Batch 1: 90s East Coast golden era (incl. your must-haves) (53)
@@ -116,7 +118,9 @@ Every name below was checked against the Wikipedia and Wikidata APIs on 2026-12-
 | 50 | TRU | 90s | New Orleans | Master P's group with Silkk and C-Murder | master-p, silkk-the-shocker, c-murder | [TRU (group)](https://en.wikipedia.org/wiki/TRU_(group)) | Q1317079: American hip hop group |
 | 51 | Fiend | 90s | New Orleans | No Limit | master-p | [Fiend (rapper)](https://en.wikipedia.org/wiki/Fiend_(rapper)) | Q5447245: American rapper and producer |
 
-## Batch 3: UK (incl. nines and knucks) (49)
+## UK batch: postponed until after launch (was batch 3) (49)
+
+Not scheduled. Nines and Knucks stay hidden until this batch runs.
 
 | # | Artist | Era | Region | Why | Expected links (existing ids) | Wikipedia title | Wikidata |
 |---|---|---|---|---|---|---|---|
@@ -170,7 +174,7 @@ Every name below was checked against the Wikipedia and Wikidata APIs on 2026-12-
 | 48 | Cleo Sol | 2010s | UK | Singer; Little Simz collaborator | — | [Cleo Sol](https://en.wikipedia.org/wiki/Cleo_Sol) | Q109781335: musical artist |
 | 49 | Inflo | 2010s | UK | Producer for Little Simz | — | [Inflo](https://en.wikipedia.org/wiki/Inflo) | Q109409689: British record producer |
 
-## Batch 4: 2010s–2020s US: drill, trap and new wave (56)
+## Batch 3: 2010s–2020s US: drill, trap and new wave (56)
 
 | # | Artist | Era | Region | Why | Expected links (existing ids) | Wikipedia title | Wikidata |
 |---|---|---|---|---|---|---|---|
@@ -231,61 +235,121 @@ Every name below was checked against the Wikipedia and Wikidata APIs on 2026-12-
 | 55 | Navy Blue ⚑ | 2020s | West Coast | Earl Sweatshirt collaborator | earl-sweatshirt | [Sage Elsesser](https://en.wikipedia.org/wiki/Sage_Elsesser) | Q64875639: American skateboarder, musician and model |
 | 56 | Tierra Whack | 2010s | East Coast | Philadelphia | — | [Tierra Whack](https://en.wikipedia.org/wiki/Tierra_Whack) | Q56292576: American rapper |
 
-## Batch 5: Pioneers (80s), women in hip-hop, producers (54)
+## Batch 4: US gaps, 80s–2010s (backlog first) (49)
+
+Replaces the postponed UK batch. Checked against the Wikipedia and Wikidata APIs on 2026-12-11, the same way as the lists above: the page resolves, is not a disambiguation page, and the Wikidata item is a musician, group, DJ or producer, or, for four crews, a record label or company (as Bad Boy is). Rows 1–5 are the backlog. Expected links are hypotheses; nothing here is in graph.json. Notes for the batch phase:
+- Not hubs: Flavor Unit, Ruff Ryders, No Limit, Rap-A-Lot and The Diplomats are crews; give them non-matching collective ids (`flavor-unit`, `ruff-ryders`, `no-limit`, `rap-a-lot`, `dipset`). Group rows (Hot Boys, D12, …) are artist nodes, as Mobb Deep and Gang Starr are.
+- Audit: State Property's item is a "hip-hop collective" (not a musical-group subclass, so it needs a reviewed exception); KMD's and The Click's are "musical ensemble" (check the audit accepts them before the batch).
+- Regions: there is no Midwest value yet; Nelly (St. Louis) and Tech N9ne (Kansas City) are "South" here, as Sexyy Red is in batch 3. Pittsburgh (Wiz Khalifa) is "East Coast".
+- U-God and Masta Killa complete the Wu-Tang Clan crew (append to `wu-tang` members, sourced).
+- Replaced after the check: "Lil Jon & the East Side Boyz" redirects to Lil Jon (already in the graph), so Slaughterhouse took its place.
+
+| # | Artist | Era | Region | Why | Expected links (existing ids) | Wikipedia title | Wikidata |
+|---|---|---|---|---|---|---|---|
+| 1 | EPMD | 80s | East Coast | Backlog; Erick Sermon and Parrish Smith, Def Squad roots | erick-sermon, redman | [EPMD](https://en.wikipedia.org/wiki/EPMD) | Q291286: American hip hop duo from New York |
+| 2 | Jam Master Jay | 80s | East Coast | Backlog; Run-DMC DJ, signed Onyx, mentored 50 Cent | onyx, 50-cent | [Jam Master Jay](https://en.wikipedia.org/wiki/Jam_Master_Jay) | Q462735: American hip hop musician (1965–2002) |
+| 3 | Marley Marl | 80s | East Coast | Backlog; Juice Crew producer, Mama Said Knock You Out | ll-cool-j, big-daddy-kane | [Marley Marl](https://en.wikipedia.org/wiki/Marley_Marl) | Q1347312: American DJ, record producer and rapper |
+| 4 | Irv Gotti | 2000s | East Coast | Backlog; Murder Inc. founder, Def Jam A&R for DMX and Jay-Z | ja-rule (this batch), dmx, jay-z | [Irv Gotti](https://en.wikipedia.org/wiki/Irv_Gotti) | Q525827: American DJ and producer (1970–2025) |
+| 5 | Flavor Unit | 90s | East Coast | Backlog; Queen Latifah's label/management, home of Naughty by Nature (crew, not a hub) | naughty-by-nature | [Flavor Unit Entertainment](https://en.wikipedia.org/wiki/Flavor_Unit_Entertainment) | Q16993468: American entertainment company originally launched in Jersey City, New Jersey (label item: crew like Bad Boy) |
+| 6 | Ice-T | 80s | West Coast | West Coast pioneer; "6 in the Mornin'", Rhyme Syndicate | — | [Ice-T](https://en.wikipedia.org/wiki/Ice-T) | Q309941: American rapper and actor (born 1958) |
+| 7 | Ja Rule | 2000s | East Coast | Murder Inc.; "Can I Get A..." with Jay-Z | jay-z, dmx, fat-joe | [Ja Rule](https://en.wikipedia.org/wiki/Ja_Rule) | Q309843: American rapper, singer and actor |
+| 8 | Jim Jones | 2000s | East Coast | The Diplomats | cam-ron, juelz-santana | [Jim Jones (rapper)](https://en.wikipedia.org/wiki/Jim_Jones_(rapper)) | Q707008: American rapper, producer and actor |
+| 9 | The Diplomats | 2000s | East Coast | Dipset (crew id dipset, not a hub) | cam-ron, juelz-santana | [The Diplomats](https://en.wikipedia.org/wiki/The_Diplomats) | Q201909: American hip hop group |
+| 10 | Clipse | 2000s | East Coast | Pusha T and Malice; Neptunes-produced | pusha-t, malice, pharrell-williams | [Clipse](https://en.wikipedia.org/wiki/Clipse) | Q744772: American hip hop duo from Virginia |
+| 11 | The Roots | 90s | East Coast | Philadelphia band; Soulquarians with Common, Mos Def, J Dilla | common, mos-def, talib-kweli, j-dilla | [The Roots](https://en.wikipedia.org/wiki/The_Roots) | Q1052139: American hip hop band |
+| 12 | Black Thought | 90s | East Coast | The Roots MC | the-roots (this batch) | [Black Thought](https://en.wikipedia.org/wiki/Black_Thought) | Q880598: American rapper |
+| 13 | Slum Village | 90s | Detroit | J Dilla's group | j-dilla | [Slum Village](https://en.wikipedia.org/wiki/Slum_Village) | Q1950423: American hip hop band |
+| 14 | KMD | 90s | East Coast | MF DOOM's first group (as Zev Love X) | mf-doom | [KMD](https://en.wikipedia.org/wiki/KMD) | Q2569242: American hip hop trio (P31 musical ensemble: check the audit accepts it) |
+| 15 | Gravediggaz | 90s | East Coast | RZA with Prince Paul | rza | [Gravediggaz](https://en.wikipedia.org/wiki/Gravediggaz) | Q377387: American hip hop group |
+| 16 | U-God | 90s | East Coast | Wu-Tang Clan member (missing from the crew) | rza, method-man, raekwon | [U-God](https://en.wikipedia.org/wiki/U-God) | Q733198: American rapper (born 1970) |
+| 17 | Masta Killa | 90s | East Coast | Wu-Tang Clan member (missing from the crew) | gza, rza | [Masta Killa](https://en.wikipedia.org/wiki/Masta_Killa) | Q733802: American rapper |
+| 18 | Cappadonna | 90s | East Coast | Wu-Tang affiliate; Raekwon and Ghostface | raekwon, ghostface-killah | [Cappadonna](https://en.wikipedia.org/wiki/Cappadonna) | Q969016: American rapper |
+| 19 | Junior M.A.F.I.A. | 90s | East Coast | The Notorious B.I.G.'s crew; Lil' Kim's debut | biggie, lil-kim | [Junior M.A.F.I.A.](https://en.wikipedia.org/wiki/Junior_M.A.F.I.A.) | Q2735737: American hip hop group |
+| 20 | Ruff Ryders | 90s | East Coast | DMX, Eve, The Lox, Swizz Beatz (label crew, not a hub) | dmx, eve, swizz-beatz, jadakiss | [Ruff Ryders Entertainment](https://en.wikipedia.org/wiki/Ruff_Ryders_Entertainment) | Q1193843: American hip hop record label (label item: crew like Bad Boy) |
+| 21 | State Property | 2000s | East Coast | Beanie Sigel's Roc-A-Fella group | beanie-sigel, freeway, memphis-bleek | [State Property (group)](https://en.wikipedia.org/wiki/State_Property_(group)) | Q7603475: American hip hop group (P31 hip-hop collective: needs an audit exception) |
+| 22 | Terror Squad | 90s | East Coast | Fat Joe and Big Pun's crew; "Lean Back" | fat-joe, big-pun | [Terror Squad (group)](https://en.wikipedia.org/wiki/Terror_Squad_(group)) | Q749546: American hip hop collective |
+| 23 | DJ Khaled | 2000s | Florida | Terror Squad DJ; We the Best; collaborations with Rick Ross, Lil Wayne, Drake | fat-joe, rick-ross, lil-wayne, drake | [DJ Khaled](https://en.wikipedia.org/wiki/DJ_Khaled) | Q80805: American DJ and rapper (born 1975) |
+| 24 | Meek Mill | 2010s | East Coast | Maybach Music Group; Rick Ross, Wale, Drake | rick-ross, wale, drake | [Meek Mill](https://en.wikipedia.org/wiki/Meek_Mill) | Q1897911: American rapper (born 1987) |
+| 25 | Wiz Khalifa | 2010s | East Coast | Pittsburgh; Mac Miller, Snoop Dogg | mac-miller, snoop-dogg | [Wiz Khalifa](https://en.wikipedia.org/wiki/Wiz_Khalifa) | Q117139: American rapper, singer-songwriter and actor (born 1987) |
+| 26 | T-Pain | 2000s | Florida | Collaborations with Lil Wayne, Kanye West, Rick Ross | lil-wayne, kanye-west, rick-ross | [T-Pain](https://en.wikipedia.org/wiki/T-Pain) | Q221155: American singer, songwriter, and record producer (born 1984) |
+| 27 | Nelly | 2000s | South | St. Louis (region as for Sexyy Red in batch 3) | — | [Nelly](https://en.wikipedia.org/wiki/Nelly) | Q218992: American rapper, singer and actor |
+| 28 | Royce da 5'9" | 2000s | Detroit | Bad Meets Evil with Eminem; PRhyme with DJ Premier | eminem, dj-premier | [Royce da 5'9"](https://en.wikipedia.org/wiki/Royce_da_5'9%22) | Q314909: American rapper |
+| 29 | D12 | 2000s | Detroit | Eminem's group | eminem | [D12](https://en.wikipedia.org/wiki/D12) | Q154543: American hip hop group |
+| 30 | Proof | 2000s | Detroit | D12; Eminem's closest collaborator | eminem | [Proof (rapper)](https://en.wikipedia.org/wiki/Proof_(rapper)) | Q314597: American rapper (1973–2006) |
+| 31 | Obie Trice | 2000s | Detroit | Shady Records | eminem | [Obie Trice](https://en.wikipedia.org/wiki/Obie_Trice) | Q313146: American rapper |
+| 32 | Evidence | 2000s | West Coast | Dilated Peoples; Step Brothers with The Alchemist | the-alchemist | [Evidence (musician)](https://en.wikipedia.org/wiki/Evidence_(musician)) | Q1237694: American MC, producer, and member of the rap group Dilated Peoples |
+| 33 | Dilated Peoples | 2000s | West Coast | Evidence, Iriscience, DJ Babu; The Alchemist productions | the-alchemist | [Dilated Peoples](https://en.wikipedia.org/wiki/Dilated_Peoples) | Q905438: American hip-hop group |
+| 34 | Tech N9ne | 2000s | South | Kansas City (no Midwest region yet); "Fragile" with Kendrick Lamar | kendrick-lamar | [Tech N9ne](https://en.wikipedia.org/wiki/Tech_N9ne) | Q359303: American rapper (born 1971) |
+| 35 | Waka Flocka Flame | 2010s | Atlanta | Gucci Mane's 1017 Brick Squad | gucci-mane | [Waka Flocka Flame](https://en.wikipedia.org/wiki/Waka_Flocka_Flame) | Q571125: American rapper and songwriter (born 1986) |
+| 36 | Big K.R.I.T. | 2010s | South | Mississippi; Southern soul-rap lineage | bun-b | [Big K.R.I.T.](https://en.wikipedia.org/wiki/Big_K.R.I.T.) | Q2902279: American rapper and record producer |
+| 37 | Rae Sremmurd | 2010s | Atlanta | "Black Beatles" with Gucci Mane | gucci-mane | [Rae Sremmurd](https://en.wikipedia.org/wiki/Rae_Sremmurd) | Q18123226: American hip hop duo |
+| 38 | Childish Gambino | 2010s | Atlanta | Donald Glover's music name; Chance the Rapper collaborations | chance-the-rapper | [Donald Glover](https://en.wikipedia.org/wiki/Donald_Glover) | Q1239933: American actor, comedian, musician, and filmmaker (born 1983) |
+| 39 | Jermaine Dupri | 90s | Atlanta | So So Def; discovered Kris Kross and Da Brat | da-brat, ludacris | [Jermaine Dupri](https://en.wikipedia.org/wiki/Jermaine_Dupri) | Q349434: American record producer, rapper, songwriter and music executive (born 1972) |
+| 40 | Kris Kross | 90s | Atlanta | "Jump"; Jermaine Dupri's first act | jermaine-dupri (this batch) | [Kris Kross](https://en.wikipedia.org/wiki/Kris_Kross) | Q1361074: American hip hop group |
+| 41 | Hot Boys | 90s | New Orleans | Lil Wayne, Juvenile, Turk and B.G. (all in the graph) | lil-wayne, juvenile, turk, bg | [Hot Boys](https://en.wikipedia.org/wiki/Hot_Boys) | Q1630689: American hip hop group |
+| 42 | Big Tymers | 2000s | New Orleans | Birdman and Mannie Fresh | birdman, mannie-fresh | [Big Tymers](https://en.wikipedia.org/wiki/Big_Tymers) | Q859463: American hip hop duo from Louisiana |
+| 43 | No Limit Records | 90s | New Orleans | Master P's label (crew, not a hub): C-Murder, Silkk, Mia X | master-p, c-murder, silkk-the-shocker, mia-x | [No Limit Records](https://en.wikipedia.org/wiki/No_Limit_Records) | Q1815770: American record label (label item: crew like Bad Boy) |
+| 44 | Rap-A-Lot Records | 90s | Houston | Geto Boys' label (crew, not a hub) | scarface, devin-the-dude | [Rap-A-Lot Records](https://en.wikipedia.org/wiki/Rap-A-Lot_Records) | Q1971223: Hip hop record label (label item: crew like Bad Boy) |
+| 45 | The Click | 90s | West Coast | E-40's family group (listed as a gap in batch 2) | e-40 | [The Click (group)](https://en.wikipedia.org/wiki/The_Click_(group)) | Q3296430: American hip hop group (P31 musical ensemble: check the audit accepts it) |
+| 46 | Da Lench Mob | 90s | West Coast | Ice Cube's crew | ice-cube | [Da Lench Mob](https://en.wikipedia.org/wiki/Da_Lench_Mob) | Q936288: American hip-hop group |
+| 47 | Consequence | 2000s | East Coast | GOOD Music; Q-Tip's cousin | kanye-west, q-tip | [Consequence (rapper)](https://en.wikipedia.org/wiki/Consequence_(rapper)) | Q517448: American rapper (born 1977) |
+| 48 | Flipmode Squad | 90s | East Coast | Busta Rhymes' crew | busta-rhymes | [Flipmode Squad](https://en.wikipedia.org/wiki/Flipmode_Squad) | Q3073768: American hip hop collective |
+| 49 | Slaughterhouse | 2010s | East Coast | Royce da 5'9", Joell Ortiz, Crooked I, Joe Budden; Shady Records | eminem | [Slaughterhouse (group)](https://en.wikipedia.org/wiki/Slaughterhouse_(group)) | Q574919: American hip hop group |
+
+## Batch 5: Pioneers (80s), women in hip-hop, producers (51)
+
+EPMD, Jam Master Jay and Marley Marl moved to batch 4 (backlog first).
 
 | # | Artist | Era | Region | Why | Expected links (existing ids) | Wikipedia title | Wikidata |
 |---|---|---|---|---|---|---|---|
 | 1 | Run-DMC | 80s | East Coast | Def Jam-era pioneers; Rick Rubin | rick-rubin, russell-simmons | [Run-DMC](https://en.wikipedia.org/wiki/Run-DMC) | Q159351: American hip-hop group |
-| 2 | Jam Master Jay | 80s | East Coast | Run-DMC DJ; mentor to 50 Cent | 50-cent | [Jam Master Jay](https://en.wikipedia.org/wiki/Jam_Master_Jay) | Q462735: American hip hop musician (1965–2002) |
-| 3 | Grandmaster Flash | 80s | East Coast | DJ pioneer | — | [Grandmaster Flash](https://en.wikipedia.org/wiki/Grandmaster_Flash) | Q506900: American DJ and rapper |
-| 4 | Melle Mel | 80s | East Coast | Furious Five MC | — | [Melle Mel](https://en.wikipedia.org/wiki/Melle_Mel) | Q64549: American rapper from New York |
-| 5 | Kurtis Blow | 80s | East Coast | "The Breaks"; managed by Russell Simmons | russell-simmons | [Kurtis Blow](https://en.wikipedia.org/wiki/Kurtis_Blow) | Q961447: American rapper |
-| 6 | Afrika Bambaataa | 80s | East Coast | Zulu Nation | — | [Afrika Bambaataa](https://en.wikipedia.org/wiki/Afrika_Bambaataa) | Q316872: American DJ, record producer, and rapper (1957–2026) |
-| 7 | Kool Moe Dee | 80s | East Coast | LL Cool J rivalry | ll-cool-j | [Kool Moe Dee](https://en.wikipedia.org/wiki/Kool_Moe_Dee) | Q2560145: American rapper |
-| 8 | Marley Marl | 80s | East Coast | Juice Crew producer; LL Cool J's Mama Said Knock You Out | ll-cool-j, big-daddy-kane | [Marley Marl](https://en.wikipedia.org/wiki/Marley_Marl) | Q1347312: American DJ, record producer and rapper |
-| 9 | Eric B. | 80s | East Coast | Eric B. & Rakim | rakim | [Eric B.](https://en.wikipedia.org/wiki/Eric_B.) | Q55196674: American record producer and rapper |
-| 10 | Biz Markie | 80s | East Coast | Juice Crew | big-daddy-kane | [Biz Markie](https://en.wikipedia.org/wiki/Biz_Markie) | Q505882: American DJ, record producer, beatboxer, and rapper (1964–2021) |
-| 11 | Kool G Rap | 80s | East Coast | Juice Crew | big-daddy-kane | [Kool G Rap](https://en.wikipedia.org/wiki/Kool_G_Rap) | Q554168: American rapper |
-| 12 | Roxanne Shanté | 80s | East Coast | Juice Crew | big-daddy-kane | [Roxanne Shante](https://en.wikipedia.org/wiki/Roxanne_Shante) | Q274018: American rapper |
-| 13 | Masta Ace | 80s | East Coast | Juice Crew | big-daddy-kane | [Masta Ace](https://en.wikipedia.org/wiki/Masta_Ace) | Q592381: American rapper |
-| 14 | MC Lyte | 80s | East Coast | First solo woman on a major label | — | [MC Lyte](https://en.wikipedia.org/wiki/MC_Lyte) | Q455292: American rapper |
-| 15 | Salt-N-Pepa | 80s | East Coast | Queens trio | — | [Salt-N-Pepa](https://en.wikipedia.org/wiki/Salt-N-Pepa) | Q1545961: American hip-hop group |
-| 16 | Queen Latifah | 80s | East Coast | Flavor Unit; Native Tongues | — | [Queen Latifah](https://en.wikipedia.org/wiki/Queen_Latifah) | Q1112005: American rapper, singer and actress |
-| 17 | Kool Keith | 80s | East Coast | Ultramagnetic MCs | — | [Kool Keith](https://en.wikipedia.org/wiki/Kool_Keith) | Q1783775: American rapper and producer |
-| 18 | Ultramagnetic MCs | 80s | East Coast | Bronx group | — | [Ultramagnetic MCs](https://en.wikipedia.org/wiki/Ultramagnetic_MCs) | Q2252866: American hip hop group |
-| 19 | Prince Paul | 80s | East Coast | Stetsasonic; De La Soul producer | — | [Prince Paul (producer)](https://en.wikipedia.org/wiki/Prince_Paul_(producer)) | Q34269: American rapper and record producer |
-| 20 | Jungle Brothers | 80s | East Coast | Native Tongues founders | q-tip | [Jungle Brothers](https://en.wikipedia.org/wiki/Jungle_Brothers) | Q42023: American hip-hop group |
-| 21 | Doug E. Fresh | 80s | East Coast | "The Show" with Slick Rick | slick-rick | [Doug E. Fresh](https://en.wikipedia.org/wiki/Doug_E._Fresh) | Q269645: American beatboxer, rapper and producer |
-| 22 | Heavy D | 80s | East Coast | Uptown; mentor to Puff Daddy | puff-daddy | [Heavy D](https://en.wikipedia.org/wiki/Heavy_D) | Q450714: Jamaican-American rapper and actor (1967–2011) |
-| 23 | EPMD | 80s | East Coast | Erick Sermon and Parrish Smith | — | [EPMD](https://en.wikipedia.org/wiki/EPMD) | Q291286: American hip hop duo from New York |
-| 24 | Scott La Rock | 80s | East Coast | Boogie Down Productions co-founder | krs-one | [Scott La Rock](https://en.wikipedia.org/wiki/Scott_La_Rock) | Q1809170: American disc jockey (1962–1987) |
-| 25 | Lauryn Hill | 90s | East Coast | Fugees; Nas "If I Ruled the World" | nas | [Lauryn Hill](https://en.wikipedia.org/wiki/Lauryn_Hill) | Q214226: American singer and rapper (born 1975) |
-| 26 | Fugees | 90s | East Coast | Lauryn Hill, Wyclef, Pras | — | [Fugees](https://en.wikipedia.org/wiki/Fugees) | Q159329: American hip-hop group |
-| 27 | Wyclef Jean | 90s | East Coast | Fugees | — | [Wyclef Jean](https://en.wikipedia.org/wiki/Wyclef_Jean) | Q202663: Haitian rapper (born 1969) |
-| 28 | Remy Ma | 2000s | East Coast | Terror Squad; Fat Joe "Lean Back" | fat-joe | [Remy Ma](https://en.wikipedia.org/wiki/Remy_Ma) | Q275437: American rapper |
-| 29 | Rah Digga | 90s | East Coast | Flipmode Squad | busta-rhymes | [Rah Digga](https://en.wikipedia.org/wiki/Rah_Digga) | Q463621: American rapper and actor |
-| 30 | Bahamadia | 90s | East Coast | Philadelphia; Gang Starr Foundation | — | [Bahamadia](https://en.wikipedia.org/wiki/Bahamadia) | Q444961: American rapper |
-| 31 | Yo-Yo | 90s | West Coast | Ice Cube protégé | ice-cube | [Yo-Yo (rapper)](https://en.wikipedia.org/wiki/Yo-Yo_(rapper)) | Q4413399: American rapper |
-| 32 | Rapsody | 2010s | South | Jamla; 9th Wonder; Kendrick "Complexion" | 9th-wonder, kendrick-lamar | [Rapsody](https://en.wikipedia.org/wiki/Rapsody) | Q7294351: American rapper |
-| 33 | Jean Grae | 2000s | East Coast | Talib Kweli collaborator | talib-kweli | [Jean Grae](https://en.wikipedia.org/wiki/Jean_Grae) | Q455304: South African-American musician and writer (born 1976) |
-| 34 | Monie Love | 80s | East Coast | Native Tongues; "Ladies First" with Queen Latifah | — | [Monie Love](https://en.wikipedia.org/wiki/Monie_Love) | Q34084: British rapper |
-| 35 | Timbaland | 90s | South | Missy Elliott's producer | missy-elliott | [Timbaland](https://en.wikipedia.org/wiki/Timbaland) | Q179257: American record producer (born 1972) |
-| 36 | Just Blaze | 2000s | East Coast | Roc-A-Fella producer | jay-z | [Just Blaze](https://en.wikipedia.org/wiki/Just_Blaze) | Q956870: American hip hop producer (born 1978) |
-| 37 | No I.D. | 90s | Chicago | Common's producer; Kanye West mentor | common, kanye-west | [No I.D.](https://en.wikipedia.org/wiki/No_I.D.) | Q3342413: American music producer (born 1971) |
-| 38 | DJ Toomp | 2000s | Atlanta | T.I.'s producer | ti | [DJ Toomp](https://en.wikipedia.org/wiki/DJ_Toomp) | Q741522: American DJ and record producer |
-| 39 | Zaytoven | 2000s | Atlanta | Gucci Mane's producer | gucci-mane, future | [Zaytoven](https://en.wikipedia.org/wiki/Zaytoven) | Q8067580: American record producer (born 1980) |
-| 40 | Lex Luger | 2010s | South | Waka Flocka / Rick Ross trap sound | rick-ross | [Lex Luger (music producer)](https://en.wikipedia.org/wiki/Lex_Luger_(music_producer)) | Q3237326: American record producer |
-| 41 | Mike Will Made It | 2010s | Atlanta | Future and Rae Sremmurd producer | future | [Mike Will Made It](https://en.wikipedia.org/wiki/Mike_Will_Made_It) | Q6849262: American music producer, rapper and singer (born 1989) |
-| 42 | Pi'erre Bourne | 2010s | Atlanta | Playboi Carti's producer | playboi-carti | [Pi'erre Bourne](https://en.wikipedia.org/wiki/Pi'erre_Bourne) | Q50365115: American record producer, rapper, singer-songwriter and audio engineer (born 1993) |
-| 43 | Wheezy | 2010s | Atlanta | Young Thug and Future producer | young-thug, future | [Wheezy](https://en.wikipedia.org/wiki/Wheezy) | Q39071509: American record producer from Mississippi |
-| 44 | Tay Keith | 2010s | South | Memphis; Drake "Nonstop" | drake | [Tay Keith](https://en.wikipedia.org/wiki/Tay_Keith) | Q56630751: American record producer (1996–2026) |
-| 45 | Southside | 2010s | Atlanta | 808 Mafia; Future | future | [Southside (music producer)](https://en.wikipedia.org/wiki/Southside_(music_producer)) | Q16232939: American record producer, rapper and songwriter |
-| 46 | Boi-1da | 2010s | Toronto | Drake's producer | drake | [Boi-1da](https://en.wikipedia.org/wiki/Boi-1da) | Q2669601: Jamaican-Canadian record producer (born 1986) |
-| 47 | 40 | 2010s | Toronto | Drake's producer and OVO co-founder | drake | [40 (music producer)](https://en.wikipedia.org/wiki/40_(music_producer)) | Q3599072: Canadian songwriter and record producer |
-| 48 | Murda Beatz | 2010s | Toronto | Migos and Drake producer | drake, quavo | [Murda Beatz](https://en.wikipedia.org/wiki/Murda_Beatz) | Q27970613: Canadian record producer (born 1994) |
-| 49 | Kenny Beats | 2010s | East Coast | Producer for Vince Staples and Freddie Gibbs | vince-staples, freddie-gibbs | [Kenny Beats](https://en.wikipedia.org/wiki/Kenny_Beats) | Q65580480: American music producer (born 1991) |
-| 50 | Easy Mo Bee | 90s | East Coast | Ready to Die producer | biggie | [Easy Mo Bee](https://en.wikipedia.org/wiki/Easy_Mo_Bee) | Q1278365: American record producer |
-| 51 | Ski Beatz | 90s | East Coast | Reasonable Doubt producer | jay-z | [Ski Beatz](https://en.wikipedia.org/wiki/Ski_Beatz) | Q7534843: American record producer from Greensboro, North Carolina mainly working in hip hop |
-| 52 | Nottz | 2000s | South | Busta Rhymes and Kanye West producer | busta-rhymes | [Nottz](https://en.wikipedia.org/wiki/Nottz) | Q3110109: American hip-hop producer |
-| 53 | Karriem Riggins | 2000s | Detroit | J Dilla collaborator; Common | j-dilla, common | [Karriem Riggins](https://en.wikipedia.org/wiki/Karriem_Riggins) | Q6373370: American drummer |
-| 54 | Black Milk | 2000s | Detroit | Detroit producer in Dilla's lineage | — | [Black Milk](https://en.wikipedia.org/wiki/Black_Milk) | Q880405: American rapper |
+| 2 | Grandmaster Flash | 80s | East Coast | DJ pioneer | — | [Grandmaster Flash](https://en.wikipedia.org/wiki/Grandmaster_Flash) | Q506900: American DJ and rapper |
+| 3 | Melle Mel | 80s | East Coast | Furious Five MC | — | [Melle Mel](https://en.wikipedia.org/wiki/Melle_Mel) | Q64549: American rapper from New York |
+| 4 | Kurtis Blow | 80s | East Coast | "The Breaks"; managed by Russell Simmons | russell-simmons | [Kurtis Blow](https://en.wikipedia.org/wiki/Kurtis_Blow) | Q961447: American rapper |
+| 5 | Afrika Bambaataa | 80s | East Coast | Zulu Nation | — | [Afrika Bambaataa](https://en.wikipedia.org/wiki/Afrika_Bambaataa) | Q316872: American DJ, record producer, and rapper (1957–2026) |
+| 6 | Kool Moe Dee | 80s | East Coast | LL Cool J rivalry | ll-cool-j | [Kool Moe Dee](https://en.wikipedia.org/wiki/Kool_Moe_Dee) | Q2560145: American rapper |
+| 7 | Eric B. | 80s | East Coast | Eric B. & Rakim | rakim | [Eric B.](https://en.wikipedia.org/wiki/Eric_B.) | Q55196674: American record producer and rapper |
+| 8 | Biz Markie | 80s | East Coast | Juice Crew | big-daddy-kane | [Biz Markie](https://en.wikipedia.org/wiki/Biz_Markie) | Q505882: American DJ, record producer, beatboxer, and rapper (1964–2021) |
+| 9 | Kool G Rap | 80s | East Coast | Juice Crew | big-daddy-kane | [Kool G Rap](https://en.wikipedia.org/wiki/Kool_G_Rap) | Q554168: American rapper |
+| 10 | Roxanne Shanté | 80s | East Coast | Juice Crew | big-daddy-kane | [Roxanne Shante](https://en.wikipedia.org/wiki/Roxanne_Shante) | Q274018: American rapper |
+| 11 | Masta Ace | 80s | East Coast | Juice Crew | big-daddy-kane | [Masta Ace](https://en.wikipedia.org/wiki/Masta_Ace) | Q592381: American rapper |
+| 12 | MC Lyte | 80s | East Coast | First solo woman on a major label | — | [MC Lyte](https://en.wikipedia.org/wiki/MC_Lyte) | Q455292: American rapper |
+| 13 | Salt-N-Pepa | 80s | East Coast | Queens trio | — | [Salt-N-Pepa](https://en.wikipedia.org/wiki/Salt-N-Pepa) | Q1545961: American hip-hop group |
+| 14 | Queen Latifah | 80s | East Coast | Flavor Unit; Native Tongues | — | [Queen Latifah](https://en.wikipedia.org/wiki/Queen_Latifah) | Q1112005: American rapper, singer and actress |
+| 15 | Kool Keith | 80s | East Coast | Ultramagnetic MCs | — | [Kool Keith](https://en.wikipedia.org/wiki/Kool_Keith) | Q1783775: American rapper and producer |
+| 16 | Ultramagnetic MCs | 80s | East Coast | Bronx group | — | [Ultramagnetic MCs](https://en.wikipedia.org/wiki/Ultramagnetic_MCs) | Q2252866: American hip hop group |
+| 17 | Prince Paul | 80s | East Coast | Stetsasonic; De La Soul producer | — | [Prince Paul (producer)](https://en.wikipedia.org/wiki/Prince_Paul_(producer)) | Q34269: American rapper and record producer |
+| 18 | Jungle Brothers | 80s | East Coast | Native Tongues founders | q-tip | [Jungle Brothers](https://en.wikipedia.org/wiki/Jungle_Brothers) | Q42023: American hip-hop group |
+| 19 | Doug E. Fresh | 80s | East Coast | "The Show" with Slick Rick | slick-rick | [Doug E. Fresh](https://en.wikipedia.org/wiki/Doug_E._Fresh) | Q269645: American beatboxer, rapper and producer |
+| 20 | Heavy D | 80s | East Coast | Uptown; mentor to Puff Daddy | puff-daddy | [Heavy D](https://en.wikipedia.org/wiki/Heavy_D) | Q450714: Jamaican-American rapper and actor (1967–2011) |
+| 21 | Scott La Rock | 80s | East Coast | Boogie Down Productions co-founder | krs-one | [Scott La Rock](https://en.wikipedia.org/wiki/Scott_La_Rock) | Q1809170: American disc jockey (1962–1987) |
+| 22 | Lauryn Hill | 90s | East Coast | Fugees; Nas "If I Ruled the World" | nas | [Lauryn Hill](https://en.wikipedia.org/wiki/Lauryn_Hill) | Q214226: American singer and rapper (born 1975) |
+| 23 | Fugees | 90s | East Coast | Lauryn Hill, Wyclef, Pras | — | [Fugees](https://en.wikipedia.org/wiki/Fugees) | Q159329: American hip-hop group |
+| 24 | Wyclef Jean | 90s | East Coast | Fugees | — | [Wyclef Jean](https://en.wikipedia.org/wiki/Wyclef_Jean) | Q202663: Haitian rapper (born 1969) |
+| 25 | Remy Ma | 2000s | East Coast | Terror Squad; Fat Joe "Lean Back" | fat-joe | [Remy Ma](https://en.wikipedia.org/wiki/Remy_Ma) | Q275437: American rapper |
+| 26 | Rah Digga | 90s | East Coast | Flipmode Squad | busta-rhymes | [Rah Digga](https://en.wikipedia.org/wiki/Rah_Digga) | Q463621: American rapper and actor |
+| 27 | Bahamadia | 90s | East Coast | Philadelphia; Gang Starr Foundation | — | [Bahamadia](https://en.wikipedia.org/wiki/Bahamadia) | Q444961: American rapper |
+| 28 | Yo-Yo | 90s | West Coast | Ice Cube protégé | ice-cube | [Yo-Yo (rapper)](https://en.wikipedia.org/wiki/Yo-Yo_(rapper)) | Q4413399: American rapper |
+| 29 | Rapsody | 2010s | South | Jamla; 9th Wonder; Kendrick "Complexion" | 9th-wonder, kendrick-lamar | [Rapsody](https://en.wikipedia.org/wiki/Rapsody) | Q7294351: American rapper |
+| 30 | Jean Grae | 2000s | East Coast | Talib Kweli collaborator | talib-kweli | [Jean Grae](https://en.wikipedia.org/wiki/Jean_Grae) | Q455304: South African-American musician and writer (born 1976) |
+| 31 | Monie Love | 80s | East Coast | Native Tongues; "Ladies First" with Queen Latifah | — | [Monie Love](https://en.wikipedia.org/wiki/Monie_Love) | Q34084: British rapper |
+| 32 | Timbaland | 90s | South | Missy Elliott's producer | missy-elliott | [Timbaland](https://en.wikipedia.org/wiki/Timbaland) | Q179257: American record producer (born 1972) |
+| 33 | Just Blaze | 2000s | East Coast | Roc-A-Fella producer | jay-z | [Just Blaze](https://en.wikipedia.org/wiki/Just_Blaze) | Q956870: American hip hop producer (born 1978) |
+| 34 | No I.D. | 90s | Chicago | Common's producer; Kanye West mentor | common, kanye-west | [No I.D.](https://en.wikipedia.org/wiki/No_I.D.) | Q3342413: American music producer (born 1971) |
+| 35 | DJ Toomp | 2000s | Atlanta | T.I.'s producer | ti | [DJ Toomp](https://en.wikipedia.org/wiki/DJ_Toomp) | Q741522: American DJ and record producer |
+| 36 | Zaytoven | 2000s | Atlanta | Gucci Mane's producer | gucci-mane, future | [Zaytoven](https://en.wikipedia.org/wiki/Zaytoven) | Q8067580: American record producer (born 1980) |
+| 37 | Lex Luger | 2010s | South | Waka Flocka / Rick Ross trap sound | rick-ross | [Lex Luger (music producer)](https://en.wikipedia.org/wiki/Lex_Luger_(music_producer)) | Q3237326: American record producer |
+| 38 | Mike Will Made It | 2010s | Atlanta | Future and Rae Sremmurd producer | future | [Mike Will Made It](https://en.wikipedia.org/wiki/Mike_Will_Made_It) | Q6849262: American music producer, rapper and singer (born 1989) |
+| 39 | Pi'erre Bourne | 2010s | Atlanta | Playboi Carti's producer | playboi-carti | [Pi'erre Bourne](https://en.wikipedia.org/wiki/Pi'erre_Bourne) | Q50365115: American record producer, rapper, singer-songwriter and audio engineer (born 1993) |
+| 40 | Wheezy | 2010s | Atlanta | Young Thug and Future producer | young-thug, future | [Wheezy](https://en.wikipedia.org/wiki/Wheezy) | Q39071509: American record producer from Mississippi |
+| 41 | Tay Keith | 2010s | South | Memphis; Drake "Nonstop" | drake | [Tay Keith](https://en.wikipedia.org/wiki/Tay_Keith) | Q56630751: American record producer (1996–2026) |
+| 42 | Southside | 2010s | Atlanta | 808 Mafia; Future | future | [Southside (music producer)](https://en.wikipedia.org/wiki/Southside_(music_producer)) | Q16232939: American record producer, rapper and songwriter |
+| 43 | Boi-1da | 2010s | Toronto | Drake's producer | drake | [Boi-1da](https://en.wikipedia.org/wiki/Boi-1da) | Q2669601: Jamaican-Canadian record producer (born 1986) |
+| 44 | 40 | 2010s | Toronto | Drake's producer and OVO co-founder | drake | [40 (music producer)](https://en.wikipedia.org/wiki/40_(music_producer)) | Q3599072: Canadian songwriter and record producer |
+| 45 | Murda Beatz | 2010s | Toronto | Migos and Drake producer | drake, quavo | [Murda Beatz](https://en.wikipedia.org/wiki/Murda_Beatz) | Q27970613: Canadian record producer (born 1994) |
+| 46 | Kenny Beats | 2010s | East Coast | Producer for Vince Staples and Freddie Gibbs | vince-staples, freddie-gibbs | [Kenny Beats](https://en.wikipedia.org/wiki/Kenny_Beats) | Q65580480: American music producer (born 1991) |
+| 47 | Easy Mo Bee | 90s | East Coast | Ready to Die producer | biggie | [Easy Mo Bee](https://en.wikipedia.org/wiki/Easy_Mo_Bee) | Q1278365: American record producer |
+| 48 | Ski Beatz | 90s | East Coast | Reasonable Doubt producer | jay-z | [Ski Beatz](https://en.wikipedia.org/wiki/Ski_Beatz) | Q7534843: American record producer from Greensboro, North Carolina mainly working in hip hop |
+| 49 | Nottz | 2000s | South | Busta Rhymes and Kanye West producer | busta-rhymes | [Nottz](https://en.wikipedia.org/wiki/Nottz) | Q3110109: American hip-hop producer |
+| 50 | Karriem Riggins | 2000s | Detroit | J Dilla collaborator; Common | j-dilla, common | [Karriem Riggins](https://en.wikipedia.org/wiki/Karriem_Riggins) | Q6373370: American drummer |
+| 51 | Black Milk | 2000s | Detroit | Detroit producer in Dilla's lineage | — | [Black Milk](https://en.wikipedia.org/wiki/Black_Milk) | Q880405: American rapper |
