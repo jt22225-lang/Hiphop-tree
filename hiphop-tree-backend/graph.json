@@ -4526,6 +4526,20 @@
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Fiend_(rapper)"
       },
       "bio": "Richard Anthony Jones, better known by his stage name Fiend (or International Jones), is an American rapper from New Orleans, Louisiana. His debut album, I Won't Be Denied (1995), was released by the local record label Big Boy Records. He signed with its competitor, Master P's No Limit Records, to release the follow-up album, There's One in Every Family (1998)."
+    },
+    {
+      "id": "dj-dahi",
+      "name": "DJ Dahi",
+      "era": "2010s",
+      "region": "West Coast",
+      "role": "producer",
+      "weight": 8,
+      "metadata": {
+        "wikidataId": "Q16728587",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/DJ_Dahi",
+        "geniusName": "Dahi"
+      },
+      "bio": "Dacoury Dahi Natche, known professionally as Dahi (formerly DJ Dahi), is an American record producer, songwriter, disc jockey and singer from Inglewood, California. He is credited on \"Money Trees\" by Kendrick Lamar."
     }
   ],
   "relationships": [
@@ -19210,6 +19224,142 @@
         "release_year": 2009,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/8e/61/14/8e611414-6301-464e-e424-1005ba9b7c70/mzaf_16697154926091886751.plus.aac.p.m4a"
       }
+    },
+    {
+      "id": "rel_932",
+      "source": "dj-dahi",
+      "target": "kendrick-lamar",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2012,
+      "label": "Money Trees (2012) · LOYALTY. (2017)",
+      "metadata": {
+        "songs": [
+          "Money Trees",
+          "LOYALTY."
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kendrick-lamar-money-trees-lyrics",
+        "https://genius.com/Kendrick-lamar-loyalty-lyrics",
+        "https://en.wikipedia.org/wiki/DJ_Dahi"
+      ]
+    },
+    {
+      "id": "rel_933",
+      "source": "dj-dahi",
+      "target": "j-cole",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "No Role Modelz (2014)",
+      "metadata": {
+        "songs": [
+          "No Role Modelz"
+        ]
+      },
+      "sources": [
+        "https://genius.com/J-cole-no-role-modelz-lyrics"
+      ]
+    },
+    {
+      "id": "rel_934",
+      "source": "dj-dahi",
+      "target": "big-sean",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2014,
+      "label": "I Don’t Fuck with You (2014)",
+      "metadata": {
+        "songs": [
+          "I Don’t Fuck with You"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Big-sean-i-dont-fuck-with-you-lyrics"
+      ]
+    },
+    {
+      "id": "rel_935",
+      "source": "dj-dahi",
+      "target": "21-savage",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2018,
+      "label": "a lot (2018)",
+      "metadata": {
+        "songs": [
+          "a lot"
+        ]
+      },
+      "sources": [
+        "https://genius.com/21-savage-a-lot-lyrics"
+      ]
+    },
+    {
+      "id": "rel_936",
+      "source": "dj-dahi",
+      "target": "drake",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2013,
+      "label": "Worst Behavior (2013)",
+      "metadata": {
+        "songs": [
+          "Worst Behavior"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Drake-worst-behavior-lyrics"
+      ]
+    },
+    {
+      "id": "rel_937",
+      "source": "dj-dahi",
+      "target": "travis-scott",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2015,
+      "label": "90210 (2015)",
+      "metadata": {
+        "songs": [
+          "90210"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Travis-scott-90210-lyrics"
+      ]
+    },
+    {
+      "id": "rel_938",
+      "source": "dj-dahi",
+      "target": "mac-miller",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2018,
+      "label": "Self Care (2018)",
+      "metadata": {
+        "songs": [
+          "Self Care"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mac-miller-self-care-lyrics"
+      ]
     }
   ],
   "collectives": [

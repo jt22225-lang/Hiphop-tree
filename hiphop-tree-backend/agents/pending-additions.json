@@ -1,0 +1,50 @@
+{
+  "proposals": [
+    {
+      "id": "p_mxv4bv8z_1",
+      "status": "merged",
+      "researched": "Kendrick Lamar",
+      "proposedAt": "2026-12-20T00:39:10.835Z",
+      "model": "claude-sonnet-5-5",
+      "kind": "artist",
+      "name": "DJ Dahi",
+      "suggestedId": "dj-dahi",
+      "era": "2010s",
+      "region": "West Coast",
+      "role": "producer",
+      "bio": "Dacoury Dahi Natche, known professionally as Dahi (formerly DJ Dahi), is an American record producer, songwriter, disc jockey and singer from Inglewood, California. He is credited on \"Money Trees\" by Kendrick Lamar.",
+      "wikipediaUrl": "https://en.wikipedia.org/wiki/DJ_Dahi",
+      "wikidataId": "Q16728587",
+      "musicbrainzId": "4e5017d4-874d-48ee-84f0-d535d17a010f",
+      "sources": [
+        "https://en.wikipedia.org/wiki/DJ_Dahi",
+        "https://www.wikidata.org/wiki/Q16728587"
+      ],
+      "confidence": 0.9,
+      "evidence": "Wikidata: American record producer, country United States; Wikipedia intro.",
+      "mergedAs": "dj-dahi",
+      "decidedAt": "2026-12-20T00:43:35.252Z"
+    },
+    {
+      "id": "p_mxv4bv9d_2",
+      "status": "merged",
+      "researched": "Kendrick Lamar",
+      "proposedAt": "2026-12-20T00:39:10.849Z",
+      "model": "claude-sonnet-5-5",
+      "kind": "relationship",
+      "source_artist": "DJ Dahi",
+      "target_artist": "Kendrick Lamar",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "year": null,
+      "label": "Produced \"Money Trees\" and \"Loyalty\" for Kendrick Lamar",
+      "sources": [
+        "https://en.wikipedia.org/wiki/DJ_Dahi"
+      ],
+      "confidence": 0.9,
+      "evidence": "Wikipedia: credited on \"Money Trees\" by Kendrick Lamar; produced \"Loyalty\" (2018).",
+      "mergedAs": "rel_932",
+      "decidedAt": "2026-12-20T00:43:35.252Z"
+    }
+  ]
+}
