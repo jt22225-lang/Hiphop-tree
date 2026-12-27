@@ -262,7 +262,8 @@ app.get('/api/proxy-image', handleProxyImage);
 // ── GET /api/wiki-bio/:name ─────────────────────────────────
 // Wikipedia intro extract for a graph artist's stored article
 // (:name is an artist id or exact name; ?artistId wins). Unknown artists get 404; no stored URL gets about: null.
-// A genuinely missing bio is cached as bio "" and answered 200 about: null; an outage is 503 and never cached.
+// A genuinely missing bio is cached as bio "" and answered 200 about: null; an outage answers the stored bio
+// (source "stored"), or 503 when there is none, and is never cached.
 app.get('/api/wiki-bio/:name', async (req, res) => {
   const artist = findKnownArtist(req.params.name, req.query.artistId);
   if (!artist) return notFound(res, req.query.artistId || req.params.name);
@@ -299,6 +300,9 @@ app.get('/api/wiki-bio/:name', async (req, res) => {
   } catch (err) {
     if (err instanceof UpstreamUnavailableError) {
       console.warn(`[WIKI-BIO] Unavailable for "${pageTitle}": ${err.message}`);
+      // Wikipedia rate-limited or down: answer with the bio stored in graph.json (never cached, so
+      // the next request tries Wikipedia again). Only artists with no stored bio get the 503.
+      if (artist.bio) return res.json({ name, about: artist.bio, wikiUrl, source: 'stored' });
       return sendUnavailable(res, err);
     }
     throw err; // unexpected → 500 JSON from the error handler
