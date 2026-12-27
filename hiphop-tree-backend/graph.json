@@ -5821,6 +5821,627 @@
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Slaughterhouse_(group)"
       },
       "bio": "Slaughterhouse was an American hip-hop supergroup consisting of rappers Joe Budden, Joell Ortiz, Kxng Crooked, and Royce da 5'9\". They released their eponymous debut studio album independently in 2009, and signed to Shady Records, an imprint of Interscope Records to release its follow up, Welcome to: Our House in 2012. The group disbanded in 2018."
+    },
+    {
+      "id": "run-dmc",
+      "name": "Run-DMC",
+      "era": "80s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q159351",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Run-DMC"
+      },
+      "bio": "Run-DMC (also formatted Run-D.M.C., RUN DMC, or some combination thereof) was an American hip-hop group formed in Hollis, Queens, New York City in 1983 by Joseph Simmons, Darryl McDaniels, and Jason Mizell. Run-DMC is regarded as one of the most influential acts in the history of hip-hop culture and especially one of the most famous hip-hop acts of the 1980s. Along with Beastie Boys, LL Cool J, DJ Jazzy Jeff & the Fresh Prince, and Public Enemy, the group pioneered new-school hip-hop music and helped usher in golden age hip-hop. The group was among the first to popularize the MC and DJ relationship. With the release of Run-D.M.C. (1984), Run-DMC became the first hip-hop group to achieve a Gold record. Run-D.M.C. was followed with the certified Platinum record King of Rock (1985), making Run-DMC the first hip-hop group to go platinum. Raising Hell (1986) became the first multi-platinum hip-hop record. Run-DMC's cover of \"Walk This Way\", featuring the group Aerosmith, charted higher on the Billboard Hot 100 than Aerosmith's original version, peaking at number four. It became one of the best-known songs in both hip-hop and rock. Run-DMC was the first hip-hop act to have their music videos broadcast on MTV, appear on American Bandstand, be on the cover of Rolling Stone, perform at Live Aid, and be nominated for a Grammy Award. In 2004, Rolling Stone ranked Run-DMC at number 48 in its list of the 100 Greatest Artists of All Time. In 2007, they were named The Greatest Hip-Hop Group of All Time by MTV and Greatest Hip-Hop Artist of All Time by VH1. In 2009, Run-DMC became the second hip-hop group (after Grandmaster Flash & the Furious Five, 2007) to be inducted into the Rock and Roll Hall of Fame. In 2016, the group received a Grammy Lifetime Achievement Award. In 2018, Raising Hell was inducted into the National Recording Registry by the Library of Congress as being \"culturally, historically, or aesthetically significant\"."
+    },
+    {
+      "id": "grandmaster-flash",
+      "name": "Grandmaster Flash",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "producer",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q506900",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Grandmaster_Flash"
+      },
+      "bio": "Joseph Robert Saddler, known by his stage name Grandmaster Flash, is an American DJ. He is the creator of a DJ technique called the Quick Mix Theory, which elongates a song's drum breaks through the use of switching and looping duplicate vinyl copies. This technique gave rappers and breakdancers an elongated bed of beats to speak over or dance to, respectively, and gave birth to record cutting and scratching. He also invented the slipmat, used on a turntable platter rather than the traditional rubber mat for easier record manipulation. He is the founder and creator of Grandmaster Flash and the Furious Five, the first rap group to be inducted into the Rock and Roll Hall of Fame in 2007. In 2019 he became the first hip-hop artist to be honoured with the Polar Music Prize. On May 21, 2022, he acquired an honorary doctorate in Fine Arts from Buffalo State University. On June 1, 2023, he was awarded an honorary doctorate in music from Lehman College in the Bronx, NY. On August 4, 2023, Saddler was issued a proclamation from the city of New York stating that August 4 is Grandmaster Flash Day."
+    },
+    {
+      "id": "melle-mel",
+      "name": "Melle Mel",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q64549",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Melle_Mel",
+        "geniusName": "Grandmaster Melle Mel"
+      },
+      "bio": "Melvin Glover, better known by his stage name Grandmaster Melle Mel or simply Melle Mel, is an American rapper who was the lead vocalist and songwriter of Grandmaster Flash and the Furious Five."
+    },
+    {
+      "id": "kurtis-blow",
+      "name": "Kurtis Blow",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q961447",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Kurtis_Blow"
+      },
+      "bio": "Kurtis Walker, known professionally by his stage name Kurtis Blow, is an American rapper, songwriter, and record producer. Walker is the first commercially successful rapper and the first to sign with a major record label. \"The Breaks\", a single from his 1980 self-titled debut album, is the first certified gold record rap song. Over his career he released 17 albums. He is an ordained minister. He also serves as leader of the group Hip Hop Alliance."
+    },
+    {
+      "id": "afrika-bambaataa",
+      "name": "Afrika Bambaataa",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "producer",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q316872",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Afrika_Bambaataa"
+      },
+      "bio": "Lance Taylor, known professionally as Afrika Bambaataa, was an American disc jockey, rapper and record producer. He was notable for releasing a series of genre-defining electro tracks in the 1980s that influenced the development of hip-hop culture. Bambaataa was one of the originators of breakbeat DJing. Through his co-opting of his street gang Black Spades into the music and culture-oriented organization Universal Zulu Nation, he helped spread hip-hop culture throughout the world. In May 2016, Bambaataa left his position as head of the Universal Zulu Nation due to multiple allegations of child sexual abuse dating as far back as the 1970s. In May 2025, he also lost a sex abuse civil case after failing to issue legal responses. While some have praised his significant impact on the hip-hop industry, others have argued that it will eventually be overshadowed by the sexual abuse allegations."
+    },
+    {
+      "id": "kool-moe-dee",
+      "name": "Kool Moe Dee",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q2560145",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Kool_Moe_Dee"
+      },
+      "bio": "Mohandas Dewese, better known by his stage name Kool Moe Dee, is an American rapper, songwriter, and actor. Considered one of the forerunners of the New Jack Swing sound in hip hop, he gained fame in the 1980s as a member of one of the pioneering groups in hip hop music, the Treacherous Three, and for his later solo career. During his career he released a total of seven studio albums (five of them solo), with 1994's Interlude being the last to date. His fast and aggressive rap style influenced rap figures such as Big Daddy Kane, Beastie Boys, KRS-One, Rakim, Will Smith, N.W.A, Tupac Shakur, Nas, Jay-Z, among others. Among his most famous songs are \"Go See the Doctor\", \"Wild Wild West\" and \"How Ya Like Me Now\". Kool Moe Dee was ranked No. 33 on About.com's list of the 50 Greatest MCs of Our Time (1987–2007)."
+    },
+    {
+      "id": "biz-markie",
+      "name": "Biz Markie",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q505882",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Biz_Markie"
+      },
+      "bio": "Marcel Theo Hall, professionally known as Biz Markie, was an American rapper, singer, songwriter, DJ, and record producer who gained prominence during hip-hop's golden age. He was known for his comedic style and often called the \"Clown Prince of Hip-Hop\". Markie achieved mainstream success with his 1989 single \"Just a Friend\", which reached No. 9 on the U.S. Billboard Hot 100 chart and became a platinum-certified hit. The song is widely regarded as a classic, featuring prominently in pop culture and recognized on VH1's list of the greatest hip-hop songs. During his career, Markie was associated with such influential hip-hop groups and labels as the Juice Crew collective and Cold Chillin' Records. Beyond his music, Biz Markie had an extensive presence in television and film, appearing in various roles and voiceovers in popular shows, movies, and commercials, including Men in Black II, Yo Gabba Gabba!, Empire, and SpongeBob SquarePants. He also appeared as himself in numerous television and radio broadcasts, and became a cultural personality beyond the music industry. Biz Markie continued performing and making media appearances until health complications related to type 2 diabetes limited his activities in 2020. He died at the age of 57 on July 16, 2021. His legacy has been honored through various tributes, including street dedications, public memorials, and the documentary film All Up in the Biz."
+    },
+    {
+      "id": "kool-g-rap",
+      "name": "Kool G Rap",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q554168",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Kool_G_Rap"
+      },
+      "bio": "Nathaniel Thomas Wilson, better known by his stage name Kool G Rap (or simply G Rap), is an American rapper. He began his career in the mid-1980s as one half of the group Kool G Rap & DJ Polo and as a member of the Juice Crew. He is widely considered to be one of the most influential and skilled MCs of all time, and a pioneer of mafioso rap/street/hardcore content and multisyllabic rhyming. On his album The Giancana Story, he stated that the \"G\" in his name stands for \"Giancana\" (after the mobster Sam Giancana), but on other occasions he has stated that it stands for \"Genius\". He has also been cited as a major influence on some of hip-hop's most critically acclaimed figures, such as the Notorious B.I.G., Nas, Eminem and Jay-Z, as well as many underground rappers."
+    },
+    {
+      "id": "roxanne-shante",
+      "name": "Roxanne Shanté",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q274018",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Roxanne_Shante"
+      },
+      "bio": "Lolita Shanté Gooden, better known by her stage name Roxanne Shanté, is an American rapper. She first gained attention in 1984 through the Roxanne Wars and was part of the Juice Crew. The 2017 film Roxanne Roxanne is a dramatization of Shanté's life."
+    },
+    {
+      "id": "masta-ace",
+      "name": "Masta Ace",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 4,
+      "metadata": {
+        "wikidataId": "Q592381",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Masta_Ace"
+      },
+      "bio": "Duval Clear, better known by his stage name Masta Ace, is an American rapper and record producer from New York City. A lead member of Mr. Magic's hip hop collective Juice Crew, he is best known for his guest appearance alongside Kool G Rap, Craig G and Big Daddy Kane on the group's 1988 posse cut \"The Symphony\". He is noted for his distinct voice and rapping proficiency."
+    },
+    {
+      "id": "mc-lyte",
+      "name": "MC Lyte",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q455292",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/MC_Lyte"
+      },
+      "bio": "Lana Michele Moorer, better recognized by her stage name MC Lyte, is an American rapper, songwriter, actress, television announcer, and businesswoman. Regarded as a pioneer in the field of female rap, MC Lyte initially gained fame in the late 1980s, becoming the first female rapper to release a full solo album with 1988's critically acclaimed Lyte as a Rock. The album spawned the singles \"10% Dis\" and \"Paper Thin\". In 1989, she joined the supergroup Stop the Violence Movement, and appeared on the single \"Self Destruction\", which was the inaugural number-one single on the Billboard Hot Rap Singles chart. That same year, she released her second album Eyes on This, which became one of the first albums by a female solo rapper to chart on the Billboard 200. That album included the single \"Cha Cha Cha\". In 1991, MC Lyte released the hit single \"Poor Georgie\", which marked her first appearance on the Billboard Hot 100. Her 1993 single \"Ruffneck\", made her the first solo woman rapper to achieve a gold certification from the Recording Industry Association of America. In 1994, she collaborated with Janet Jackson on the song \"You Want This\", and was featured alongside Queen Latifah and Yo-Yo on the remix track \"I Wanna Be Down\" by Brandy. Throughout her ongoing career, MC Lyte also had collaborations with mainstream artists such as Sinéad O'Connor, Will Smith, Mary J. Blige, Jay-Z, Moby, Aerosmith, Beyoncé and will.i.am. Her 1996 single \"Keep On, Keepin' On\" featuring Xscape, reached the top ten on Billboard Hot 100. She then collaborated with Missy Elliott on the hit song \"Cold Rock a Party\", which was her fifth number-one song on the Hot Rap Singles chart. In 2004, she was nominated for a Grammy Award for Best Female Rap Solo Performance for the track \"Ride Wit Me\". In addition to her current career as a rapper, she has worked in parallel as voiceover talent for various events, writer, DJ and has starred in various roles in film and television. In 2022, she had her directional debut with the short film Break Up In Love. Lyte has worked with several charities, including her own foundation, Hip Hop Sisters. Lyte has been cited as an influence to many women in hip-hop. In 2023, Billboard and Vibe ranked her as one of the 50 greatest rappers. She has received the \"I Am Hip Hop\" Icon Lifetime Achievement from the BET Hip Hop Awards, and was honored at the VH1 Hip Hop Honors. In October 2014, Lyte became the first female artist to perform Hip Hop at the White House. In September 2016, she was awarded with the W. E. B. Du Bois Medal, Harvard University's highest honor in the field of African and African-American studies. In 2026, MC Lyte was inducted into the Rock and Roll Hall of Fame through the influence category."
+    },
+    {
+      "id": "salt-n-pepa",
+      "name": "Salt-N-Pepa",
+      "era": "80s",
+      "region": "East Coast",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q1545961",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Salt-N-Pepa"
+      },
+      "bio": "Salt-N-Pepa (sometimes stylized as Salt 'N' Pepa) is an American hip-hop group formed in New York City in 1985, that is composed of Salt (Cheryl James), Pepa (Sandra Denton), and DJ Spinderella (Deidra Roper). Their debut album, Hot, Cool & Vicious (1986), sold more than 1 million copies in the US, making them the first female rap act to receive both a gold and platinum certification by the Recording Industry Association of America. Its lead single, \"Push It\", which was released in 1987 as the B-side to their single \"Tramp\", peaked within the top 20 of the Billboard Hot 100. Salt-N-Pepa's second album, A Salt with a Deadly Pepa (1988), was certified gold by the RIAA. The trio's third album, Blacks' Magic (1990), featured the singles \"Expression\" and \"Let's Talk About Sex\". Their fourth album, Very Necessary (1993), sold more than 5 million copies domestically (7 million worldwide), and remained the highest-selling rap album by a female act (solo or group) until 1998. The album included the hit singles \"Shoop\" and \"Whatta Man\" with En Vogue. They won the 1995 Grammy Award for Best Rap Performance by a Duo or Group for their song \"None of Your Business\", making them one of the first female rap acts to win a Grammy Award, along with Queen Latifah, who won later during the same ceremony. In 2021, they won a Grammy Lifetime Achievement Award. Salt-N-Pepa were inducted into the Rock and Roll Hall of Fame in 2025 for Musical Influence. Salt-N-Pepa have sold more than 15 million records worldwide, making them one of the best selling rap acts of all time. Their success in rap and hip-hop culture has earned them the honorific title \"The First Ladies of Rap\"."
+    },
+    {
+      "id": "queen-latifah",
+      "name": "Queen Latifah",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1112005",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Queen_Latifah"
+      },
+      "bio": "Dana Elaine Owens, known professionally by her stage name Queen Latifah, is an American rapper, actress, and singer. She has received various accolades, including a Grammy Award, a Primetime Emmy Award, a Golden Globe Award, three Actor Awards, and two NAACP Image Awards, in addition to a nomination for an Academy Award. In 2006, she became the first hip-hop artist to receive a star on the Hollywood Walk of Fame. Latifah was inducted in the Rock and Roll Hall of Fame in 2026 through the musical influence category. At age 19, Latifah released her debut album All Hail the Queen (1989), featuring the hit single \"Ladies First\". Her second album Nature of a Sista' (1991), was produced by Tommy Boy Records. Her third album, Black Reign (1993), became the first album by a solo female rapper to receive a gold certification from the Recording Industry Association of America, and spawned the single \"U.N.I.T.Y.\", which was influential in raising awareness of violence against women and the objectification of Black female sexuality. The track reached the top 40 on the Billboard Hot 100, and won a Grammy Award. Her fourth album Order in the Court (1998), was released with Motown Records. She has since released the albums The Dana Owens Album (2004), Trav'lin' Light (2007), and Persona (2009). Latifah starred as Khadijah James on the Fox sitcom Living Single from 1993 to 1998 and landed a leading role in the action film Set It Off (1996). She created the daytime talk show The Queen Latifah Show, which ran from 1999 to 2001, and again from 2013 to 2015, in syndication. Her portrayal of Matron \"Mama\" Morton in the musical film Chicago (2002) received a nomination for the Academy Award for Best Supporting Actress. She has also starred or co-starred in the films Bringing Down the House (2003), Taxi (2004), Barbershop 2: Back in Business (2005), Beauty Shop (2005), Last Holiday (2006), Hairspray (2007), Joyful Noise (2012), 22 Jump Street (2014), and Girls Trip (2017); and provided voice work in the Ice Age film series since 2006. Latifah received critical acclaim for her portrayal of blues singer Bessie Smith in the HBO film Bessie (2015), which she co-produced, winning the Primetime Emmy Award for Outstanding Television Movie. From 2016 to 2019, she starred as Carlotta Brown in the musical drama series Star. In 2020, she portrayed Hattie McDaniel in the miniseries Hollywood. She portrayed the lead role on CBS's revival of the action drama The Equalizer, which aired five seasons from 2021 through 2025. In late 2026, Latifah debuted as a coach on the thirtieth season of NBC's The Voice."
+    },
+    {
+      "id": "kool-keith",
+      "name": "Kool Keith",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q1783775",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Kool_Keith"
+      },
+      "bio": "Keith Matthew Thornton, better known by his stage name Kool Keith, is an American rapper and record producer known for his surreal, abstract, and often profane or incomprehensible lyrics. Kool Keith has recorded prolifically both as a solo artist and in group collaborations. Kool Keith is generally considered to be one of hip-hop's most eccentric and unusual personalities. Kool Keith was a cofounding member of Ultramagnetic MCs, whose debut album Critical Beatdown was released in 1988. After two more albums with the group, Funk Your Head Up and The Four Horsemen, Kool Keith released his critically acclaimed solo debut album, Dr. Octagonecologyst, under the name Dr. Octagon in 1996. Subsequently, he independently released a series of further hip-hop albums, including Sex Style, First Come, First Served (as Dr. Dooom), Black Elvis/Lost in Space, and most recently Karpenters. After releasing only one album on a major label, Black Elvis/Lost in Space, Kool Keith subsequently returned to independently releasing music, producing further efforts as a solo artist and in collaboration with groups such as Analog Brothers, Masters of Illusion, Thee Undatakerz and Project Polaroid. Kool Keith has also made guest appearances in collaboration with Peeping Tom and Yeah Yeah Yeahs. He was also featured on the short track DDT on Jurassic 5's album Power in Numbers. The Prodigy's hit \"Smack My Bitch Up\" was based on a sample of Kool Keith's voice saying \"Change my pitch up, smack my bitch up\" on Give the Drummer Some by Ultramagnetic MCs."
+    },
+    {
+      "id": "prince-paul",
+      "name": "Prince Paul",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "producer",
+      "weight": 4,
+      "metadata": {
+        "wikidataId": "Q34269",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Prince_Paul_(producer)"
+      },
+      "bio": "Paul Edward Huston, better known by his stage name Prince Paul, is an American record producer, disc jockey and recording artist from Amityville, New York. Paul began his career as a DJ for Stetsasonic. He has worked on albums by Boogie Down Productions, Gravediggaz, MC Lyte, Big Daddy Kane and 3rd Bass, among others. Major recognition for Prince Paul came when he produced De La Soul's debut album 3 Feet High and Rising (1989), in which he pioneered new approaches to hip hop production, mixing and sampling, notably by including comedy sketches. His first solo album, Psychoanalysis: What Is It?, came out in 1997, followed by a second album, A Prince Among Thieves, in 1999."
+    },
+    {
+      "id": "jungle-brothers",
+      "name": "Jungle Brothers",
+      "era": "80s",
+      "region": "East Coast",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q42023",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Jungle_Brothers"
+      },
+      "bio": "Jungle Brothers are an American hip hop duo composed of Michael Small (Mike Gee) and Nathaniel Hall (Afrika Baby Bam). Hailed as pioneers of the fusion of jazz, hip-hop, and house music, they were the first hip-hop group to collaborate with a house-music producer. The trio released their debut album, Straight out the Jungle, in July 1988. Their hip-house club hit single, \"I'll House You\" was added to the album in late-1988 reissues. Fostered by Kool DJ Red Alert, the Jungle Brothers' success influenced De La Soul, A Tribe Called Quest, and eventually the Native Tongues collective that they founded."
+    },
+    {
+      "id": "doug-e-fresh",
+      "name": "Doug E. Fresh",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q269645",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Doug_E._Fresh"
+      },
+      "bio": "Douglas Davis, known professionally as Doug E. Fresh, is a Barbadian-born American rapper, record producer, and beatboxer, also known as the \"Human Beat Box\". The pioneer of 20th-century American beatboxing, Fresh is able to accurately imitate drum machines and various special effects using only his mouth, lips, gums, throat, tongue and a microphone. In the early 1980s he formed the Lover Boy Crew with DJs Chill Will and Barry B and later added rapper Slick Rick. Two of their songs \"The Show\" and \"La Di Da Di\" are considered early hip hop classics. \"La Di Da Di\", in particular, is one of the most sampled songs in music history."
+    },
+    {
+      "id": "heavy-d",
+      "name": "Heavy D",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q450714",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Heavy_D"
+      },
+      "bio": "Dwight Arrington Myers, known professionally as Heavy D, was a Jamaican-American rapper, record producer, and actor. He was the leader of Heavy D & the Boyz, a group that included dancers/hype men G-Whiz (Glen Parrish) and \"Trouble\" T. Roy (Troy Dixon), as well as DJ and producer Eddie F (Edward Ferrell). The group maintained a sizeable audience in the United States through most of the 1990s. The five albums the group released included production mainly by Teddy Riley, Marley Marl, DJ Premier, Myers's cousin Pete Rock, and \"in-house\" beatmaker Eddie F. Myers also released four solo albums and discovered Soul for Real and Monifah."
+    },
+    {
+      "id": "lauryn-hill",
+      "name": "Lauryn Hill",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q214226",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Lauryn_Hill"
+      },
+      "bio": "Lauryn Noelle Hill is an American rapper, singer, songwriter, and record producer. She is considered one of the most influential musicians of her time. A definitive figure in neo soul and a pioneer of rap-singing and melodic rap, The Telegraph credited Hill with the popularization of hip-hop. NPR named her one of the 50 Great Voices and stated that her \"voice is the story of the hip-hop generation\". She was the only woman named on the lists of \"Greatest MCs of All Time\" (2006) by MTV and 10 Greatest Rappers by Billboard, and appeared on Rolling Stone's 200 Greatest Singers and VH1's 100 Women in Music. Hill began her career as a teen actress, portraying Kira Johnson in the soap opera As the World Turns (1991) before appearing in Steven Soderbergh's film King of the Hill (1993). She received acclaim for her role as Rita Watson in Sister Act 2: Back in the Habit (1993), which featured her rendition of \"His Eye Is on the Sparrow.\" Hill achieved prominence as the frontwoman of the Fugees. Their second album, The Score (1996), included the singles \"Killing Me Softly\" and \"Ready or Not,\" and sold over 22 million copies worldwide. It won the Grammy Award for Best Rap Album, making Hill the first woman to receive the honor. Her debut solo album, The Miseducation of Lauryn Hill (1998), debuted atop the Billboard 200 with the highest first-week sales for a female artist at the time and became the first recording by a female rapper to be certified diamond. Its lead single \"Doo Wop (That Thing)\" debuted at number one on the Billboard Hot 100, making Hill the first artist whose first appearance on both charts debuted at number one. The album produced several hits, including \"Ex-Factor,\" \"Everything Is Everything,\" and \"Lost Ones.\" At the 41st Annual Grammy Awards, Hill became the first rapper to win Album of the Year and the first woman to win five awards in a single night. It remains one of the best-selling albums worldwide and ranked atop Apple Music's 100 Best Albums. Afterwards, she embarked on The Miseducation Tour and became the first rapper to appear on the cover of Time. Around this period, Hill became a noted collaborator, featuring on \"If I Ruled the World (Imagine That)\" by Nas, \"Guantanamera\" by Wyclef Jean with Celia Cruz, \"The Sweetest Thing\" by Refugee Camp All-Stars, and the virtual duet \"Turn Your Lights Down Low\" with Bob Marley. She wrote \"A Rose Is Still a Rose\" by Aretha Franklin, and produced recordings for Whitney Houston, Mary J. Blige, and Santana. Her live album MTV Unplugged No. 2.0 (2002), featured original tracks such as \"I Gotta Find Peace of Mind\" and \"Mystery of Iniquity\", the latter of which was notably interpolated on \"All Falls Down\" by Kanye West. In the years that followed, Hill made fewer public appearances while occasionally releasing singles, including the Black Lives Matter protest song \"Black Rage\" and the Nas collaboration \"Nobody\". Hill is the recipient of numerous accolades including eight Grammy Awards (the most for any female rapper), the inaugural BET Living Legend Icon Award, the ASCAP Golden Note Award, four NAACP Image Awards (including the President's Award), and six MTV Video Music Awards (including Video of the Year), with inductions into the Grammy Hall of Fame, the National Recording Registry, and the Black Music & Entertainment Walk of Fame. In 2026, she was nominated for the Rock and Roll Hall of Fame."
+    },
+    {
+      "id": "fugees",
+      "name": "Fugees",
+      "era": "90s",
+      "region": "East Coast",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q159329",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Fugees"
+      },
+      "bio": "The Fugees are an American hip-hop group formed in South Orange, New Jersey, in 1990. The trio of Lauryn Hill, Wyclef Jean, and Pras Michel became known for their fusion of hip-hop and R&B with elements of reggae, soul and other musical styles across the African diaspora. Derived from \"refugees\", their name references Jean's immigrant background, his and Michel's Haitian heritage, and recurring themes of resilience. The group's socially conscious lyrics, eclectic sound, and use of live instrumentation stood apart during the gangsta rap-dominated era, establishing them as one of the most significant acts in alternative hip-hop. Beginning their careers under the name Tranzlator Crew, the group signed with Ruffhouse Records, an imprint of Columbia. After working with Kool & the Gang's Ronald \"Khalis\" Bell, they adopted the name Fugees and released their debut album Blunted on Reality (1994). The album featured the singles \"Nappy Heads\" and \"Vocab\", with the former entering the Billboard Hot 100. Their second album, The Score (1996), spawned the hit singles \"Fu-Gee-La\", \"Killing Me Softly\", and \"Ready or Not\". The New York Times described the Fugees as being \"at the forefront of pop music\" that same year. The Score peaked atop the Billboard 200 and was later certified 7× Platinum by the RIAA. It became the second rap album to receive a Grammy Award nomination for Album of the Year, and for a time held the title of the best-selling hip-hop album of all time. Fugees collaborated with artists such as Simply Red on \"Angel\" and Busta Rhymes, A Tribe Called Quest, and John Forté on \"Rumble in the Jungle\", both of which reached the top five on the UK Singles Chart. They also formed the Refugee Camp All-Stars collective and subsequently staged the largest concert in Haitian history. The group disbanded shortly afterwards to pursue solo careers, with Jean's The Carnival (1997) featuring extensive contributions from all three members. They have periodically reunited for live performances, including Dave Chappelle's Block Party (2005). Together they have received two Grammy Awards and a Brit Award, along with the Medal of Honor from Haitian President René Préval. Their music has appeared on Rolling Stone's 500 Greatest Albums and Songs lists, as well as the Rock and Roll Hall of Fame's Songs That Shaped Rock and Roll. Ranked among the greatest rap groups by publications such as Billboard and MTV, VH1 placed Fugees alongside Lauryn Hill at number 17 on its list of the 50 Greatest Hip-Hop Artists."
+    },
+    {
+      "id": "wyclef-jean",
+      "name": "Wyclef Jean",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 4,
+      "metadata": {
+        "wikidataId": "Q202663",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Wyclef_Jean"
+      },
+      "bio": "Nelust Wyclef Jean is a Haitian rapper, singer, songwriter and music producer. He gained fame as a founding member of the hip hop trio the Fugees. Their second album The Score (1996) became one of the best-selling albums of all time. He launched a solo career with Wyclef Jean Presents The Carnival (1997), featuring the single \"We Trying to Stay Alive\", the Grammy-nominated \"Guantanamera\" featuring Celia Cruz and Lauryn Hill, and the top ten hit \"Gone till November\". His second album, The Ecleftic: 2 Sides II a Book (2000), included the R&B hit \"911\" featuring Mary J. Blige. His third album, Masquerade (2002), peaked within the top ten of the Billboard 200, and spawned the top 40 single \"Two Wrongs\" with Claudette Ortiz. He made a guest appearance on the 2006 single \"Hips Don't Lie\" by Shakira, which became a global success, reaching number one in 18 countries. His song \"Sweetest Girl (Dollar Bill)\" with Akon, Lil Wayne and Niia, served as the lead single for his sixth studio album Carnival Vol. II: Memoirs of an Immigrant (2007). He released \"Dar um Jeito (We Will Find a Way)\", the official 2014 FIFA World Cup anthem alongside Carlos Santana, Avicii, and Alexandre Pires. Jean has produced and co-written several songs for other artists, including Destiny's Child's first hit \"No, No, No\" remix, \"My Love Is Your Love\" by Whitney Houston, \"Maria Maria\" by Santana, \"Ghetto Supastar (That Is What You Are)\" by Pras featuring Ol' Dirty Bastard and Mya, and \"What Would You Do?\" by City High. Furthermore, he composed the score for the 2003 film The Agronomist. His accolades include three Grammy Awards, the BET Humanitarian Award and the NAACP Vanguard Award. He received a Golden Globe nomination for Best Original Song for co-writing the song \"Million Voices\" for Hotel Rwanda (2004). Jean has been also active in Haitian politics and philanthropy. In 1999, he released the charity single \"New Day\" alongside Bono. He was appointed Ambassador-at-Large of Haiti in 2007 and later ran for the 2010 Haitian presidency, but was deemed ineligible due to residency requirements. His charity, Yéle Haiti, raised funds for Haitian relief efforts, including the 2010 Haitian earthquake, before disbanding amid financial scrutiny. Haitian President Michel Martelly awarded him the National Order of Honour and Merit."
+    },
+    {
+      "id": "remy-ma",
+      "name": "Remy Ma",
+      "era": "2000s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 4,
+      "metadata": {
+        "wikidataId": "Q275437",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Remy_Ma"
+      },
+      "bio": "Reminisce Kioni Smith, known professionally as Remy Ma, is an American rapper. Discovered by the late rapper Big Pun, she came to prominence for her work as a member of Fat Joe's group, Terror Squad. Her debut solo album, There's Something About Remy: Based on a True Story (2006), sold 37,000 copies in its first week. Ma's most commercially successful songs include \"Lean Back\", \"Conceited\", and \"All the Way Up\". She is one of five multi-time winners of the BET Award for Best Female Hip-Hop Artist, which she won in 2005 and 2017. Ma is the recipient of two Vibe Awards, two Source Awards, and has been nominated for four Grammy Awards. From 2015 to 2020, she starred on VH1's reality series Love & Hip Hop: New York, alongside her husband at the time, Papoose."
+    },
+    {
+      "id": "rah-digga",
+      "name": "Rah Digga",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 4,
+      "metadata": {
+        "wikidataId": "Q463621",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Rah_Digga"
+      },
+      "bio": "Rashia Tashan Fisher, known professionally as Rah Digga, is an American rapper and actress. She is best known as a longtime member of the Flipmode Squad, a hip-hop group led by Busta Rhymes. Her debut album, Dirty Harriet (2000), peaked in the top-20 of the Billboard 200, and she released her second album, Classic, in 2010. She starred in the horror film Thirteen Ghosts (2001) as Maggie."
+    },
+    {
+      "id": "bahamadia",
+      "name": "Bahamadia",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q444961",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Bahamadia"
+      },
+      "bio": "Antonia D. Reed, known professionally as Bahamadia, is an American rapper and singer from Philadelphia."
+    },
+    {
+      "id": "yo-yo",
+      "name": "Yo-Yo",
+      "era": "90s",
+      "region": "West Coast",
+      "role": "rapper",
+      "weight": 4,
+      "metadata": {
+        "wikidataId": "Q4413399",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Yo-Yo_(rapper)"
+      },
+      "bio": "Yolanda \"Yo-Yo\" Whitaker is an American rapper and actress from South Los Angeles. Much of Yo-Yo's music advocates female empowerment. She is the protégée of gangsta rapper Ice Cube. Yo-Yo has dubbed her crew the IBWC, Intelligent Black Women's Coalition. She also performed on a couple of stages with Shock G's group Digital Underground."
+    },
+    {
+      "id": "rapsody",
+      "name": "Rapsody",
+      "era": "2010s",
+      "region": "South",
+      "role": "rapper",
+      "weight": 4,
+      "metadata": {
+        "wikidataId": "Q7294351",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Rapsody"
+      },
+      "bio": "Marlanna Evans, better known by her stage name Rapsody, is an American rapper. After signing with music producer 9th Wonder's music label It's a Wonderful World Music Group, she released a series of mixtapes and collaborated with Erykah Badu and Talib Kweli. Soon afterwards Rapsody released her debut album The Idea of Beautiful (2012). She would attain further prominence when she was featured on Kendrick Lamar's 2015 album To Pimp a Butterfly, on the track \"Complexion (A Zulu Love)\". Her second album, Laila's Wisdom (2017), received critical acclaim and was nominated at the Grammy Awards for Best Rap Album and Best Rap Song. Rapsody released her third studio album, Eve on August 23, 2019, to critical acclaim from music critics. In 2020, she was featured alongside Cordae, Chika, and Busta Rhymes, on the Stevie Wonder song \"Can't Put It in the Hands of Fate\". Rapsody released her fourth album, Please Don't Cry, on May 17, 2024. She released her fifth studio album, God Gotta Afro & Gold Hoops on August 21, 2026."
+    },
+    {
+      "id": "jean-grae",
+      "name": "Jean Grae",
+      "era": "2000s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q455304",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Jean_Grae"
+      },
+      "bio": "Tsidi Ibrahim, known professionally as Jean Grae, is a South African-born American musician and writer. She emerged in New York City's underground hip-hop scene and developed an international following. Throughout her music career, her distinctive style and lyricism gained recognition, with artists such as Talib Kweli, Jay-Z, and Black Thought of 'The Roots' expressing admiration for her work."
+    },
+    {
+      "id": "monie-love",
+      "name": "Monie Love",
+      "era": "80s",
+      "region": "East Coast",
+      "role": "rapper",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q34084",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Monie_Love"
+      },
+      "bio": "Simone Johnson, better known by her stage name Monie Love, is an English rapper, actress, and radio personality known for her singles during the late 1980s and the 1990s. Love is a radio personality for urban adult contemporary station KISS 104.1 WALR-FM in Atlanta. Love is a pioneer female emcee, a two-time Grammy Award nominee, the first British female hip-hop artist to hold that distinction."
+    },
+    {
+      "id": "timbaland",
+      "name": "Timbaland",
+      "era": "90s",
+      "region": "South",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q179257",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Timbaland"
+      },
+      "bio": "Timothy Zachery Mosley, known professionally as Timbaland, is an American record producer, rapper, and singer. Born and raised in Norfolk, Virginia, he is widely acclaimed for his distinctive production work and \"stuttering\" rhythmic style. In 2007, Entertainment Weekly stated that \"just about every current pop trend can be traced back to him—from sultry, urban-edged R&B songstresses [...] to the art of incorporating avant-garde sounds into No. 1 hits.\" He has won four Grammy Awards from 22 nominations. Timbaland's first major production credit was on the album Ginuwine... the Bachelor (1996) by R&B singer Ginuwine. Further commercial success on his following productions—including Aaliyah's album One in a Million (1996) and Missy Elliott's album Supa Dupa Fly (1997)—made him a sought-after producer for R&B and hip-hop acts. He performed as a recording artist himself while doing so, releasing three albums as part of the Virginia-based hip-hop duo Timbaland & Magoo, along with his debut solo album, Tim's Bio (1998). He produced Justin Timberlake's 2002 single \"Cry Me a River\", and thereafter produced the majority of Timberlake's subsequent releases—including FutureSex/LoveSounds (2006) and The 20/20 Experience (2013)—along with their respective hit singles. Timbaland's 2007 single \"Give It To Me\" (featuring Nelly Furtado and Justin Timberlake) peaked atop the Billboard Hot 100 and preceded the release of his second album, Shock Value (2007). It spawned the singles \"The Way I Are\" (featuring Keri Hilson) and \"Apologize\" (with OneRepublic), which peaked at numbers three and two on the chart, respectively. His third album, Shock Value II (2009), was supported by the top 40 singles \"Carry Out\" (featuring Justin Timberlake), \"Say Something\" (featuring Drake) and \"If We Ever Meet Again\" (with Katy Perry). Meanwhile, Timbaland's production credits throughout this time expanded to include songs for Michael Jackson, Jay-Z, Beyoncé, Madonna, Kanye West, Rihanna, Alicia Keys, and Lil Wayne, among others. Timbaland founded the record labels Beat Club in 2001 and its successor, Mosley Music Group in 2006, through which he has signed artists including Nelly Furtado—whose album Loose (2006) peaked the Billboard 200—as well as OneRepublic, Keri Hilson, Bubba Sparxxx, and Chris Cornell. Beat Club is namesake of a service in which Timbaland mentors upcoming producers, launched in 2020. Along with fellow producer Swizz Beatz, he co-created the webcast series Verzuz that same year."
+    },
+    {
+      "id": "just-blaze",
+      "name": "Just Blaze",
+      "era": "2000s",
+      "region": "East Coast",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q956870",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Just_Blaze"
+      },
+      "bio": "Justin Gregory Smith, known professionally as Just Blaze, is an American record producer primarily in Hip-Hop. Born in Paterson, New Jersey, Smith attended Rutgers University for three years before dropping out to pursue a career in music production. He gained recognition as an in-house producer for Roc-A-Fella Records in the early 2000s, developing the \"chipmunk soul\" sampling style that was prominent in hip hop during that time. Blaze produced songs for several influential artists including Jay-Z, Fabolous, Beanie Sigel, Freeway, The Diplomats, Joe Budden, Kanye West (Touch the Sky), T.I., and Eminem among many others. He played a key role in producing key songs in seminal albums for Jay-Z (U Don't Know, Public Service Announcement) such as on The Blueprint and The Black Album. Smith produced Eminem's 2010 single \"No Love\" and appeared in its accompanying music video. He has composed soundtracks for video games, and was a character in NBA Street Vol. 2. His stage name was inspired by the character Blaze Fielding from the Streets of Rage video game series. Smith founded the record label Fort Knocks Entertainment in 2004, through which he has signed artists including Saigon and Ms. Jade. He was awarded a key to the city by Paterson in July 2018, in recognition of his \"outstanding cultural contribution\" to his hometown."
+    },
+    {
+      "id": "no-id",
+      "name": "No I.D.",
+      "era": "90s",
+      "region": "Chicago",
+      "role": "producer",
+      "weight": 4,
+      "metadata": {
+        "wikidataId": "Q3342413",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/No_I.D."
+      },
+      "bio": "Ernest Dion Wilson, known professionally as No I.D. (formerly Immenslope), is an American record producer, DJ, and songwriter. He is known for his early work with Chicago-based rapper Common, as well as his career mentorship of rappers Kanye West, J. Cole, and Logic. Wilson first gained success for his role as an in-house producer for Jermaine Dupri's So So Def Recordings – leading to largely uncredited work on Dupri's productions \"My Boo\" by Usher, \"Outta My System\" and \"Let Me Hold You\" by Bow Wow — before reaching commercial success with his solo productions. He worked with Jay-Z to produce his singles \"Run This Town\" and \"Holy Grail\", West to produce \"Heartless\", and Drake to produce \"Find Your Love\" and \"Nonstop\"; each have peaked within the top five of the Billboard Hot 100 chart, He also Producer one of Juice WRLD's songs In The Death Race For Love (The Bee Knees). Nicknamed \"the Godfather of Chicago hip hop\", Wilson is also a former recording artist and signed with Relativity Records to release his only studio album, Accept Your Own and Be Yourself (The Black Album) (1997). He served as president of West's record label GOOD Music from 2008 to 2011, and thereafter formed his own label, ARTium Records as an imprint of Def Jam Recordings. The label has signed artists including Vince Staples, Jhené Aiko and Snoh Aalegra. Also in 2011, Wilson formed the supergroup Cocaine 80s with Common, Aiko, and James Fauntleroy, and was named Executive Vice President of A&R for Def Jam Recordings. In 2018, he was appointed as Executive Vice President of Capitol Music Group."
+    },
+    {
+      "id": "dj-toomp",
+      "name": "DJ Toomp",
+      "era": "2000s",
+      "region": "Atlanta",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q741522",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/DJ_Toomp"
+      },
+      "bio": "Aldrin Davis, known professionally as DJ Toomp, is an American Grammy Award winning, multi-platinum producer based in Atlanta, Georgia. DJ Toomp's career began in 1985, when he produced fellow Southern rapper Raheem the Dream's self-titled debut album at the age of 16 years old. In the late 1980s, he moved to Miami and worked in the Miami Bass scene, producing tracks for MC Shy D, an artist signed to Luke Records and touring as his DJ on the road with 2 Live Crew, as they performed at various venues across the country with other hip hop acts such as N.W.A. and Ice-T. Toomp produced MC Shy D's first two albums. After MC Shy-D left Luke Records, Toomp went on to DJ for JT Money and his Poison Clan. In the early 1990s, when the 2 Live Crew disbanded, Davis teamed up with former group member Mark Ross (Brother Marquis), to form the duo 2 Nasty. Davis saw greater recognition for his collaborations with Southern rapper T.I.. Davis produced for T.I.'s first four albums—I'm Serious (2001), Trap Muzik (2003), Urban Legend (2004), and King (2006)—as well as the latter's single \"What You Know\", which peaked at number 3 on the U.S. Billboard Hot 100. The song earned both Davis and T.I. their first Grammy Award. In 2007, Davis was recruited by rapper and fellow record producer Kanye West, to contribute production on his third album Graduation. Davis and West co-produced the singles \"Can't Tell Me Nothing\" and \"Good Life\", as well as the album's outro \"Big Brother\"."
+    },
+    {
+      "id": "zaytoven",
+      "name": "Zaytoven",
+      "era": "2000s",
+      "region": "Atlanta",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q8067580",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Zaytoven"
+      },
+      "bio": "Xavier Lamar Dotson, known professionally as Zaytoven, is an American Atlanta-based record producer from San Francisco, California. He has released collaborative projects with artists including Gucci Mane, Usher, Future, Young Dolph, Migos, Lecrae, Lil Yachty, Chief Keef, Young Scooter, B.o.B, Boosie Badazz, Waka Flocka Flame, 21 Savage, Deitrick Haddon and La Fève. He is known for being a pioneer of trap production. After producing Gucci Mane's 2005 single \"Icy\", Zaytoven signed with 1017 Records as in-house talent. He was credited on Usher's 2009 single \"Papers\", which peaked within the Billboard Hot 100's top 40."
+    },
+    {
+      "id": "lex-luger",
+      "name": "Lex Luger",
+      "era": "2010s",
+      "region": "South",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q3237326",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Lex_Luger_(music_producer)"
+      },
+      "bio": "Lexus Arnel Lewis, professionally known as Lex Luger, is an American record producer. His stage name is an homage to the former WCW/WWF professional wrestler of the same name. He co-founded the American hip hop production team 808 Mafia with Southside. He is a member of the hip hop production duo Low Pros with A-Trak, and the VABP (Virginia Boyz Productionz), a hip hop group that he founded in high school."
+    },
+    {
+      "id": "mike-will-made-it",
+      "name": "Mike Will Made It",
+      "era": "2010s",
+      "region": "Atlanta",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q6849262",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mike_Will_Made_It"
+      },
+      "bio": "Michael Len Williams II, known professionally as Mike Will Made It (often stylized as Mike WiLL Made-It) or simply Mike Will, is an American record producer, rapper and singer. He is best known for producing trap beats on several Southern hip-hop, contemporary R&B and pop singles. His credits include \"Black Beatles\" and \"Powerglide\" by Rae Sremmurd, \"Mercy\" by Kanye West, \"No Lie\" by 2 Chainz, \"Bandz a Make Her Dance\" by Juicy J, \"Pour It Up\" by Rihanna, \"Love Me\" by Lil Wayne, \"Body Party\" by Ciara, \"We Can't Stop\" by Miley Cyrus, \"Formation\" by Beyoncé, and \"Humble\" by Kendrick Lamar. He embarked on a career as a non-performing lead artist in 2013, signing with Interscope Records to release his debut single \"23\" (featuring Miley Cyrus, Wiz Khalifa and Juicy J), which peaked at number 11 on the Billboard Hot 100. His 2017 follow-up single, \"Rake It Up\" (with Yo Gotti featuring Nicki Minaj) peaked at number eight on the chart. Prior to releasing \"23\", he self-released 5 mixtapes. His debut studio album, Ransom 2 (2017), peaked at number 27 on the Billboard 200. He also curated the accompanying soundtrack (2018) to the sports film Creed II, and signed with Giant Music to release his second album R3set (2026). As an imprint of Interscope, Williams founded the record label EarDrummer Records in 2013; the label has signed acts including the Mississippi-based hip-hop duo Rae Sremmurd and late Atlanta-based rapper Trouble."
+    },
+    {
+      "id": "pierre-bourne",
+      "name": "Pi'erre Bourne",
+      "era": "2010s",
+      "region": "South",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q50365115",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Pi'erre_Bourne"
+      },
+      "bio": "Jordan Timothy Jenks, known professionally as Pi'erre Bourne ( pee-ERR BORN), is an American record producer, rapper, singer, songwriter, and audio engineer. He is known for producing the 2017 singles \"Magnolia\" for Playboi Carti and \"Gummo\" for 6ix9ine, both of which entered the top 30 of the U.S. Billboard Hot 100. He has worked extensively with artists including Playboi Carti, Lil Uzi Vert, Lil Yachty, Young Thug, Juice Wrld, Young Nudy, Trippie Redd, Kanye West, Drake, Nav, 6ix9ine, Duwap Kaine, Sk8star, and 21 Savage."
+    },
+    {
+      "id": "wheezy",
+      "name": "Wheezy",
+      "era": "2010s",
+      "region": "Atlanta",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q39071509",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Wheezy"
+      },
+      "bio": "Wesley Tyler Glass, known professionally as Wheezy, is an American record producer and songwriter. Recognized by his producer tag \"Wheezy Outta Here!\" (uttered by frequent collaborator Future), he has been credited on commercially successful singles and albums for high-profile music industry artists, mainly in hip-hop. He has produced for Kanye West, Lil Uzi Vert, Young Thug, Lil Baby, Future, Nav, 21 Savage, Gunna, Travis Scott, Meek Mill, King Von, Lil Durk, Playboi Carti and Lil Wayne among others. Gaining prominence in the late 2010s, Wheezy has produced the Billboard Hot 100-top ten singles \"Yes Indeed\" by Lil Baby and \"Going Bad\" by Meek Mill. He solely produced the entirety of Gunna's debut extended play, Drip or Drown (2017), and later served as executive producer alongside Turbo and Young Thug for Gunna's first two studio albums, Drip or Drown 2 (2019) and Wunna (2020) while producing the majority of both. As of 2020, he was working on an album of his own, which he had hoped to release before the end of 2022 via his own label, Tsunami Boys. He later worked with Playboi Carti and served as a producer for his album Music (2025)."
+    },
+    {
+      "id": "tay-keith",
+      "name": "Tay Keith",
+      "era": "2010s",
+      "region": "South",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q56630751",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Tay_Keith"
+      },
+      "bio": "Brytavious Lakeith Chambers, known professionally as Tay Keith, was an American record producer. He produced eleven Billboard Hot 100 top ten hits, including the 2018 singles \"Look Alive\" by BlocBoy JB and \"Nonstop\" by Drake, which peaked at five and two on the chart, respectively. He has produced four number-one hits in the chart: \"Sicko Mode\" (2018) and \"4x4\" (2025) by Travis Scott, and \"Jimmy Cooks\" (2022) and \"First Person Shooter\" (2023) by Drake. His 2023 single \"Pound Town 2\" (with Sexyy Red, featuring Nicki Minaj) marked his first entry on the chart as a lead artist. On December 15, 2018, Tay Keith earned his bachelor's degree from Middle Tennessee State University in Murfreesboro, Tennessee. He was nominated for Best Rap Song for his work on \"Sicko Mode\" at the 61st Annual Grammy Awards. He was signed to a publishing deal with Warner Chappell Music and was a BMI member."
+    },
+    {
+      "id": "southside",
+      "name": "Southside",
+      "era": "2010s",
+      "region": "Atlanta",
+      "role": "producer",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q16232939",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Southside_(music_producer)"
+      },
+      "bio": "Joshua Howard Luellen, known professionally as Southside (also known as Sizzle or Yung Sizzle), is an American record producer, rapper and songwriter. Based in Atlanta, he is recognized in the music industry for his aggressive, trap-infused production work for prominent hip hop artists. After meeting hometown rapper Waka Flocka Flame, Luellen signed with his record label Brick Squad Monopoly—an imprint of Gucci Mane's 1017 Records—as in-house talent in 2010. Luellen and labelmate, fellow producer Lex Luger established the production team 808 Mafia that same year; it was credited on several commercially successful releases throughout the remaining decade. As a lead artist, Luellen signed with Epic Records to release his collaborative album with G Herbo, Swervo (2018), which peaked at number 15 on the Billboard 200. His 2022 single, \"Hold That Heat\" (with Future featuring Travis Scott) marked his first entry—at number 57—on the Billboard Hot 100. Despite not performing on both, he has released several mixtapes as a recording artist."
+    },
+    {
+      "id": "boi-1da",
+      "name": "Boi-1da",
+      "era": "2010s",
+      "region": "Toronto",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q2669601",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Boi-1da"
+      },
+      "bio": "Matthew Jehu Samuels, known professionally as Boi-1da (a play on Boy Wonder), is a Jamaican-Canadian record producer and songwriter based in Toronto, Ontario. He is an in-house producer for Drake's OVO Sound label and has produced for a variety of artists and groups, including Drake, Rihanna, Eminem, Jay-Z, Nicki Minaj, Nas, Jack Harlow, Kanye West, and Kendrick Lamar. In 2015, Samuels served as the executive producer for Drake's mixtape If You're Reading This It's Too Late."
+    },
+    {
+      "id": "noah-40-shebib",
+      "name": "40",
+      "era": "2010s",
+      "region": "Toronto",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q3599072",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/40_(music_producer)"
+      },
+      "bio": "Noah James Shebib, better known by his stage name 40, is a Canadian record producer, songwriter, record executive, and former child actor from Toronto, Ontario. He is best known for his production work with fellow Toronto native Drake, having extensive involvement in the entirety of Drake's discography since 2008. Shebib's production style, often described as downtempo and ambient, has become synonymous with Drake's sound. His other production credits include Lil Wayne, Alicia Keys, Beyoncé, Action Bronson, and Jamie Foxx. Shebib and Drake are two of the three co-founders of the OVO Sound label, which was launched as an imprint of Warner Records in 2012. Shebib has won two Grammy Awards from 20 nominations."
+    },
+    {
+      "id": "murda-beatz",
+      "name": "Murda Beatz",
+      "era": "2010s",
+      "region": "Toronto",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q27970613",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Murda_Beatz"
+      },
+      "bio": "Shane Lee Lindstrom, known professionally as Murda Beatz, is a Canadian record producer. Working predominantly in hip-hop and trap music, he has produced hit songs and albums for various musical acts since 2011. His credits include the singles \"Butterfly Effect\" by Travis Scott, \"Back on Road\" by Gucci Mane, \"Nice for What\" by Drake, and \"Motorsport\" by the Migos. He is best known for his guest appearance alongside Nicki Minaj on 6ix9ine's 2018 single \"Fefe\", which peaked at number three on both the Canadian Hot 100 and US Billboard Hot 100. Lindstrom signed with Interscope Records to release his 2019 debut single, \"Shopping Spree\" (featuring Lil Pump and Sheck Wes). He has also released collaborative singles or mixtapes with artists including Smokepurpp, MadeinTYO, 24hrs, G Herbo, and PnB Rock, among others. His producer tag utters \"Murda on the beat so it's not nice!\", for which he is frequently recognized. He has also used a separate producer tag recorded by Jaye Neutron."
+    },
+    {
+      "id": "kenny-beats",
+      "name": "Kenny Beats",
+      "era": "2010s",
+      "region": "East Coast",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q65580480",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Kenny_Beats"
+      },
+      "bio": "Kenneth Blume III, formerly known professionally as Kenny Beats but from 2025 reverting to his real name, is an American record producer, DJ, audio engineer, and songwriter. In 2025 he received acclaim for having composed and curated the film score of his friend Alex Russell's directorial debut film, “Lurker”."
+    },
+    {
+      "id": "easy-mo-bee",
+      "name": "Easy Mo Bee",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q1278365",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Easy_Mo_Bee"
+      },
+      "bio": "Osten S. Harvey Jr., better known by his stage name Easy Mo Bee, is an American hip hop and R&B record producer and DJ, known for his production work for artists such as Big Daddy Kane and Miles Davis, as well as his affiliation with Bad Boy Records in its early years, and his production involvement in The Notorious B.I.G.'s debut album, Ready to Die. He also produced two songs on 2Pac's album, Me Against the World."
+    },
+    {
+      "id": "ski-beatz",
+      "name": "Ski Beatz",
+      "era": "90s",
+      "region": "East Coast",
+      "role": "producer",
+      "weight": 1,
+      "metadata": {
+        "wikidataId": "Q7534843",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Ski_Beatz"
+      },
+      "bio": "David Anthony Willis, known professionally as Ski Beatz, is an American record producer from Greensboro, North Carolina, mainly working in hip hop."
+    },
+    {
+      "id": "nottz",
+      "name": "Nottz",
+      "era": "2000s",
+      "region": "South",
+      "role": "producer",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q3110109",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Nottz"
+      },
+      "bio": "Dominick J. Lamb, better known by his stage name Nottz (or Nottz Raw), is an American hip-hop producer and rapper from Norfolk, Virginia."
+    },
+    {
+      "id": "karriem-riggins",
+      "name": "Karriem Riggins",
+      "era": "2000s",
+      "region": "Detroit",
+      "role": "producer",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q6373370",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Karriem_Riggins"
+      },
+      "bio": "Karriem Riggins is an American jazz drummer, record producer, DJ and songwriter from Detroit, Michigan. He met Chicago rapper Common and fellow Detroit musician J Dilla both in 1996, and served as an extensive contributor for releases by both artists. He produced for Common's 1997 album One Day It'll All Make Sense, did so on much of his further projects, and formed the musical trio August Greene with the rapper alongside fellow jazz instrumentalist Robert Glasper in 2018. Furthermore, he formed the Jahari Massamba Unit with Madlib in 2020, and has also worked with prominent music industry artists including Paul McCartney, Kanye West, Denzel Curry, Earl Sweatshirt, and Norah Jones, among others."
+    },
+    {
+      "id": "black-milk",
+      "name": "Black Milk",
+      "era": "2000s",
+      "region": "Detroit",
+      "role": "producer",
+      "weight": 2,
+      "metadata": {
+        "wikidataId": "Q880405",
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Black_Milk"
+      },
+      "bio": "Curtis Eugene Cross, better known by his stage name Black Milk, is an American rapper, songwriter, and record producer."
     }
   ],
   "relationships": [
@@ -28290,6 +28911,3133 @@
         "release_year": 2007,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/22/3d/24223d65-f5cc-809c-d7cb-061bef86285b/mzaf_11489980443247596735.plus.aac.p.m4a"
       }
+    },
+    {
+      "id": "rel_1306",
+      "source": "run-dmc",
+      "target": "jam-master-jay",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1983,
+      "label": "Formed Run-DMC (1983)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Run-DMC"
+      ]
+    },
+    {
+      "id": "rel_1307",
+      "source": "rick-rubin",
+      "target": "run-dmc",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1986,
+      "label": "Produced their third album, Raising Hell (1986)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Run-DMC"
+      ]
+    },
+    {
+      "id": "rel_1308",
+      "source": "grandmaster-flash",
+      "target": "melle-mel",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Grandmaster Flash and the Furious Five, lead vocalist",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Melle_Mel",
+        "https://en.wikipedia.org/wiki/Grandmaster_Flash"
+      ]
+    },
+    {
+      "id": "rel_1309",
+      "source": "marley-marl",
+      "target": "kool-g-rap",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Juice Crew",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kool_G_Rap"
+      ]
+    },
+    {
+      "id": "rel_1310",
+      "source": "marley-marl",
+      "target": "roxanne-shante",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Juice Crew",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Roxanne_Shante"
+      ]
+    },
+    {
+      "id": "rel_1311",
+      "source": "marley-marl",
+      "target": "masta-ace",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Juice Crew; debut on \"The Symphony\"",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Masta_Ace"
+      ]
+    },
+    {
+      "id": "rel_1312",
+      "source": "prince-paul",
+      "target": "de-la-soul",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1989,
+      "label": "3 Feet High and Rising (1989)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Prince_Paul_(producer)"
+      ]
+    },
+    {
+      "id": "rel_1313",
+      "source": "prince-paul",
+      "target": "rza",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1991,
+      "label": "Formed Gravediggaz (1991)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Prince_Paul_(producer)",
+        "https://en.wikipedia.org/wiki/Gravediggaz"
+      ]
+    },
+    {
+      "id": "rel_1314",
+      "source": "doug-e-fresh",
+      "target": "slick-rick",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Get Fresh Crew",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doug_E._Fresh"
+      ]
+    },
+    {
+      "id": "rel_1315",
+      "source": "heavy-d",
+      "target": "pete-rock",
+      "type": "familial",
+      "subtype": "cousin",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Cousins",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Heavy_D"
+      ]
+    },
+    {
+      "id": "rel_1316",
+      "source": "fugees",
+      "target": "lauryn-hill",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1990,
+      "label": "Fugees (formed 1990), frontwoman",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fugees",
+        "https://en.wikipedia.org/wiki/Lauryn_Hill"
+      ]
+    },
+    {
+      "id": "rel_1317",
+      "source": "fugees",
+      "target": "wyclef-jean",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 1990,
+      "label": "Fugees (formed 1990), founding member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fugees",
+        "https://en.wikipedia.org/wiki/Wyclef_Jean"
+      ]
+    },
+    {
+      "id": "rel_1318",
+      "source": "big-pun",
+      "target": "remy-ma",
+      "type": "mentorship",
+      "subtype": "discovered_by",
+      "strength": 0.88,
+      "verified": true,
+      "label": "Discovered by Big Pun",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Remy_Ma"
+      ]
+    },
+    {
+      "id": "rel_1319",
+      "source": "fat-joe",
+      "target": "remy-ma",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "label": "Signed to Fat Joe's imprint",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Remy_Ma"
+      ]
+    },
+    {
+      "id": "rel_1320",
+      "source": "terror-squad",
+      "target": "remy-ma",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Terror Squad member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Remy_Ma"
+      ]
+    },
+    {
+      "id": "rel_1321",
+      "source": "flipmode-squad",
+      "target": "rah-digga",
+      "type": "collective",
+      "subtype": "member_of",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Flipmode Squad member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rah_Digga"
+      ]
+    },
+    {
+      "id": "rel_1322",
+      "source": "guru",
+      "target": "bahamadia",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "label": "Released through Guru's Illkid label",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bahamadia"
+      ]
+    },
+    {
+      "id": "rel_1323",
+      "source": "ice-cube",
+      "target": "yo-yo",
+      "type": "mentorship",
+      "subtype": "mentored_by",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Ice Cube's protégée",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yo-Yo_(rapper)"
+      ]
+    },
+    {
+      "id": "rel_1324",
+      "source": "9th-wonder",
+      "target": "rapsody",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "year": 2008,
+      "label": "Signed to It's a Wonderful World Music Group (2008)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rapsody"
+      ]
+    },
+    {
+      "id": "rel_1325",
+      "source": "jay-z",
+      "target": "rapsody",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "year": 2016,
+      "label": "Signed to Roc Nation (2016)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rapsody"
+      ]
+    },
+    {
+      "id": "rel_1326",
+      "source": "no-id",
+      "target": "kanye-west",
+      "type": "mentorship",
+      "subtype": "mentored_by",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Career mentorship",
+      "sources": [
+        "https://en.wikipedia.org/wiki/No_I.D."
+      ]
+    },
+    {
+      "id": "rel_1327",
+      "source": "no-id",
+      "target": "j-cole",
+      "type": "mentorship",
+      "subtype": "mentored_by",
+      "strength": 0.9,
+      "verified": true,
+      "label": "Career mentorship",
+      "sources": [
+        "https://en.wikipedia.org/wiki/No_I.D."
+      ]
+    },
+    {
+      "id": "rel_1328",
+      "source": "no-id",
+      "target": "common",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 2011,
+      "label": "Formed Cocaine 80s (2011)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/No_I.D."
+      ]
+    },
+    {
+      "id": "rel_1329",
+      "source": "no-id",
+      "target": "vince-staples",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "label": "Signed to ARTium Records",
+      "sources": [
+        "https://en.wikipedia.org/wiki/No_I.D."
+      ]
+    },
+    {
+      "id": "rel_1330",
+      "source": "gucci-mane",
+      "target": "zaytoven",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "label": "Signed to 1017 Records as in-house producer",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zaytoven"
+      ]
+    },
+    {
+      "id": "rel_1331",
+      "source": "lex-luger",
+      "target": "southside",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 2010,
+      "label": "Formed 808 Mafia (2010)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lex_Luger_(music_producer)",
+        "https://en.wikipedia.org/wiki/Southside_(music_producer)"
+      ]
+    },
+    {
+      "id": "rel_1332",
+      "source": "waka-flocka-flame",
+      "target": "southside",
+      "type": "mentorship",
+      "subtype": "discovered_by",
+      "strength": 0.88,
+      "verified": true,
+      "label": "Discovered by Waka Flocka Flame",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Southside_(music_producer)"
+      ]
+    },
+    {
+      "id": "rel_1333",
+      "source": "gucci-mane",
+      "target": "southside",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "label": "Signed to 1017 Records",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Southside_(music_producer)"
+      ]
+    },
+    {
+      "id": "rel_1334",
+      "source": "mike-will-made-it",
+      "target": "rae-sremmurd",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "label": "Signed to EarDrummer Records",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mike_Will_Made_It"
+      ]
+    },
+    {
+      "id": "rel_1335",
+      "source": "drake",
+      "target": "noah-40-shebib",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 2012,
+      "label": "Co-founded OVO Sound (2012)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/40_(music_producer)"
+      ]
+    },
+    {
+      "id": "rel_1336",
+      "source": "drake",
+      "target": "boi-1da",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "label": "In-house producer for OVO Sound",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boi-1da"
+      ]
+    },
+    {
+      "id": "rel_1337",
+      "source": "roc-a-fella",
+      "target": "just-blaze",
+      "type": "mentorship",
+      "subtype": "signed_to",
+      "strength": 0.88,
+      "verified": true,
+      "label": "In-house producer for Roc-A-Fella Records",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Just_Blaze"
+      ]
+    },
+    {
+      "id": "rel_1338",
+      "source": "karriem-riggins",
+      "target": "common",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 2018,
+      "label": "Formed August Greene (2018)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Karriem_Riggins"
+      ]
+    },
+    {
+      "id": "rel_1339",
+      "source": "karriem-riggins",
+      "target": "madlib",
+      "type": "collective",
+      "subtype": "co_founded",
+      "strength": 0.95,
+      "verified": true,
+      "year": 2020,
+      "label": "Formed the Jahari Massamba Unit (2020)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Karriem_Riggins"
+      ]
+    },
+    {
+      "id": "rel_1340",
+      "source": "prodigy",
+      "target": "run-dmc",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "Queens Day (1999)",
+      "metadata": {
+        "songs": [
+          "Queens Day"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Rundmc-queens-day-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1341",
+      "source": "run-dmc",
+      "target": "public-enemy",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2020,
+      "label": "Public Enemy Number Won (2020)",
+      "metadata": {
+        "songs": [
+          "Public Enemy Number Won"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Public-enemy-public-enemy-number-won-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1342",
+      "source": "q-tip",
+      "target": "grandmaster-flash",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2009,
+      "label": "Shine All Day (2009)",
+      "metadata": {
+        "songs": [
+          "Shine All Day"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Grandmaster-flash-shine-all-day-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1343",
+      "source": "afrika-bambaataa",
+      "target": "krs-one",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Rap History (2004)",
+      "metadata": {
+        "songs": [
+          "Rap History"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Krs-one-rap-history-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1344",
+      "source": "big-daddy-kane",
+      "target": "kool-moe-dee",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1989,
+      "label": "Jazz Corner of the World (Introduction to Birdland) (1989)",
+      "metadata": {
+        "songs": [
+          "Jazz Corner of the World (Introduction to Birdland)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Quincy-jones-jazz-corner-of-the-world-introduction-to-birdland-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1345",
+      "source": "krs-one",
+      "target": "kool-moe-dee",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1991,
+      "label": "Rise ‘N’ Shine (1991)",
+      "metadata": {
+        "songs": [
+          "Rise ‘N’ Shine"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kool-moe-dee-rise-n-shine-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Rise 'N' Shine (feat. Chuck D. and KRS-One)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/23/97/53239778-782f-4bb9-7e4a-726cb19e2a43/mzaf_2336057251902037104.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/85/d3/be/mzi.hoysnyai.jpg/100x100bb.jpg",
+        "itunes_track_id": 292664931,
+        "release_year": 1991,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/23/97/53239778-782f-4bb9-7e4a-726cb19e2a43/mzaf_2336057251902037104.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1346",
+      "source": "biz-markie",
+      "target": "big-daddy-kane",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1988,
+      "label": "Just Rhymin’ with Biz (1988)",
+      "metadata": {
+        "songs": [
+          "Just Rhymin’ with Biz"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Big-daddy-kane-just-rhymin-with-biz-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1347",
+      "source": "big-daddy-kane",
+      "target": "kool-g-rap",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2022,
+      "label": "Fly Till I Die (2022)",
+      "metadata": {
+        "songs": [
+          "Fly Till I Die"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kool-g-rap-and-big-daddy-kane-fly-till-i-die-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Fly Till I Die",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2d/21/70/2d2170a1-67bd-f856-1c6a-39fb45741bf4/mzaf_14297129036412627260.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/02/4a/c4/024ac407-68c4-f770-cd3a-9d154af09828/8445888521223_cover.jpg/100x100bb.jpg",
+        "itunes_track_id": 1686666943,
+        "release_year": 2022,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2d/21/70/2d2170a1-67bd-f856-1c6a-39fb45741bf4/mzaf_14297129036412627260.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1348",
+      "source": "nas",
+      "target": "kool-g-rap",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1995,
+      "label": "Fast Life (1995)",
+      "metadata": {
+        "songs": [
+          "Fast Life"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kool-g-rap-fast-life-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1349",
+      "source": "roxanne-shante",
+      "target": "rza",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2026,
+      "label": "Roxanne The Truth (2026)",
+      "metadata": {
+        "songs": [
+          "Roxanne The Truth"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Rza-roxanne-the-truth-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1350",
+      "source": "big-daddy-kane",
+      "target": "masta-ace",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2012,
+      "label": "Think I Am (2012)",
+      "metadata": {
+        "songs": [
+          "Think I Am"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Masta-ace-think-i-am-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1351",
+      "source": "masta-ace",
+      "target": "eminem",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "Hellbound (H & H Remix) (2002)",
+      "metadata": {
+        "songs": [
+          "Hellbound (H & H Remix)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Eminem-masta-ace-and-j-black-hellbound-h-and-h-remix-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1352",
+      "source": "mc-lyte",
+      "target": "common",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "A Film Called (PIMP) (2000)",
+      "metadata": {
+        "songs": [
+          "A Film Called (PIMP)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Common-a-film-called-pimp-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "A Film Called (PIMP)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/ee/55/05ee550a-20d9-4ed7-ed36-1239f2208cf2/mzaf_8242340833607433583.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a3/2d/1d/a32d1d4f-b47a-fa0c-12af-5e85c4f4905a/00008811238025.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1443734451,
+        "release_year": 2000,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/ee/55/05ee550a-20d9-4ed7-ed36-1239f2208cf2/mzaf_8242340833607433583.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1353",
+      "source": "mc-lyte",
+      "target": "missy-elliott",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2003,
+      "label": "Fighting Temptation (2003)",
+      "metadata": {
+        "songs": [
+          "Fighting Temptation"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Beyonce-missy-elliott-mc-lyte-and-marie-free-wright-fighting-temptation-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Fighting Temptation",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/be/c2/dfbec29c-8d9b-fd21-dbf7-0cecb21a0565/mzaf_3091925934822403056.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/51/db/52/51db5267-2dc6-9689-ef74-d7a17133e45b/827969028629.jpg/100x100bb.jpg",
+        "itunes_track_id": 204123322,
+        "release_year": 2003,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/be/c2/dfbec29c-8d9b-fd21-dbf7-0cecb21a0565/mzaf_3091925934822403056.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1354",
+      "source": "salt-n-pepa",
+      "target": "mia-x",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "I’ll Take Ya Man ’97 (1997)",
+      "metadata": {
+        "songs": [
+          "I’ll Take Ya Man ’97"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mia-x-ill-take-ya-man-97-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1355",
+      "source": "salt-n-pepa",
+      "target": "saweetie",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2021,
+      "label": "Hoops (2021)",
+      "metadata": {
+        "songs": [
+          "Hoops"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Saweetie-hoops-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Hoops (feat. Salt-N-Pepa & Kash Doll)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/a6/6d/a8a66d24-a137-ee9a-4c83-436d16311dfa/mzaf_13540298129857392270.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e2/1c/d1/e21cd12b-5583-88c6-29ec-39efbd5b6c64/21UMGIM53031.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1571560839,
+        "release_year": 2021,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/a6/6d/a8a66d24-a137-ee9a-4c83-436d16311dfa/mzaf_13540298129857392270.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1356",
+      "source": "queen-latifah",
+      "target": "naughty-by-nature",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1991,
+      "label": "Wickedest Man Alive (1991)",
+      "metadata": {
+        "songs": [
+          "Wickedest Man Alive"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Naughty-by-nature-wickedest-man-alive-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1357",
+      "source": "lil-kim",
+      "target": "queen-latifah",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "Cell Block Tango (He Had It Comin’) (2002)",
+      "metadata": {
+        "songs": [
+          "Cell Block Tango (He Had It Comin’)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Queen-latifah-cell-block-tango-he-had-it-comin-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Cell Block Tango (feat. Lil' Kim & Macy Gray)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/7c/4c/bf7c4cd8-4e53-58d1-644e-247211b318e4/mzaf_12211129280487256831.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/bf/a8/37/mzi.xsumbswj.jpg/100x100bb.jpg",
+        "itunes_track_id": 197906912,
+        "release_year": 2002,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/7c/4c/bf7c4cd8-4e53-58d1-644e-247211b318e4/mzaf_12211129280487256831.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1358",
+      "source": "mf-doom",
+      "target": "kool-keith",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2016,
+      "label": "Super Hero (2016)",
+      "metadata": {
+        "songs": [
+          "Super Hero"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kool-keith-super-hero-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1359",
+      "source": "kool-keith",
+      "target": "canibus",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2021,
+      "label": "Chase (2021)",
+      "metadata": {
+        "songs": [
+          "Chase"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Justin-tyme-chase-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1360",
+      "source": "prince-paul",
+      "target": "slick-rick",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1994,
+      "label": "Behind Bars (1994)",
+      "metadata": {
+        "songs": [
+          "Behind Bars"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Slick-rick-behind-bars-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Behind Bars",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/bb/44/e8bb44a7-f571-e3df-333b-cc15ed7f2c34/mzaf_8472884007619135200.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/fb/b9/16/fbb916d5-a03e-7369-ecdf-b2973d6e37c7/00731452384720.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1442992102,
+        "release_year": 1994
+      }
+    },
+    {
+      "id": "rel_1361",
+      "source": "mf-doom",
+      "target": "prince-paul",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2003,
+      "label": "Chubb Rock Can You Please Pay Paul the $2200 You Owe Him (People, Places and Things) (2003)",
+      "metadata": {
+        "songs": [
+          "Chubb Rock Can You Please Pay Paul the $2200 You Owe Him (People, Places and Things)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Prince-paul-chubb-rock-can-you-please-pay-paul-the-s2200-you-owe-him-people-places-and-things-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1362",
+      "source": "q-tip",
+      "target": "jungle-brothers",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1988,
+      "label": "Black Is Black (1988)",
+      "metadata": {
+        "songs": [
+          "Black Is Black"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Jungle-brothers-black-is-black-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Black Is Black",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/b7/a3/6ab7a36e-88ff-7bf3-767d-e2aa3485f23c/mzaf_12967988986294308739.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2003/m10/d20/h07/s05.kzjzbmrl.jpg/100x100bb.jpg",
+        "itunes_track_id": 3241986,
+        "release_year": 1988,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/b7/a3/6ab7a36e-88ff-7bf3-767d-e2aa3485f23c/mzaf_12967988986294308739.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1363",
+      "source": "jungle-brothers",
+      "target": "a-tribe-called-quest",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1990,
+      "label": "I Left My Wallet in El Segundo (1990)",
+      "metadata": {
+        "songs": [
+          "I Left My Wallet in El Segundo"
+        ]
+      },
+      "sources": [
+        "https://genius.com/A-tribe-called-quest-i-left-my-wallet-in-el-segundo-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "I Left My Wallet in El Segundo",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/2e/53/5d2e53a1-d293-a300-a161-9c8b570d4d93/mzaf_256083338674402769.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f8/28/e9/f828e985-7724-112e-1658-80f9dea61952/dj.zpkqadnl.jpg/100x100bb.jpg",
+        "itunes_track_id": 266768717,
+        "release_year": 1990,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/2e/53/5d2e53a1-d293-a300-a161-9c8b570d4d93/mzaf_256083338674402769.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1364",
+      "source": "doug-e-fresh",
+      "target": "french-montana",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2013,
+      "label": "Freaks (Hip-Hop Remix) (2013)",
+      "metadata": {
+        "songs": [
+          "Freaks (Hip-Hop Remix)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/French-montana-freaks-hip-hop-remix-annotated"
+      ]
+    },
+    {
+      "id": "rel_1365",
+      "source": "doug-e-fresh",
+      "target": "ludacris",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Virgo (2004)",
+      "metadata": {
+        "songs": [
+          "Virgo"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Nas-and-ludacris-virgo-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Virgo",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/0e/c9/330ec95b-1808-0a26-9293-01d07419042d/mzaf_15753480737563643722.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2d/9d/57/2d9d5764-283f-4958-dc24-6be192e5dcf9/06UMGIM23924.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1443070618,
+        "release_year": 2004,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/33/0e/c9/330ec95b-1808-0a26-9293-01d07419042d/mzaf_15753480737563643722.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1366",
+      "source": "heavy-d",
+      "target": "nas",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2012,
+      "label": "The Don (2012)",
+      "metadata": {
+        "songs": [
+          "The Don"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Nas-the-don-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "The Don",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/e4/cf/0ae4cf71-f75d-c394-aca6-12d5f7e1b277/mzaf_2814664743836402736.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b4/a4/ba/b4a4badf-8d9e-b42f-24f7-5812384d22e2/00602577107405.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1436745706,
+        "release_year": 2012,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0a/e4/cf/0ae4cf71-f75d-c394-aca6-12d5f7e1b277/mzaf_2814664743836402736.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1367",
+      "source": "heavy-d",
+      "target": "beanie-sigel",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2005,
+      "label": "Feel It In The Air (2005)",
+      "metadata": {
+        "songs": [
+          "Feel It In The Air"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Beanie-sigel-feel-it-in-the-air-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Feel It In the Air (feat. Melissa)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/c2/ae/b3c2ae60-7a9c-3861-75a7-3298728ccf91/mzaf_805487654073692332.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a8/05/67/a8056784-1574-48f2-2e23-59d5428fe3e9/06UMGIM19665.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1449303462,
+        "release_year": 2005,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/c2/ae/b3c2ae60-7a9c-3861-75a7-3298728ccf91/mzaf_805487654073692332.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1368",
+      "source": "lauryn-hill",
+      "target": "nas",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "If I Ruled the World (Imagine That) (1996)",
+      "metadata": {
+        "songs": [
+          "If I Ruled the World (Imagine That)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Nas-if-i-ruled-the-world-imagine-that-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1369",
+      "source": "lauryn-hill",
+      "target": "pusha-t",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2019,
+      "label": "Coming Home (2019)",
+      "metadata": {
+        "songs": [
+          "Coming Home"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Pusha-t-coming-home-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Coming Home (feat. Ms. Lauryn Hill)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/61/ac/6d61aca4-4b7a-b1a6-e522-2fc424cc7ad4/mzaf_239990260859125944.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4c/6d/a4/4c6da4a8-74ea-3306-008e-0b6b6100d158/19UMGIM75711.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1476885788,
+        "release_year": 2019,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/61/ac/6d61aca4-4b7a-b1a6-e522-2fc424cc7ad4/mzaf_239990260859125944.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1370",
+      "source": "diamond-d",
+      "target": "fugees",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "The Score (1996)",
+      "metadata": {
+        "songs": [
+          "The Score"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Fugees-the-score-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "The Score",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/03/ec/0303ec72-764c-076b-893f-6040dcc438ec/mzaf_12005799213397753442.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/0e/d1/5b/0ed15b14-271c-35d5-5909-49f18fbfb32b/886445600605.jpg/100x100bb.jpg",
+        "itunes_track_id": 1054461711,
+        "release_year": 1996
+      }
+    },
+    {
+      "id": "rel_1371",
+      "source": "a-tribe-called-quest",
+      "target": "fugees",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Rumble in the Jungle (1997)",
+      "metadata": {
+        "songs": [
+          "Rumble in the Jungle"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Fugees-rumble-in-the-jungle-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1372",
+      "source": "wyclef-jean",
+      "target": "young-thug",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2016,
+      "label": "Kanye West (2016)",
+      "metadata": {
+        "songs": [
+          "Kanye West"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Young-thug-kanye-west-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1373",
+      "source": "lil-wayne",
+      "target": "wyclef-jean",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2007,
+      "label": "Sweetest Girl (Dollar Bill) (2007)",
+      "metadata": {
+        "songs": [
+          "Sweetest Girl (Dollar Bill)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Wyclef-jean-sweetest-girl-dollar-bill-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Sweetest Girl (Dollar Bill) [feat. Akon, Lil Wayne and Niia]",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3d/60/3a/3d603a86-bef4-1a57-55d5-17a4716fab3f/mzaf_3862493638805516089.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/f5/8e/a9f58e5a-e16b-a063-98fa-a2322bffdd13/mzi.lvghqfgn.jpg/100x100bb.jpg",
+        "itunes_track_id": 268843246,
+        "release_year": 2007
+      }
+    },
+    {
+      "id": "rel_1374",
+      "source": "french-montana",
+      "target": "remy-ma",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2016,
+      "label": "All the Way Up (2016)",
+      "metadata": {
+        "songs": [
+          "All the Way Up"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Fat-joe-and-remy-ma-all-the-way-up-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "All the Way Up (feat. Infared)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/be/06/a7be06c8-e315-5382-4cc8-02667d93bc61/mzaf_13167162072781844128.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/65/0a/53/650a5337-6569-1c3f-65d6-ea3a3e8a9e21/888915201305_cover.jpg/100x100bb.jpg",
+        "itunes_track_id": 1089053228,
+        "release_year": 2016,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/be/06/a7be06c8-e315-5382-4cc8-02667d93bc61/mzaf_13167162072781844128.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1375",
+      "source": "lil-kim",
+      "target": "remy-ma",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2017,
+      "label": "Wake Me Up (2017)",
+      "metadata": {
+        "songs": [
+          "Wake Me Up"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Remy-ma-wake-me-up-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Wake Me Up (feat. Lil' Kim)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/a3/0c/1d/a30c1d0e-c921-9095-6b2a-e324839e6ec5/mzaf_6048680862719393171.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/8a/4e/02/8a4e0279-0110-ae7d-f49d-ee82551c704d/886446846262.jpg/100x100bb.jpg",
+        "itunes_track_id": 1305388375,
+        "release_year": 2017
+      }
+    },
+    {
+      "id": "rel_1376",
+      "source": "xzibit",
+      "target": "rah-digga",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "Down for the Count (2000)",
+      "metadata": {
+        "songs": [
+          "Down for the Count"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Reflection-eternal-down-for-the-count-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1377",
+      "source": "lloyd-banks",
+      "target": "rah-digga",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2003,
+      "label": "Party Over Here (2003)",
+      "metadata": {
+        "songs": [
+          "Party Over Here"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Rah-digga-party-over-here-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1378",
+      "source": "bahamadia",
+      "target": "the-roots",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "Push Up Ya Lighter (1996)",
+      "metadata": {
+        "songs": [
+          "Push Up Ya Lighter"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-roots-push-up-ya-lighter-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1379",
+      "source": "bahamadia",
+      "target": "inspectah-deck",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2026,
+      "label": "Anointed (2026)",
+      "metadata": {
+        "songs": [
+          "Anointed"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Inspectah-deck-and-pa-dre-anointed-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Anointed (feat. 7xvethegenius, 40 B.A.R.R.S. & Bahamadia)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/79/cd/7579cdde-f8a7-0904-7cdb-81932325ccef/mzaf_14301973327802770020.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/1a/1e/4c1a1ead-ee54-986e-e8a1-f1c569033bd3/cover_4062851342322.jpg/100x100bb.jpg",
+        "itunes_track_id": 6803644987,
+        "release_year": 2026,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/79/cd/7579cdde-f8a7-0904-7cdb-81932325ccef/mzaf_14301973327802770020.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1380",
+      "source": "yo-yo",
+      "target": "dj-quik",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2009,
+      "label": "Whatcha Wan Do (2009)",
+      "metadata": {
+        "songs": [
+          "Whatcha Wan Do"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Dj-quik-and-kurupt-whatcha-wan-do-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1381",
+      "source": "yo-yo",
+      "target": "da-lench-mob",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1994,
+      "label": "Environmental Terrorist (1994)",
+      "metadata": {
+        "songs": [
+          "Environmental Terrorist"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Da-lench-mob-environmental-terrorist-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1382",
+      "source": "rapsody",
+      "target": "kendrick-lamar",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2015,
+      "label": "Complexion (A Zulu Love) (2015)",
+      "metadata": {
+        "songs": [
+          "Complexion (A Zulu Love)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kendrick-lamar-complexion-a-zulu-love-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Complexion (A Zulu Love) [feat. Rapsody]",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/ff/49/9fff492a-138e-d848-ce41-2509a15320f1/mzaf_15914388055946725583.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/a6/91/b5a69171-5232-3d5b-9c15-8963802f83dd/15UMGIM15814.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1440871892,
+        "release_year": 2015,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9f/ff/49/9fff492a-138e-d848-ce41-2509a15320f1/mzaf_15914388055946725583.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1383",
+      "source": "rapsody",
+      "target": "ab-soul",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2016,
+      "label": "The Law (2016)",
+      "metadata": {
+        "songs": [
+          "The Law"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ab-soul-the-law-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1384",
+      "source": "jean-grae",
+      "target": "talib-kweli",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Black Girl Pain (2004)",
+      "metadata": {
+        "songs": [
+          "Black Girl Pain"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Talib-kweli-black-girl-pain-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Black Girl Pain",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/a8/93/3aa893b1-5c01-c0e2-8544-37fee0564c18/mzaf_1394564078033313905.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/04/37/9c/04379c93-cdb7-bbff-9fd0-8373ca05b736/00602498638217.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1443881969,
+        "release_year": 2004
+      }
+    },
+    {
+      "id": "rel_1385",
+      "source": "jean-grae",
+      "target": "pharoahe-monch",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2011,
+      "label": "Assassins (2011)",
+      "metadata": {
+        "songs": [
+          "Assassins"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Pharoahe-monch-assassins-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1386",
+      "source": "monie-love",
+      "target": "a-tribe-called-quest",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1989,
+      "label": "Doin’ Our Own Dang (1989)",
+      "metadata": {
+        "songs": [
+          "Doin’ Our Own Dang"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Jungle-brothers-doin-our-own-dang-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1387",
+      "source": "timbaland",
+      "target": "missy-elliott",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2002,
+      "label": "Work It (2002)",
+      "metadata": {
+        "songs": [
+          "Work It"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Missy-elliott-work-it-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Work It",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/95/bb/c895bbbb-048c-4339-644c-f058a4a06a1a/mzaf_16441461226119826930.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/67/63/8e/67638ee7-4bf1-5bcd-75af-0c7868c23478/dj.mzvpzeqc.jpg/100x100bb.jpg",
+        "itunes_track_id": 1264527,
+        "release_year": 2002
+      }
+    },
+    {
+      "id": "rel_1388",
+      "source": "timbaland",
+      "target": "jay-z",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2013,
+      "label": "Holy Grail (2013)",
+      "metadata": {
+        "songs": [
+          "Holy Grail"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Jay-z-holy-grail-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1389",
+      "source": "just-blaze",
+      "target": "jay-z",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2003,
+      "label": "Public Service Announcement (2003)",
+      "metadata": {
+        "songs": [
+          "Public Service Announcement"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Jay-z-public-service-announcement-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1390",
+      "source": "just-blaze",
+      "target": "eminem",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2010,
+      "label": "No Love (2010)",
+      "metadata": {
+        "songs": [
+          "No Love"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Eminem-no-love-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "No Love (feat. Lil Wayne)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/62/ae/a062aef2-2dec-8607-2833-664689dc08c7/mzaf_15804298132021501814.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/95/a4/2c/95a42c0d-f3c8-c70d-3e3a-93cfa4a516d4/00602527394558.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1440781869,
+        "release_year": 2010,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/62/ae/a062aef2-2dec-8607-2833-664689dc08c7/mzaf_15804298132021501814.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1391",
+      "source": "no-id",
+      "target": "jay-z",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2013,
+      "label": "Holy Grail (2013)",
+      "metadata": {
+        "songs": [
+          "Holy Grail"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Jay-z-holy-grail-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1392",
+      "source": "no-id",
+      "target": "big-sean",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2013,
+      "label": "Control (2013)",
+      "metadata": {
+        "songs": [
+          "Control"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Big-sean-control-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1393",
+      "source": "dj-toomp",
+      "target": "ti",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2006,
+      "label": "What You Know (2006)",
+      "metadata": {
+        "songs": [
+          "What You Know"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ti-what-you-know-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1394",
+      "source": "dj-toomp",
+      "target": "kanye-west",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2007,
+      "label": "Can’t Tell Me Nothing (2007)",
+      "metadata": {
+        "songs": [
+          "Can’t Tell Me Nothing"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kanye-west-cant-tell-me-nothing-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Can't Tell Me Nothing",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/3f/25/603f25fb-1bb5-9e8f-9658-874f9948b69b/mzaf_7139487941093854326.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/39/25/2d/39252d65-2d50-b991-0962-f7a98a761271/00602517483507.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1442846473,
+        "release_year": 2007,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/3f/25/603f25fb-1bb5-9e8f-9658-874f9948b69b/mzaf_7139487941093854326.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1395",
+      "source": "zaytoven",
+      "target": "future",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2016,
+      "label": "Used to This (2016)",
+      "metadata": {
+        "songs": [
+          "Used to This"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Future-used-to-this-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Used to This (feat. Drake)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/10/83/441083ba-5138-6f8a-b1e7-fe75efd77501/mzaf_1483179252176627746.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/09/ee/d6/09eed64c-14dd-8bb7-6654-64a94209c5fe/886446180762.jpg/100x100bb.jpg",
+        "itunes_track_id": 1172598584,
+        "release_year": 2016
+      }
+    },
+    {
+      "id": "rel_1396",
+      "source": "zaytoven",
+      "target": "travis-scott",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2015,
+      "label": "3500 (2015)",
+      "metadata": {
+        "songs": [
+          "3500"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Travis-scott-3500-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "3500 (feat. Future & 2 Chainz)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/8e/2c/4f8e2ca1-1ac6-c2ff-5707-3bd751ca5f1f/mzaf_4523682676243862811.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/fb/f1/6dfbf17d-4032-f585-35ad-f3f9b6859cd9/886445460421.jpg/100x100bb.jpg",
+        "itunes_track_id": 1456179765,
+        "release_year": 2015,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/8e/2c/4f8e2ca1-1ac6-c2ff-5707-3bd751ca5f1f/mzaf_4523682676243862811.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1397",
+      "source": "lex-luger",
+      "target": "rick-ross",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2010,
+      "label": "B.M.F. (Blowin’ Money Fast) (2010)",
+      "metadata": {
+        "songs": [
+          "B.M.F. (Blowin’ Money Fast)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Rick-ross-bmf-blowin-money-fast-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "B.M.F. (Blowin' Money Fast) [feat. Styles P]",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/f1/22/9ef12262-37b7-648f-67c7-0101db40fcda/mzaf_5272386239036914834.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dd/39/24/dd392436-5c94-d209-da6c-64e7a9077dd9/10UMGIM17553.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1445837670,
+        "release_year": 2010
+      }
+    },
+    {
+      "id": "rel_1398",
+      "source": "lex-luger",
+      "target": "lil-uzi-vert",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2015,
+      "label": "7AM (2015)",
+      "metadata": {
+        "songs": [
+          "7AM"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Lil-uzi-vert-7am-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1399",
+      "source": "mike-will-made-it",
+      "target": "future",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2018,
+      "label": "King’s Dead (2018)",
+      "metadata": {
+        "songs": [
+          "King’s Dead"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Jay-rock-kendrick-lamar-future-and-james-blake-kings-dead-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "King's Dead",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/96/31/069631c3-b605-7772-4e5b-d5694de4cf00/mzaf_8201383345206889593.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4d/16/55/4d165549-3d11-86dc-fcbf-be7fe0bcadfb/18UMGIM00002.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1440903654,
+        "release_year": 2018,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/96/31/069631c3-b605-7772-4e5b-d5694de4cf00/mzaf_8201383345206889593.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1400",
+      "source": "mike-will-made-it",
+      "target": "kendrick-lamar",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2017,
+      "label": "HUMBLE. (2017)",
+      "metadata": {
+        "songs": [
+          "HUMBLE."
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kendrick-lamar-humble-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "HUMBLE.",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/2e/37/1f2e37be-bdd0-d770-6ea4-091011a6aade/mzaf_2360827885900940865.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ab/16/ef/ab16efe9-e7f1-66ec-021c-5592a23f0f9e/17UMGIM88793.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1440882165,
+        "release_year": 2017
+      }
+    },
+    {
+      "id": "rel_1401",
+      "source": "pierre-bourne",
+      "target": "playboi-carti",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2017,
+      "label": "Magnolia (2017)",
+      "metadata": {
+        "songs": [
+          "Magnolia"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Playboi-carti-magnolia-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1402",
+      "source": "pierre-bourne",
+      "target": "kanye-west",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2018,
+      "label": "Yikes (2018)",
+      "metadata": {
+        "songs": [
+          "Yikes"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kanye-west-yikes-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Yikes",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/fb/cc/6cfbcce7-d4dc-0e1d-08a1-70bd209768d4/mzaf_14864412214479914896.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f8/92/62/f892628e-bfd5-2437-c1f5-0ebbd366de09/00602577303098.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1441460377,
+        "release_year": 2018,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/fb/cc/6cfbcce7-d4dc-0e1d-08a1-70bd209768d4/mzaf_14864412214479914896.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1403",
+      "source": "wheezy",
+      "target": "young-thug",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2018,
+      "label": "Chanel (Go Get It) (2018)",
+      "metadata": {
+        "songs": [
+          "Chanel (Go Get It)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Young-thug-and-young-stoner-life-chanel-go-get-it-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1404",
+      "source": "wheezy",
+      "target": "future",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2022,
+      "label": "pushin P (2022)",
+      "metadata": {
+        "songs": [
+          "pushin P"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Gunna-and-future-pushin-p-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "pushin P (feat. Young Thug)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/67/93/246793a3-bee5-5e90-84d9-193c82679f34/mzaf_6895614983229375670.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8d/43/bf/8d43bf02-9bd8-6dd9-a3e0-662175cf7a2b/810043689250.jpg/100x100bb.jpg",
+        "itunes_track_id": 1604376332,
+        "release_year": 2022,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/67/93/246793a3-bee5-5e90-84d9-193c82679f34/mzaf_6895614983229375670.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1405",
+      "source": "tay-keith",
+      "target": "drake",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2024,
+      "label": "Family Matters (2024)",
+      "metadata": {
+        "songs": [
+          "Family Matters"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Drake-family-matters-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Family Matters",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/ef/85/f9ef852d-d2bb-6bfe-100f-fd71340d4b23/mzaf_2154206455876010938.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3f/c5/9c/3fc59cb5-c6a5-e992-f391-86f2fbb37ce8/24UMGIM51916.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1744684558,
+        "release_year": 2024,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/ef/85/f9ef852d-d2bb-6bfe-100f-fd71340d4b23/mzaf_2154206455876010938.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1406",
+      "source": "tay-keith",
+      "target": "travis-scott",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2018,
+      "label": "SICKO MODE (2018)",
+      "metadata": {
+        "songs": [
+          "SICKO MODE"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Travis-scott-sicko-mode-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "SICKO MODE",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/91/a1/d391a141-256f-726f-9da1-8aa4e42b3236/mzaf_17761183103753218003.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e7/49/8f/e7498f65-df8f-bead-d6e3-2a8d4d642a79/886447235317.jpg/100x100bb.jpg",
+        "itunes_track_id": 1421658123,
+        "release_year": 2018
+      }
+    },
+    {
+      "id": "rel_1407",
+      "source": "southside",
+      "target": "future",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2014,
+      "label": "Fuck Up Some Commas (2014)",
+      "metadata": {
+        "songs": [
+          "Fuck Up Some Commas"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Future-fuck-up-some-commas-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Commas",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/79/7e/bd797eff-bc7d-2e83-7b0c-1b8817fb2d10/mzaf_6799409860305169979.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/21/01/d0/2101d0ef-079a-974e-317a-780275f8c269/886445328547.jpg/100x100bb.jpg",
+        "itunes_track_id": 1017125898,
+        "release_year": 2014
+      }
+    },
+    {
+      "id": "rel_1408",
+      "source": "southside",
+      "target": "kodak-black",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2017,
+      "label": "Tunnel Vision (2017)",
+      "metadata": {
+        "songs": [
+          "Tunnel Vision"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kodak-black-tunnel-vision-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Tunnel Vision",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/50/56/8e5056ce-1a0b-4170-ea02-958f4e660ed7/mzaf_13412546450874005341.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/eb/10/97/eb1097b7-e6fd-b748-a368-302317df387d/075679899231.jpg/100x100bb.jpg",
+        "itunes_track_id": 1221488260,
+        "release_year": 2017
+      }
+    },
+    {
+      "id": "rel_1409",
+      "source": "boi-1da",
+      "target": "eminem",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2018,
+      "label": "Lucky You (2018)",
+      "metadata": {
+        "songs": [
+          "Lucky You"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Eminem-lucky-you-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Lucky You (feat. Joyner Lucas)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/57/ac/f057ac69-84d3-bf82-080f-08a92c83e919/mzaf_10006561182856190772.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/03/c2/54/03c2540d-b9f3-9807-b429-da23cbb854a2/00602577046421.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1434766848,
+        "release_year": 2018,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/57/ac/f057ac69-84d3-bf82-080f-08a92c83e919/mzaf_10006561182856190772.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1410",
+      "source": "boi-1da",
+      "target": "kendrick-lamar",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2015,
+      "label": "The Blacker the Berry (2015)",
+      "metadata": {
+        "songs": [
+          "The Blacker the Berry"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kendrick-lamar-the-blacker-the-berry-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "The Blacker the Berry",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/0f/24/bf0f2411-cacf-2de6-8d2c-c07165f8532c/mzaf_2306287090479330243.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/a6/91/b5a69171-5232-3d5b-9c15-8963802f83dd/15UMGIM15814.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1440871894,
+        "release_year": 2015,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/0f/24/bf0f2411-cacf-2de6-8d2c-c07165f8532c/mzaf_2306287090479330243.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1411",
+      "source": "noah-40-shebib",
+      "target": "asap-rocky",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2012,
+      "label": "Fuckin’ Problems (2012)",
+      "metadata": {
+        "songs": [
+          "Fuckin’ Problems"
+        ]
+      },
+      "sources": [
+        "https://genius.com/A-ap-rocky-fuckin-problems-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1412",
+      "source": "murda-beatz",
+      "target": "drake",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2018,
+      "label": "Nice For What (2018)",
+      "metadata": {
+        "songs": [
+          "Nice For What"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Drake-nice-for-what-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Nice For What",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/df/23/b5df2301-6d1b-bd29-7521-745cc346fb13/mzaf_15429939059485588664.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/6d/8f/bb6d8f67-6d04-10b5-dd62-eb5809ac54fc/00602567879152.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1406109896,
+        "release_year": 2018,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/df/23/b5df2301-6d1b-bd29-7521-745cc346fb13/mzaf_15429939059485588664.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1413",
+      "source": "murda-beatz",
+      "target": "quavo",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2017,
+      "label": "She For Keeps (2017)",
+      "metadata": {
+        "songs": [
+          "She For Keeps"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Quality-control-quavo-and-nicki-minaj-she-for-keeps-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1414",
+      "source": "kenny-beats",
+      "target": "vince-staples",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2018,
+      "label": "FUN! (2018)",
+      "metadata": {
+        "songs": [
+          "FUN!"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Vince-staples-fun-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1415",
+      "source": "kenny-beats",
+      "target": "freddie-gibbs",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2018,
+      "label": "Automatic (2018)",
+      "metadata": {
+        "songs": [
+          "Automatic"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Freddie-gibbs-automatic-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1416",
+      "source": "easy-mo-bee",
+      "target": "biggie",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1999,
+      "label": "Dead Wrong (1999)",
+      "metadata": {
+        "songs": [
+          "Dead Wrong"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-notorious-big-dead-wrong-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Dead Wrong",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/2f/a3/d12fa3b6-3545-89e7-1d4b-2ede576ccbb0/mzaf_18138832745574598539.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/08/66/e3/0866e3ef-c111-c0a2-f18e-a10035a5bb07/dj.hpsoegav.jpg/100x100bb.jpg",
+        "itunes_track_id": 217614240,
+        "release_year": 1999
+      }
+    },
+    {
+      "id": "rel_1417",
+      "source": "easy-mo-bee",
+      "target": "craig-mack",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1994,
+      "label": "Flava in Ya Ear (1994)",
+      "metadata": {
+        "songs": [
+          "Flava in Ya Ear"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Craig-mack-flava-in-ya-ear-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1418",
+      "source": "ski-beatz",
+      "target": "jay-z",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1996,
+      "label": "Dead Presidents II (1996)",
+      "metadata": {
+        "songs": [
+          "Dead Presidents II"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Jay-z-dead-presidents-ii-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1419",
+      "source": "ski-beatz",
+      "target": "camp-lo",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1997,
+      "label": "Luchini AKA This Is It (1997)",
+      "metadata": {
+        "songs": [
+          "Luchini AKA This Is It"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Camp-lo-luchini-aka-this-is-it-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1420",
+      "source": "nottz",
+      "target": "busta-rhymes",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2020,
+      "label": "Look Over Your Shoulder (2020)",
+      "metadata": {
+        "songs": [
+          "Look Over Your Shoulder"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Busta-rhymes-look-over-your-shoulder-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Look Over Your Shoulder (feat. Kendrick Lamar)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/f6/3d/51f63d80-2c57-83d9-aa4a-46f3fae6c10d/mzaf_16997936153669438261.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e6/40/5c/e6405c52-0d30-3717-74b4-6e1b8daf5d94/194690384073_cover.jpg/100x100bb.jpg",
+        "itunes_track_id": 1541443533,
+        "release_year": 2020
+      }
+    },
+    {
+      "id": "rel_1421",
+      "source": "nottz",
+      "target": "pusha-t",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2013,
+      "label": "Nosetalgia (2013)",
+      "metadata": {
+        "songs": [
+          "Nosetalgia"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Pusha-t-nosetalgia-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Nosetalgia (feat. Kendrick Lamar)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/0f/25/5b0f25c7-2e83-6b3e-a03e-aac3fe5a67c3/mzaf_14803472963090970574.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ad/94/c7/ad94c772-be49-409b-5aad-12a5c6850b6f/13UAAIM81843.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1442451855,
+        "release_year": 2013,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5b/0f/25/5b0f25c7-2e83-6b3e-a03e-aac3fe5a67c3/mzaf_14803472963090970574.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1422",
+      "source": "karriem-riggins",
+      "target": "j-dilla",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2001,
+      "label": "The Clapper (2001)",
+      "metadata": {
+        "songs": [
+          "The Clapper"
+        ]
+      },
+      "sources": [
+        "https://genius.com/J-dilla-the-clapper-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1423",
+      "source": "karriem-riggins",
+      "target": "kanye-west",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2016,
+      "label": "30 Hours (2016)",
+      "metadata": {
+        "songs": [
+          "30 Hours"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kanye-west-30-hours-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "30 Hours",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/a0/ff/86a0ff9c-1cfb-1866-9762-597dde8eb0e2/mzaf_251905200342533295.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ec/fd/e0/ecfde04e-6db2-e55e-41fe-83c87a52b16e/00602547908339.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1442966625,
+        "release_year": 2016,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/a0/ff/86a0ff9c-1cfb-1866-9762-597dde8eb0e2/mzaf_251905200342533295.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1424",
+      "source": "black-milk",
+      "target": "danny-brown",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2016,
+      "label": "Really Doe (2016)",
+      "metadata": {
+        "songs": [
+          "Really Doe"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Danny-brown-really-doe-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1425",
+      "source": "black-milk",
+      "target": "mick-jenkins",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2020,
+      "label": "Carefree (2020)",
+      "metadata": {
+        "songs": [
+          "Carefree"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mick-jenkins-carefree-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Carefree",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0a/0b/7f/0a0b7fac-4728-eef5-d600-7edea3f56173/mzaf_10297718533703239988.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/47/a3/c9/47a3c9c4-eb08-ec7d-181c-cd3e5b2bcd94/192641437328_Cover.jpg/100x100bb.jpg",
+        "itunes_track_id": 1497820582,
+        "release_year": 2020,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0a/0b/7f/0a0b7fac-4728-eef5-d600-7edea3f56173/mzaf_10297718533703239988.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1426",
+      "source": "queen-latifah",
+      "target": "mc-lyte",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2024,
+      "label": "King King (2024)",
+      "metadata": {
+        "songs": [
+          "King King"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mc-lyte-and-queen-latifah-king-king-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "King King",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/f1/4b/3cf14b15-f59a-cc3c-473b-324c7665a28a/mzaf_9939286896201224915.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/29/02/09290276-25f5-103a-2a93-ff830cabdbae/797885362551_cover.jpg/100x100bb.jpg",
+        "itunes_track_id": 1765971013,
+        "release_year": 2024,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/f1/4b/3cf14b15-f59a-cc3c-473b-324c7665a28a/mzaf_9939286896201224915.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1427",
+      "source": "yo-yo",
+      "target": "mc-lyte",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Keep on Pushin’ (1997)",
+      "metadata": {
+        "songs": [
+          "Keep on Pushin’"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mc-lyte-keep-on-pushin-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Keep On Pushin'",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/2b/31/5f2b31bc-588b-a1b1-36af-7d3c996abe85/mzaf_13430565093145843865.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/38/5b/a1/385ba180-9679-a192-98be-01ff6b54ab82/196589367525.jpg/100x100bb.jpg",
+        "itunes_track_id": 1640571553,
+        "release_year": 1997,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/2b/31/5f2b31bc-588b-a1b1-36af-7d3c996abe85/mzaf_13430565093145843865.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1428",
+      "source": "yo-yo",
+      "target": "queen-latifah",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1994,
+      "label": "I Wanna Be Down (Remix) (1994)",
+      "metadata": {
+        "songs": [
+          "I Wanna Be Down (Remix)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Brandy-i-wanna-be-down-remix-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "I Wanna Be Down (Remix) [Featuring Queen Latifah, Yoyo & McLyte]",
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/07/4f/45074fa9-4c95-3cb3-cd27-7ef7f158f13b/mzaf_10364783127132048032.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/df/49/01/mzi.nwdtqxyd.jpg/100x100bb.jpg",
+        "itunes_track_id": 257212872,
+        "release_year": 1994
+      }
+    },
+    {
+      "id": "rel_1429",
+      "source": "lauryn-hill",
+      "target": "wyclef-jean",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Guantanamera (1997)",
+      "metadata": {
+        "songs": [
+          "Guantanamera"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Wyclef-jean-guantanamera-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Guantanamera (feat. Lauryn Hill, Celia Cruz & Jeni Fujita)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/d0/51/e1d05122-110b-7e32-9634-8f3f2398de9c/mzaf_194126398028515290.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/a1/ef/14a1ef17-dcb8-ad9e-4400-069ac306725f/mzi.oaijgwgx.jpg/100x100bb.jpg",
+        "itunes_track_id": 267126208,
+        "release_year": 1997
+      }
+    },
+    {
+      "id": "rel_1430",
+      "source": "monie-love",
+      "target": "queen-latifah",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1989,
+      "label": "Ladies First (1989)",
+      "metadata": {
+        "songs": [
+          "Ladies First"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Queen-latifah-ladies-first-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Ladies First (feat. Monie Love)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/62/ff/ce/62ffce3d-a962-1814-955a-fb377f64ce65/mzaf_6874631748920688999.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/73/11/b2731105-b77f-ea71-5414-6f4f6db6fe64/081227867966.png/100x100bb.jpg",
+        "itunes_track_id": 1604634105,
+        "release_year": 1989
+      }
+    },
+    {
+      "id": "rel_1431",
+      "source": "nottz",
+      "target": "rapsody",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 2017,
+      "label": "Laila’s Wisdom (2017)",
+      "metadata": {
+        "songs": [
+          "Laila’s Wisdom"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Rapsody-lailas-wisdom-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Laila’s Wisdom",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/56/34/7b563459-8f45-9745-0cb4-016907279438/mzaf_2831602679246058141.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/ed/6d/43/ed6d4396-8b5a-c46c-bbda-f9174e1aa547/00859026007476.rgb.jpg/100x100bb.jpg",
+        "itunes_track_id": 1442288494,
+        "release_year": 2017,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/7b/56/34/7b563459-8f45-9745-0cb4-016907279438/mzaf_2831602679246058141.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1432",
+      "source": "doug-e-fresh",
+      "target": "biz-markie",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "Let Me Clear My Throat (Old School Reunion Remix ’96) (1996)",
+      "metadata": {
+        "songs": [
+          "Let Me Clear My Throat (Old School Reunion Remix ’96)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Dj-kool-let-me-clear-my-throat-old-school-reunion-remix-96-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1433",
+      "source": "jean-grae",
+      "target": "masta-ace",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2004,
+      "label": "Soda and Soap (2004)",
+      "metadata": {
+        "songs": [
+          "Soda and Soap"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Masta-ace-soda-and-soap-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1434",
+      "source": "rah-digga",
+      "target": "wyclef-jean",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2003,
+      "label": "Next Generation (2003)",
+      "metadata": {
+        "songs": [
+          "Next Generation"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Wyclef-jean-next-generation-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1435",
+      "source": "biz-markie",
+      "target": "roxanne-shante",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1986,
+      "label": "Def Fresh Crew (1986)",
+      "metadata": {
+        "songs": [
+          "Def Fresh Crew"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Roxanne-shante-def-fresh-crew-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1436",
+      "source": "grandmaster-flash",
+      "target": "roxanne-shante",
+      "type": "collaborative",
+      "subtype": "produced_by",
+      "strength": 0.85,
+      "verified": true,
+      "year": 1992,
+      "label": "Gotta Be Free (1992)",
+      "metadata": {
+        "songs": [
+          "Gotta Be Free"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Roxanne-shante-gotta-be-free-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1437",
+      "source": "grandmaster-flash",
+      "target": "kurtis-blow",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "We Funk (Therefore We Are) (1996)",
+      "metadata": {
+        "songs": [
+          "We Funk (Therefore We Are)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kurtis-blow-we-funk-therefore-we-are-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1438",
+      "source": "melle-mel",
+      "target": "kurtis-blow",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "We Funk (Therefore We Are) (1996)",
+      "metadata": {
+        "songs": [
+          "We Funk (Therefore We Are)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kurtis-blow-we-funk-therefore-we-are-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1439",
+      "source": "afrika-bambaataa",
+      "target": "kurtis-blow",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "We Funk (Therefore We Are) (1996)",
+      "metadata": {
+        "songs": [
+          "We Funk (Therefore We Are)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kurtis-blow-we-funk-therefore-we-are-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1440",
+      "source": "melle-mel",
+      "target": "afrika-bambaataa",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1986,
+      "label": "Who You Funkin’ With? (Hip Hop Mix) (1986)",
+      "metadata": {
+        "songs": [
+          "Who You Funkin’ With? (Hip Hop Mix)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Afrika-bambaataa-and-soulsonic-force-who-you-funkin-with-hip-hop-mix-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1441",
+      "source": "afrika-bambaataa",
+      "target": "grandmaster-flash",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "We Funk (Therefore We Are) (1996)",
+      "metadata": {
+        "songs": [
+          "We Funk (Therefore We Are)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Kurtis-blow-we-funk-therefore-we-are-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1442",
+      "source": "biz-markie",
+      "target": "heavy-d",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1988,
+      "label": "We Write the Songs (1988)",
+      "metadata": {
+        "songs": [
+          "We Write the Songs"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Marley-marl-we-write-the-songs-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1443",
+      "source": "kool-g-rap",
+      "target": "roxanne-shante",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1992,
+      "label": "Deadly Rhymes (1992)",
+      "metadata": {
+        "songs": [
+          "Deadly Rhymes"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Roxanne-shante-deadly-rhymes-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1444",
+      "source": "rah-digga",
+      "target": "masta-ace",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2001,
+      "label": "Type I Hate (2001)",
+      "metadata": {
+        "songs": [
+          "Type I Hate"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Masta-ace-type-i-hate-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1445",
+      "source": "masta-ace",
+      "target": "prince-paul",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2003,
+      "label": "So What (2003)",
+      "metadata": {
+        "songs": [
+          "So What"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Prince-paul-so-what-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1446",
+      "source": "rah-digga",
+      "target": "mc-lyte",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2002,
+      "label": "Tell Me (2002)",
+      "metadata": {
+        "songs": [
+          "Tell Me"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Erick-sermon-tell-me-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1447",
+      "source": "kool-keith",
+      "target": "prince-paul",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "Weapon World (1999)",
+      "metadata": {
+        "songs": [
+          "Weapon World"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Prince-paul-weapon-world-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Weapon World (feat. Kool Keith)",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5c/20/44/5c20449e-4f4c-6211-496f-f98255627496/mzaf_15408324501472891769.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b8/2a/e6/b82ae664-12cf-abde-91a1-a166de8320fb/603497902880.png/100x100bb.jpg",
+        "itunes_track_id": 1604632815,
+        "release_year": 1999,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/5c/20/44/5c20449e-4f4c-6211-496f-f98255627496/mzaf_15408324501472891769.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1448",
+      "source": "monie-love",
+      "target": "jungle-brothers",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1989,
+      "label": "Acknowledge Your Own History (1989)",
+      "metadata": {
+        "songs": [
+          "Acknowledge Your Own History"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Jungle-brothers-acknowledge-your-own-history-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Acknowledge Your Own History",
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/89/c5/4a89c5fa-f59a-0a47-634d-81e347eac175/mzaf_16676784702382807283.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/53/c9/7d/mzi.yzynkzij.jpg/100x100bb.jpg",
+        "itunes_track_id": 357842320,
+        "release_year": 1989
+      }
+    },
+    {
+      "id": "rel_1449",
+      "source": "yo-yo",
+      "target": "bahamadia",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1997,
+      "label": "Keep on Pushin’ (1997)",
+      "metadata": {
+        "songs": [
+          "Keep on Pushin’"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Mc-lyte-keep-on-pushin-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Keep On Pushin'",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/2b/31/5f2b31bc-588b-a1b1-36af-7d3c996abe85/mzaf_13430565093145843865.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/38/5b/a1/385ba180-9679-a192-98be-01ff6b54ab82/196589367525.jpg/100x100bb.jpg",
+        "itunes_track_id": 1640571553,
+        "release_year": 1997,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/2b/31/5f2b31bc-588b-a1b1-36af-7d3c996abe85/mzaf_13430565093145843865.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1450",
+      "source": "rapsody",
+      "target": "remy-ma",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2022,
+      "label": "Remy Rap (2022)",
+      "metadata": {
+        "songs": [
+          "Remy Rap"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Dj-premier-remy-ma-and-rapsody-remy-rap-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "Remy Rap",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/2d/0d/16/2d0d16d3-8a49-7e9c-fec6-ac9f73765f1c/mzaf_9864107195972905846.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/89/f9/b7/89f9b7f5-2d1b-9932-c923-105643405db6/196925428675.jpg/100x100bb.jpg",
+        "itunes_track_id": 1635801842,
+        "release_year": 2022,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/2d/0d/16/2d0d16d3-8a49-7e9c-fec6-ac9f73765f1c/mzaf_9864107195972905846.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1451",
+      "source": "rapsody",
+      "target": "wyclef-jean",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2026,
+      "label": "1994 - Boom Bap (2026)",
+      "metadata": {
+        "songs": [
+          "1994 - Boom Bap"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Wyclef-jean-1994-boom-bap-lyrics"
+      ],
+      "audio_metadata": {
+        "track_name": "1994 - Boom Bap",
+        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/c0/88/4dc08824-5ed5-43be-25b5-cb3b68817cac/mzaf_6728193495255614545.plus.aac.p.m4a",
+        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/a6/c1/79a6c18b-0916-31c0-1d68-ffc13fab1b43/820233742665.jpg/100x100bb.jpg",
+        "itunes_track_id": 6780536148,
+        "release_year": 2026,
+        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/c0/88/4dc08824-5ed5-43be-25b5-cb3b68817cac/mzaf_6728193495255614545.plus.aac.p.m4a"
+      }
+    },
+    {
+      "id": "rel_1452",
+      "source": "kool-keith",
+      "target": "jean-grae",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1999,
+      "label": "Hands On Experience Pt. II (1999)",
+      "metadata": {
+        "songs": [
+          "Hands On Experience Pt. II"
+        ]
+      },
+      "sources": [
+        "https://genius.com/The-high-and-mighty-hands-on-experience-pt-ii-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1453",
+      "source": "kool-g-rap",
+      "target": "easy-mo-bee",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2000,
+      "label": "N.Y.C. (2000)",
+      "metadata": {
+        "songs": [
+          "N.Y.C."
+        ]
+      },
+      "sources": [
+        "https://genius.com/Easy-mo-bee-nyc-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1454",
+      "source": "black-milk",
+      "target": "nottz",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2012,
+      "label": "Blast That! (Remix Mix) (2012)",
+      "metadata": {
+        "songs": [
+          "Blast That! (Remix Mix)"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Nottz-blast-that-remix-mix-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1455",
+      "source": "karriem-riggins",
+      "target": "black-milk",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2023,
+      "label": "Fews & Trues (2023)",
+      "metadata": {
+        "songs": [
+          "Fews & Trues"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Black-milk-fews-and-trues-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1456",
+      "source": "melle-mel",
+      "target": "kool-moe-dee",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2015,
+      "label": "Downtown (2015)",
+      "metadata": {
+        "songs": [
+          "Downtown"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Macklemore-and-ryan-lewis-downtown-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1457",
+      "source": "jean-grae",
+      "target": "ski-beatz",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 2010,
+      "label": "Prowler 2 (2010)",
+      "metadata": {
+        "songs": [
+          "Prowler 2"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Ski-beatz-prowler-2-lyrics"
+      ]
+    },
+    {
+      "id": "rel_1458",
+      "source": "lauryn-hill",
+      "target": "bahamadia",
+      "type": "collaborative",
+      "subtype": "featured_on",
+      "strength": 0.8,
+      "verified": true,
+      "year": 1996,
+      "label": "Da Ladies in Da House (1996)",
+      "metadata": {
+        "songs": [
+          "Da Ladies in Da House"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Big-kap-da-ladies-in-da-house-lyrics"
+      ]
     }
   ],
   "collectives": [
@@ -28370,8 +32118,12 @@
         "common",
         "desiigner",
         "sheck-wes",
-        "consequence"
-      ]
+        "consequence",
+        "no-id"
+      ],
+      "roles": {
+        "no-id": "Label president (2008–2011)"
+      }
     },
     {
       "id": "tde",
@@ -28646,8 +32398,12 @@
         "freeway",
         "cam-ron",
         "the-diplomats",
-        "state-property"
-      ]
+        "state-property",
+        "just-blaze"
+      ],
+      "roles": {
+        "just-blaze": "In-house producer (early 2000s)"
+      }
     },
     {
       "id": "dungeon-family",
@@ -28759,7 +32515,9 @@
         "q-tip",
         "phife-dawg",
         "ali-shaheed-muhammad",
-        "de-la-soul"
+        "de-la-soul",
+        "jungle-brothers",
+        "queen-latifah"
       ]
     },
     {
@@ -28918,7 +32676,11 @@
       "name": "Juice Crew",
       "members": [
         "marley-marl",
-        "big-daddy-kane"
+        "big-daddy-kane",
+        "kool-g-rap",
+        "roxanne-shante",
+        "masta-ace",
+        "biz-markie"
       ]
     },
     {
@@ -29015,6 +32777,80 @@
       "members": [
         "ghostface-killah",
         "cappadonna"
+      ]
+    },
+    {
+      "id": "furious-five",
+      "name": "Grandmaster Flash and the Furious Five",
+      "members": [
+        "grandmaster-flash",
+        "melle-mel"
+      ]
+    },
+    {
+      "id": "gravediggaz",
+      "name": "Gravediggaz",
+      "members": [
+        "prince-paul",
+        "rza"
+      ]
+    },
+    {
+      "id": "get-fresh-crew",
+      "name": "Get Fresh Crew",
+      "members": [
+        "doug-e-fresh",
+        "slick-rick"
+      ]
+    },
+    {
+      "id": "808-mafia",
+      "name": "808 Mafia",
+      "members": [
+        "lex-luger",
+        "southside"
+      ]
+    },
+    {
+      "id": "1017-records",
+      "name": "1017 Records",
+      "members": [
+        "gucci-mane",
+        "zaytoven",
+        "southside"
+      ]
+    },
+    {
+      "id": "ovo",
+      "name": "OVO Sound",
+      "members": [
+        "drake",
+        "noah-40-shebib",
+        "boi-1da"
+      ]
+    },
+    {
+      "id": "cocaine-80s",
+      "name": "Cocaine 80s",
+      "members": [
+        "no-id",
+        "common"
+      ]
+    },
+    {
+      "id": "august-greene",
+      "name": "August Greene",
+      "members": [
+        "karriem-riggins",
+        "common"
+      ]
+    },
+    {
+      "id": "jahari-massamba-unit",
+      "name": "Jahari Massamba Unit",
+      "members": [
+        "karriem-riggins",
+        "madlib"
       ]
     }
   ]

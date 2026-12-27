@@ -160,6 +160,15 @@ graphData.collectives.forEach((collective, idx) => {
       invalidCollectiveMembers.push(`Collective "${collective.name}" (${idx}): member "${memberId}" not found in artists`);
     }
   });
+  // Optional roles: { memberId: "sourced role" } for members who aren't plain signees (shown on the sidebar badge)
+  Object.entries(collective.roles || {}).forEach(([memberId, role]) => {
+    if (!collective.members.includes(memberId)) {
+      invalidCollectiveMembers.push(`Collective "${collective.name}" (${idx}): role for "${memberId}", who is not a member`);
+    }
+    if (typeof role !== 'string' || !role.trim()) {
+      invalidCollectiveMembers.push(`Collective "${collective.name}" (${idx}): role for "${memberId}" must be a non-empty string`);
+    }
+  });
 });
 
 if (invalidCollectiveMembers.length > 0) {
