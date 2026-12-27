@@ -26,6 +26,15 @@ function GameResults({
   const artist1 = graphData?.artists.find(a => a.id === artist1Id);
   const artist2 = graphData?.artists.find(a => a.id === artist2Id);
   const optimalHops = optimalPath?.hops || 0;
+
+  // Every artist on the path, start to target. Very long paths keep the first
+  // and last three names so the target is always shown.
+  const nameOf = id => graphData?.artists.find(a => a.id === id)?.name;
+  const pathLabel = edges => {
+    const names = [artist1?.name, ...edges.map(e => nameOf(e.to))].filter(Boolean);
+    const shown = names.length > 7 ? [...names.slice(0, 3), '…', ...names.slice(-3)] : names;
+    return shown.join(' → ');
+  };
   const hopDifference = userHops - optimalHops;
   const efficiency = optimalHops > 0 ? Math.round((optimalHops / userHops) * 100) : 100;
 
@@ -74,11 +83,7 @@ function GameResults({
           <h3>Your Path</h3>
           <div className="hops-display user-hops">{userHops} hops</div>
           <div className="path-preview">
-            {[artist1?.name, ...userPath.map(e => graphData?.artists.find(a => a.id === e.to)?.name)]
-              .filter(Boolean)
-              .slice(0, 4)
-              .join(' → ')}
-            {userPath.length > 4 && '...'}
+            {pathLabel(userPath)}
           </div>
         </div>
 
@@ -89,12 +94,8 @@ function GameResults({
           <div className="hops-display optimal-hops">{optimalHops} hops</div>
           <div className="path-preview">
             {optimalPath?.path && optimalPath.path.length > 0
-              ? [artist1?.name, ...optimalPath.path.map(e => graphData?.artists.find(a => a.id === e.to)?.name)]
-                  .filter(Boolean)
-                  .slice(0, 4)
-                  .join(' → ')
+              ? pathLabel(optimalPath.path)
               : `${artist1?.name} → ${artist2?.name}`}
-            {optimalPath?.path && optimalPath.path.length > 4 && '...'}
           </div>
         </div>
       </div>
