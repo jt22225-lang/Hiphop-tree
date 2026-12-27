@@ -72,9 +72,19 @@ app.get('/health', (req, res) => {
 });
 
 // ── GET /api/graph ──────────────────────────────────────────
-// Returns the full graph (all artists + relationships)
+// Returns the full graph (all artists + relationships), minus stored bios for artists with a
+// Wikipedia link: the sidebar fetches those from /api/wiki-bio and only shows artist.bio when
+// metadata.wikipediaUrl is null. Halves the payload; graph.json itself is unchanged.
+const graphPayload = JSON.stringify({
+  ...graphData,
+  artists: graphData.artists.map(a => {
+    if (!a.metadata?.wikipediaUrl) return a;
+    const { bio, ...rest } = a;
+    return rest;
+  }),
+});
 app.get('/api/graph', (req, res) => {
-  res.json(graphData);
+  res.type('application/json').send(graphPayload);
 });
 
 // ── GET /api/search?q=<query> ───────────────────────────────
