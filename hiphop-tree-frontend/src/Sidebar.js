@@ -111,14 +111,14 @@ function RoleEvolutionCard({ artist, connections, graphData, activeYear }) {
   );
 }
 
-// ── Personal Connection Note ─────────────────────────────────
+// ── Founder's Note ─────────────────────────────────
 function PersonalNoteCard({ note }) {
   if (!note) return null;
   return (
     <div className="personal-note-card">
       <div className="pn-header">
         <span className="pn-icon">📍</span>
-        <span className="pn-label">Personal Connection</span>
+        <span className="pn-label">Founder&apos;s Note</span>
       </div>
       <p className="pn-text">{note}</p>
     </div>
@@ -485,7 +485,7 @@ function SidebarPanel({
         />
       )}
 
-      {/* ── Personal Connection Note (meeting-inspired) ── */}
+      {/* ── Founder's Note (the site owner's own memories and opinions) ── */}
       {isLegend && (
         <>
           <PersonalNoteCard note={metadata?.personalNote} />
