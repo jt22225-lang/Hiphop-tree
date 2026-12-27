@@ -46,6 +46,11 @@ Fetched on 22 Dec 2026 while adding DJ Dahi: in each song's Genius credits (`/so
 | A$AP Rocky (`asap-rocky`) | Psychodelics (Don’t Do Drugs) (no date on Genius) | https://genius.com/A-ap-rocky-psychodelics-dont-do-drugs-lyrics |
 | Lance Skiiiwalker (`lance-skiiiwalker`) | Forbidden Fruit (2016) | https://genius.com/Lance-skiiiwalker-forbidden-fruit-lyrics |
 
+## Left out of batch 4 (Dec 2026)
+
+- **Flavor Unit** (Flavor Unit Entertainment, Q16993468): the article names only Queen Latifah, who isn't a node, and doesn't mention Naughty by Nature, so no sourced link to the graph. Add when Queen Latifah is added or a source links it to a graph artist.
+- **Gravediggaz**: only one sourced link (RZA, from the Gravediggaz article). Below the 2-link minimum. Add with a second sourced link (the other members, Prince Paul, Frukwan and Too Poetic, are not nodes).
+
 ## Not verified yet
 
 - Tragedy Khadafi's mentorship of Capone-N-Noreaga. No fetched source has stated it yet. The graph has only their verified Genius collaboration ("T.O.N.Y."). Find a sentence that says mentor/discovered/took under his wing before adding a mentorship edge.
@@ -56,3 +61,7 @@ Fetched on 22 Dec 2026 while adding DJ Dahi: in each song's Genius credits (`/so
 - **Timeline: fade undated connections.** Today, relationships with no `year` (43 after batch 2, mostly crew memberships) stay fully visible and count as active at every Timeline year: at 1985 the slider reads "50 / 895", and 43 of those 50 are undated. Proposal: while the Timeline is open, give undated edges the faded style (or a distinct "undated" style) and leave them out of the active count. Touches `GraphView.js` (year effect and initial classes), `App.js` (active count) and `Sidebar.js` (active rows); check-legend must still pass.
 - **Optional song title for description labels.** Many relationships have labels that are descriptions ("Signed to Roc Nation (2009)", "Black Friday — …"), so `scripts/fetch-audio.js` never searches them, even when a real song belongs to the pair ("Ultralight Beam", "What a Time to Be Alive"). Proposal: an optional `song_title` field (or reuse `metadata.songs[0]`) that fetch-audio searches instead of the label, with the same per-pass hand-check. It would let the 20 previews removed in Dec 2026 come back where a clearly right recording exists.
 - **Count producer credits in the verify route.** The Genius check counts only songs where both artists are credited as performers (primary or featured), so since Release 2 the sidebar hides 🎤 on rows whose relationships are all produced_by (118 rows, including all 7 of DJ Dahi's). Counting producer credits needs one `/songs/:id` call per candidate song, inside the 10-call cap (e.g. DJ Dahi → J. Cole, "No Role Modelz"). Once the route counts them, show 🎤 on those rows again (`canVerify` in Sidebar.js).
+
+## Post-launch ideas (don't build yet)
+
+- **Wordplay breakdowns.** Timestamped wordplay breakdowns shown beside an embedded YouTube video of the song, linked from artist sidebars. Start by testing with one hand-written verse breakdown before building any tooling.

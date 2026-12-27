@@ -196,8 +196,9 @@ async function auditWikipedia() {
   // (Q19464251), which are not subclasses of musical group on Wikidata. Record labels reach none of them.
   // Reviewed exceptions the P31 check can't settle: slim-williams is a Cash Money co-founder whose
   // description says "businessman"; roc-a-fella and griselda are label/collective nodes whose
-  // Wikidata items are record labels, which is what those nodes stand for
-  const REVIEWED_DESCRIPTION_EXCEPTIONS = new Set(['slim-williams', 'roc-a-fella', 'griselda']);
+  // Wikidata items are record labels, which is what those nodes stand for; evidence is a person (P31 human)
+  // whose description says "member of the rap group Dilated Peoples"
+  const REVIEWED_DESCRIPTION_EXCEPTIONS = new Set(['slim-williams', 'roc-a-fella', 'griselda', 'evidence']);
   const ORGANISATION_DESCRIPTION = /record label|company|group/i;
 
   // P31 values per item, then which of those classes are a group class or a subclass of one
