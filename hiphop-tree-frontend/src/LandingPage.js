@@ -219,7 +219,7 @@ export default function LandingPage({
         </h1>
 
         <p className="lp-subheadline">
-          An interactive knowledge graph visualizing every mentor-to-protégé pathway, collaboration, and family tie that shaped hip-hop culture from 1987 to now. Verified relationships sourced from Genius, Wikipedia, and music archives.
+          An interactive knowledge graph visualizing every mentor-to-protégé pathway, collaboration, and family tie that shaped hip-hop culture from the early 1980s to now. Verified relationships sourced from Genius, Wikipedia, and music archives.
         </p>
 
         <div style={{ display: 'flex', gap: '12px', justifyContent: 'center', marginBottom: '24px' }}>
@@ -258,19 +258,19 @@ export default function LandingPage({
             icon="🎵"
             title="Lineage Engine"
             accentColor="#22d3ee"
-            description="Animated marching-ant edges trace every mentor → protégé pathway through time. Watch the tree grow from 1987 to now."
+            description="Animated marching-ant edges trace every mentor → protégé pathway through time. Watch the tree grow from the early 1980s to now."
           />
           <FeatureCard
             icon="🖋️"
             title="Verified Vault"
             accentColor="#FFD700"
-            description="Every relationship cross-referenced across multiple sources. See what's confirmed vs. suggested."
+            description="Most relationships link to the Genius credit or Wikipedia article behind them. See what's confirmed vs. suggested."
           />
           <FeatureCard
             icon="🔍"
             title="Graph Intelligence"
             accentColor="#a855f7"
-            description="Filter by era (1980s-2020s), relationship type, or search any artist. Discover hidden connections."
+            description="Step through the years with the Timeline, filter by relationship type, or search any artist. Discover hidden connections."
           />
         </div>
 
@@ -343,7 +343,7 @@ export default function LandingPage({
           <div className="lp-why-cards">
             <div className="lp-why-card">
               <h3 className="lp-why-card-title">Explore & Learn</h3>
-              <p className="lp-why-card-desc">Stop reading 10 Wikipedia tabs. Visualize the entire ecosystem in one interactive map. Click Kendrick → see his crew → see their crew. Discover how hip-hop was built through 571 verified relationships.</p>
+              <p className="lp-why-card-desc">Stop reading 10 Wikipedia tabs. Visualize the entire ecosystem in one interactive map. Click Kendrick → see his crew → see their crew. Discover how hip-hop was built through {relationshipCount.toLocaleString()} verified relationships.</p>
             </div>
             <div className="lp-why-card">
               <h3 className="lp-why-card-title">Play & Challenge</h3>
@@ -372,8 +372,8 @@ export default function LandingPage({
             <div className="lp-data-types">
               <h3 className="lp-data-subsection-title">Relationship Types</h3>
               <ul className="lp-data-list">
-                <li><span className="lp-type-icon">🎤</span> <strong>Collaborative</strong> — Featured on, Produced by, Wrote for</li>
-                <li><span className="lp-type-icon">👨‍👩‍👦</span> <strong>Familial</strong> — Blood relatives</li>
+                <li><span className="lp-type-icon">🎤</span> <strong>Collaborative</strong> — Featured on, Produced by</li>
+                <li><span className="lp-type-icon">👨‍👩‍👦</span> <strong>Familial</strong> — Siblings and cousins</li>
                 <li><span className="lp-type-icon">🎓</span> <strong>Mentorship</strong> — Signed to, Mentored by, Discovered by</li>
                 <li><span className="lp-type-icon">🎭</span> <strong>Collective</strong> — Wu-Tang, Griselda, Odd Future, etc.</li>
               </ul>
