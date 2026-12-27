@@ -778,7 +778,7 @@
       "isLegend": true,
       "metadata": {
         "personalNote": "Sounwave is the sonic architect behind Kendrick's most ambitious worlds — TPAB's jazz and funk textures could not exist without his vision.",
-        "culturalImpact": "Primary producer on GKMC, To Pimp a Butterfly, DAMN., and Mr. Morale & The Big Steppers. Shaped the entire sound of TDE across a decade.",
+        "culturalImpact": "Has worked on every Kendrick Lamar project since his 2009 EP. Produced three songs on Good Kid, M.A.A.D City (2012) and a majority of To Pimp a Butterfly (2015), won Best Rap Album for his work on Damn (2017), and was the primary producer of Mr. Morale & the Big Steppers (2022).",
         "wikidataId": "Q61953712",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Sounwave"
       },
@@ -2211,7 +2211,7 @@
       "region": "South",
       "label": "No Limit",
       "metadata": {
-        "culturalImpact": "Master P's younger brother and one of No Limit's core artists. His 'Charge It 2 Da Game' (1998) debuted at #1.",
+        "culturalImpact": "Master P's younger brother, signed to his label No Limit Records. His second album, Charge It 2 da Game (1998), debuted at No. 3 on the Billboard 200 and No. 1 on the Top R&B/Hip-Hop Albums chart, and went platinum.",
         "wikidataId": "Q1304365",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Silkk_the_Shocker"
       },
@@ -2368,7 +2368,7 @@
       "label": "Dungeon Family",
       "role": "producer",
       "metadata": {
-        "culturalImpact": "Co-founder of Organized Noize and the Dungeon Family collective. Produced Outkast's debut 'Southernplayalisticadillacmuzik' (1994) and Goodie Mob's 'Soul Food' (1995) — the two records that invented the Atlanta sound.",
+        "culturalImpact": "Member of the production team Organized Noize and co-founder of the Dungeon Family. Organized Noize produced all of Outkast's debut album Southernplayalisticadillacmuzik (1994) and Goodie Mob's Soul Food (1995); Outkast recorded the former at the Dungeon, the basement studio at his mother's house.",
         "wikidataId": "Q125489912",
         "wikipediaUrl": null
       },
@@ -2653,7 +2653,7 @@
       "name": "Devin Malik",
       "era": "2020s",
       "region": "West Coast",
-      "role": "rapper",
+      "role": "producer",
       "weight": 1,
       "metadata": {
         "wikidataId": null,
@@ -2903,7 +2903,7 @@
       "era": "2010s",
       "region": "East Coast",
       "metadata": {
-        "culturalImpact": "Underground collective centered around Bones and producer TheGhostOfPop. Pioneered the aesthetic bridge between emo, cloud rap, and underground hip-hop.",
+        "culturalImpact": "Self-releasing label and music collective founded by Bones, alongside Dylan Ross. Its producers include Greaf, who formed the side project surrenderdorothy with Bones in 2014.",
         "wikidataId": null,
         "wikipediaUrl": null
       },
@@ -3047,7 +3047,7 @@
       "id": "bones",
       "name": "Bones",
       "era": "2010s",
-      "region": "East Coast",
+      "region": "Midwest",
       "metadata": {
         "wikidataId": "Q21857084",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Bones_(rapper)"
@@ -8788,8 +8788,8 @@
       "subtype": "signed_to",
       "strength": 0.95,
       "verified": true,
-      "year": 2004,
-      "label": "First TDE signing — Jay Rock's deal built the label (2004)",
+      "year": 2005,
+      "label": "First TDE signing (2005)",
       "audio_metadata": {
         "track_name": "Primetime",
         "itunes_track_id": 1705115568,
@@ -8797,7 +8797,11 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/85/e9/b0/85e9b066-7bd0-a64b-6b5c-4c26fcc0c4d2/mzaf_409676983214553492.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/15/f0/8c/15f08c95-387d-e7b5-f68d-bf8c32d43ca0/23UMGIM99856.rgb.jpg/100x100bb.jpg",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/85/e9/b0/85e9b066-7bd0-a64b-6b5c-4c26fcc0c4d2/mzaf_409676983214553492.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Top_Dawg_Entertainment",
+        "https://en.wikipedia.org/wiki/Jay_Rock"
+      ]
     },
     {
       "id": "rel_tde02",
@@ -8889,8 +8893,11 @@
       "subtype": "signed_to",
       "strength": 0.85,
       "verified": true,
-      "year": 2017,
-      "label": "Signed to TDE (2017)"
+      "year": 2018,
+      "label": "Signed to TDE (2018)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Top_Dawg_Entertainment"
+      ]
     },
     {
       "id": "rel_tde09",
@@ -9015,8 +9022,8 @@
       "subtype": "signed_to",
       "strength": 0.9,
       "verified": true,
-      "year": 2019,
-      "label": "Signed to Dreamville (2019) — Mirrorland debut",
+      "year": 2017,
+      "label": "Signed to Dreamville (2017)",
       "audio_metadata": {
         "track_name": "Everybody Ain't Shit",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/da/d7/ccdad79a-7d2c-cf2a-79c3-b629ff81e09e/mzaf_9828226760429696515.plus.aac.p.m4a",
@@ -9024,7 +9031,11 @@
         "release_year": 2022,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/41/c9/51/41c95106-cce4-43b9-bbd4-dc84f3c14abe/22UMGIM50448.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/da/d7/ccdad79a-7d2c-cf2a-79c3-b629ff81e09e/mzaf_9828226760429696515.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dreamville_Records",
+        "https://en.wikipedia.org/wiki/EarthGang"
+      ]
     },
     {
       "id": "rel_dv03",
@@ -9091,8 +9102,10 @@
       "subtype": "signed_to",
       "strength": 0.88,
       "verified": true,
-      "year": 2010,
-      "label": "One of Dreamville's founding artists — original core of the label"
+      "label": "Signed to Dreamville",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Omen_(musician)"
+      ]
     },
     {
       "id": "rel_dv07",
@@ -9102,8 +9115,11 @@
       "subtype": "member_of",
       "strength": 0.9,
       "verified": true,
-      "year": 2019,
-      "label": "Dreamville labelmates — shared Atlanta roots"
+      "year": 2017,
+      "label": "Dreamville labelmates — shared Atlanta roots",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dreamville_Records"
+      ]
     },
     {
       "id": "rel_dv08",
@@ -9143,8 +9159,11 @@
       "subtype": "member_of",
       "strength": 0.82,
       "verified": true,
-      "year": 2019,
-      "label": "Dreamville labelmates"
+      "year": 2017,
+      "label": "Dreamville labelmates",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dreamville_Records"
+      ]
     },
     {
       "id": "rel_dv11",
@@ -9154,8 +9173,11 @@
       "subtype": "member_of",
       "strength": 0.82,
       "verified": true,
-      "year": 2019,
-      "label": "Dreamville labelmates — Mirrorland / Shea Butter Baby era"
+      "year": 2017,
+      "label": "Dreamville labelmates — Mirrorland / Shea Butter Baby era",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dreamville_Records"
+      ]
     },
     {
       "id": "rel_dv12",
@@ -9194,17 +9216,6 @@
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b5/0f/aa/b50faae6-c2f0-53b3-e921-62a343e20ae7/19UMGIM61945.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/ca/d6/5acad650-373d-6a6e-b412-8bfcf1589ac4/mzaf_4819183290818138.plus.aac.p.m4a"
       }
-    },
-    {
-      "id": "rel_dv14",
-      "source": "omen",
-      "target": "j-cole",
-      "type": "collective",
-      "subtype": "co_founded",
-      "strength": 0.88,
-      "verified": true,
-      "year": 2010,
-      "label": "Founding Dreamville member — present at the label's inception"
     },
     {
       "id": "rel_gr01",
@@ -10535,13 +10546,22 @@
     },
     {
       "id": "rel_proto03",
-      "source": "protoje",
-      "target": "chronixx",
+      "source": "chronixx",
+      "target": "protoje",
       "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.82,
       "verified": true,
       "year": 2014,
-      "label": "Warrior (2014) — Reggae Revival anthem, peak of the conscious roots wave"
+      "label": "Who Knows (2014)",
+      "metadata": {
+        "songs": [
+          "Who Knows"
+        ]
+      },
+      "sources": [
+        "https://genius.com/Protoje-who-knows-lyrics"
+      ]
     },
     {
       "id": "rel_proto04",
@@ -10688,24 +10708,6 @@
       "verified": true,
       "year": 1991,
       "label": "Three 6 Mafia — Memphis; Mystic Stylez (1995) invented the triplet flow template"
-    },
-    {
-      "id": "rel_t6m02",
-      "source": "juicy-j",
-      "target": "kendrick-lamar",
-      "type": "collaborative",
-      "strength": 0.8,
-      "verified": true,
-      "year": 2012,
-      "label": "Money Trees (2012) — Juicy J Stuntin sample underpins one of Kendrick's signature tracks",
-      "audio_metadata": {
-        "track_name": "Money Trees (feat. Jay Rock)",
-        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/7f/2f/be7f2fe2-41dd-6b9a-4957-a10ac5c62989/mzaf_17460900856492630846.plus.aac.p.m4a",
-        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/36/86/ec/3686ec99-dec4-0a01-8b74-2d8a9a0263a7/12UMGIM52988.rgb.jpg/100x100bb.jpg",
-        "itunes_track_id": 1440860400,
-        "release_year": 2012,
-        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/7f/2f/be7f2fe2-41dd-6b9a-4957-a10ac5c62989/mzaf_17460900856492630846.plus.aac.p.m4a"
-      }
     },
     {
       "id": "rel_t6m03",
@@ -11115,7 +11117,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2024,
-      "label": "TDE signing (2024) — part of TDE's new wave under Punch's continued A&R vision"
+      "label": "Signed to TDE as an artist (2024)",
+      "sources": [
+        "https://hypebeast.com/2024/9/devin-malik-is-producing-selling-and-delivering"
+      ]
     },
     {
       "id": "rel_081",
@@ -11402,8 +11407,11 @@
       "subtype": "member_of",
       "strength": 0.9,
       "verified": true,
-      "year": 2012,
-      "label": "TDE member"
+      "year": 2024,
+      "label": "TDE member",
+      "sources": [
+        "https://hypebeast.com/2024/9/devin-malik-is-producing-selling-and-delivering"
+      ]
     },
     {
       "id": "rel_tde_m104",
@@ -11413,8 +11421,11 @@
       "subtype": "member_of",
       "strength": 0.9,
       "verified": true,
-      "year": 2012,
-      "label": "TDE member"
+      "year": 2018,
+      "label": "TDE member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Top_Dawg_Entertainment"
+      ]
     },
     {
       "id": "rel_tde_m105",
@@ -11457,8 +11468,12 @@
       "subtype": "member_of",
       "strength": 0.9,
       "verified": true,
-      "year": 2012,
-      "label": "TDE member"
+      "year": 2005,
+      "label": "TDE member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Top_Dawg_Entertainment",
+        "https://en.wikipedia.org/wiki/Jay_Rock"
+      ]
     },
     {
       "id": "rel_97",
@@ -12384,19 +12399,10 @@
       "subtype": "co_founded",
       "strength": 0.95,
       "verified": true,
-      "year": 2014,
-      "sources": []
-    },
-    {
-      "id": "rel_160",
-      "source": "g59-records",
-      "target": "suicideboys",
-      "type": "collective",
-      "subtype": "co_founded",
-      "strength": 0.95,
-      "verified": true,
-      "year": 2014,
-      "sources": []
+      "sources": [
+        "https://en.wikipedia.org/wiki/Suicideboys"
+      ],
+      "label": "Own and operate G*59 Records"
     },
     {
       "id": "rel_161",
@@ -12406,19 +12412,10 @@
       "subtype": "co_founded",
       "strength": 0.95,
       "verified": true,
-      "year": 2012,
-      "sources": []
-    },
-    {
-      "id": "rel_162",
-      "source": "sesh",
-      "target": "bones",
-      "type": "collective",
-      "subtype": "co_founded",
-      "strength": 0.95,
-      "verified": true,
-      "year": 2012,
-      "sources": []
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bones_(rapper)"
+      ],
+      "label": "Founded TeamSESH, alongside Dylan Ross"
     },
     {
       "id": "rel_163",
