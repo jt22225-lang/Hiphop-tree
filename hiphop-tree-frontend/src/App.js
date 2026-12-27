@@ -8,6 +8,8 @@ import LandingPage from './LandingPage';
 import AudioPreviewPlayer from './AudioPreviewPlayer';
 import Logo from './Logo';
 import { LEGEND_IDS } from './architect-ids';
+import { flagDeepCuts } from './deep-cuts';
+import GRAPH_STATS from './graph-stats.json';
 import { LegendBar, LegendInfo } from './GraphLegend';
 import {
   generateEraMarkers,
@@ -34,58 +36,7 @@ const API = process.env.REACT_APP_API_URL ||
 
 // Verified Architects: one shared list (src/architect-ids.js), also used by GraphView and Sidebar
 
-// ── Deep Cut Detector ────────────────────────────────────────
-// Scans the full connections array and flags artists who are:
-//   1. Not a Verified Architect themselves
-//   2. In the lower half of degree centrality (less-connected = more obscure)
-//   3. Directly linked to at least one Verified Architect
-//
-// Think of it like a music journalist's "hidden gem" pick:
-// the artist nobody talks about who appears on the album everybody
-// cites as an influence. The algorithm does the crate-digging.
-function flagDeepCuts(graphData) {
-  if (!graphData) return new Set();
-
-  // Step 1 — compute degree centrality for all artists
-  const degrees = {};
-  graphData.artists.forEach(a => { degrees[a.id] = 0; });
-  graphData.relationships.forEach(r => {
-    degrees[r.source] = (degrees[r.source] || 0) + 1;
-    degrees[r.target] = (degrees[r.target] || 0) + 1;
-  });
-
-  // Step 2 — find the median degree (the "obscurity threshold")
-  const degreeValues   = Object.values(degrees).sort((a, b) => a - b);
-  const medianDegree   = degreeValues[Math.floor(degreeValues.length / 2)] ?? 3;
-
-  // Step 3 — find all non-legend artists directly connected to a legend
-  const connectedToLegend = new Set();
-  graphData.relationships.forEach(r => {
-    if (LEGEND_IDS.has(r.source) && !LEGEND_IDS.has(r.target)) {
-      connectedToLegend.add(r.target);
-    }
-    if (LEGEND_IDS.has(r.target) && !LEGEND_IDS.has(r.source)) {
-      connectedToLegend.add(r.source);
-    }
-  });
-
-  // Step 4 — a node is a "Deep Cut" if it's:
-  //   - Not a legend itself
-  //   - Below-median degree (= lower public profile)
-  //   - Connected to at least one legend
-  const deepCutIds = new Set();
-  graphData.artists.forEach(a => {
-    if (
-      !LEGEND_IDS.has(a.id) &&
-      (degrees[a.id] || 0) <= medianDegree &&
-      connectedToLegend.has(a.id)
-    ) {
-      deepCutIds.add(a.id);
-    }
-  });
-
-  return deepCutIds;
-}
+// Deep Cut detection lives in src/deep-cuts.js (shared with scripts/graph-stats.mjs)
 
 export default function App() {
   const [graphData, setGraphData]       = useState(null);
@@ -135,7 +86,7 @@ export default function App() {
   const [gameActive, setGameActive] = useState(false);
 
   // ── Deep Cut detection (memoized — only recalculates when graphData loads) ──
-  const deepCutIds = useMemo(() => flagDeepCuts(graphData), [graphData]);
+  const deepCutIds = useMemo(() => flagDeepCuts(graphData, LEGEND_IDS), [graphData]);
 
   // ── Wheel passthrough — forces scroll events to the Cytoscape map ───
   // Stops wheel events from bubbling up to the browser's native page-zoom
@@ -382,9 +333,11 @@ export default function App() {
 
   // ── Compute live stats to pass to LandingPage ───────────────
   // Falls back to design-spec numbers while data is still loading.
-  const liveArtistCount       = graphData?.artists?.length           ?? 123;
-  const liveRelationshipCount = graphData?.relationships?.length     ?? 238;
-  const liveDeepCutCount      = deepCutIds?.size                     ?? 26;
+  // Landing stats: precomputed from graph.json (src/graph-stats.json, written by npm run layout --use /
+  // --restamp) so the numbers paint without waiting for /api/graph; live counts take over once loaded
+  const liveArtistCount       = graphData?.artists?.length       ?? GRAPH_STATS.artists;
+  const liveRelationshipCount = graphData?.relationships?.length ?? GRAPH_STATS.relationships;
+  const liveDeepCutCount      = graphData ? deepCutIds.size      : GRAPH_STATS.deepCuts;
 
   return (
     <>

@@ -244,7 +244,9 @@ async function generate() {
 }
 
 (async () => {
-  if (RESTAMP) restamp();
-  else if (USE) useCandidate(parseInt(USE, 10));
-  else await generate();
+  if (RESTAMP || USE) {
+    if (RESTAMP) restamp(); else useCandidate(parseInt(USE, 10));
+    // Shipping a layout is a release: refresh the precomputed landing-page stats too
+    execSync('node scripts/graph-stats.mjs', { cwd: ROOT, stdio: 'inherit' });
+  } else await generate();
 })().catch(err => { console.error(err.message || err); process.exit(1); });
