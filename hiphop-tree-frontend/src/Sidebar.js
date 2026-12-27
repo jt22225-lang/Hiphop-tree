@@ -449,6 +449,7 @@ function SidebarPanel({
           <div className="collective-badges-row">
             {memberCollectives.map(collective => {
               const isActive = focusedCollective === collective.id;
+              const role = collective.roles?.[artist.id]; // sourced role for a member who isn't a signee
               return (
                 <button
                   key={collective.id}
@@ -461,6 +462,7 @@ function SidebarPanel({
                   }
                 >
                   <span className="cb-name">{collective.name}</span>
+                  {role && <span className="cb-role">{role}</span>}
                   <span className="cb-count">{(collective.members || []).length}</span>
                   {isActive && <span className="cb-active-dot" />}
                 </button>

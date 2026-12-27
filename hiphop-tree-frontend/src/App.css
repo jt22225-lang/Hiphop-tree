@@ -1500,6 +1500,12 @@ body.sidebar-open .graph-container {
   line-height: 1;
 }
 
+.cb-role {
+  font-size: 10px;
+  color: #888;
+  line-height: 1;
+}
+
 .cb-count {
   font-size: 10px;
   font-weight: 600;
