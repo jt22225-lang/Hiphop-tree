@@ -26,7 +26,7 @@ const GameModeManager = lazy(() => import('./GameModeManager'));
 
 // Graph cache version: bump it whenever graph.json changes. It invalidates the localStorage graph
 // cache (check and store below) and the saved node positions in GraphView.
-const GRAPH_CACHE_VERSION = '25';
+const GRAPH_CACHE_VERSION = '26';
 
 // Auto-detect API URL based on environment
 const API = process.env.REACT_APP_API_URL ||
