@@ -362,11 +362,11 @@ export default function LandingPage({
             <div className="lp-data-sources">
               <h3 className="lp-data-subsection-title">Sourced From</h3>
               <ul className="lp-data-list">
-                <li><span className="lp-check">✓</span> Genius API (artist credits, collaborations)</li>
-                <li><span className="lp-check">✓</span> Wikipedia (verified biographical data)</li>
-                <li><span className="lp-check">✓</span> AllMusic (production credits, discography)</li>
-                <li><span className="lp-check">✓</span> Primary interviews & liner notes</li>
-                <li><span className="lp-check">✓</span> Spotify artist relationships</li>
+                <li><span className="lp-check">✓</span> Genius API (song credits behind collaborations and production)</li>
+                <li><span className="lp-check">✓</span> Wikipedia (biographies; group, label and mentor links)</li>
+                <li><span className="lp-check">✓</span> Wikidata (artist identities, Wikidata Discoveries)</li>
+                <li><span className="lp-check">✓</span> Wikimedia Commons (artist photos)</li>
+                <li><span className="lp-check">✓</span> iTunes Search API (song previews)</li>
               </ul>
             </div>
             <div className="lp-data-types">
