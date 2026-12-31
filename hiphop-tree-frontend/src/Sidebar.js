@@ -1,5 +1,5 @@
 import React, { useEffect, useRef, useState } from 'react';
-import axios from 'axios';
+import api from './api';
 import WikidataPanel from './WikidataPanel';
 import { useArtistImage, getAvatarColors } from './useArtistImage';
 import { LEGEND_IDS } from './architect-ids';
@@ -256,7 +256,7 @@ function SidebarPanel({
     if (artist.metadata?.wikipediaUrl) {
       setBioLoading(true);
       // Pass artist ID to use stored Wikipedia URL from graph.json
-      axios.get(`${apiUrl}/wiki-bio/${encodeURIComponent(artist.name)}?artistId=${encodeURIComponent(artist.id)}`)
+      api.get(`${apiUrl}/wiki-bio/${encodeURIComponent(artist.name)}?artistId=${encodeURIComponent(artist.id)}`)
         .then(res => { if (!cancelled) setBio(res.data); })
         .catch(err => {
           if (cancelled) return;
@@ -292,7 +292,7 @@ function SidebarPanel({
     setLoadingGenius(true);
     setGeniusResults(null);
     try {
-      const res = await axios.get(
+      const res = await api.get(
         `${apiUrl}/verify/genius?artist1=${encodeURIComponent(artist.id)}&artist2=${encodeURIComponent(otherArtist.id)}`
       );
       setGeniusResults(res.data);

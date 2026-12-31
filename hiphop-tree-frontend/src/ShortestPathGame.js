@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback } from 'react';
-import axios from 'axios';
+import api from './api';
 import './ShortestPathGame.css';
 
 // Same resolution as App.js: env var, else localhost in development, else the Render API
@@ -104,13 +104,7 @@ function ShortestPathGame({
     const fetchOptimal = async () => {
       setLoading(true);
       try {
-        const response = await axios.get(`${API}/dijkstra`, {
-          params: {
-            from: artist1Id,
-            to: artist2Id,
-            weighted: false,
-          },
-        });
+        const response = await api.get(`${API}/dijkstra?${new URLSearchParams({ from: artist1Id, to: artist2Id, weighted: false })}`);
         const { path: optimalPath, hops: optimalHops } = response.data;
 
         if (isMounted) {

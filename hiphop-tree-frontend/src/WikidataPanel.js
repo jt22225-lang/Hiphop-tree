@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import axios from 'axios';
+import api from './api';
 
 const PROP_CONFIG = {
   relative:      { label: 'Relatives',       emoji: '👨‍👩‍👦', color: '#4ade80' },
@@ -114,7 +114,7 @@ export default function WikidataPanel({ artist, graphData, apiUrl }) {
     setFromCache(false);
     try {
       // Pass artist ID to use stored Wikidata ID from graph.json
-      const res = await axios.get(
+      const res = await api.get(
         `${apiUrl}/wikidata/artist/${encodeURIComponent(artist.name)}?artistId=${encodeURIComponent(artist.id)}`
       );
 

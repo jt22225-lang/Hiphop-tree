@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useRef, useCallback, useMemo, Suspense, lazy } from 'react';
-import axios from 'axios';
+import api from './api';
 import Sidebar from './Sidebar';
 import SearchBar from './SearchBar';
 import HistorySlider from './HistorySlider';
@@ -144,7 +144,7 @@ export default function App() {
       while (chunks.length) {
         const chunk = chunks.shift();
         try {
-          const res = await axios.post(`${API}/wiki-image-batch`, { artists: chunk });
+          const res = await api.post(`${API}/wiki-image-batch`, { artists: chunk });
           const results = res.data?.results || {};
           // Proxy every returned URL through the backend to avoid CORS issues
           const proxied = {};
@@ -191,7 +191,7 @@ export default function App() {
     }
 
     // Fetch from API — 15s timeout so a cold-starting backend fails fast
-    axios.get(`${API}/graph`, { timeout: 15000 })
+    api.get(`${API}/graph`, { timeout: 15000 })
       .then(res => {
         perfMonitor.mark('fetch-complete');
         perfMonitor.measure('api-response-time', 'fetch-start', 'fetch-complete');
@@ -326,7 +326,7 @@ export default function App() {
   const handleSearch = useCallback(async (query) => {
     if (!query) return;
     try {
-      const res = await axios.get(`${API}/search?q=${encodeURIComponent(query)}`);
+      const res = await api.get(`${API}/search?q=${encodeURIComponent(query)}`);
       if (res.data.length > 0 && cyRef.current) {
         const cy   = cyRef.current;
         const node = cy.$(`#${res.data[0].id}`);
