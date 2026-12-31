@@ -1,6 +1,5 @@
-import React, { useEffect, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import cytoscape from 'cytoscape';
-import cola from 'cytoscape-cola';
 // Precomputed "All" layout (npm run layout, then npm run layout -- --use <seed>)
 import DEFAULT_LAYOUT from './layout-positions.json';
 // Hidden artists: shared with scripts/check-layout.js, which checks the layout covers every visible artist
@@ -33,10 +32,16 @@ const quietFadedGlows = cy => {
   if (glowing.length) glowing.stop(true).removeStyle('overlay-opacity');
 };
 
-// Guard against double-registration during React Strict Mode / HMR re-evaluation.
-// cytoscape throws internally if the same extension is registered twice, which
-// produces a cryptic TDZ error from inside the minified cytoscape-cola bundle.
-try { cytoscape.use(cola); } catch (_) { /* already registered — safe to ignore */ }
+// Cola (the physics layout) is only needed when the shipped positions can't be used, so it is its own
+// chunk, downloaded then. Registered once: cytoscape throws if the same extension is registered twice.
+let colaPromise = null;
+const loadCola = () => {
+  if (!colaPromise) {
+    colaPromise = import('cytoscape-cola').then(m => { try { cytoscape.use(m.default); } catch { /* already registered */ } });
+    colaPromise.catch(() => { colaPromise = null; });
+  }
+  return colaPromise;
+};
 
 // ── Legend / Verified Architects ────────────────────────────
 // LEGEND_IDS (src/architect-ids.js): gravity wells in the simulation — all edges connecting to them
@@ -117,7 +122,22 @@ function precomputedPositions(version, nodeIds) {
   return layout.positions;
 }
 
-export default function GraphView({
+// The graph itself mounts at once with the shipped positions; without them, once Cola has loaded
+export default function GraphView(props) {
+  const { data, layoutVersion } = props;
+  const shipped = !!precomputedPositions(layoutVersion, data.artists.map(a => a.id).filter(id => !HIDDEN_ARTIST_IDS.has(id)));
+  const [colaReady, setColaReady] = useState(false);
+  useEffect(() => {
+    if (shipped || colaReady) return undefined;
+    let cancelled = false;
+    loadCola().catch(() => loadCola()).then(() => { if (!cancelled) setColaReady(true); })
+      .catch(e => console.error('Could not load the layout engine', e));
+    return () => { cancelled = true; };
+  }, [shipped, colaReady]);
+  return shipped || colaReady ? <GraphCanvas {...props} /> : null;
+}
+
+function GraphCanvas({
   data,
   filter,
   artistImages,
@@ -857,7 +877,9 @@ export default function GraphView({
 
       // ── Console helpers ─────────────────────────────────────
       // window.resetLayout() — re-run cola from current positions with extreme spacing
-      window.resetLayout = () => {
+      window.resetLayout = async () => {
+        await loadCola();
+        if (cy.destroyed()) return;
         // Re-arm zoom/pan in case anything disabled them
         cy.zoomingEnabled(true);
         cy.userZoomingEnabled(true);
