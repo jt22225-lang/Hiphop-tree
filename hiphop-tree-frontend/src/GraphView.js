@@ -1131,6 +1131,7 @@ export default function GraphView({
     // Overview legibility (OVERVIEW in graph-styles.js): never draw a node below OVERVIEW.minNodePx on
     // screen (minNodePxPhone on a narrow graph), and on desktop keep Verified Architect and hub labels
     // OVERVIEW.labelPx tall when zoomed out, as anchors.
+    const nodeSizes = new Map(); // id → model size last applied
     const applyZoomSizing = () => {
       if (cy.destroyed()) return;
       const zoom = cy.zoom();
@@ -1138,13 +1139,19 @@ export default function GraphView({
       const targetSize = Math.max(50, 80 / z);
       const narrow = cy.width() < OVERVIEW.narrowPx;
       const minModel = (narrow ? OVERVIEW.minNodePxPhone : OVERVIEW.minNodePx) / zoom;
+      // Only nodes whose size changes (none while zoomed in past ~1.6), one style call per distinct size
+      const bySize = new Map();
+      cy.nodes().forEach(node => {
+        const base = node.data('size');
+        // Cap at 8× to prevent runaway overlap at extreme zoom-out, then the on-screen minimum
+        const size = Math.max(minModel, Math.min(base * 8, Math.max(base, targetSize * (base / 50))));
+        if (nodeSizes.get(node.id()) === size) return;
+        nodeSizes.set(node.id(), size);
+        if (!bySize.has(size)) bySize.set(size, []);
+        bySize.get(size).push(node);
+      });
       cy.batch(() => {
-        cy.nodes().forEach(node => {
-          const base = node.data('size');
-          // Cap at 8× to prevent runaway overlap at extreme zoom-out, then the on-screen minimum
-          const size = Math.max(minModel, Math.min(base * 8, Math.max(base, targetSize * (base / 50))));
-          node.style({ width: size, height: size });
-        });
+        bySize.forEach((nodes, size) => cy.collection(nodes).style({ width: size, height: size }));
         // anchors, plus the selected artist and its neighbours (label-focus)
         sizeAnchorLabels(cy.nodes('[?isLegend], [?isHub], .label-focus'));
       });
