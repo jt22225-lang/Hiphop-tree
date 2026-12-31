@@ -284,16 +284,18 @@ export default function GraphView({
     const cy = cyInstance.current;
     if (!cy || activeYear == null) return;
 
+    // Only the lines whose state changes, in one batch: a slider step usually changes a few dozen of ~1,400
+    const toFade = [], toShow = [];
     cy.edges().forEach(edge => {
       const year = edge.data('year');
       if (!year) return;
-      if (year <= activeYear) {
-        edge.removeClass('year-faded');
-        edge.addClass('year-active');
-      } else {
-        edge.removeClass('year-active');
-        edge.addClass('year-faded');
-      }
+      const fade = year > activeYear;
+      if (fade !== edge.hasClass('year-faded')) (fade ? toFade : toShow).push(edge);
+    });
+    if (!toFade.length && !toShow.length) return;
+    cy.batch(() => {
+      cy.collection(toFade).addClass('year-faded');
+      cy.collection(toShow).removeClass('year-faded');
     });
   }, [activeYear]);
 
@@ -474,7 +476,7 @@ export default function GraphView({
           audioMeta:     r.audio_metadata || null,
           hasAudio:      !!(r.audio_metadata?.preview_url_us || r.audio_metadata?.preview_url_gb),
         },
-        classes: withinYear ? 'year-active' : 'year-faded',
+        classes: withinYear ? '' : 'year-faded',
       });
     });
 
