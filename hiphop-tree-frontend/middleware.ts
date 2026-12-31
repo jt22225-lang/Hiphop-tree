@@ -14,7 +14,15 @@
 // middleware invocations).
 // Continue to the deployment's files: the same response @vercel/functions' next() returns (an empty
 // 200 with x-middleware-next: 1), inlined so the gate adds no dependency
-const next = () => new Response(null, { headers: { 'x-middleware-next': '1' } });
+// Files under /static/ have a content hash in their name, so a visitor's own browser may keep them (30 days,
+// as long as a sign-in) instead of re-checking each one on every visit. "private": no shared cache keeps them.
+// Refusals below never get this: they stay no-store.
+const next = (pathname: string) => new Response(null, {
+  headers: {
+    'x-middleware-next': '1',
+    ...(pathname.startsWith('/static/') ? { 'Cache-Control': 'private, max-age=2592000, immutable' } : {}),
+  },
+});
 
 export const config = {
   matcher: ['/((?!favicon\\.svg|favicon-16x16\\.png|favicon-32x32\\.png|apple-touch-icon\\.png).*)'],
@@ -102,9 +110,8 @@ function gatePage(nextPath: string, wrong: boolean, status: number): Response {
 
 export default async function middleware(request: Request) {
   const password = process.env.SITE_PASSWORD;
-  if (!password) return next();
-
   const url = new URL(request.url);
+  if (!password) return next(url.pathname);
 
   if (url.pathname === GATE_PATH) {
     if (request.method !== 'POST') return Response.redirect(new URL('/', url), 303);
@@ -131,7 +138,7 @@ export default async function middleware(request: Request) {
     return gatePage(nextPath, true, 401);
   }
 
-  if (await hasAccess(request, password)) return next();
+  if (await hasAccess(request, password)) return next(url.pathname);
 
   const wantsPage = request.method === 'GET' && (request.headers.get('accept') || '').includes('text/html');
   if (!wantsPage) {
