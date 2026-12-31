@@ -1,6 +1,5 @@
 import React, { useState, useEffect, useRef, useCallback, useMemo, Suspense, lazy } from 'react';
 import axios from 'axios';
-import GraphView from './GraphView';
 import Sidebar from './Sidebar';
 import SearchBar from './SearchBar';
 import HistorySlider from './HistorySlider';
@@ -23,6 +22,19 @@ import './App.css';
 
 // Lazy-load GameModeManager (~245 lines) only when needed
 const GameModeManager = lazy(() => import('./GameModeManager'));
+
+// The map (Cytoscape, the stylesheet, the shipped layout) is most of the JavaScript and isn't needed on the
+// landing page: it downloads once that page has painted, so it is normally ready before Enter is clicked.
+let graphViewPromise = null;
+const loadGraphView = () => {
+  if (!graphViewPromise) {
+    graphViewPromise = import('./GraphView')
+      .catch(() => new Promise(r => setTimeout(r, 1000)).then(() => import('./GraphView'))) // one retry
+      .then(m => m.default);
+    graphViewPromise.catch(() => { graphViewPromise = null; });
+  }
+  return graphViewPromise;
+};
 
 // Graph cache version: bump it whenever graph.json changes. It invalidates the localStorage graph
 // cache (check and store below) and the saved node positions in GraphView.
@@ -81,9 +93,22 @@ export default function App() {
   const [hasEntered, setHasEntered]             = useState(false);
   const [overlayDone, setOverlayDone]           = useState(false);
   const imagesRequestedRef                      = useRef(false);
+  const [GraphView, setGraphView]               = useState(null); // the component, once its chunk is here
 
   // ── Game Mode state ───────────────────────────────────────────
   const [gameActive, setGameActive] = useState(false);
+
+  // ── Map code: fetched after the landing page has painted, or at once if Enter comes first ──
+  useEffect(() => {
+    let cancelled = false;
+    const load = () => loadGraphView()
+      .then(View => { if (!cancelled) setGraphView(() => View); })
+      .catch(() => { if (!cancelled && hasEntered) setError('Could not load the map. Check your connection and refresh.'); });
+    if (hasEntered) { load(); return () => { cancelled = true; }; }
+    // Two frames: the first runs before the landing page's first paint, the second after it
+    let raf = requestAnimationFrame(() => { raf = requestAnimationFrame(load); });
+    return () => { cancelled = true; cancelAnimationFrame(raf); };
+  }, [hasEntered]);
 
   // ── Deep Cut detection (memoized — only recalculates when graphData loads) ──
   const deepCutIds = useMemo(() => flagDeepCuts(graphData, LEGEND_IDS), [graphData]);
@@ -405,7 +430,7 @@ export default function App() {
       </header>
 
       <main className="main">
-        {graphData && hasEntered && (
+        {graphData && hasEntered && GraphView && (
         <GraphView
           data={graphData}
           layoutVersion={GRAPH_CACHE_VERSION}
