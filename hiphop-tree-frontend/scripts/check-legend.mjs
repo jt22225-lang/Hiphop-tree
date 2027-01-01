@@ -84,6 +84,9 @@ for (const [sel, want] of [['.faded', S.STATE_OPACITY.faded], ['.hover-faded', S
   expect(sel, 'opacity', want, `state '${sel}'`);
   if (idx(sel) < kindsEnd) fail(`state '${sel}' comes before the edge rules, so lines would never fade`);
 }
+for (const sel of ['.collective-glow', 'node[?isLegend].collective-glow', 'edge.collective-glow']) {
+  if (idx(sel) < Math.max(idx('.faded'), idx('node.faded'))) fail(`'${sel}' comes before '.faded', so a crew spotlight would only light the open artist's connections`);
+}
 if (idx('edge.year-faded') !== sheet.length - 1) fail('the timeline ghost must be the last rule');
 
 // ── Eras in the data ──

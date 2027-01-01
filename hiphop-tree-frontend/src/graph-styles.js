@@ -250,8 +250,11 @@ export function cyStylesheet() {
       'border-width': k.selected.ringWidth, 'border-color': k.selected.ring, 'border-opacity': 1, 'border-style': 'solid',
     } },
 
-    // ── 3. States: highlights first, fades after ──
+    // ── 3. States: each highlight before the fade that has to beat it ──
     { selector: '.highlighted', style: { 'opacity': 1, 'transition-property': 'opacity', 'transition-duration': '0.25s' } },
+    { selector: '.faded', style: fade(STATE_OPACITY.faded, '0.25s') },
+    ...(OVERLAY.quietWhenFaded ? [{ selector: 'node.faded', style: { 'overlay-opacity': 0 } }] : []),
+    // Crew spotlight after .faded: the whole crew lights up, not just the members connected to the open artist
     { selector: '.collective-glow', style: {
       'opacity': 1, 'overlay-opacity': STATE_OPACITY.collectiveGlow, 'overlay-color': COLLECTIVE_GLOW_COLOR,
       'overlay-padding': 6, 'transition-property': 'opacity overlay-opacity', 'transition-duration': '0.35s',
@@ -259,7 +262,6 @@ export function cyStylesheet() {
     } },
     { selector: 'node[?isLegend].collective-glow', style: { 'overlay-color': LEGEND_GOLD, 'overlay-opacity': 0.25, 'overlay-padding': 8 } },
     { selector: 'edge.collective-glow', style: { 'opacity': STATE_OPACITY.collectiveEdge, 'overlay-opacity': 0 } },
-    { selector: '.faded', style: fade(STATE_OPACITY.faded, '0.25s') },
     { selector: '.collective-dim', style: fade(STATE_OPACITY.collectiveDim, '0.35s', 'ease-out') },
     { selector: '.hover-highlighted', style: { 'opacity': 1, 'transition-property': 'opacity', 'transition-duration': '0.18s', 'transition-timing-function': 'ease-out' } },
     { selector: '.hover-faded', style: fade(STATE_OPACITY.hoverFaded, '0.18s', 'ease-out') },
@@ -268,7 +270,7 @@ export function cyStylesheet() {
     { selector: 'edge.faded, edge.highlighted, edge.collective-dim, edge.collective-glow, edge.hover-faded, edge.hover-highlighted',
       style: { 'transition-duration': '0s' } },
 
-    ...(OVERLAY.quietWhenFaded ? [{ selector: 'node.faded, node.hover-faded, node.collective-dim', style: { 'overlay-opacity': 0 } }] : []),
+    ...(OVERLAY.quietWhenFaded ? [{ selector: 'node.hover-faded, node.collective-dim', style: { 'overlay-opacity': 0 } }] : []),
 
     // Label collisions (LABELS): the selected artist and its neighbours are readable at any zoom; a label that
     // lost to a higher-priority one is not drawn; a drawn label's node sits above the rest
