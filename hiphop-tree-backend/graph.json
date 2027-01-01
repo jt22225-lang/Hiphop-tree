@@ -6462,7 +6462,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/b7/24/6fb724f8-ed43-d85b-5a8d-a384801cdf97/mzaf_711589637216351513.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/b7/24/6fb724f8-ed43-d85b-5a8d-a384801cdf97/mzaf_711589637216351513.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/f5/07/18f5070d-b5dc-796c-bce4-42badb41a762/00602527812526.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kanye_West"
+      ]
     },
     {
       "id": "rel_002",
@@ -6481,7 +6484,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/89/26/3a8926b5-e066-2180-50e9-a6714939e021/mzaf_165711051484156526.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/89/26/3a8926b5-e066-2180-50e9-a6714939e021/mzaf_165711051484156526.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/a3/04/2b/a3042b27-59a9-06d4-995b-8d542a6401ce/00602527609003.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._Dre"
+      ]
     },
     {
       "id": "rel_003",
@@ -6500,7 +6506,10 @@
         "release_year": 1999,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/27/6b/4c/276b4c69-99cb-6209-2fd8-3edd17ccfd06/00602517641228.rgb.jpg/100x100bb.jpg",
         "preview_not_available": true
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Snoop_Dogg"
+      ]
     },
     {
       "id": "rel_004",
@@ -6515,7 +6524,10 @@
       "audio_metadata": {
         "preview_not_available": true,
         "reason": "iTunes search (US & GB storefronts) returned no results with artist match"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Daz_Dillinger"
+      ]
     },
     {
       "id": "rel_005",
@@ -6534,7 +6546,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/e9/6e/21/e96e21c7-3160-2896-ab10-8bf75bf2cbec/mzaf_11694417274233418108.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/27/90/e3/2790e3a9-e59f-f29c-2120-c05fdaa962c0/mzaf_4100723799671175546.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6e/56/af/6e56af83-bdff-56c2-7c6a-b30cd0d356ce/06UMGIM08757.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._Dre"
+      ]
     },
     {
       "id": "rel_006",
@@ -6552,7 +6567,10 @@
         "release_year": 2003,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/6e/56/af/6e56af83-bdff-56c2-7c6a-b30cd0d356ce/06UMGIM08757.rgb.jpg/100x100bb.jpg",
         "preview_not_available": true
-      }
+      },
+      "sources": [
+        "https://genius.com/50-cent-patiently-waiting-lyrics"
+      ]
     },
     {
       "id": "rel_007",
@@ -6569,7 +6587,10 @@
         "isrc": "USUM70614253",
         "preview_url_us": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/11/88/3f/11883f9f-99b2-67a8-1185-5788b1e98651/07UMGIM00390.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nas"
+      ]
     },
     {
       "id": "rel_008",
@@ -6589,7 +6610,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/e7/83/f7e78318-65d9-7b8e-cbeb-f2e5ab80076c/mzaf_2797028050074940036.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/88/bb/c6/88bbc6a4-7eed-9878-0f4d-c1425de88215/mzaf_8015177892513208474.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/6c/dc/f96cdc5c-09fe-06b6-4629-be4afeb71cca/08UMGIM15512.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lil_Wayne"
+      ]
     },
     {
       "id": "rel_009",
@@ -6608,7 +6632,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/60/b6/2c60b636-2f26-31a2-24e5-1ab82ac3aaad/mzaf_7371901549338521811.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/60/b6/2c60b636-2f26-31a2-24e5-1ab82ac3aaad/mzaf_7371901549338521811.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/21/69/f7/2169f7b5-ae60-4bb8-2329-49c8f1f5f24b/18UMGIM63096.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lil_Wayne"
+      ]
     },
     {
       "id": "rel_010",
@@ -6619,7 +6646,10 @@
       "strength": 0.75,
       "verified": true,
       "year": 2016,
-      "label": "Ultralight Beam (2016)"
+      "label": "Ultralight Beam (2016)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chance_the_Rapper"
+      ]
     },
     {
       "id": "rel_011",
@@ -6638,7 +6668,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/29/b0/3129b0d6-af58-2f9c-6a33-5812396f503d/mzaf_3216790390528605090.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/29/b0/3129b0d6-af58-2f9c-6a33-5812396f503d/mzaf_3216790390528605090.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/1b/ad/381bad1d-0eaf-9c63-a204-f633d505b83a/828766642957.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Method_Man"
+      ]
     },
     {
       "id": "rel_012",
@@ -6657,7 +6690,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/ad/a1/faada15c-d170-1372-1e2a-37524c0d1ede/mzaf_4710872961914196685.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/ad/a1/faada15c-d170-1372-1e2a-37524c0d1ede/mzaf_4710872961914196685.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/13/f6/27/13f62737-00fa-e459-5306-961cbbdfe685/00602547742261.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wu-Tang_Clan"
+      ]
     },
     {
       "id": "rel_013",
@@ -6668,7 +6704,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2009,
-      "label": "Signed to Roc Nation (2009)"
+      "label": "Signed to Roc Nation (2009)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/J._Cole"
+      ]
     },
     {
       "id": "rel_014",
@@ -6679,7 +6718,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 2024,
-      "label": "Cousins (2024)"
+      "label": "Cousins (2024)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Forbidden_Fruit_(J._Cole_song)"
+      ]
     },
     {
       "id": "rel_015",
@@ -6698,7 +6740,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/0f/47/dd0f4778-50bb-3e3f-dcea-5866600eba40/mzaf_15801848187432565404.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/0f/47/dd0f4778-50bb-3e3f-dcea-5866600eba40/mzaf_15801848187432565404.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f8/6a/3d/f86a3db0-d518-cd49-c0c9-25e767ae0a6d/075679456861.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Notorious_B.I.G."
+      ]
     },
     {
       "id": "rel_016",
@@ -6717,7 +6762,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/51/00/a65100df-2dcd-63c6-0441-c9ff8baece78/mzaf_16225943245287122993.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/51/00/a65100df-2dcd-63c6-0441-c9ff8baece78/mzaf_16225943245287122993.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/94/ee/9394eefa-0449-b19f-1d9e-b4d0e9c67910/603497899364.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Notorious_B.I.G."
+      ]
     },
     {
       "id": "rel_017",
@@ -6736,7 +6784,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/d1/fb/d2d1fb87-b95f-2383-a291-4c4f2fb7ec64/mzaf_13078317604001177329.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/d1/fb/d2d1fb87-b95f-2383-a291-4c4f2fb7ec64/mzaf_13078317604001177329.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d0/9d/c8/d09dc822-43c6-b392-7980-ab492aa9a257/dj.bywycbiu.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://genius.com/The-notorious-big-i-really-want-to-show-you-lyrics"
+      ]
     },
     {
       "id": "rel_018",
@@ -6755,7 +6806,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/e5/83/99e583c1-dfec-9bbe-c753-2f52e947deb6/mzaf_1898570210826476539.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/e5/83/99e583c1-dfec-9bbe-c753-2f52e947deb6/mzaf_1898570210826476539.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4c/b1/32/4cb13290-7d01-1949-57e9-a8a1874e60a2/19UMGIM79184.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._Dre"
+      ]
     },
     {
       "id": "rel_019",
@@ -6774,7 +6828,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/31/8e/34318e9b-e6a6-7740-75fb-2d5e3af5e2f5/mzaf_9333666701043317917.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/a3/19/b4a31958-0323-07de-dedc-38d321ee0f88/15UMGIM66228.rgb.jpg/100x100bb.jpg",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/31/8e/34318e9b-e6a6-7740-75fb-2d5e3af5e2f5/mzaf_9333666701043317917.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._Dre"
+      ]
     },
     {
       "id": "rel_020",
@@ -6793,7 +6850,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/e5/83/99e583c1-dfec-9bbe-c753-2f52e947deb6/mzaf_1898570210826476539.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/e5/83/99e583c1-dfec-9bbe-c753-2f52e947deb6/mzaf_1898570210826476539.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/4c/b1/32/4cb13290-7d01-1949-57e9-a8a1874e60a2/19UMGIM79184.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ice_Cube"
+      ]
     },
     {
       "id": "rel_021",
@@ -6812,7 +6872,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/ad/a1/faada15c-d170-1372-1e2a-37524c0d1ede/mzaf_4710872961914196685.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/ad/a1/faada15c-d170-1372-1e2a-37524c0d1ede/mzaf_4710872961914196685.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/13/f6/27/13f62737-00fa-e459-5306-961cbbdfe685/00602547742261.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ghostface_Killah"
+      ]
     },
     {
       "id": "rel_022",
@@ -6831,7 +6894,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/87/24/e2872498-edc6-c9a0-6a50-bcd95278d889/mzaf_715280170907054167.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/87/24/e2872498-edc6-c9a0-6a50-bcd95278d889/mzaf_715280170907054167.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/13/f6/27/13f62737-00fa-e459-5306-961cbbdfe685/00602547742261.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/GZA"
+      ]
     },
     {
       "id": "rel_023",
@@ -6891,7 +6957,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/7f/b5/ba7fb5d2-fde1-aaa7-d617-da93a61e1304/mzaf_10195334753647605275.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ba/7f/b5/ba7fb5d2-fde1-aaa7-d617-da93a61e1304/mzaf_10195334753647605275.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c7/f4/6d/c7f46dbd-bc8d-7a7a-cf66-4b96dc59e105/888880316592.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Big_Pun"
+      ]
     },
     {
       "id": "rel_027",
@@ -6902,7 +6971,10 @@
       "strength": 0.65,
       "verified": true,
       "year": 2000,
-      "label": "New York collabs"
+      "label": "New York collabs",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Raekwon"
+      ]
     },
     {
       "id": "rel_028",
@@ -6921,7 +6993,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/2e/bb/c32ebbd5-9ed4-659e-161f-41e79ce1a0ad/mzaf_17099620641848520890.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/2e/bb/c32ebbd5-9ed4-659e-161f-41e79ce1a0ad/mzaf_17099620641848520890.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4d/75/2d/4d752db1-022d-f65d-40a1-a2390f01427a/13UAEIM26465.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pusha_T"
+      ]
     },
     {
       "id": "rel_029",
@@ -6940,7 +7015,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/75/16/0375161a-e11e-ddc0-a060-68d454c2e78e/mzaf_11757634949460002590.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/75/16/0375161a-e11e-ddc0-a060-68d454c2e78e/mzaf_11757634949460002590.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/13/7b/62137b3f-7722-59f5-2ee1-b5aff9426869/21UMGIM64738.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kid_Cudi"
+      ]
     },
     {
       "id": "rel_030",
@@ -6959,7 +7037,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/05/56/4e05564c-8eba-953a-f62e-c15c5ea9e810/mzaf_3870953683508129012.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/05/56/4e05564c-8eba-953a-f62e-c15c5ea9e810/mzaf_3870953683508129012.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/fb/89/da/fb89da0d-1920-2cef-a965-8421d11e28cc/00602537164431.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Big_Sean"
+      ]
     },
     {
       "id": "rel_031",
@@ -6978,7 +7059,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/5d/36/7e5d3620-42b6-588d-88e7-54ff0b64d63f/mzaf_6486326530735699574.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/5d/36/7e5d3620-42b6-588d-88e7-54ff0b64d63f/mzaf_6486326530735699574.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a3/2d/1d/a32d1d4f-b47a-fa0c-12af-5e85c4f4905a/00008811238025.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Be_(Common_album)"
+      ]
     },
     {
       "id": "rel_032",
@@ -6989,7 +7073,10 @@
       "strength": 0.75,
       "verified": true,
       "year": 2013,
-      "label": "Chicago connection"
+      "label": "Chicago connection",
+      "sources": [
+        "https://genius.com/G-herbo-fight-or-flight-remix-lyrics"
+      ]
     },
     {
       "id": "rel_033",
@@ -7000,7 +7087,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 2010,
-      "label": "TDE labelmates"
+      "label": "TDE labelmates",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Schoolboy_Q"
+      ]
     },
     {
       "id": "rel_034",
@@ -7011,7 +7101,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 2010,
-      "label": "TDE labelmates"
+      "label": "TDE labelmates",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jay_Rock"
+      ]
     },
     {
       "id": "rel_035",
@@ -7022,7 +7115,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 2010,
-      "label": "TDE labelmates"
+      "label": "TDE labelmates",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jay_Rock"
+      ]
     },
     {
       "id": "rel_036",
@@ -7041,7 +7137,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/8c/de/208cde33-2d04-d5f1-d275-d153d83d07a4/mzaf_8642309546241157155.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a3/35/54/a33554b6-4122-cdfd-29e8-d17897280263/dj.yiwizfgg.jpg/100x100bb.jpg",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/20/8c/de/208cde33-2d04-d5f1-d275-d153d83d07a4/mzaf_8642309546241157155.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andr%C3%A9_3000"
+      ]
     },
     {
       "id": "rel_037",
@@ -7052,7 +7151,10 @@
       "strength": 0.75,
       "verified": true,
       "year": 2006,
-      "label": "The New Atlanta"
+      "label": "The New Atlanta",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andr%C3%A9_3000"
+      ]
     },
     {
       "id": "rel_038",
@@ -7063,7 +7165,10 @@
       "strength": 0.7,
       "verified": true,
       "year": 2005,
-      "label": "Atlanta trap era"
+      "label": "Atlanta trap era",
+      "sources": [
+        "https://genius.com/Gucci-mane-plain-jane-remix-lyrics"
+      ]
     },
     {
       "id": "rel_039",
@@ -7093,7 +7198,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2015,
-      "label": "What a Time to Be Alive (2015)"
+      "label": "What a Time to Be Alive (2015)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Future_(rapper)"
+      ]
     },
     {
       "id": "rel_041",
@@ -7112,7 +7220,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/91/a1/d391a141-256f-726f-9da1-8aa4e42b3236/mzaf_17761183103753218003.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d3/91/a1/d391a141-256f-726f-9da1-8aa4e42b3236/mzaf_17761183103753218003.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e7/49/8f/e7498f65-df8f-bead-d6e3-2a8d4d642a79/886447235317.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://genius.com/Travis-scott-sicko-mode-lyrics"
+      ]
     },
     {
       "id": "rel_042",
@@ -7131,7 +7242,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/83/48/d48348bd-ebe9-2049-ab00-8a380c832b72/mzaf_10240979198882752754.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/83/48/d48348bd-ebe9-2049-ab00-8a380c832b72/mzaf_10240979198882752754.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/d1/4b/2d/d14b2df3-167c-37de-2689-8aaa4bbd64d2/20UMGIM54771.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Travis_Scott"
+      ]
     },
     {
       "id": "rel_043",
@@ -7161,7 +7275,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 2007,
-      "label": "Odd Future"
+      "label": "Odd Future",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Frank_Ocean"
+      ]
     },
     {
       "id": "rel_045",
@@ -7180,7 +7297,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/b7/24/6fb724f8-ed43-d85b-5a8d-a384801cdf97/mzaf_711589637216351513.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/b7/24/6fb724f8-ed43-d85b-5a8d-a384801cdf97/mzaf_711589637216351513.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/f5/07/18f5070d-b5dc-796c-bce4-42badb41a762/00602527812526.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Frank_Ocean"
+      ]
     },
     {
       "id": "rel_046",
@@ -7199,7 +7319,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/35/63/91356323-992c-90ec-49ad-802693658886/mzaf_94914733594351134.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/91/35/63/91356323-992c-90ec-49ad-802693658886/mzaf_94914733594351134.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e1/6e/6a/e16e6a89-3e6d-1936-1a9c-b51680bcd4c1/22UM1IM29132.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/21_Savage"
+      ]
     },
     {
       "id": "rel_047",
@@ -7210,7 +7333,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 1995,
-      "label": "Cash Money (1995)"
+      "label": "Cash Money (1995)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Birdman_(rapper)"
+      ]
     },
     {
       "id": "rel_048",
@@ -7221,7 +7347,10 @@
       "strength": 0.6,
       "verified": true,
       "year": 2001,
-      "label": "Cross-era East Coast collab"
+      "label": "Cross-era East Coast collab",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Eve_(rapper)"
+      ]
     },
     {
       "id": "rel_049",
@@ -7232,7 +7361,10 @@
       "strength": 0.65,
       "verified": true,
       "year": 2001,
-      "label": "Early 2000s collab"
+      "label": "Early 2000s collab",
+      "sources": [
+        "https://genius.com/Missy-elliott-busa-rhyme-lyrics"
+      ]
     },
     {
       "id": "rel_050",
@@ -7251,7 +7383,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/78/d5/7678d529-8ceb-cdc7-34ca-5e474994ab96/mzaf_5329189264132448986.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/78/d5/7678d529-8ceb-cdc7-34ca-5e474994ab96/mzaf_5329189264132448986.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2f/f9/ed/2ff9ed56-ab17-5083-759f-20396da42df1/21UMGIM38976.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://genius.com/Jay-z-money-cash-hoes-lyrics"
+      ]
     },
     {
       "id": "rel_051",
@@ -7270,7 +7405,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/34/01/e8340158-e637-b172-ecf5-1037ff0c83f6/mzaf_15405822683243664768.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/34/01/e8340158-e637-b172-ecf5-1037ff0c83f6/mzaf_15405822683243664768.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/5e/19/9b5e191b-9dc1-9d91-7abc-200c1063b708/06UMGIM24084.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Fix_(album)"
+      ]
     },
     {
       "id": "rel_052",
@@ -7289,7 +7427,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/c1/3e/1bc13edd-7e17-6774-bcd1-19bdfb8d13bf/mzaf_13925892445904604598.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/c1/3e/1bc13edd-7e17-6774-bcd1-19bdfb8d13bf/mzaf_13925892445904604598.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/5e/19/9b5e191b-9dc1-9d91-7abc-200c1063b708/06UMGIM24084.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Fix_(album)"
+      ]
     },
     {
       "id": "rel_053",
@@ -7327,7 +7468,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/50/67/1150672f-cfd3-9bb6-024e-d8d87a578544/mzaf_4180715405483524450.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/11/50/67/1150672f-cfd3-9bb6-024e-d8d87a578544/mzaf_4180715405483524450.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ac/ba/09/acba09ed-4054-fbb1-94d8-d7d8c88dbba8/23UMGIM42960.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://genius.com/Diddy-do-you-like-it-do-you-want-it-lyrics"
+      ]
     },
     {
       "id": "rel_055",
@@ -7346,7 +7490,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/2b/81/d52b81f5-7d4e-7dd6-a753-c2d2117dd5ce/mzaf_1149351768590173214.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/2b/81/d52b81f5-7d4e-7dd6-a753-c2d2117dd5ce/mzaf_1149351768590173214.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/05/54/44/05544410-9588-3d78-6986-c951a30ae414/886448429968.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Scotts"
+      ]
     },
     {
       "id": "rel_p01",
@@ -7357,7 +7504,10 @@
       "strength": 0.98,
       "verified": true,
       "year": 1996,
-      "label": "Nas Is Like / NY State of Mind Vol.2 (1996–1999)"
+      "label": "Nas Is Like / NY State of Mind Vol.2 (1996–1999)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/N.Y._State_of_Mind"
+      ]
     },
     {
       "id": "rel_p02",
@@ -7372,7 +7522,10 @@
       "audio_metadata": {
         "preview_not_available": true,
         "reason": "iTunes search (US & GB storefronts) returned no results with artist match"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/D%27Evils"
+      ]
     },
     {
       "id": "rel_p03",
@@ -7391,7 +7544,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/65/65/a3656539-3f80-c78c-a4bd-ae06c92549ef/mzaf_18188270277371495161.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/65/65/a3656539-3f80-c78c-a4bd-ae06c92549ef/mzaf_18188270277371495161.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d0/9d/c8/d09dc822-43c6-b392-7980-ab492aa9a257/dj.bywycbiu.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ten_Crack_Commandments"
+      ]
     },
     {
       "id": "rel_p04",
@@ -7402,7 +7558,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 1997,
-      "label": "18th Letter collab (1997)"
+      "label": "18th Letter collab (1997)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_18th_Letter"
+      ]
     },
     {
       "id": "rel_p05",
@@ -7421,7 +7580,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/a4/d0/e4a4d0e6-996a-6d93-194a-d8782be1c45a/mzaf_10770699917690826751.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/a4/d0/e4a4d0e6-996a-6d93-194a-d8782be1c45a/mzaf_10770699917690826751.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/e1/aa/26/mzi.qolurjig.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://genius.com/Busta-rhymes-true-indeed-lyrics"
+      ]
     },
     {
       "id": "rel_p06",
@@ -7440,7 +7602,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/c1/3e/1bc13edd-7e17-6774-bcd1-19bdfb8d13bf/mzaf_13925892445904604598.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/c1/3e/1bc13edd-7e17-6774-bcd1-19bdfb8d13bf/mzaf_13925892445904604598.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/9b/5e/19/9b5e191b-9dc1-9d91-7abc-200c1063b708/06UMGIM24084.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://genius.com/Gang-starr-betrayal-lyrics"
+      ]
     },
     {
       "id": "rel_p07",
@@ -7451,7 +7616,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 2009,
-      "label": "Relapse production (2009)"
+      "label": "Relapse production (2009)",
+      "sources": [
+        "https://genius.com/The-alchemist-chemical-warfare-lyrics"
+      ]
     },
     {
       "id": "rel_p08",
@@ -7462,7 +7630,10 @@
       "strength": 0.87,
       "verified": true,
       "year": 2002,
-      "label": "Street Miracle / Bravehearts (2002–2006)"
+      "label": "Street Miracle / Bravehearts (2002–2006)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/God%27s_Son_(album)"
+      ]
     },
     {
       "id": "rel_p09",
@@ -7473,7 +7644,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2012,
-      "label": "Various TDE sessions (2012+)"
+      "label": "Various TDE sessions (2012+)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Alchemist_(musician)"
+      ]
     },
     {
       "id": "rel_p10",
@@ -7492,7 +7666,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/74/2c/24742c4b-8e8c-4bb8-776c-499c0ed388dd/mzaf_14205675927475255016.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/74/2c/24742c4b-8e8c-4bb8-776c-499c0ed388dd/mzaf_14205675927475255016.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/81/ef/dd/81efddef-ecb3-bb5b-f82b-10cf0587002a/18UMGIM27193.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://genius.com/The-alchemist-lose-your-life-lyrics"
+      ]
     },
     {
       "id": "rel_p11",
@@ -7511,7 +7688,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/03/9f/41039fb8-9d01-5b62-73b9-a0068476f303/mzaf_15783193895668566535.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/41/03/9f/41039fb8-9d01-5b62-73b9-a0068476f303/mzaf_15783193895668566535.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/0a/7f/3c0a7f81-1cfd-197c-d6c6-ea15c9bba67b/199800885754.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Like_Water_for_Chocolate_(album)"
+      ]
     },
     {
       "id": "rel_p12",
@@ -7530,7 +7710,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/a0/f6/75a0f60f-9715-f6f5-22d6-77d567ede8ba/mzaf_9370783818645919740.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/a0/f6/75a0f60f-9715-f6f5-22d6-77d567ede8ba/mzaf_9370783818645919740.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/92/e4/17/92e417cf-7f38-bad3-3d70-573a06d62290/081227985332.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/J_Dilla"
+      ]
     },
     {
       "id": "rel_p13",
@@ -7579,7 +7762,10 @@
       "strength": 1,
       "verified": true,
       "year": 2004,
-      "label": "Madvillainy (2004) — stone-cold classic"
+      "label": "Madvillainy (2004) — stone-cold classic",
+      "sources": [
+        "https://en.wikipedia.org/wiki/MF_Doom"
+      ]
     },
     {
       "id": "rel_p16",
@@ -7590,7 +7776,10 @@
       "strength": 0.72,
       "verified": true,
       "year": 2007,
-      "label": "Go! (2007) / Crack Music loop inspiration"
+      "label": "Go! (2007) / Crack Music loop inspiration",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Madlib"
+      ]
     },
     {
       "id": "rel_p17",
@@ -7609,7 +7798,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/69/4c/13694c8f-680f-1950-e946-9e69ddb0b311/mzaf_15082944658274488692.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/69/4c/13694c8f-680f-1950-e946-9e69ddb0b311/mzaf_15082944658274488692.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/14/f8/bb/14f8bbb2-5811-bcac-4d64-3aa1a63736d3/886444198646_Cover.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://genius.com/Freddie-gibbs-and-madlib-broken-lyrics"
+      ]
     },
     {
       "id": "rel_p18",
@@ -7628,7 +7820,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/ff/32/54ff32e9-9e69-c323-e7f3-2d2654ee330f/mzaf_13304978120101869304.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/ff/32/54ff32e9-9e69-c323-e7f3-2d2654ee330f/mzaf_13304978120101869304.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/bf/bf/39/bfbf3957-7160-7fe2-c0dc-56efd33b1d1c/00602527460437.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Excuse_Me_Miss"
+      ]
     },
     {
       "id": "rel_p19",
@@ -7647,7 +7842,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/7a/e2/757ae248-f875-3c7b-9e41-67a7b26eb237/mzaf_16681351010065535979.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/75/7a/e2/757ae248-f875-3c7b-9e41-67a7b26eb237/mzaf_16681351010065535979.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a3/75/27/a3752707-e88a-cf93-423f-c6134156962a/00075021034518.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pharrell_Williams"
+      ]
     },
     {
       "id": "rel_p20",
@@ -7666,7 +7864,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/30/16/4c3016d7-de1f-93c9-3625-9cf3e5c6e2fa/mzaf_11575984643941760415.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/30/16/4c3016d7-de1f-93c9-3625-9cf3e5c6e2fa/mzaf_11575984643941760415.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6c/1a/9d/6c1a9ddf-7443-1011-16cb-ba45bc8a1bb8/12UMGIM58931.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://genius.com/Ariana-grande-the-light-is-coming-lyrics"
+      ]
     },
     {
       "id": "rel_p21",
@@ -7685,7 +7886,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/61/dd/4c/61dd4c00-bd96-ce11-a4f6-ea57ede017be/mzaf_6098553357341854387.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/61/dd/4c/61dd4c00-bd96-ce11-a4f6-ea57ede017be/mzaf_6098553357341854387.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/90/3e/de/903ede38-9c25-ecb5-adb4-97a7c4cf57d7/00602547410986.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Grindin%27"
+      ]
     },
     {
       "id": "rel_p22",
@@ -7704,7 +7908,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/27/4e/3b274eab-c2de-84c5-a68d-4f78f3269bac/mzaf_16117050990489545534.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/27/4e/3b274eab-c2de-84c5-a68d-4f78f3269bac/mzaf_16117050990489545534.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/a6/91/b5a69171-5232-3d5b-9c15-8963802f83dd/15UMGIM15814.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Alright_(Kendrick_Lamar_song)"
+      ]
     },
     {
       "id": "rel_p23",
@@ -7723,7 +7930,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/95/fc/0d95fc4b-12e3-324b-43f0-54cc102c7f7c/mzaf_3268114426690019500.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/95/fc/0d95fc4b-12e3-324b-43f0-54cc102c7f7c/mzaf_3268114426690019500.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/6a/57/d16a5739-b613-4a65-ed17-a5b644a0a857/a546dde6-167e-43f5-82c1-0709550b82eb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_World_Is_Yours_(Nas_song)"
+      ]
     },
     {
       "id": "rel_p24",
@@ -7734,7 +7944,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 1998,
-      "label": "Capital Punishment production (1998)"
+      "label": "Capital Punishment production (1998)",
+      "sources": [
+        "https://genius.com/Pete-rock-verbal-murder-2-lyrics"
+      ]
     },
     {
       "id": "rel_p25",
@@ -7745,7 +7958,10 @@
       "strength": 0.75,
       "verified": true,
       "year": 1997,
-      "label": "8th Wonder tribute collab (1997)"
+      "label": "8th Wonder tribute collab (1997)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_18th_Letter"
+      ]
     },
     {
       "id": "rel_p26",
@@ -7767,7 +7983,10 @@
       "strength": 1,
       "verified": true,
       "year": 2012,
-      "label": "GKMC / TPAB / DAMN. / Mr. Morale — 4 classic albums"
+      "label": "GKMC / TPAB / DAMN. / Mr. Morale — 4 classic albums",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sounwave"
+      ]
     },
     {
       "id": "rel_p28",
@@ -7786,7 +8005,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/df/cb/16dfcbda-02e6-1b95-449c-6587ebd2f649/mzaf_11454373616102553202.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/df/cb/16dfcbda-02e6-1b95-449c-6587ebd2f649/mzaf_11454373616102553202.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ee/32/da/ee32da78-b3cd-b230-6308-13b97ec80f38/14UMGIM01054.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sounwave"
+      ]
     },
     {
       "id": "rel_p29",
@@ -7797,7 +8019,10 @@
       "strength": 0.75,
       "verified": true,
       "year": 2012,
-      "label": "TDE catalog production (2012–2018)"
+      "label": "TDE catalog production (2012–2018)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Redemption_(Jay_Rock_album)"
+      ]
     },
     {
       "id": "rel_p30",
@@ -7808,7 +8033,10 @@
       "strength": 0.72,
       "verified": true,
       "year": 2014,
-      "label": "These Days... production (2014)"
+      "label": "These Days... production (2014)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/These_Days..."
+      ]
     },
     {
       "id": "rel_p31",
@@ -7830,7 +8058,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2013,
-      "label": "Earl's Doris/I Don't Like Shit era directly indebted to DOOM"
+      "label": "Earl's Doris/I Don't Like Shit era directly indebted to DOOM",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Earl_Sweatshirt"
+      ]
     },
     {
       "id": "rel_p33",
@@ -7841,7 +8072,10 @@
       "strength": 1,
       "verified": true,
       "year": 2004,
-      "label": "Madvillainy (2004) — both architect and MC"
+      "label": "Madvillainy (2004) — both architect and MC",
+      "sources": [
+        "https://en.wikipedia.org/wiki/MF_Doom"
+      ]
     },
     {
       "id": "rel_wu01",
@@ -7852,7 +8086,10 @@
       "strength": 1,
       "verified": true,
       "year": 1993,
-      "label": "Wu-Tang Clan core member"
+      "label": "Wu-Tang Clan core member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wu-Tang_Clan"
+      ]
     },
     {
       "id": "rel_wu02",
@@ -7863,7 +8100,10 @@
       "strength": 1,
       "verified": true,
       "year": 1993,
-      "label": "Wu-Tang Clan core member"
+      "label": "Wu-Tang Clan core member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wu-Tang_Clan"
+      ]
     },
     {
       "id": "rel_wu03",
@@ -7874,7 +8114,10 @@
       "strength": 1,
       "verified": true,
       "year": 1993,
-      "label": "Wu-Tang Clan core member"
+      "label": "Wu-Tang Clan core member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wu-Tang_Clan"
+      ]
     },
     {
       "id": "rel_wu04",
@@ -7893,7 +8136,10 @@
         "release_year": 1995,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/13/f6/27/13f62737-00fa-e459-5306-961cbbdfe685/00602547742261.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/87/24/e2872498-edc6-c9a0-6a50-bcd95278d889/mzaf_715280170907054167.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/GZA"
+      ]
     },
     {
       "id": "rel_wu05",
@@ -7912,7 +8158,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ac/ad/fb/acadfbc9-abfd-1a27-b558-648c379d8352/mzaf_18195572400652135567.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ac/ad/fb/acadfbc9-abfd-1a27-b558-648c379d8352/mzaf_18195572400652135567.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/8e/fb/f2/8efbf20d-84d2-5b34-f617-6a026e1bacee/05099996879351.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ghostface_Killah"
+      ]
     },
     {
       "id": "rel_wu06",
@@ -7931,7 +8180,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/22/dc/ab22dc50-099c-81ac-42a4-b632228de801/mzaf_9345209772739685880.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/22/dc/ab22dc50-099c-81ac-42a4-b632228de801/mzaf_9345209772739685880.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/94/ff/67/mzi.scnoolpm.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ol%27_Dirty_Bastard"
+      ]
     },
     {
       "id": "rel_wu07",
@@ -7950,7 +8202,10 @@
         "release_year": 1993,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/58/b1/7c58b153-2525-d47f-ab7a-9c9fe6882826/888880400017.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/09/f7/8109f761-a9ca-8122-926c-e7cbfd93b1ea/mzaf_17539259684975605650.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Raekwon"
+      ]
     },
     {
       "id": "rel_wu08",
@@ -7969,7 +8224,10 @@
         "release_year": 1996,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/b3/33/35/b3333507-1a24-fbd7-f722-3b3037fa7fa0/603497895779.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/0d/36/10/0d361003-570d-eaf1-ce9e-0e6a2a5cefca/mzaf_8562448504775460790.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Inspectah_Deck"
+      ]
     },
     {
       "id": "rel_mb01",
@@ -7980,7 +8238,10 @@
       "strength": 1,
       "verified": true,
       "year": 1993,
-      "label": "Mobb Deep co-founders"
+      "label": "Mobb Deep co-founders",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Havoc_(musician)"
+      ]
     },
     {
       "id": "rel_mb02",
@@ -7991,7 +8252,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 1995,
-      "label": "NY State of Mind / The Infamous era"
+      "label": "NY State of Mind / The Infamous era",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hell_on_Earth_(Mobb_Deep_album)"
+      ]
     },
     {
       "id": "rel_mb03",
@@ -8002,7 +8266,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 1996,
-      "label": "New York Mafioso era"
+      "label": "New York Mafioso era",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Infamous"
+      ]
     },
     {
       "id": "rel_mb04",
@@ -8013,7 +8280,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2002,
-      "label": "Hell on Earth era / ALC sessions"
+      "label": "Hell on Earth era / ALC sessions",
+      "sources": [
+        "https://genius.com/The-alchemist-d-block-2-qb-lyrics"
+      ]
     },
     {
       "id": "rel_mb05",
@@ -8032,7 +8302,10 @@
         "release_year": 2012,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/12/a4/01/12a40126-8531-f456-a596-264fe4261fe4/191018216887.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/c0/b2/0c/c0b20c62-14d5-d24f-e8e6-3546fe7fd4dc/mzaf_16797856909482655453.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/H.N.I.C._Pt._2"
+      ]
     },
     {
       "id": "rel_mb06",
@@ -8062,7 +8335,10 @@
         "release_year": 1994,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/eb/cc/b9ebccbc-5ba4-2cdb-5332-b065739abd9a/886444567619.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/47/bc/d147bc16-9bb7-daf3-31fa-d291650b1a1c/mzaf_12574718073845479463.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Street%27s_Disciple"
+      ]
     },
     {
       "id": "rel_qt02",
@@ -8103,7 +8379,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/19/88/d7/1988d7b6-0e6b-10f8-f6ec-06aa03b0632f/mzaf_13049472233039151269.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/19/88/d7/1988d7b6-0e6b-10f8-f6ec-06aa03b0632f/mzaf_13049472233039151269.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/b4/1d/73/b41d73fb-9198-58cc-2657-eeba1b5641dd/193483214283.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/J_Dilla"
+      ]
     },
     {
       "id": "rel_qt05",
@@ -8125,7 +8404,10 @@
       "strength": 1,
       "verified": true,
       "year": 1994,
-      "label": "The Lox co-founders"
+      "label": "The Lox co-founders",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jadakiss"
+      ]
     },
     {
       "id": "rel_lx02",
@@ -8144,7 +8426,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/73/b7/2b73b7e0-ffe9-d1d2-364f-69f6d7fddb2b/mzaf_16463767269952238325.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/73/b7/2b73b7e0-ffe9-d1d2-364f-69f6d7fddb2b/mzaf_16463767269952238325.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/10/b2/d7/10b2d725-33cc-a715-ec8c-b2671c845199/00606949301026.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jadakiss"
+      ]
     },
     {
       "id": "rel_lx03",
@@ -8163,7 +8448,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/93/59/6c/93596ca3-8d48-41c3-71d4-3a7394ddd053/mzaf_11840444989702049163.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/93/59/6c/93596ca3-8d48-41c3-71d4-3a7394ddd053/mzaf_11840444989702049163.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/a7/4d/c1/mzi.nqcjcmbw.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Styles_P"
+      ]
     },
     {
       "id": "rel_lx04",
@@ -8182,7 +8470,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/a0/1d/41a01dad-1b51-8151-866a-50e239b01d49/mzaf_16034913608556950043.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/a0/1d/41a01dad-1b51-8151-866a-50e239b01d49/mzaf_16034913608556950043.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/2c/2d/db2c2dc7-18cd-f64e-3580-52eae12bccc0/dj.izjbcsws.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Lox"
+      ]
     },
     {
       "id": "rel_lx05",
@@ -8201,7 +8492,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/a0/1d/41a01dad-1b51-8151-866a-50e239b01d49/mzaf_16034913608556950043.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/a0/1d/41a01dad-1b51-8151-866a-50e239b01d49/mzaf_16034913608556950043.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/2c/2d/db2c2dc7-18cd-f64e-3580-52eae12bccc0/dj.izjbcsws.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Lox"
+      ]
     },
     {
       "id": "rel_lx06",
@@ -8212,7 +8506,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 1999,
-      "label": "NY crossover collabs (1999)"
+      "label": "NY crossover collabs (1999)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Raekwon"
+      ]
     },
     {
       "id": "rel_lx07",
@@ -8223,7 +8520,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2004,
-      "label": "Consignment / LOX sessions with Preemo"
+      "label": "Consignment / LOX sessions with Preemo",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kiss_tha_Game_Goodbye"
+      ]
     },
     {
       "id": "rel_nw01",
@@ -8234,7 +8534,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 1987,
-      "label": "N.W.A"
+      "label": "N.W.A",
+      "sources": [
+        "https://en.wikipedia.org/wiki/N.W.A"
+      ]
     },
     {
       "id": "rel_nw02",
@@ -8253,7 +8556,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/d4/40/0ed44054-0ce0-2155-7b29-eeeccf507ad2/mzaf_11573509269681828769.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/d4/40/0ed44054-0ce0-2155-7b29-eeeccf507ad2/mzaf_11573509269681828769.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/a3/19/b4a31958-0323-07de-dedc-38d321ee0f88/15UMGIM66228.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/N.W.A"
+      ]
     },
     {
       "id": "rel_nw03",
@@ -8272,7 +8578,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/16/49/2916495c-c843-2d11-b228-f26ca3de5d11/mzaf_17649169957915128318.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/16/49/2916495c-c843-2d11-b228-f26ca3de5d11/mzaf_17649169957915128318.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7f/ef/36/7fef361c-064c-1bb3-33f6-8a0ea845e1e9/00724354206757.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/N.W.A"
+      ]
     },
     {
       "id": "rel_nw04",
@@ -8283,7 +8592,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 1986,
-      "label": "Stepbrothers — Long Beach connection"
+      "label": "Stepbrothers — Long Beach connection",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._Dre"
+      ]
     },
     {
       "id": "rel_nw05",
@@ -8302,7 +8614,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/0a/c7/cf0ac7a0-cc72-1514-9ca9-c3317984b60d/mzaf_11485836984718501586.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/0a/c7/cf0ac7a0-cc72-1514-9ca9-c3317984b60d/mzaf_11485836984718501586.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/54/96/2b/54962b01-37cd-f48d-0b04-db5655fff07b/729.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Snoop_Dogg"
+      ]
     },
     {
       "id": "rel_nw06",
@@ -8313,7 +8628,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 1992,
-      "label": "G-Funk crossover sessions (early 90s)"
+      "label": "G-Funk crossover sessions (early 90s)",
+      "sources": [
+        "https://genius.com/Dj-quik-put-it-on-me-lyrics"
+      ]
     },
     {
       "id": "rel_nw07",
@@ -8324,7 +8642,10 @@
       "strength": 0.78,
       "verified": true,
       "year": 1994,
-      "label": "West Coast label crossover sessions"
+      "label": "West Coast label crossover sessions",
+      "sources": [
+        "https://genius.com/Dj-quik-medley-for-a-v-the-pussy-medley-lyrics"
+      ]
     },
     {
       "id": "rel_nw08",
@@ -8343,7 +8664,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/77/e4/1d77e478-7e57-1fb6-c99a-fd363fc744f0/mzaf_766144678532274169.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/77/e4/1d77e478-7e57-1fb6-c99a-fd363fc744f0/mzaf_766144678532274169.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4f/b3/1d/4fb31d8e-89ee-fd31-2468-67ff2ce58b7b/196292546545.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Daz_Dillinger"
+      ]
     },
     {
       "id": "rel_nw09",
@@ -8354,7 +8678,10 @@
       "strength": 1,
       "verified": true,
       "year": 1992,
-      "label": "Tha Dogg Pound"
+      "label": "Tha Dogg Pound",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Daz_Dillinger"
+      ]
     },
     {
       "id": "rel_nw10",
@@ -8373,7 +8700,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/db/83/02db8316-f6eb-fd48-65cc-56f454e9b14d/mzaf_14373651814234914111.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/db/83/02db8316-f6eb-fd48-65cc-56f454e9b14d/mzaf_14373651814234914111.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/12/7a/86127a21-c793-e798-1154-c6f522abaa59/24UM1IM37000.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kurupt"
+      ]
     },
     {
       "id": "rel_nw11",
@@ -8384,7 +8714,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 1996,
-      "label": "All Eyez on Me / Death Row era"
+      "label": "All Eyez on Me / Death Row era",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tha_Dogg_Pound"
+      ]
     },
     {
       "id": "rel_nw12",
@@ -8395,7 +8728,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 1996,
-      "label": "All Eyez on Me / Death Row era"
+      "label": "All Eyez on Me / Death Row era",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tha_Dogg_Pound"
+      ]
     },
     {
       "id": "rel_cy01",
@@ -8406,7 +8742,10 @@
       "strength": 1,
       "verified": true,
       "year": 1988,
-      "label": "Cypress Hill co-founders"
+      "label": "Cypress Hill co-founders",
+      "sources": [
+        "https://en.wikipedia.org/wiki/DJ_Muggs"
+      ]
     },
     {
       "id": "rel_cy02",
@@ -8417,7 +8756,10 @@
       "strength": 1,
       "verified": true,
       "year": 1988,
-      "label": "Cypress Hill co-founders"
+      "label": "Cypress Hill co-founders",
+      "sources": [
+        "https://en.wikipedia.org/wiki/DJ_Muggs"
+      ]
     },
     {
       "id": "rel_cy03",
@@ -8428,7 +8770,10 @@
       "strength": 1,
       "verified": true,
       "year": 1988,
-      "label": "Cypress Hill co-founders"
+      "label": "Cypress Hill co-founders",
+      "sources": [
+        "https://en.wikipedia.org/wiki/DJ_Muggs"
+      ]
     },
     {
       "id": "rel_cy04",
@@ -8450,7 +8795,10 @@
       "strength": 0.7,
       "verified": true,
       "year": 2005,
-      "label": "GZA's Grandmasters (2005) — Muggs production"
+      "label": "GZA's Grandmasters (2005) — Muggs production",
+      "sources": [
+        "https://en.wikipedia.org/wiki/GZA"
+      ]
     },
     {
       "id": "rel_cy06",
@@ -8483,7 +8831,10 @@
       "strength": 0.7,
       "verified": true,
       "year": 1997,
-      "label": "Female rap 90s crossover collab"
+      "label": "Female rap 90s crossover collab",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lil%27_Kim"
+      ]
     },
     {
       "id": "rel_2k01",
@@ -8502,7 +8853,10 @@
         "release_year": 2018,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d3/91/9c/d3919c54-3426-07a2-91a4-b4e46b2a8d34/886447076453.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/a7/fb/f8a7fbcf-bbd7-4f7a-86d7-eb9ff5ee07d8/mzaf_10902749743917107032.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/ASAP_Rocky"
+      ]
     },
     {
       "id": "rel_2k02",
@@ -8513,7 +8867,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 2012,
-      "label": "Brooklyn/Harlem boom-bap revival crossover"
+      "label": "Brooklyn/Harlem boom-bap revival crossover",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joey_Badass"
+      ]
     },
     {
       "id": "rel_2k03",
@@ -8542,7 +8899,10 @@
         "release_year": 2012,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c4/34/7c/c4347c0a-15aa-3982-bfae-db76b070507f/886447280683.jpg/100x100bb.jpg",
         "preview_not_available": true
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Capital_Steez"
+      ]
     },
     {
       "id": "rel_2k05",
@@ -8594,7 +8954,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/d5/e8/44d5e8e0-de27-5042-2961-529e2adc68db/mzaf_5372040164425646328.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/d5/e8/44d5e8e0-de27-5042-2961-529e2adc68db/mzaf_5372040164425646328.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ed/0f/7f/ed0f7fea-4888-8b4c-15be-e99ac04effc2/797885183460_cover.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/French_Montana"
+      ]
     },
     {
       "id": "rel_2k09",
@@ -8624,7 +8987,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/2f/b1/622fb12f-5f0f-b740-beec-dfa7175e4a3e/mzaf_15199642053889513443.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/2f/b1/622fb12f-5f0f-b740-beec-dfa7175e4a3e/mzaf_15199642053889513443.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ec/75/eb/ec75ebd7-2420-7bc9-c1f2-a68461268b79/075679681638.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pop_Smoke"
+      ]
     },
     {
       "id": "rel_2k11",
@@ -8643,7 +9009,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/99/b7/2a/99b72a49-3068-5455-f39f-ac0358a9b0e0/mzaf_17560392175021991453.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bb/cd/ca/bbcdca95-a6fe-8f27-e49c-b68f50519ff0/196922454899_Cover.jpg/100x100bb.jpg",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/99/b7/2a/99b72a49-3068-5455-f39f-ac0358a9b0e0/mzaf_17560392175021991453.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dave_East"
+      ]
     },
     {
       "id": "rel_2k12",
@@ -8654,7 +9023,10 @@
       "strength": 0.78,
       "verified": true,
       "year": 2016,
-      "label": "Preemo produced for Dave East in the Harlem tradition"
+      "label": "Preemo produced for Dave East in the Harlem tradition",
+      "sources": [
+        "https://genius.com/Prhyme-era-lyrics"
+      ]
     },
     {
       "id": "rel_2k13",
@@ -8665,7 +9037,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2013,
-      "label": "Bronson's style so closely mirrored Ghostface that the two officially collaborated to address it"
+      "label": "Bronson's style so closely mirrored Ghostface that the two officially collaborated to address it",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Action_Bronson"
+      ]
     },
     {
       "id": "rel_2k14",
@@ -8676,7 +9051,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 2012,
-      "label": "Blue Chips (2012) and Rare Chandeliers (2012) — canonized boom-bap revival"
+      "label": "Blue Chips (2012) and Rare Chandeliers (2012) — canonized boom-bap revival",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rare_Chandeliers"
+      ]
     },
     {
       "id": "rel_2k15",
@@ -8695,7 +9073,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/e4/93/63e493a3-76ec-a56c-56af-b76990787de7/mzaf_16828562657110498656.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/e4/93/63e493a3-76ec-a56c-56af-b76990787de7/mzaf_16828562657110498656.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ef/3a/a7/ef3aa7ad-cd69-2bb4-ce18-6c4de937a5e3/17UM1IM64709.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/MotorSport_(song)"
+      ]
     },
     {
       "id": "rel_2w01",
@@ -8706,7 +9087,10 @@
       "strength": 0.99,
       "verified": true,
       "year": 2010,
-      "label": "Signed to Aftermath / Interscope — Dre called Kendrick the best rapper alive"
+      "label": "Signed to Aftermath / Interscope — Dre called Kendrick the best rapper alive",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kendrick_Lamar"
+      ]
     },
     {
       "id": "rel_2w02",
@@ -8725,7 +9109,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/65/57/6c655773-9b9b-9365-059b-ae763e037e19/mzaf_17464983215406251827.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/36/ec/85/mzi.kiolrhde.tif/100x100bb.jpg",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/65/57/6c655773-9b9b-9365-059b-ae763e037e19/mzaf_17464983215406251827.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://genius.com/Dr-dre-nipsey-hussle-and-ty-dolla-sign-diamond-mind-lyrics"
+      ]
     },
     {
       "id": "rel_2w03",
@@ -8736,7 +9123,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 2015,
-      "label": "Dre featured .Paak on Compton (2015) and signed him to Aftermath"
+      "label": "Dre featured .Paak on Compton (2015) and signed him to Aftermath",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anderson_.Paak"
+      ]
     },
     {
       "id": "rel_2w04",
@@ -8747,7 +9137,10 @@
       "strength": 0.98,
       "verified": true,
       "year": 2012,
-      "label": "My Krazy Life (2014) almost entirely produced by Mustard — a canonical partnership"
+      "label": "My Krazy Life (2014) almost entirely produced by Mustard — a canonical partnership",
+      "sources": [
+        "https://en.wikipedia.org/wiki/My_Krazy_Life"
+      ]
     },
     {
       "id": "rel_2w05",
@@ -8766,7 +9159,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/3c/cb/983ccbf6-1278-ec93-9cc8-fbd5706b3fcd/mzaf_4437728904115124788.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/98/3c/cb/983ccbf6-1278-ec93-9cc8-fbd5706b3fcd/mzaf_4437728904115124788.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/00/43/1000437b-c8c3-088a-eb05-b21e9e5eed8a/cover_4062851098281.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustard_(music_producer)"
+      ]
     },
     {
       "id": "rel_2w06",
@@ -8777,7 +9173,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 2012,
-      "label": "Backstreet Freestyle (GKMC, 2012) — Mustard's signature production"
+      "label": "Backstreet Freestyle (GKMC, 2012) — Mustard's signature production",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mustard_(music_producer)"
+      ]
     },
     {
       "id": "rel_2w07",
@@ -8796,7 +9195,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/db/a3/f4/dba3f4d1-a90f-9bbf-bf41-a21d66d3512d/mzaf_6087553713204340377.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8b/5f/c8/8b5fc890-3570-5808-f445-eb9ab7736597/196871200141.jpg/100x100bb.jpg",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/db/a3/f4/dba3f4d1-a90f-9bbf-bf41-a21d66d3512d/mzaf_6087553713204340377.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Baby_Keem"
+      ]
     },
     {
       "id": "rel_2w08",
@@ -8815,7 +9217,10 @@
         "itunes_track_id": 1440860592,
         "release_year": 2012,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/a4/7b/25a47b34-4a22-f3e4-d0d8-15d19b2421f2/mzaf_14219861096252216406.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kendrick_Lamar"
+      ]
     },
     {
       "id": "rel_2w09",
@@ -8826,7 +9231,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2013,
-      "label": "TDE labelmates — Ctrl (2017) sessions included Kendrick input"
+      "label": "TDE labelmates — Ctrl (2017) sessions included Kendrick input",
+      "sources": [
+        "https://en.wikipedia.org/wiki/90059"
+      ]
     },
     {
       "id": "rel_2w10",
@@ -8837,7 +9245,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2014,
-      "label": "My Krazy Life feature — the definitive Crenshaw/Compton alliance"
+      "label": "My Krazy Life feature — the definitive Crenshaw/Compton alliance",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nipsey_Hussle"
+      ]
     },
     {
       "id": "rel_2w11",
@@ -8859,7 +9270,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2012,
-      "label": "Crenshaw x Leimert Park — LA independent movement"
+      "label": "Crenshaw x Leimert Park — LA independent movement",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nipsey_Hussle"
+      ]
     },
     {
       "id": "rel_2w13",
@@ -8878,7 +9292,10 @@
         "itunes_track_id": 1772418628,
         "release_year": 2024,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/57/50/b35750fa-40d8-1c93-c91d-bf94c1b50fd5/mzaf_2752293845059467846.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/My_Krazy_Life"
+      ]
     },
     {
       "id": "rel_2w14",
@@ -8908,7 +9325,10 @@
         "itunes_track_id": 1628129523,
         "release_year": 2022,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/4e/88/fd4e88b2-ed43-f18a-24e2-2668aae8e68a/mzaf_3735078645638426249.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tyler,_the_Creator"
+      ]
     },
     {
       "id": "rel_2w16",
@@ -8927,7 +9347,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/a4/7b/25a47b34-4a22-f3e4-d0d8-15d19b2421f2/mzaf_14219861096252216406.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/25/a4/7b/25a47b34-4a22-f3e4-d0d8-15d19b2421f2/mzaf_14219861096252216406.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/36/86/ec/3686ec99-dec4-0a01-8b74-2d8a9a0263a7/12UMGIM52988.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kendrick_Lamar"
+      ]
     },
     {
       "id": "rel_2w17",
@@ -8938,7 +9361,10 @@
       "strength": 0.78,
       "verified": true,
       "year": 2015,
-      "label": "West Coast critical rap crossover (2015–2017)"
+      "label": "West Coast critical rap crossover (2015–2017)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Black_Panther_(soundtrack)"
+      ]
     },
     {
       "id": "rel_2w18",
@@ -8976,7 +9402,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/d4/3d/0fd43da3-4acd-44de-15d5-50ed95977203/mzaf_11483317972184781479.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6c/a2/66/6ca266a8-5bf3-2555-2f7e-7329a8256094/00602527587691.rgb.jpg/100x100bb.jpg",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0f/d4/3d/0fd43da3-4acd-44de-15d5-50ed95977203/mzaf_11483317972184781479.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yasiin_Bey"
+      ]
     },
     {
       "id": "rel_c02",
@@ -8998,7 +9427,10 @@
       "strength": 0.75,
       "verified": true,
       "year": 2000,
-      "label": "Def Jam era crossover (2000)"
+      "label": "Def Jam era crossover (2000)",
+      "sources": [
+        "https://genius.com/Talib-kweli-get-by-remix-lyrics"
+      ]
     },
     {
       "id": "rel_c04",
@@ -9009,7 +9441,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 2007,
-      "label": "Graduation era NYC-Chicago crossover"
+      "label": "Graduation era NYC-Chicago crossover",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yasiin_Bey"
+      ]
     },
     {
       "id": "rel_c05",
@@ -9029,7 +9464,10 @@
         "itunes_track_id": 6803281086,
         "release_year": 2026,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/ee/03/31ee0324-7c51-7f5e-05c5-92717a50065e/mzaf_9003996812315858747.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Quality_(Talib_Kweli_album)"
+      ]
     },
     {
       "id": "rel_c06",
@@ -9048,7 +9486,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/2e/bb/c32ebbd5-9ed4-659e-161f-41e79ce1a0ad/mzaf_17099620641848520890.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/2e/bb/c32ebbd5-9ed4-659e-161f-41e79ce1a0ad/mzaf_17099620641848520890.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4d/75/2d/4d752db1-022d-f65d-40a1-a2390f01427a/13UAEIM26465.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Quality_(Talib_Kweli_album)"
+      ]
     },
     {
       "id": "rel_c07",
@@ -9059,7 +9500,10 @@
       "strength": 1,
       "verified": true,
       "year": 1998,
-      "label": "Black Star — Rawkus Records"
+      "label": "Black Star — Rawkus Records",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yasiin_Bey"
+      ]
     },
     {
       "id": "rel_c08",
@@ -9097,7 +9541,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/fe/10/78fe10ee-26a1-7522-f865-543b1184b1e3/mzaf_13909800625375237312.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/fe/10/78fe10ee-26a1-7522-f865-543b1184b1e3/mzaf_13909800625375237312.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0d/bf/59/0dbf599a-6bb8-a0f9-86cf-2f56ac2b8eb0/mzi.hygkjvxr.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doe_or_Die"
+      ]
     },
     {
       "id": "rel_c10",
@@ -9108,7 +9555,10 @@
       "strength": 0.78,
       "verified": true,
       "year": 1995,
-      "label": "Preemo sessions on Doe or Die"
+      "label": "Preemo sessions on Doe or Die",
+      "sources": [
+        "https://en.wikipedia.org/wiki/AZ_(rapper)"
+      ]
     },
     {
       "id": "rel_c11",
@@ -9127,7 +9577,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/e1/6b/00e16b59-8796-77b0-7b60-67db066c9164/mzaf_3624890654958264826.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/e1/6b/00e16b59-8796-77b0-7b60-67db066c9164/mzaf_3624890654958264826.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7a/ed/29/7aed2911-e489-8efd-df78-1b768af3bb44/06UMGIM16415.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Juelz_Santana"
+      ]
     },
     {
       "id": "rel_c12",
@@ -9146,7 +9599,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/e1/6b/00e16b59-8796-77b0-7b60-67db066c9164/mzaf_3624890654958264826.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/e1/6b/00e16b59-8796-77b0-7b60-67db066c9164/mzaf_3624890654958264826.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7a/ed/29/7aed2911-e489-8efd-df78-1b768af3bb44/06UMGIM16415.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cam%27ron"
+      ]
     },
     {
       "id": "rel_c13",
@@ -9165,7 +9621,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/a7/6f/79a76f84-ba71-6255-184e-04f0917d4250/mzaf_18070411789131224445.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/79/a7/6f/79a76f84-ba71-6255-184e-04f0917d4250/mzaf_18070411789131224445.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/13/7b/62137b3f-7722-59f5-2ee1-b5aff9426869/21UMGIM64738.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cam%27ron"
+      ]
     },
     {
       "id": "rel_c14",
@@ -9184,7 +9643,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/e1/6b/00e16b59-8796-77b0-7b60-67db066c9164/mzaf_3624890654958264826.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/e1/6b/00e16b59-8796-77b0-7b60-67db066c9164/mzaf_3624890654958264826.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7a/ed/29/7aed2911-e489-8efd-df78-1b768af3bb44/06UMGIM16415.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Juelz_Santana"
+      ]
     },
     {
       "id": "rel_c15",
@@ -9203,7 +9665,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/44/e7/dd44e7d9-7c9d-c058-455b-a85aac8af8e8/mzaf_11910146534194879374.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/44/e7/dd44e7d9-7c9d-c058-455b-a85aac8af8e8/mzaf_11910146534194879374.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/64/08/22/640822cc-c70e-9939-a1e7-a7f443ef2707/00602498831366.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://genius.com/Lil-wayne-you-aint-got-nuthin-lyrics"
+      ]
     },
     {
       "id": "rel_c16",
@@ -9222,7 +9687,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/e3/53/b7e353d9-2e96-2c3d-1414-a420df8cb141/mzaf_10725047694849411630.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/e3/53/b7e353d9-2e96-2c3d-1414-a420df8cb141/mzaf_10725047694849411630.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0c/4b/b6/0c4bb614-78de-6b16-ced8-cee1406a9814/mzi.zduxdyxq.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jay-Z"
+      ]
     },
     {
       "id": "rel_c17",
@@ -9233,7 +9701,10 @@
       "strength": 0.75,
       "verified": true,
       "year": 1995,
-      "label": "NY lyricist era crossover"
+      "label": "NY lyricist era crossover",
+      "sources": [
+        "https://genius.com/Big-l-and-nas-u-aint-gotta-chance-lyrics"
+      ]
     },
     {
       "id": "rel_c18",
@@ -9252,7 +9723,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/e3/53/b7e353d9-2e96-2c3d-1414-a420df8cb141/mzaf_10725047694849411630.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/e3/53/b7e353d9-2e96-2c3d-1414-a420df8cb141/mzaf_10725047694849411630.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0c/4b/b6/0c4bb614-78de-6b16-ced8-cee1406a9814/mzi.zduxdyxq.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Children_of_the_Corn_(group)"
+      ]
     },
     {
       "id": "rel_c19",
@@ -9263,7 +9737,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 1995,
-      "label": "Lifestylez production sessions with Preemo"
+      "label": "Lifestylez production sessions with Preemo",
+      "sources": [
+        "https://genius.com/Big-l-platinum-plus-lyrics"
+      ]
     },
     {
       "id": "rel_c20",
@@ -9331,7 +9808,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 2011,
-      "label": "Dreamville / MMG era crossover collab"
+      "label": "Dreamville / MMG era crossover collab",
+      "sources": [
+        "https://genius.com/Wale-beautiful-bliss-lyrics"
+      ]
     },
     {
       "id": "rel_c24",
@@ -9353,7 +9833,10 @@
       "strength": 0.78,
       "verified": true,
       "year": 2003,
-      "label": "Def Jam Brooklyn era"
+      "label": "Def Jam Brooklyn era",
+      "sources": [
+        "https://genius.com/Fabolous-brooklyn-lyrics"
+      ]
     },
     {
       "id": "rel_c26",
@@ -9364,7 +9847,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2005,
-      "label": "Make Me Better era / Brooklyn-Yonkers collab"
+      "label": "Make Me Better era / Brooklyn-Yonkers collab",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Fabolous"
+      ]
     },
     {
       "id": "rel_c27",
@@ -9375,7 +9861,10 @@
       "strength": 0.78,
       "verified": true,
       "year": 2013,
-      "label": "NY rap scene crossover (2013)"
+      "label": "NY rap scene crossover (2013)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/French_Montana"
+      ]
     },
     {
       "id": "rel_c28",
@@ -9386,7 +9875,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2009,
-      "label": "On to the Next One / Blueprint 3 (2009)"
+      "label": "On to the Next One / Blueprint 3 (2009)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/On_to_the_Next_One"
+      ]
     },
     {
       "id": "rel_c29",
@@ -9405,7 +9897,10 @@
         "itunes_track_id": 1434901439,
         "release_year": 1998,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/f6/0e/4af60eb1-1a21-4735-cc01-1f94f8786f49/mzaf_6613141070557975112.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://genius.com/Dmx-party-up-up-in-here-lyrics"
+      ]
     },
     {
       "id": "rel_c30",
@@ -9424,7 +9919,10 @@
         "release_year": 2017,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ab/16/ef/ab16efe9-e7f1-66ec-021c-5592a23f0f9e/17UMGIM88793.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/9e/3f/2f9e3fae-1e5f-18df-c762-039e3cc13028/mzaf_8715454916909593560.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://genius.com/Kendrick-lamar-untitled-07-2014-2016-lyrics"
+      ]
     },
     {
       "id": "rel_c31",
@@ -9443,7 +9941,10 @@
         "release_year": 2010,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/37/da/7c/37da7cc5-2b6f-9bb8-30ba-8a8c3be3e16a/00602527584973.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/ea/83/eeea8340-20cc-0d4f-58ad-1029b6633b8a/mzaf_6199312431211256188.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://genius.com/Kanye-west-ultralight-beam-lyrics"
+      ]
     },
     {
       "id": "rel_c32",
@@ -9462,7 +9963,10 @@
         "release_year": 2008,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f9/6c/dc/f96cdc5c-09fe-06b6-4629-be4afeb71cca/08UMGIM15512.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/e7/83/f7e78318-65d9-7b8e-cbeb-f2e5ab80076c/mzaf_2797028050074940036.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lil_Wayne"
+      ]
     },
     {
       "id": "rel_c33",
@@ -9473,7 +9977,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2015,
-      "label": "DAMN. era West Coast sessions"
+      "label": "DAMN. era West Coast sessions",
+      "sources": [
+        "https://genius.com/Ty-dolla-sign-la-lyrics"
+      ]
     },
     {
       "id": "rel_c34",
@@ -9492,7 +9999,10 @@
         "release_year": 2016,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ec/fd/e0/ecfde04e-6db2-e55e-41fe-83c87a52b16e/00602547908339.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/2c/40/ed2c40f7-b924-0566-f1a1-acbcbc760c16/mzaf_10651515518192358497.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Life_of_Pablo"
+      ]
     },
     {
       "id": "rel_c35",
@@ -9503,7 +10013,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 2015,
-      "label": "West Coast R&B-trap crossover"
+      "label": "West Coast R&B-trap crossover",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ty_Dolla_Sign"
+      ]
     },
     {
       "id": "rel_c36",
@@ -9514,7 +10027,10 @@
       "strength": 0.78,
       "verified": true,
       "year": 2016,
-      "label": "LA cross-scene collab"
+      "label": "LA cross-scene collab",
+      "sources": [
+        "https://genius.com/Dr-dre-nipsey-hussle-and-ty-dolla-sign-diamond-mind-lyrics"
+      ]
     },
     {
       "id": "rel_c37",
@@ -9533,7 +10049,10 @@
         "itunes_track_id": 1452979582,
         "release_year": 2019,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/57/55/cd/5755cd2f-9677-fa88-e127-e49a18ceaa75/mzaf_16324814896680902172.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Racks_in_the_Middle"
+      ]
     },
     {
       "id": "rel_c38",
@@ -9544,7 +10063,10 @@
       "strength": 0.75,
       "verified": true,
       "year": 2020,
-      "label": "Compton generational crossover"
+      "label": "Compton generational crossover",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Roddy_Ricch"
+      ]
     },
     {
       "id": "rel_c39",
@@ -9555,7 +10077,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2019,
-      "label": "Please Excuse Me era production"
+      "label": "Please Excuse Me era production",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Roddy_Ricch"
+      ]
     },
     {
       "id": "rel_c40",
@@ -9574,7 +10099,10 @@
         "release_year": 2015,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b5/a6/91/b5a69171-5232-3d5b-9c15-8963802f83dd/15UMGIM15814.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/27/4e/3b274eab-c2de-84c5-a68d-4f78f3269bac/mzaf_16117050990489545534.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kendrick_Lamar"
+      ]
     },
     {
       "id": "rel_c41",
@@ -9596,7 +10124,10 @@
       "strength": 0.78,
       "verified": true,
       "year": 2017,
-      "label": "West Coast jazz-funk crossover"
+      "label": "West Coast jazz-funk crossover",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anderson_.Paak"
+      ]
     },
     {
       "id": "rel_c43",
@@ -9607,7 +10138,10 @@
       "strength": 0.98,
       "verified": true,
       "year": 2014,
-      "label": "Piñata (2014) and Bandana (2019) — canonized Madlib collaborations"
+      "label": "Piñata (2014) and Bandana (2019) — canonized Madlib collaborations",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Madlib"
+      ]
     },
     {
       "id": "rel_c44",
@@ -9618,7 +10152,10 @@
       "strength": 0.92,
       "verified": true,
       "year": 2020,
-      "label": "Alfredo (2020) — Grammy-nominated, one of 2020's best albums"
+      "label": "Alfredo (2020) — Grammy-nominated, one of 2020's best albums",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Freddie_Gibbs"
+      ]
     },
     {
       "id": "rel_c45",
@@ -9640,7 +10177,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 2013,
-      "label": "My 1st Chemistry Set (2013) — ALC's career-defining collab"
+      "label": "My 1st Chemistry Set (2013) — ALC's career-defining collab",
+      "sources": [
+        "https://en.wikipedia.org/wiki/My_1st_Chemistry_Set"
+      ]
     },
     {
       "id": "rel_c47",
@@ -9651,7 +10191,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2021,
-      "label": "Bo Jackson (2020) and Manger on McNichols (2021)"
+      "label": "Bo Jackson (2020) and Manger on McNichols (2021)",
+      "sources": [
+        "https://genius.com/Droogie-otis-madlib-and-your-old-droog-everything-designer-lyrics"
+      ]
     },
     {
       "id": "rel_c48",
@@ -9662,7 +10205,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2011,
-      "label": "Ni**as in Paris (Watch the Throne, 2011) — one of rap's biggest records"
+      "label": "Ni**as in Paris (Watch the Throne, 2011) — one of rap's biggest records",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hit-Boy"
+      ]
     },
     {
       "id": "rel_c49",
@@ -9673,7 +10219,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2012,
-      "label": "Backseat Freestyle (GKMC, 2012)"
+      "label": "Backseat Freestyle (GKMC, 2012)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Backseat_Freestyle"
+      ]
     },
     {
       "id": "rel_c50",
@@ -9692,7 +10241,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/87/af/99/87af994f-b267-5e36-8388-dc31335c2e43/mzaf_16721109058087374400.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/87/af/99/87af994f-b267-5e36-8388-dc31335c2e43/mzaf_16721109058087374400.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/83/70/ef/8370ef6a-b4bc-fd84-cccc-12a4d3c25f14/196292247404.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/King%27s_Disease"
+      ]
     },
     {
       "id": "rel_c51",
@@ -9711,7 +10263,10 @@
         "release_year": 2011,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/18/f5/07/18f5070d-b5dc-796c-bce4-42badb41a762/00602527812526.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/df/75/61df75f5-2860-2b02-322f-971b311ed8e8/mzaf_7276250858048526455.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Niggas_in_Paris"
+      ]
     },
     {
       "id": "rel_c52",
@@ -9730,7 +10285,10 @@
         "release_year": 2019,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6d/a0/07/6da007d0-1ec8-8ce0-265b-2f7fb9e9a37e/19UMGIM74034.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/61/43/5d6143bb-d614-dd3f-4b3f-bea1a1afad18/mzaf_2144551385640647149.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Goldie_(song)"
+      ]
     },
     {
       "id": "rel_c53",
@@ -9741,7 +10299,10 @@
       "strength": 0.75,
       "verified": true,
       "year": 2019,
-      "label": "LA ratchet era crossover"
+      "label": "LA ratchet era crossover",
+      "sources": [
+        "https://genius.com/Blueface-03-greedo-mustard-and-flash-gottii-traphouse-lyrics"
+      ]
     },
     {
       "id": "rel_c54",
@@ -9752,7 +10313,10 @@
       "strength": 0.72,
       "verified": true,
       "year": 2019,
-      "label": "Compton/LA scene crossover"
+      "label": "Compton/LA scene crossover",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thotiana"
+      ]
     },
     {
       "id": "rel_c55",
@@ -9763,7 +10327,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2013,
-      "label": "My Krazy Life writing credits / LA scene"
+      "label": "My Krazy Life writing credits / LA scene",
+      "sources": [
+        "https://en.wikipedia.org/wiki/JasonMartin"
+      ]
     },
     {
       "id": "rel_c56",
@@ -9774,7 +10341,10 @@
       "strength": 0.78,
       "verified": true,
       "year": 2014,
-      "label": "Crenshaw / Marathon era Compton collab"
+      "label": "Crenshaw / Marathon era Compton collab",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Nipsey_Hussle"
+      ]
     },
     {
       "id": "rel_c57",
@@ -9793,7 +10363,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/20/88/f5/2088f572-76f6-3dc9-67ce-9d18bc7343b3/mzaf_9496066154573926454.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/58/94/22/58942262-a488-b76a-30e0-a08ee9d30582/197342413862_cover.jpg/100x100bb.jpg",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/20/88/f5/2088f572-76f6-3dc9-67ce-9d18bc7343b3/mzaf_9496066154573926454.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Great_Escape_(Larry_June_album)"
+      ]
     },
     {
       "id": "rel_c58",
@@ -9804,7 +10377,10 @@
       "strength": 0.78,
       "verified": true,
       "year": 2019,
-      "label": "Bay/LA West Coast independent rap crossover"
+      "label": "Bay/LA West Coast independent rap crossover",
+      "sources": [
+        "https://genius.com/Larry-june-and-cardo-got-wings-orange-juice-wit-dom-lyrics"
+      ]
     },
     {
       "id": "rel_c59",
@@ -9834,7 +10410,10 @@
         "release_year": 2006,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b4/7b/03/mzi.hwztgwuh.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/be/1e/f2/be1ef2e3-f230-a58c-350c-0acdc27b963d/mzaf_10278856370514079713.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://genius.com/Lupe-fiasco-pressure-lyrics"
+      ]
     },
     {
       "id": "rel_c61",
@@ -9853,7 +10432,10 @@
         "release_year": 1999,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/b4/7b/03/mzi.hwztgwuh.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/89/60/ee/8960eedd-047a-505f-8bf7-e6b7ed5a8345/mzaf_10994883702890899362.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://genius.com/Lupe-fiasco-remission-lyrics"
+      ]
     },
     {
       "id": "rel_c62",
@@ -9864,7 +10446,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2004,
-      "label": "The Reflection Eternal era ongoing collab"
+      "label": "The Reflection Eternal era ongoing collab",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yasiin_Bey"
+      ]
     },
     {
       "source": "nines",
@@ -9888,7 +10473,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/fb/f5/8efbf56f-d137-cc5d-6fd3-919547c6ca61/mzaf_17784119948124784639.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/fb/f5/8efbf56f-d137-cc5d-6fd3-919547c6ca61/mzaf_17784119948124784639.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/37/da/7c/37da7cc5-2b6f-9bb8-30ba-8a8c3be3e16a/00602527584973.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Malice_(rapper)"
+      ]
     },
     {
       "source": "isaiah-rashad",
@@ -9896,7 +10484,10 @@
       "type": "collaborative",
       "label": "TDE labelmates — Kendrick cosigned Rashad's signing in 2013",
       "year": 2013,
-      "id": "rel_tde_ir01"
+      "id": "rel_tde_ir01",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Schoolboy_Q"
+      ]
     },
     {
       "source": "isaiah-rashad",
@@ -9912,7 +10503,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/a8/3c/47a83c84-6fa6-32ed-8488-87169ba48833/mzaf_14571619852726562360.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/a8/3c/47a83c84-6fa6-32ed-8488-87169ba48833/mzaf_14571619852726562360.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4d/16/55/4d165549-3d11-86dc-fcbf-be7fe0bcadfb/18UMGIM00002.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Schoolboy_Q"
+      ]
     },
     {
       "source": "isaiah-rashad",
@@ -9920,7 +10514,10 @@
       "type": "collaborative",
       "label": "TDE labelmates — Ab-Soul & Rashad share the label's most experimental wing",
       "year": 2013,
-      "id": "rel_tde_ir03"
+      "id": "rel_tde_ir03",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Schoolboy_Q"
+      ]
     },
     {
       "source": "westside-gunn",
@@ -9928,7 +10525,10 @@
       "type": "collaborative",
       "label": "Griselda / Boldy James collaboration — MIBBS (2020) and frequent features",
       "year": 2020,
-      "id": "rel_gr_extra01"
+      "id": "rel_gr_extra01",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boldy_James"
+      ]
     },
     {
       "source": "westside-gunn",
@@ -9952,7 +10552,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/a5/d6/61a5d60b-e393-10cc-2dea-93084c9c8aca/mzaf_13393257960128944647.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ee/28/67/ee286794-6c33-a8c2-5c37-c04f1cb5e8a6/21UM1IM54415.rgb.jpg/100x100bb.jpg",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/a5/d6/61a5d60b-e393-10cc-2dea-93084c9c8aca/mzaf_13393257960128944647.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/JID"
+      ]
     },
     {
       "id": "rel_tde01",
@@ -9994,7 +10597,10 @@
         "release_year": 2024,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/c2/cc/50c2cc95-3658-9417-0d4b-831abde44ba1/24UM1IM28978.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/1d/98/e01d9881-0953-f0ed-b03d-3a4bd6f3c769/mzaf_8283505998481315852.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kendrick_Lamar"
+      ]
     },
     {
       "id": "rel_tde03",
@@ -10013,7 +10619,10 @@
         "release_year": 2018,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/4d/16/55/4d165549-3d11-86dc-fcbf-be7fe0bcadfb/18UMGIM00002.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/a8/3c/47a83c84-6fa6-32ed-8488-87169ba48833/mzaf_14571619852726562360.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Schoolboy_Q"
+      ]
     },
     {
       "id": "rel_tde04",
@@ -10024,7 +10633,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2009,
-      "label": "Signed to TDE (2009)"
+      "label": "Signed to TDE (2009)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ab-Soul"
+      ]
     },
     {
       "id": "rel_tde05",
@@ -10035,7 +10647,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2013,
-      "label": "Signed to TDE (2013) — Cilvia Demo followed"
+      "label": "Signed to TDE (2013) — Cilvia Demo followed",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Isaiah_Rashad"
+      ]
     },
     {
       "id": "rel_tde06",
@@ -10046,7 +10661,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2013,
-      "label": "Signed to TDE (2013) — CTRL era elevated the entire label"
+      "label": "Signed to TDE (2013) — CTRL era elevated the entire label",
+      "sources": [
+        "https://en.wikipedia.org/wiki/SZA"
+      ]
     },
     {
       "id": "rel_tde07",
@@ -10057,7 +10675,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 2017,
-      "label": "Signed to TDE (2017)"
+      "label": "Signed to TDE (2017)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sir_(singer)"
+      ]
     },
     {
       "id": "rel_tde08",
@@ -10082,7 +10703,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2022,
-      "label": "Signed to TDE/Capitol (2022) — Doechii became the label's Grammy vanguard"
+      "label": "Signed to TDE/Capitol (2022) — Doechii became the label's Grammy vanguard",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doechii"
+      ]
     },
     {
       "id": "rel_tde10",
@@ -10112,7 +10736,10 @@
         "release_year": 2016,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/53/bf/2d/53bf2dc8-9f05-0bc4-6627-d25a6e93892e/00602557109191.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/6a/56/296a5653-a983-c0a5-d682-fcdd1dfad3a9/mzaf_9539497410923834439.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Schoolboy_Q"
+      ]
     },
     {
       "id": "rel_tde12",
@@ -10123,7 +10750,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 2010,
-      "label": "Black Hippy — the West Coast supergroup"
+      "label": "Black Hippy — the West Coast supergroup",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Schoolboy_Q"
+      ]
     },
     {
       "id": "rel_tde13",
@@ -10142,7 +10772,10 @@
         "release_year": 2016,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/53/bf/2d/53bf2dc8-9f05-0bc4-6627-d25a6e93892e/00602557109191.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/29/6a/56/296a5653-a983-c0a5-d682-fcdd1dfad3a9/mzaf_9539497410923834439.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Schoolboy_Q"
+      ]
     },
     {
       "id": "rel_tde14",
@@ -10153,7 +10786,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2019,
-      "label": "TDE labelmate collabs / Chasing Summer sessions"
+      "label": "TDE labelmate collabs / Chasing Summer sessions",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sir_(singer)"
+      ]
     },
     {
       "id": "rel_tde15",
@@ -10164,7 +10800,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 2019,
-      "label": "TDE catalog collab / There You Have It era"
+      "label": "TDE catalog collab / There You Have It era",
+      "sources": [
+        "https://genius.com/Mozzy-sjava-and-reason-seasons-lyrics"
+      ]
     },
     {
       "id": "rel_tde16",
@@ -10186,7 +10825,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2014,
-      "label": "Signed to Dreamville (2014) — Too High to Riot followed"
+      "label": "Signed to Dreamville (2014) — Too High to Riot followed",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bas_(rapper)"
+      ]
     },
     {
       "id": "rel_dv02",
@@ -10228,7 +10870,10 @@
         "release_year": 2022,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/41/c9/51/41c95106-cce4-43b9-bbd4-dc84f3c14abe/22UMGIM50448.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/91/05/7e9105ba-8425-8468-c851-53ba7c015116/mzaf_15612525857774390817.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ari_Lennox"
+      ]
     },
     {
       "id": "rel_dv04",
@@ -10247,7 +10892,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/a5/d6/61a5d60b-e393-10cc-2dea-93084c9c8aca/mzaf_13393257960128944647.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ee/28/67/ee286794-6c33-a8c2-5c37-c04f1cb5e8a6/21UM1IM54415.rgb.jpg/100x100bb.jpg",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/a5/d6/61a5d60b-e393-10cc-2dea-93084c9c8aca/mzaf_13393257960128944647.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Cozz"
+      ]
     },
     {
       "id": "rel_dv05",
@@ -10266,7 +10914,10 @@
         "release_year": 2019,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b5/0f/aa/b50faae6-c2f0-53b3-e921-62a343e20ae7/19UMGIM61945.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/17/a3/8517a310-7966-1ce4-7cf8-c5e0b719bc9e/mzaf_8316407864514093008.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lute_(rapper)"
+      ]
     },
     {
       "id": "rel_dv06",
@@ -10304,7 +10955,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 2017,
-      "label": "Dreamville labelmates — Revenge of the Dreamers III era"
+      "label": "Dreamville labelmates — Revenge of the Dreamers III era",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dreamville_Records"
+      ]
     },
     {
       "id": "rel_dv09",
@@ -10323,7 +10977,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/6a/73/396a735e-f635-6ebd-5860-248fa7595260/mzaf_8783854305238055263.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/6a/73/396a735e-f635-6ebd-5860-248fa7595260/mzaf_8783854305238055263.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/a0/a5/c1/a0a5c1a0-745f-7bfb-8548-f8c831087214/20UMGIM01823.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://genius.com/Ari-lennox-broke-lyrics"
+      ]
     },
     {
       "id": "rel_dv10",
@@ -10370,7 +11027,10 @@
         "release_year": 2018,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/50/1b/34/501b34c2-a2fb-185e-fed1-961ffd4e16cf/18UMGIM82934.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/67/d1/2967d179-d59a-684f-2ea6-e9ff4eaebf4c/mzaf_14482724022462140312.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/JID"
+      ]
     },
     {
       "id": "rel_dv13",
@@ -10389,7 +11049,10 @@
         "release_year": 2019,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b5/0f/aa/b50faae6-c2f0-53b3-e921-62a343e20ae7/19UMGIM61945.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/ca/d6/5acad650-373d-6a6e-b412-8bfcf1589ac4/mzaf_4819183290818138.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dreamville_Records"
+      ]
     },
     {
       "id": "rel_gr01",
@@ -10408,7 +11071,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/1b/00/671b00e8-5dfc-f688-a78d-5c02756ca497/mzaf_9504754529703795957.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/1b/00/671b00e8-5dfc-f688-a78d-5c02756ca497/mzaf_9504754529703795957.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/a0/cd/9fa0cd45-81a9-7002-c868-9a2993e13a8f/797885494429.png/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Conway_the_Machine"
+      ]
     },
     {
       "id": "rel_gr02",
@@ -10427,7 +11093,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/17/02/6d17028b-4f59-cbab-fc3e-6be5ad954de3/mzaf_3802143134872726355.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6d/17/02/6d17028b-4f59-cbab-fc3e-6be5ad954de3/mzaf_3802143134872726355.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7c/2d/74/7c2d74b8-4eb9-d5ce-c939-d068a0192348/194690352768_cover.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Westside_Gunn"
+      ]
     },
     {
       "id": "rel_gr03",
@@ -10438,7 +11107,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 2014,
-      "label": "Griselda co-founders — three Buffalo MCs who rewrote underground rap's map"
+      "label": "Griselda co-founders — three Buffalo MCs who rewrote underground rap's map",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Westside_Gunn"
+      ]
     },
     {
       "id": "rel_gr04",
@@ -10476,7 +11148,10 @@
         "itunes_track_id": 1720030923,
         "release_year": 2024,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/bb/25/f5bb25a0-ffcd-a7fa-420c-0c4557e679b1/mzaf_6243123065213236524.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Armani_Caesar"
+      ]
     },
     {
       "id": "rel_gr06",
@@ -10495,7 +11170,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/bb/25/f5bb25a0-ffcd-a7fa-420c-0c4557e679b1/mzaf_6243123065213236524.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/bb/25/f5bb25a0-ffcd-a7fa-420c-0c4557e679b1/mzaf_6243123065213236524.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0f/7e/c1/0f7ec187-bd42-3097-9b9d-38a458f12cce/23UM1IM31352.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rome_Streetz"
+      ]
     },
     {
       "id": "rel_gr07",
@@ -10506,7 +11184,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2020,
-      "label": "Westside Gunn exec-produced Reasonable Drought (2020) — sealed the signing"
+      "label": "Westside Gunn exec-produced Reasonable Drought (2020) — sealed the signing",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stove_God_Cooks"
+      ]
     },
     {
       "id": "rel_gr08",
@@ -10517,7 +11198,10 @@
       "strength": 1,
       "verified": true,
       "year": 2014,
-      "label": "Daringer is the sonic foundation of Griselda — every WG album bears his touch"
+      "label": "Daringer is the sonic foundation of Griselda — every WG album bears his touch",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Supreme_Blientele"
+      ]
     },
     {
       "id": "rel_gr09",
@@ -10528,7 +11212,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 2014,
-      "label": "Daringer produced Conway's core catalog from Reject 2 through GDMM"
+      "label": "Daringer produced Conway's core catalog from Reject 2 through GDMM",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Conway_the_Machine"
+      ]
     },
     {
       "id": "rel_gr10",
@@ -10539,7 +11226,10 @@
       "strength": 0.92,
       "verified": true,
       "year": 2016,
-      "label": "Daringer produced key Benny records including Tana Talk series beats"
+      "label": "Daringer produced key Benny records including Tana Talk series beats",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tana_Talk_3"
+      ]
     },
     {
       "id": "rel_gr11",
@@ -10550,7 +11240,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2017,
-      "label": "Beat Butcha's cinematic palette complements Daringer's raw texture on WG projects"
+      "label": "Beat Butcha's cinematic palette complements Daringer's raw texture on WG projects",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pray_for_Paris"
+      ]
     },
     {
       "id": "rel_gr12",
@@ -10561,7 +11254,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2018,
-      "label": "Loom / GOAT Crew production on Conway's catalog"
+      "label": "Loom / GOAT Crew production on Conway's catalog",
+      "sources": [
+        "https://en.wikipedia.org/wiki/From_King_to_a_God"
+      ]
     },
     {
       "id": "rel_gr13",
@@ -10572,7 +11268,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 2018,
-      "label": "Beat Butcha produced multiple Benny projects across the Griselda era"
+      "label": "Beat Butcha produced multiple Benny projects across the Griselda era",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Plugs_I_Met"
+      ]
     },
     {
       "id": "rel_gr14",
@@ -10583,7 +11282,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2018,
-      "label": "Alchemist production on Griselda / God is Great (2018+) sessions"
+      "label": "Alchemist production on Griselda / God is Great (2018+) sessions",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Supreme_Blientele"
+      ]
     },
     {
       "id": "rel_gr15",
@@ -10594,7 +11296,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 2019,
-      "label": "LaGrange (2019) and multiple Conway/ALC collaborative works"
+      "label": "LaGrange (2019) and multiple Conway/ALC collaborative works",
+      "sources": [
+        "https://en.wikipedia.org/wiki/From_King_to_a_God"
+      ]
     },
     {
       "id": "rel_gr16",
@@ -10605,7 +11310,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2020,
-      "label": "Tana Talk 3 + The Plugs I Met (2020) — ALC/Benny is a canonical pairing"
+      "label": "Tana Talk 3 + The Plugs I Met (2020) — ALC/Benny is a canonical pairing",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tana_Talk_3"
+      ]
     },
     {
       "id": "rel_gr17",
@@ -10616,7 +11324,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 2021,
-      "label": "Pray for Haiti production — ALC and Mach's singular underground masterwork"
+      "label": "Pray for Haiti production — ALC and Mach's singular underground masterwork",
+      "sources": [
+        "https://genius.com/Evidence-sell-me-this-pen-lyrics"
+      ]
     },
     {
       "id": "rel_bh01",
@@ -10627,7 +11338,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2013,
-      "label": "Black Friday — Kendrick's surprise Cole diss/collab mythology (2013); later unified on 'First Person Shooter' (2023)"
+      "label": "Black Friday — Kendrick's surprise Cole diss/collab mythology (2013); later unified on 'First Person Shooter' (2023)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Forbidden_Fruit_(J._Cole_song)"
+      ]
     },
     {
       "id": "rel_gr18",
@@ -10638,7 +11352,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2021,
-      "label": "ALC produced on Stove God Cooks Griselda projects"
+      "label": "ALC produced on Stove God Cooks Griselda projects",
+      "sources": [
+        "https://genius.com/Westside-gunn-ostertag-lyrics"
+      ]
     },
     {
       "id": "rel_gu01",
@@ -10649,7 +11366,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 2002,
-      "label": "G-Unit co-founder — The Hunger for More (2004) debuted #1"
+      "label": "G-Unit co-founder — The Hunger for More (2004) debuted #1",
+      "sources": [
+        "https://en.wikipedia.org/wiki/50_Cent"
+      ]
     },
     {
       "id": "rel_gu02",
@@ -10668,7 +11388,10 @@
         "release_year": 2005,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b6/50/07/b650079b-15db-74fb-5395-ff7ef7c5a45e/17UMGIM93593.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/7e/7c/4f7e7cdd-e22a-1689-917a-4faa3a4df458/mzaf_6163557234595391798.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/50_Cent"
+      ]
     },
     {
       "id": "rel_gu03",
@@ -10679,7 +11402,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2003,
-      "label": "G-Unit Southern expansion — Straight Outta Cashville (2004) went platinum"
+      "label": "G-Unit Southern expansion — Straight Outta Cashville (2004) went platinum",
+      "sources": [
+        "https://en.wikipedia.org/wiki/50_Cent"
+      ]
     },
     {
       "id": "rel_gu04",
@@ -10698,7 +11424,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/7e/7c/4f7e7cdd-e22a-1689-917a-4faa3a4df458/mzaf_6163557234595391798.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4f/7e/7c/4f7e7cdd-e22a-1689-917a-4faa3a4df458/mzaf_6163557234595391798.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/b6/50/07/b650079b-15db-74fb-5395-ff7ef7c5a45e/17UMGIM93593.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/50_Cent"
+      ]
     },
     {
       "id": "rel_gu05",
@@ -10717,7 +11446,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/a2/a8/f6a2a86c-a267-091c-c809-3f3cca6bc64f/mzaf_1952706069309486909.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f6/a2/a8/f6a2a86c-a267-091c-c809-3f3cca6bc64f/mzaf_1952706069309486909.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/18/17/2d/18172d99-2bb1-9eb5-08dc-b923f4227858/TheGame_StreetsOfCompton_CLEAN.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._Dre"
+      ]
     },
     {
       "id": "rel_gu06",
@@ -10728,7 +11460,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 2002,
-      "label": "G-Unit co-founders — Queens Day 1s"
+      "label": "G-Unit co-founders — Queens Day 1s",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lloyd_Banks"
+      ]
     },
     {
       "id": "rel_gu07",
@@ -10739,7 +11474,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2003,
-      "label": "G-Unit labelmates"
+      "label": "G-Unit labelmates",
+      "sources": [
+        "https://en.wikipedia.org/wiki/50_Cent"
+      ]
     },
     {
       "id": "rel_gu08",
@@ -10761,7 +11499,10 @@
       "strength": 1,
       "verified": true,
       "year": 1984,
-      "label": "Def Jam Records co-founders (1984) — the architecture of hip-hop's business"
+      "label": "Def Jam Records co-founders (1984) — the architecture of hip-hop's business",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russell_Simmons"
+      ]
     },
     {
       "id": "rel_dj02",
@@ -10780,7 +11521,10 @@
         "release_year": 2002,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0e/2c/90/0e2c9014-e434-e9ea-acb3-460726049784/06UMGIM23610.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/cc/c5/5bccc5f1-b1bb-aa75-793f-2cae8fc18a8e/mzaf_10534455788805953926.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Radio_(LL_Cool_J_album)"
+      ]
     },
     {
       "id": "rel_dj03",
@@ -10799,7 +11543,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/ed/1b/81ed1bad-3be1-3bc6-9425-a1008485dd37/mzaf_10760364814248560971.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/ed/1b/81ed1bad-3be1-3bc6-9425-a1008485dd37/mzaf_10760364814248560971.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e4/d7/81/e4d781e8-bd3f-486a-cd18-e9b3a7d12b34/00731452735126.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Licensed_to_Ill"
+      ]
     },
     {
       "id": "rel_dj04",
@@ -10818,7 +11565,10 @@
         "release_year": 1987,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/35/bc/98/35bc98da-1ef7-ba88-02bf-1d84ca604a57/09UMGIM38227.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/3b/10/a73b10f7-248b-ac05-27b0-95a751bf0a3f/mzaf_14161369812853794091.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russell_Simmons"
+      ]
     },
     {
       "id": "rel_dj05",
@@ -10837,7 +11587,10 @@
         "release_year": 1987,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9f/49/d0/9f49d09b-6842-081e-8cec-67b19a686397/06UMGIM18700.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/96/81/e6968109-4959-b7cc-1bbc-5eb3405d3d93/mzaf_16565895304547489062.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russell_Simmons"
+      ]
     },
     {
       "id": "rel_dj06",
@@ -10856,7 +11609,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/5d/f6/005df64a-9835-efb1-5fc5-753f8aa7cd0d/mzaf_3042209448380784695.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/10/fb/a7/10fba71e-2975-d352-4bfb-0b5dfc370979/00602567842712.rgb.jpg/100x100bb.jpg",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/5d/f6/005df64a-9835-efb1-5fc5-753f8aa7cd0d/mzaf_3042209448380784695.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rick_Rubin"
+      ]
     },
     {
       "id": "rel_dj07",
@@ -10867,7 +11623,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2004,
-      "label": "Jay-Z appointed Def Jam President & CEO (2004-2008) — carried the torch"
+      "label": "Jay-Z appointed Def Jam President & CEO (2004-2008) — carried the torch",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russell_Simmons"
+      ]
     },
     {
       "id": "rel_dj08",
@@ -10878,7 +11637,10 @@
       "strength": 0.78,
       "verified": true,
       "year": 2013,
-      "label": "Magna Carta Holy Grail (2013) — Rubin consulted on production direction"
+      "label": "Magna Carta Holy Grail (2013) — Rubin consulted on production direction",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rick_Rubin"
+      ]
     },
     {
       "id": "rel_dj09",
@@ -10897,7 +11659,10 @@
         "release_year": 1986,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6b/3a/65/6b3a6530-e00b-533a-8be9-9f06afc83536/06UMGIM15492.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/5c/a0/8e5ca0e1-a8eb-7164-12cd-9a07770404f5/mzaf_14514457415094833964.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russell_Simmons"
+      ]
     },
     {
       "id": "rel_dj10",
@@ -10908,7 +11673,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 1987,
-      "label": "Def Jam founding era — both pillars of the label's 80s dominance"
+      "label": "Def Jam founding era — both pillars of the label's 80s dominance",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Russell_Simmons"
+      ]
     },
     {
       "id": "rel_dj11",
@@ -10945,7 +11713,10 @@
         "release_year": 2012,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/c4/34/7c/c4347c0a-15aa-3982-bfae-db76b070507f/886447280683.jpg/100x100bb.jpg",
         "preview_not_available": true
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joey_Badass"
+      ]
     },
     {
       "id": "rel_pe02",
@@ -10978,7 +11749,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2010,
-      "label": "Pro Era collective"
+      "label": "Pro Era collective",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pro_Era"
+      ]
     },
     {
       "id": "rel_pe05",
@@ -10989,7 +11763,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2010,
-      "label": "Pro Era collective"
+      "label": "Pro Era collective",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pro_Era"
+      ]
     },
     {
       "id": "rel_pe06",
@@ -11000,7 +11777,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2010,
-      "label": "Pro Era collective"
+      "label": "Pro Era collective",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kirk_Knight"
+      ]
     },
     {
       "id": "rel_pe07",
@@ -11019,7 +11799,10 @@
         "release_year": 2022,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/42/16/a0/4216a04a-9bdb-cd3d-9530-83aead5ea2b2/196589333827.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/2f/c0/1e2fc05d-4bda-40bf-b89e-cbe474100e3a/mzaf_11502475136814744825.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/B4.Da.$$"
+      ]
     },
     {
       "id": "rel_pe08",
@@ -11030,7 +11813,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 2010,
-      "label": "Statik produced for Nas across multiple projects — legacy continuation"
+      "label": "Statik produced for Nas across multiple projects — legacy continuation",
+      "sources": [
+        "https://genius.com/Nas-lost-freestyle-lyrics"
+      ]
     },
     {
       "id": "rel_pe09",
@@ -11052,7 +11838,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2013,
-      "label": "Queens/Boston boom-bap crossover — Statik in his element"
+      "label": "Queens/Boston boom-bap crossover — Statik in his element",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Well-Done_(album)"
+      ]
     },
     {
       "id": "rel_pe11",
@@ -11063,7 +11852,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2010,
-      "label": "Pro Era founding members — Steez and CJ Fly were among the earliest"
+      "label": "Pro Era founding members — Steez and CJ Fly were among the earliest",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pro_Era"
+      ]
     },
     {
       "id": "rel_pe12",
@@ -11074,7 +11866,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2012,
-      "label": "Statik cites Preemo as the primary influence on his SP-1200 aesthetic"
+      "label": "Statik cites Preemo as the primary influence on his SP-1200 aesthetic",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Statik_Selektah"
+      ]
     },
     {
       "id": "rel_ds01",
@@ -11085,7 +11880,10 @@
       "strength": 1,
       "verified": true,
       "year": 1991,
-      "label": "Brothers — co-founded Cash Money Records (1991)"
+      "label": "Brothers — co-founded Cash Money Records (1991)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Birdman_(rapper)"
+      ]
     },
     {
       "id": "rel_ds02",
@@ -11104,7 +11902,10 @@
         "release_year": 1998,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/10/38/4c10389c-8217-f722-3b95-acd8affb0cf2/07UMGIM15461.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/28/36/2428366d-ba64-1700-b1a1-b262d2396d5c/mzaf_5205034090034990331.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Juvenile_(rapper)"
+      ]
     },
     {
       "id": "rel_ds03",
@@ -11123,7 +11924,10 @@
         "itunes_track_id": 1443520169,
         "release_year": 2009,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/cb/52/22cb526b-e75c-442b-a3b7-471a1c24e37a/mzaf_14595889988672175850.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/B.G._(rapper)"
+      ]
     },
     {
       "id": "rel_ds04",
@@ -11142,7 +11946,10 @@
         "itunes_track_id": 1443520169,
         "release_year": 2009,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/22/cb/52/22cb526b-e75c-442b-a3b7-471a1c24e37a/mzaf_14595889988672175850.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Turk_(rapper)"
+      ]
     },
     {
       "id": "rel_ds05",
@@ -11161,7 +11968,10 @@
         "release_year": 1998,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/44/60/90/446090ab-15e3-80d8-c2b1-2628b8230845/18UMGIM23690.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/62/88/2d62885f-7500-97d6-2610-3f8f2c6cce86/mzaf_14314269473160785489.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/400_Degreez"
+      ]
     },
     {
       "id": "rel_ds06",
@@ -11176,7 +11986,10 @@
       "audio_metadata": {
         "preview_not_available": true,
         "reason": "iTunes search (US & GB storefronts) returned no results with artist match"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chopper_City_in_the_Ghetto"
+      ]
     },
     {
       "id": "rel_ds07",
@@ -11195,7 +12008,10 @@
         "release_year": 2024,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0c/fe/3d/0cfe3df1-c2d4-eeb3-2e0e-8766aa0ced53/f8df9f82-b92d-4029-9cda-4b15cd4a3df7.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/c2/c0/b2c2c078-ade2-5608-efa9-be1e2ecb0416/mzaf_16767574297561358372.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Young_%26_Thuggin%27"
+      ]
     },
     {
       "id": "rel_ds08",
@@ -11214,7 +12030,10 @@
         "release_year": 1999,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a9/a7/d5/a9a7d566-1ec6-361e-eccd-ce53aed1ab90/00731454201322.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/23/46/4b/23464b55-b4da-ffc9-29f5-09b624be1503/mzaf_3540525733332667515.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tha_Block_Is_Hot"
+      ]
     },
     {
       "id": "rel_ds09",
@@ -11233,7 +12052,10 @@
         "release_year": 1999,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/a9/a7/d5/a9a7d566-1ec6-361e-eccd-ce53aed1ab90/00731454201322.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c6/c4/b4/c6c4b4d7-c46c-60dc-9ff2-b421a769ced5/mzaf_18160496883374622794.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Birdman_(rapper)"
+      ]
     },
     {
       "id": "rel_ds10",
@@ -11252,7 +12074,10 @@
         "release_year": 1998,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b0/fc/d6/b0fcd6b1-7183-2681-048d-36e5507c39fd/06UMGIM16094.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/f4/96/6cf4965d-5aa7-fe47-9742-cd84b3b42352/mzaf_2416658876400154053.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lil_Wayne"
+      ]
     },
     {
       "id": "rel_ds11",
@@ -11271,7 +12096,10 @@
         "release_year": 2006,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/17/b2/8317b29e-6d8a-22a7-718e-b7e014f3b6c1/07UMGIM01885.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/82/1d/20821dae-eb89-4743-ff38-16f9de78f882/mzaf_16501026778957856032.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lil_Wayne"
+      ]
     },
     {
       "id": "rel_ds12",
@@ -11282,7 +12110,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 1997,
-      "label": "Hot Boys collective"
+      "label": "Hot Boys collective",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lil_Wayne"
+      ]
     },
     {
       "id": "rel_ds13",
@@ -11301,7 +12132,10 @@
         "release_year": 2006,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/17/b2/8317b29e-6d8a-22a7-718e-b7e014f3b6c1/07UMGIM01885.rgb.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/82/1d/20821dae-eb89-4743-ff38-16f9de78f882/mzaf_16501026778957856032.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Tyga"
+      ]
     },
     {
       "id": "rel_ds14",
@@ -11320,7 +12154,10 @@
         "release_year": 2005,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/54/61/bb/5461bb11-d3dd-1f87-5c13-9a548218df32/00094633903753.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/80/53/1a/80531ac7-7d8d-c5d4-ab50-57aa394477cb/mzaf_2307047227807705030.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Master_P"
+      ]
     },
     {
       "id": "rel_ds15",
@@ -11339,7 +12176,10 @@
         "release_year": 2005,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/15/92/1e/15921eca-3e55-6a34-024d-c91f7253b7cc/00094633889958.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/ad/37/7cad370a-0a83-24d4-a4b7-4d008854d0a6/mzaf_3796868937171519915.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Master_P"
+      ]
     },
     {
       "id": "rel_ds16",
@@ -11358,7 +12198,10 @@
         "release_year": 2005,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/15/92/1e/15921eca-3e55-6a34-024d-c91f7253b7cc/00094633889958.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/ad/37/7cad370a-0a83-24d4-a4b7-4d008854d0a6/mzaf_3796868937171519915.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Silkk_the_Shocker"
+      ]
     },
     {
       "id": "rel_ds17",
@@ -11377,7 +12220,10 @@
         "itunes_track_id": 713875145,
         "release_year": 1999,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/85/32/b4/8532b470-6c7c-a77c-cfa2-3dfbff2779dc/mzaf_1310692847594899054.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Silkk_the_Shocker"
+      ]
     },
     {
       "id": "rel_ds18",
@@ -11388,7 +12234,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 1995,
-      "label": "No Limit Records / TRU — Life or Death (1998)"
+      "label": "No Limit Records / TRU — Life or Death (1998)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/C-Murder"
+      ]
     },
     {
       "id": "rel_ds19",
@@ -11407,7 +12256,10 @@
         "release_year": 1997,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/dc/73/1e/dc731ef9-8c61-e35f-a6a3-ac437d75a182/mzi.ojuuetpp.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/84/5e/35845ed2-2146-c07f-274d-71cd1067530d/mzaf_8601306119695011263.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mystikal"
+      ]
     },
     {
       "id": "rel_ds20",
@@ -11440,7 +12292,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 1998,
-      "label": "No Limit Records (1998-99) — Da Game Is to Be Sold"
+      "label": "No Limit Records (1998-99) — Da Game Is to Be Sold",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Snoop_Dogg"
+      ]
     },
     {
       "id": "rel_ds22",
@@ -11451,7 +12306,10 @@
       "strength": 1,
       "verified": true,
       "year": 1989,
-      "label": "LaFace Records co-founders (1989) — the infrastructure that housed Atlanta's golden era"
+      "label": "LaFace Records co-founders (1989) — the infrastructure that housed Atlanta's golden era",
+      "sources": [
+        "https://en.wikipedia.org/wiki/L.A._Reid"
+      ]
     },
     {
       "id": "rel_ds23",
@@ -11462,7 +12320,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 1992,
-      "label": "LaFace Records — Outkast (1992)"
+      "label": "LaFace Records — Outkast (1992)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/LaFace_Records"
+      ]
     },
     {
       "id": "rel_ds24",
@@ -11473,7 +12334,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 1992,
-      "label": "LaFace Records — Outkast (1992)"
+      "label": "LaFace Records — Outkast (1992)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/LaFace_Records"
+      ]
     },
     {
       "id": "rel_ds25",
@@ -11484,7 +12348,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 1994,
-      "label": "LaFace Records — Soul Food (1995)"
+      "label": "LaFace Records — Soul Food (1995)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/LaFace_Records"
+      ]
     },
     {
       "id": "rel_ds26",
@@ -11503,7 +12370,10 @@
         "itunes_track_id": 304802718,
         "release_year": 2001,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3a/74/a4/3a74a484-3e35-a9d0-877e-a38f8b1e7fb7/mzaf_10322258506350316362.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Andr%C3%A9_3000"
+      ]
     },
     {
       "id": "rel_ds27",
@@ -11522,7 +12392,10 @@
         "itunes_track_id": 304802718,
         "release_year": 2001,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3a/74/a4/3a74a484-3e35-a9d0-877e-a38f8b1e7fb7/mzaf_10322258506350316362.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dungeon_Family"
+      ]
     },
     {
       "id": "rel_ds28",
@@ -11541,7 +12414,10 @@
         "itunes_track_id": 304802718,
         "release_year": 2001,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3a/74/a4/3a74a484-3e35-a9d0-877e-a38f8b1e7fb7/mzaf_10322258506350316362.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Goodie_Mob"
+      ]
     },
     {
       "id": "rel_ds29",
@@ -11560,7 +12436,10 @@
         "release_year": 2013,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Features6/v4/06/e0/12/06e012d4-4a4a-5df2-49ba-ab473f6f9fec/dj.hnfmkqpp.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/23/16/7b/23167be0-23c7-e912-1b0c-245f0f22638d/mzaf_17722553899553917396.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Goodie_Mob"
+      ]
     },
     {
       "id": "rel_ds30",
@@ -11571,7 +12450,10 @@
       "strength": 1,
       "verified": true,
       "year": 1992,
-      "label": "Organized Noize producer — built The Dungeon and the collective's entire sonic architecture"
+      "label": "Organized Noize producer — built The Dungeon and the collective's entire sonic architecture",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dungeon_Family"
+      ]
     },
     {
       "id": "rel_ds31",
@@ -11582,7 +12464,10 @@
       "strength": 1,
       "verified": true,
       "year": 1994,
-      "label": "Southernplayalisticadillacmuzik (1994) — produced Outkast's debut"
+      "label": "Southernplayalisticadillacmuzik (1994) — produced Outkast's debut",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Outkast"
+      ]
     },
     {
       "id": "rel_ds32",
@@ -11593,7 +12478,10 @@
       "strength": 1,
       "verified": true,
       "year": 1994,
-      "label": "Organized Noize — foundational production across Outkast's entire LaFace catalog"
+      "label": "Organized Noize — foundational production across Outkast's entire LaFace catalog",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Outkast"
+      ]
     },
     {
       "id": "rel_ds33",
@@ -11612,7 +12500,10 @@
         "release_year": 1995,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f2/8a/be/f28abea9-4396-3d1c-7500-22a7c5ffdf4c/886448823353.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/5e/6c/fa/5e6cfa8a-27c3-95b8-b31d-b283f569b88b/mzaf_2444350984694812341.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Southernplayalisticadillacmuzik"
+      ]
     },
     {
       "id": "rel_ds34",
@@ -11629,7 +12520,10 @@
         "isrc": "USAR10102248",
         "preview_url_us": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/9e/6f/df9e6ff6-d5db-fd24-7858-46cf18ed728c/25UM1IM58597.rgb.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Killer_Mike"
+      ]
     },
     {
       "id": "rel_ds35",
@@ -11648,7 +12542,10 @@
         "release_year": 2001,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/11/92/af/1192afa2-c94d-ab34-6edd-c0c8d2dde6a4/mzi.trgsmgfu.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3a/74/a4/3a74a484-3e35-a9d0-877e-a38f8b1e7fb7/mzaf_10322258506350316362.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://genius.com/Dungeon-family-curtains-df-2nd-generation-lyrics"
+      ]
     },
     {
       "id": "rel_ds36",
@@ -11667,7 +12564,10 @@
         "release_year": 2021,
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/fe/3e/e2/fe3ee2e4-17f9-9b95-929e-49ddfca16cef/4050538864212.jpg/100x100bb.jpg",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/1e/ac/28/1eac28e6-8849-b2af-ed60-383472d83290/mzaf_11694708508319557135.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/El-P"
+      ]
     },
     {
       "id": "rel_ds37",
@@ -11689,7 +12589,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 1983,
-      "label": "First cousins — Future's bloodline ties to the Dungeon Family through Rico Wade of Organized Noize"
+      "label": "First cousins — Future's bloodline ties to the Dungeon Family through Rico Wade of Organized Noize",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Future_(rapper)"
+      ]
     },
     {
       "id": "rel_proto01",
@@ -11748,7 +12651,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2010,
-      "label": "Distant Relatives (2010) — joint LP, the definitive hip-hop/reggae crossover album"
+      "label": "Distant Relatives (2010) — joint LP, the definitive hip-hop/reggae crossover album",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Distant_Relatives"
+      ]
     },
     {
       "id": "rel_krs01",
@@ -11758,7 +12664,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 1989,
-      "label": "East Coast contemporaries — both defined the lyrical standard of the Golden Age"
+      "label": "East Coast contemporaries — both defined the lyrical standard of the Golden Age",
+      "sources": [
+        "https://genius.com/Kanye-west-nas-krs-one-and-rakim-classic-better-than-ive-ever-been-dj-premier-remix-lyrics"
+      ]
     },
     {
       "id": "rel_krs02",
@@ -11768,7 +12677,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 1990,
-      "label": "Golden Age peers — Stop the Violence Movement, mutual respect across camps"
+      "label": "Golden Age peers — Stop the Violence Movement, mutual respect across camps",
+      "sources": [
+        "https://genius.com/Tony-touch-class-of-87-lyrics"
+      ]
     },
     {
       "id": "rel_krs03",
@@ -11843,7 +12755,10 @@
       "strength": 1,
       "verified": true,
       "year": 1987,
-      "label": "UGK — Underground Kingz, Port Arthur TX; Ridin' Dirty (1996) is a Southern cornerstone"
+      "label": "UGK — Underground Kingz, Port Arthur TX; Ridin' Dirty (1996) is a Southern cornerstone",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pimp_C"
+      ]
     },
     {
       "id": "rel_ugk02",
@@ -11853,7 +12768,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2000,
-      "label": "Big Pimpin' (2000) — UGK feature on Vol. 3, brought Southern rap to the mainstream"
+      "label": "Big Pimpin' (2000) — UGK feature on Vol. 3, brought Southern rap to the mainstream",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UGK"
+      ]
     },
     {
       "id": "rel_ugk03",
@@ -11863,7 +12781,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 1994,
-      "label": "Texas blueprint — both anchored Southern rap before it crossed over"
+      "label": "Texas blueprint — both anchored Southern rap before it crossed over",
+      "sources": [
+        "https://genius.com/Scarface-2-real-lyrics"
+      ]
     },
     {
       "id": "rel_ugk04",
@@ -11873,7 +12794,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 2007,
-      "label": "Southern crossover — collaborated post-Pimp C's death; Bun B as elder statesman"
+      "label": "Southern crossover — collaborated post-Pimp C's death; Bun B as elder statesman",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Bun_B"
+      ]
     },
     {
       "id": "rel_t6m01",
@@ -11884,7 +12808,10 @@
       "strength": 1,
       "verified": true,
       "year": 1991,
-      "label": "Three 6 Mafia — Memphis; Mystic Stylez (1995) invented the triplet flow template"
+      "label": "Three 6 Mafia — Memphis; Mystic Stylez (1995) invented the triplet flow template",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Juicy_J"
+      ]
     },
     {
       "id": "rel_t6m03",
@@ -11904,7 +12831,10 @@
       "strength": 0.75,
       "verified": true,
       "year": 2006,
-      "label": "Arab Money era crossover — Southern/East Coast feature exchange"
+      "label": "Arab Money era crossover — Southern/East Coast feature exchange",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Busta_Rhymes"
+      ]
     },
     {
       "id": "rel_kane02",
@@ -11926,7 +12856,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 1993,
-      "label": "Biggie's storytelling DNA — La Di Da Di sampled on Hypnotize, narrative inheritance"
+      "label": "Biggie's storytelling DNA — La Di Da Di sampled on Hypnotize, narrative inheritance",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Hypnotize_(The_Notorious_B.I.G._song)"
+      ]
     },
     {
       "id": "rel_busta01",
@@ -11936,7 +12869,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 1995,
-      "label": "East Coast peak-era collab — What's It Gonna Be and Bad Boy remix connections"
+      "label": "East Coast peak-era collab — What's It Gonna Be and Bad Boy remix connections",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Notorious_B.I.G."
+      ]
     },
     {
       "id": "rel_056",
@@ -11955,7 +12891,10 @@
         "itunes_track_id": 1495269624,
         "release_year": 2020,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/f5/e9/65f5e922-001e-a837-0336-60bc2d1496d1/mzaf_2860410829563695858.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Young_M.A"
+      ]
     },
     {
       "id": "rel_057",
@@ -12028,7 +12967,10 @@
         "itunes_track_id": 1440881708,
         "release_year": 2017,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/71/89/72718957-3475-8f6f-3685-aedd470ddc20/mzaf_4044691450436775386.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Love_(Kendrick_Lamar_song)"
+      ]
     },
     {
       "id": "rel_063",
@@ -12038,7 +12980,11 @@
       "strength": 0.8,
       "verified": true,
       "year": 2022,
-      "label": "TDE labelmates — Ray Vaughn's On My Way (2022) follows Kendrick's TDE legacy"
+      "label": "TDE labelmates — Ray Vaughn's On My Way (2022) follows Kendrick's TDE legacy",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ray_Vaughn",
+        "https://en.wikipedia.org/wiki/Kendrick_Lamar"
+      ]
     },
     {
       "id": "rel_064",
@@ -12056,7 +13002,10 @@
         "itunes_track_id": 1442816300,
         "release_year": 2008,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/31/1f/7a311f82-de41-38c6-c4ab-9e78d3078301/mzaf_9183612057117013100.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://genius.com/Rick-ross-free-mason-lyrics"
+      ]
     },
     {
       "id": "rel_065",
@@ -12074,7 +13023,10 @@
         "itunes_track_id": 1445837672,
         "release_year": 2010,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/92/e7/d092e730-e283-662f-cff6-3d74cfea6c1c/mzaf_41952463200796625.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rick_Ross"
+      ]
     },
     {
       "id": "rel_066",
@@ -12092,7 +13044,10 @@
         "itunes_track_id": 1475712345,
         "release_year": 2008,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/c2/d8/96c2d85a-3659-a9f3-051c-a0f4774eecd8/mzaf_1518805520175809742.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://genius.com/Ace-hood-hustle-hard-remix-lyrics"
+      ]
     },
     {
       "id": "rel_067",
@@ -12110,7 +13065,10 @@
         "itunes_track_id": 1264511,
         "release_year": 2002,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/47/b9/5847b9a7-a11d-2d23-8625-e04efe1ebc24/mzaf_7954847263865475885.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Gossip_Folks"
+      ]
     },
     {
       "id": "rel_068",
@@ -12120,7 +13078,10 @@
       "strength": 0.8,
       "verified": true,
       "year": 2003,
-      "label": "Atlanta contemporaries — both anchored Def Jam South's commercial peak; shared stages and sessions"
+      "label": "Atlanta contemporaries — both anchored Def Jam South's commercial peak; shared stages and sessions",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ludacris"
+      ]
     },
     {
       "id": "rel_069",
@@ -12138,7 +13099,10 @@
         "itunes_track_id": 1444005911,
         "release_year": 2006,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/ac/63/53ac636a-1988-c972-7061-6be8772d65f9/mzaf_10867827265310185918.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ludacris"
+      ]
     },
     {
       "id": "rel_070",
@@ -12156,7 +13120,10 @@
         "itunes_track_id": 1848241645,
         "release_year": 2013,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/c6/51/10c651e8-7c78-69a9-6413-122b42522d70/mzaf_16620990487401993502.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mac_Miller"
+      ]
     },
     {
       "id": "rel_071",
@@ -12174,7 +13141,10 @@
         "itunes_track_id": 1848241835,
         "release_year": 2013,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/0d/50/450d50b8-d90d-e78f-333e-5e6a79363773/mzaf_10869581114731059179.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mac_Miller"
+      ]
     },
     {
       "id": "rel_072",
@@ -12192,7 +13162,10 @@
         "itunes_track_id": 1147227702,
         "release_year": 2016,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/5b/f5/635bf572-8e8e-fc5f-2a11-cfc541f5f8a5/mzaf_17389232846438105458.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Thundercat_(musician)"
+      ]
     },
     {
       "id": "rel_073",
@@ -12231,7 +13204,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2013,
-      "label": "Brick Squad co-sign — Gucci's early 1017 Records platform launched Young Thug before YSL"
+      "label": "Brick Squad co-sign — Gucci's early 1017 Records platform launched Young Thug before YSL",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Young_Thug"
+      ]
     },
     {
       "id": "rel_076",
@@ -12242,7 +13218,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2013,
-      "label": "The melodic blueprint — Wayne's pitch-warped delivery on Dedication mixtapes is Young Thug's direct origin"
+      "label": "The melodic blueprint — Wayne's pitch-warped delivery on Dedication mixtapes is Young Thug's direct origin",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Young_Thug"
+      ]
     },
     {
       "id": "rel_077",
@@ -12261,7 +13240,10 @@
         "itunes_track_id": 1863305830,
         "release_year": 2013,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/b9/d2/22b9d20e-7a4d-dcf2-1bee-098dc3c8f0c8/mzaf_17704367826533409681.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/El-P"
+      ]
     },
     {
       "id": "rel_078",
@@ -12272,7 +13254,10 @@
       "strength": 0.97,
       "verified": true,
       "year": 1998,
-      "label": "Black Star (1998) — Mos Def & Talib Kweli Are Black Star, a cornerstone of conscious hip-hop"
+      "label": "Black Star (1998) — Mos Def & Talib Kweli Are Black Star, a cornerstone of conscious hip-hop",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Yasiin_Bey"
+      ]
     },
     {
       "id": "rel_079",
@@ -12315,7 +13300,10 @@
         "itunes_track_id": 1239977725,
         "release_year": 2017,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/25/ea/5525eaca-ff3b-e08c-5f7b-68ad1ddb36dc/mzaf_14989545837780392626.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/SZA"
+      ]
     },
     {
       "id": "rel_082",
@@ -12325,7 +13313,10 @@
       "strength": 0.83,
       "verified": true,
       "year": 2016,
-      "label": "Tity and Dolla (The Sun's Tirade, 2016) — Jay Rock verse anchors Rashad's most celebrated LP"
+      "label": "Tity and Dolla (The Sun's Tirade, 2016) — Jay Rock verse anchors Rashad's most celebrated LP",
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Sun%27s_Tirade"
+      ]
     },
     {
       "id": "rel_083",
@@ -12335,7 +13326,10 @@
       "strength": 0.82,
       "verified": true,
       "year": 2016,
-      "label": "Wat's Wrong (The Sun's Tirade, 2016) — Zacari's breakout TDE feature before DAMN."
+      "label": "Wat's Wrong (The Sun's Tirade, 2016) — Zacari's breakout TDE feature before DAMN.",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Love_(Kendrick_Lamar_song)"
+      ]
     },
     {
       "id": "rel_084",
@@ -12345,7 +13339,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2023,
-      "label": "Anxiety / Persuasive era TDE cross-collab — SZA and Doechii as TDE's defining female voices"
+      "label": "Anxiety / Persuasive era TDE cross-collab — SZA and Doechii as TDE's defining female voices",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Persuasive_(song)"
+      ]
     },
     {
       "id": "rel_085",
@@ -12355,7 +13352,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2021,
-      "label": "Feet of Clay (2021) — Alchemist-produced Earl EP, peak of the new NYC underground"
+      "label": "Feet of Clay (2021) — Alchemist-produced Earl EP, peak of the new NYC underground",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Earl_Sweatshirt"
+      ]
     },
     {
       "id": "rel_086",
@@ -12366,7 +13366,10 @@
       "strength": 0.85,
       "verified": true,
       "year": 2011,
-      "label": "Dungeon Family lineage — Future grew up in Rico Wade's studio; ON DNA carries Dungeon soul forward"
+      "label": "Dungeon Family lineage — Future grew up in Rico Wade's studio; ON DNA carries Dungeon soul forward",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Future_(rapper)"
+      ]
     },
     {
       "id": "rel_087",
@@ -12384,7 +13387,10 @@
         "itunes_track_id": 1298532907,
         "release_year": 2017,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/37/d7/24/37d724f8-3424-b5f3-e628-0cc12d4556bc/mzaf_17591940870816621834.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Super_Slimey"
+      ]
     },
     {
       "id": "rel_088",
@@ -12402,7 +13408,10 @@
         "itunes_track_id": 1534264266,
         "release_year": 2020,
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/b6/dc/97b6dc1e-af09-a2e3-3592-fce74d30cec3/mzaf_8213761409472722913.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/21_Savage"
+      ]
     },
     {
       "id": "rel_089",
@@ -12420,7 +13429,10 @@
         "itunes_track_id": 1447452168,
         "release_year": 2018,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/6d/f5/c46df5e4-0dce-9891-a904-eaabf53de168/mzaf_8577526829310587620.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/J._Cole"
+      ]
     },
     {
       "id": "rel_090",
@@ -12430,7 +13442,10 @@
       "strength": 0.92,
       "verified": true,
       "year": 2014,
-      "label": "Monster (2014) — Future × Metro mixtape that launched both artists into the mainstream"
+      "label": "Monster (2014) — Future × Metro mixtape that launched both artists into the mainstream",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Metro_Boomin"
+      ]
     },
     {
       "id": "rel_091",
@@ -12448,7 +13463,10 @@
         "itunes_track_id": 1440848846,
         "release_year": 2015,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/f1/31/93f131ce-feb5-dbef-ad21-b4c5fd99846f/mzaf_8501334934618208471.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Metro_Boomin"
+      ]
     },
     {
       "id": "rel_092",
@@ -12459,7 +13477,10 @@
       "strength": 1,
       "verified": true,
       "year": 2008,
-      "label": "Migos — Versace (2013) and Culture (2017) redefined Atlanta trap for a global audience"
+      "label": "Migos — Versace (2013) and Culture (2017) redefined Atlanta trap for a global audience",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Quavo"
+      ]
     },
     {
       "id": "rel_093",
@@ -12470,7 +13491,10 @@
       "strength": 1,
       "verified": true,
       "year": 2008,
-      "label": "Migos — uncle/nephew duo, the group's familial core"
+      "label": "Migos — uncle/nephew duo, the group's familial core",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Quavo"
+      ]
     },
     {
       "id": "rel_094",
@@ -12498,7 +13522,10 @@
         "itunes_track_id": 1440892613,
         "release_year": 2017,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/94/0d/9c940d27-b395-e6f4-a4fa-dc0c4676047f/mzaf_9484854526537041416.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Portland_(song)"
+      ]
     },
     {
       "id": "rel_096",
@@ -12508,7 +13535,10 @@
       "strength": 0.78,
       "verified": true,
       "year": 2017,
-      "label": "TDE labelmates — both on the same label through the DAMN. era creative peak"
+      "label": "TDE labelmates — both on the same label through the DAMN. era creative peak",
+      "sources": [
+        "https://en.wikipedia.org/wiki/90059"
+      ]
     },
     {
       "id": "rel_tde_m97",
@@ -12519,7 +13549,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2012,
-      "label": "TDE member"
+      "label": "TDE member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Isaiah_Rashad"
+      ]
     },
     {
       "id": "rel_tde_m98",
@@ -12530,7 +13563,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2012,
-      "label": "TDE member"
+      "label": "TDE member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doechii"
+      ]
     },
     {
       "id": "rel_tde_m99",
@@ -12541,7 +13577,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2012,
-      "label": "TDE member"
+      "label": "TDE member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Sir_(singer)"
+      ]
     },
     {
       "id": "rel_tde_m100",
@@ -12552,7 +13591,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2012,
-      "label": "TDE member"
+      "label": "TDE member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zacari"
+      ]
     },
     {
       "id": "rel_tde_m101",
@@ -12563,7 +13605,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2012,
-      "label": "TDE member"
+      "label": "TDE member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ray_Vaughn"
+      ]
     },
     {
       "id": "rel_tde_m102",
@@ -12574,7 +13619,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2012,
-      "label": "TDE member"
+      "label": "TDE member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Lance_Skiiiwalker"
+      ]
     },
     {
       "id": "rel_tde_m103",
@@ -12613,7 +13661,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2012,
-      "label": "TDE member"
+      "label": "TDE member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/SZA"
+      ]
     },
     {
       "id": "rel_tde_m106",
@@ -12624,7 +13675,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2012,
-      "label": "TDE member"
+      "label": "TDE member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Schoolboy_Q"
+      ]
     },
     {
       "id": "rel_tde_m107",
@@ -12635,7 +13689,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2012,
-      "label": "TDE member"
+      "label": "TDE member",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ab-Soul"
+      ]
     },
     {
       "id": "rel_tde_m108",
@@ -12661,7 +13718,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 1992,
-      "label": "D.I.T.C. mentor — Finesse discovered Big L as a teenager and co-signed him to the Bronx boom-bap scene"
+      "label": "D.I.T.C. mentor — Finesse discovered Big L as a teenager and co-signed him to the Bronx boom-bap scene",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Big_L"
+      ]
     },
     {
       "id": "rel_98",
@@ -12672,7 +13732,10 @@
       "strength": 0.88,
       "verified": true,
       "year": 2012,
-      "label": "Illmatic DNA — Joey's lyricism and Brooklyn storytelling are rooted in Nas's mid-90s blueprint"
+      "label": "Illmatic DNA — Joey's lyricism and Brooklyn storytelling are rooted in Nas's mid-90s blueprint",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joey_Badass"
+      ]
     },
     {
       "id": "rel_99",
@@ -12693,7 +13756,10 @@
       "strength": 0.92,
       "verified": true,
       "year": 2014,
-      "label": "NxWorries — Yes Lawd! (2016) is a landmark neo-soul/hip-hop fusion album on Stones Throw"
+      "label": "NxWorries — Yes Lawd! (2016) is a landmark neo-soul/hip-hop fusion album on Stones Throw",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Anderson_.Paak"
+      ]
     },
     {
       "id": "rel_101",
@@ -12712,7 +13778,10 @@
         "itunes_track_id": 577634178,
         "release_year": 2005,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/14/73/db/1473db92-ee57-8bed-e334-c77888eeb7ec/mzaf_2227586655951875180.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Jeezy"
+      ]
     },
     {
       "id": "rel_102",
@@ -12730,7 +13799,10 @@
         "itunes_track_id": 1443865102,
         "release_year": 2005,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/30/c6/6930c649-c8d1-4732-09e2-e20cd8b4e357/mzaf_11300502846140618405.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://genius.com/Jeezy-go-crazy-lyrics"
+      ]
     },
     {
       "id": "rel_103",
@@ -13867,7 +14939,9 @@
       "subtype": "member_of",
       "strength": 1,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Westside_Gunn"
+      ],
       "metadata": {}
     },
     {
@@ -13878,7 +14952,9 @@
       "subtype": "co_founded",
       "strength": 1,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Griselda_Records"
+      ],
       "metadata": {}
     },
     {
@@ -13889,7 +14965,9 @@
       "subtype": "member_of",
       "strength": 1,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Conway_the_Machine"
+      ],
       "metadata": {}
     },
     {
@@ -13900,7 +14978,9 @@
       "subtype": "co_founded",
       "strength": 1,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Griselda_Records"
+      ],
       "metadata": {}
     },
     {
@@ -13911,7 +14991,9 @@
       "subtype": "member_of",
       "strength": 1,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Griselda_Records"
+      ],
       "metadata": {}
     },
     {
@@ -13922,7 +15004,9 @@
       "subtype": "co_founded",
       "strength": 1,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Westside_Gunn"
+      ],
       "metadata": {}
     },
     {
@@ -13933,7 +15017,9 @@
       "subtype": "member_of",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Mach-Hommy"
+      ],
       "metadata": {}
     },
     {
@@ -13955,7 +15041,9 @@
       "subtype": "member_of",
       "strength": 0.85,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Armani_Caesar"
+      ],
       "metadata": {}
     },
     {
@@ -13966,7 +15054,9 @@
       "subtype": "signed_to",
       "strength": 0.85,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Armani_Caesar"
+      ],
       "metadata": {}
     },
     {
@@ -13977,7 +15067,9 @@
       "subtype": "member_of",
       "strength": 0.8,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rome_Streetz"
+      ],
       "metadata": {}
     },
     {
@@ -13988,7 +15080,9 @@
       "subtype": "signed_to",
       "strength": 0.8,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rome_Streetz"
+      ],
       "metadata": {}
     },
     {
@@ -13999,7 +15093,9 @@
       "subtype": "member_of",
       "strength": 0.85,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stove_God_Cooks"
+      ],
       "metadata": {}
     },
     {
@@ -14010,7 +15106,9 @@
       "subtype": "signed_to",
       "strength": 0.85,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Stove_God_Cooks"
+      ],
       "metadata": {}
     },
     {
@@ -14021,7 +15119,9 @@
       "subtype": "member_of",
       "strength": 0.7,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boldy_James"
+      ],
       "metadata": {}
     },
     {
@@ -14032,7 +15132,9 @@
       "subtype": "signed_to",
       "strength": 0.7,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Boldy_James"
+      ],
       "metadata": {}
     },
     {
@@ -14088,7 +15190,9 @@
       "type": "collective",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Chuck_D"
+      ],
       "metadata": {},
       "subtype": "member_of"
     },
@@ -14099,7 +15203,9 @@
       "type": "collective",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Public_Enemy"
+      ],
       "metadata": {},
       "subtype": "co_founded"
     },
@@ -14110,7 +15216,9 @@
       "type": "collective",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Dr._Dre"
+      ],
       "metadata": {},
       "subtype": "member_of"
     },
@@ -14121,7 +15229,9 @@
       "type": "collective",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/N.W.A"
+      ],
       "metadata": {},
       "subtype": "co_founded"
     },
@@ -14132,7 +15242,9 @@
       "type": "collective",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ice_Cube"
+      ],
       "metadata": {},
       "subtype": "member_of"
     },
@@ -14143,7 +15255,9 @@
       "type": "collective",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/N.W.A"
+      ],
       "metadata": {},
       "subtype": "co_founded"
     },
@@ -14154,7 +15268,9 @@
       "type": "collective",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Havoc_(musician)"
+      ],
       "metadata": {},
       "subtype": "member_of"
     },
@@ -14165,7 +15281,9 @@
       "type": "collective",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Havoc_(musician)"
+      ],
       "metadata": {},
       "subtype": "co_founded"
     },
@@ -14176,7 +15294,9 @@
       "type": "collective",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Prodigy_(rapper)"
+      ],
       "metadata": {},
       "subtype": "member_of"
     },
@@ -14187,7 +15307,9 @@
       "type": "collective",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Prodigy_(rapper)"
+      ],
       "metadata": {},
       "subtype": "co_founded"
     },
@@ -14198,7 +15320,9 @@
       "type": "collective",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/B-Real"
+      ],
       "metadata": {},
       "subtype": "member_of"
     },
@@ -14209,7 +15333,9 @@
       "type": "collective",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/DJ_Muggs"
+      ],
       "metadata": {},
       "subtype": "co_founded"
     },
@@ -14244,7 +15370,9 @@
       "type": "collaborative",
       "strength": 0.75,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/The_Infamous"
+      ],
       "metadata": {},
       "subtype": "featured_on",
       "label": "New York 90s underground — shared DNA of hardcore Queens/Staten Island sound",
@@ -14270,7 +15398,9 @@
       "type": "mentorship",
       "strength": 0.85,
       "verified": true,
-      "sources": [],
+      "sources": [
+        "https://en.wikipedia.org/wiki/Rakim"
+      ],
       "metadata": {},
       "subtype": "influenced",
       "label": "Blueprint influence — Jay-Z's cadence and internal rhyme schemes trace directly to Rakim's innovationsquot;"
@@ -14318,8 +15448,7 @@
       "strength": 0.7,
       "verified": true,
       "sources": [
-        "genius",
-        "spotify"
+        "https://genius.com/Mac-miller-fight-the-feeling-lyrics"
       ],
       "metadata": {
         "songs": [
@@ -14344,8 +15473,7 @@
       "year": 2020,
       "label": "Look Over Your Shoulder (2020)",
       "sources": [
-        "spotify",
-        "genius"
+        "https://en.wikipedia.org/wiki/Extinction_Level_Event_2:_The_Wrath_of_God"
       ],
       "metadata": {
         "songs": [
@@ -14367,8 +15495,7 @@
       "year": 2018,
       "label": "Mona Lisa (2018)",
       "sources": [
-        "spotify",
-        "genius"
+        "https://en.wikipedia.org/wiki/Mona_Lisa_(Lil_Wayne_song)"
       ],
       "metadata": {
         "songs": [
@@ -14388,7 +15515,10 @@
       "strength": 0.95,
       "verified": true,
       "year": 2011,
-      "label": "TDE labelmates"
+      "label": "TDE labelmates",
+      "sources": [
+        "https://en.wikipedia.org/wiki/90059"
+      ]
     },
     {
       "id": "rel_240",
@@ -14399,7 +15529,11 @@
       "strength": 0.9,
       "verified": true,
       "year": 2016,
-      "label": "TDE labelmates"
+      "label": "TDE labelmates",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Zacari",
+        "https://en.wikipedia.org/wiki/Kendrick_Lamar"
+      ]
     },
     {
       "id": "rel_241",
@@ -14410,7 +15544,11 @@
       "strength": 0.85,
       "verified": true,
       "year": 2022,
-      "label": "TDE labelmates"
+      "label": "TDE labelmates",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Doechii",
+        "https://en.wikipedia.org/wiki/Kendrick_Lamar"
+      ]
     },
     {
       "id": "rel_242",
@@ -14421,7 +15559,10 @@
       "strength": 0.9,
       "verified": true,
       "year": 2016,
-      "label": "TDE labelmates"
+      "label": "TDE labelmates",
+      "sources": [
+        "https://en.wikipedia.org/wiki/90059"
+      ]
     },
     {
       "id": "rel_243",
@@ -14432,7 +15573,10 @@
       "strength": 0.92,
       "verified": true,
       "year": 2016,
-      "label": "TDE labelmates"
+      "label": "TDE labelmates",
+      "sources": [
+        "https://en.wikipedia.org/wiki/90059"
+      ]
     },
     {
       "id": "rel_244",
@@ -14443,7 +15587,11 @@
       "strength": 0.88,
       "verified": true,
       "year": 2016,
-      "label": "TDE labelmates"
+      "label": "TDE labelmates",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Ray_Vaughn",
+        "https://en.wikipedia.org/wiki/Kendrick_Lamar"
+      ]
     },
     {
       "id": "rel_245",
