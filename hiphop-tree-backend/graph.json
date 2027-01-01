@@ -2886,7 +2886,7 @@
     },
     {
       "id": "g59-records",
-      "name": "G59 Records",
+      "name": "G*59 Records",
       "era": "2010s",
       "region": "New Orleans",
       "metadata": {
@@ -2899,7 +2899,7 @@
     },
     {
       "id": "sesh",
-      "name": "Sesh",
+      "name": "TeamSESH",
       "era": "2010s",
       "region": "East Coast",
       "metadata": {
@@ -10539,7 +10539,7 @@
       "subtype": "signed_to",
       "strength": 0.92,
       "verified": true,
-      "year": 2003,
+      "year": 2002,
       "label": "Signed to Aftermath — Dre executive-produced The Documentary (2005)",
       "audio_metadata": {
         "track_name": "Death Row Chain",
@@ -10550,7 +10550,8 @@
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/18/17/2d/18172d99-2bb1-9eb5-08dc-b923f4227858/TheGame_StreetsOfCompton_CLEAN.jpg/100x100bb.jpg"
       },
       "sources": [
-        "https://en.wikipedia.org/wiki/Dr._Dre"
+        "https://en.wikipedia.org/wiki/Dr._Dre",
+        "https://en.wikipedia.org/wiki/Aftermath_Entertainment"
       ]
     },
     {
@@ -12628,7 +12629,7 @@
       "subtype": "member_of",
       "strength": 0.85,
       "verified": true,
-      "year": 1999,
+      "year": 1998,
       "sources": [
         "https://en.wikipedia.org/wiki/Beanie_Sigel"
       ]
@@ -12693,7 +12694,7 @@
       "subtype": "signed_to",
       "strength": 0.85,
       "verified": true,
-      "year": 1999,
+      "year": 1998,
       "sources": [
         "https://en.wikipedia.org/wiki/Beanie_Sigel"
       ]
@@ -13186,7 +13187,7 @@
       "subtype": "co_founded",
       "strength": 0.95,
       "verified": true,
-      "year": 2013,
+      "year": 2014,
       "sources": [
         "https://en.wikipedia.org/wiki/Members_Only_(hip-hop_collective)"
       ]
@@ -13225,7 +13226,7 @@
       "subtype": "co_founded",
       "strength": 0.95,
       "verified": true,
-      "year": 2013,
+      "year": 2014,
       "sources": [
         "https://en.wikipedia.org/wiki/Members_Only_(hip-hop_collective)"
       ]
@@ -13486,7 +13487,7 @@
       "source": "raider-klan",
       "target": "denzel-curry",
       "type": "collective",
-      "subtype": "co_founded",
+      "subtype": "member_of",
       "strength": 0.9,
       "verified": true,
       "year": 2012,
@@ -13576,13 +13577,13 @@
     },
     {
       "id": "rel_170",
-      "source": "playboi-carti",
-      "target": "asap-rocky",
+      "source": "asap-rocky",
+      "target": "playboi-carti",
       "type": "mentorship",
       "subtype": "signed_to",
       "strength": 0.9,
       "verified": true,
-      "year": 2017,
+      "year": 2016,
       "sources": [
         "https://en.wikipedia.org/wiki/Playboi_Carti"
       ]
@@ -13666,7 +13667,7 @@
       "subtype": "co_founded",
       "strength": 0.95,
       "verified": true,
-      "year": 2011,
+      "year": 2008,
       "sources": [
         "https://en.wikipedia.org/wiki/Raider_Klan"
       ]
@@ -13679,7 +13680,7 @@
       "subtype": "co_founded",
       "strength": 0.95,
       "verified": true,
-      "year": 2011,
+      "year": 2008,
       "sources": [
         "https://en.wikipedia.org/wiki/Raider_Klan"
       ]
@@ -31925,7 +31926,10 @@
         "gza",
         "u-god",
         "masta-killa",
-        "cappadonna"
+        "cappadonna",
+        "raekwon",
+        "inspectah-deck",
+        "ol-dirty-bastard"
       ]
     },
     {
@@ -31934,7 +31938,8 @@
       "members": [
         "lil-wayne",
         "drake",
-        "nicki-minaj"
+        "nicki-minaj",
+        "tyga"
       ]
     },
     {
@@ -31943,8 +31948,20 @@
       "members": [
         "dr-dre",
         "eminem",
-        "50-cent"
-      ]
+        "50-cent",
+        "kendrick-lamar",
+        "anderson-paak",
+        "the-game",
+        "busta-rhymes",
+        "eve",
+        "rakim",
+        "rbx",
+        "hi-tek"
+      ],
+      "roles": {
+        "hi-tek": "Staff producer",
+        "50-cent": "Former artist"
+      }
     },
     {
       "id": "death-row",
@@ -31955,7 +31972,11 @@
         "snoop-dogg",
         "the-doc",
         "rbx",
-        "the-lady-of-rage"
+        "the-lady-of-rage",
+        "kurupt",
+        "daz-dillinger",
+        "nate-dogg",
+        "above-the-law"
       ]
     },
     {
@@ -31964,12 +31985,20 @@
       "members": [
         "puff-daddy",
         "biggie",
-        "lil-kim",
         "mase",
         "black-rob",
         "craig-mack",
-        "8ball-and-mjg"
-      ]
+        "8ball-and-mjg",
+        "jadakiss",
+        "styles-p",
+        "sheek-louch",
+        "french-montana",
+        "young-jeezy",
+        "easy-mo-bee"
+      ],
+      "roles": {
+        "easy-mo-bee": "In-house producer"
+      }
     },
     {
       "id": "nwa",
@@ -31977,7 +32006,8 @@
       "members": [
         "dr-dre",
         "ice-cube",
-        "eazy-e"
+        "eazy-e",
+        "mc-ren"
       ]
     },
     {
@@ -31992,10 +32022,22 @@
         "desiigner",
         "sheck-wes",
         "consequence",
-        "no-id"
+        "no-id",
+        "q-tip",
+        "mos-def",
+        "tyga",
+        "hit-boy",
+        "travis-scott"
       ],
       "roles": {
-        "no-id": "Label president (2008–2011)"
+        "no-id": "Label president (2008–2011)",
+        "hit-boy": "In-house producer (2011–2013)",
+        "travis-scott": "In-house producer (from 2012)",
+        "kid-cudi": "Left in 2013",
+        "big-sean": "2007–2021",
+        "pusha-t": "Label president (2015–2022)",
+        "consequence": "2005–2011",
+        "desiigner": "2016–2019"
       }
     },
     {
@@ -32017,8 +32059,15 @@
         "zacari",
         "punch",
         "lance-skiiiwalker",
-        "devin-malik"
-      ]
+        "devin-malik",
+        "sounwave"
+      ],
+      "roles": {
+        "sounwave": "In-house producer",
+        "kendrick-lamar": "2005–2022",
+        "reason": "2018–2024",
+        "punch": "Label president"
+      }
     },
     {
       "id": "outkast",
@@ -32042,8 +32091,25 @@
       "name": "Cash Money Records",
       "members": [
         "birdman",
-        "lil-wayne"
-      ]
+        "lil-wayne",
+        "slim-williams",
+        "juvenile",
+        "bg",
+        "turk",
+        "mannie-fresh",
+        "hot-boys",
+        "big-tymers",
+        "drake",
+        "nicki-minaj",
+        "tyga",
+        "mystikal",
+        "busta-rhymes",
+        "dj-khaled"
+      ],
+      "roles": {
+        "slim-williams": "Co-founder",
+        "mannie-fresh": "In-house producer (1993–2005)"
+      }
     },
     {
       "id": "mobb-deep",
@@ -32085,7 +32151,8 @@
       "members": [
         "asap-rocky",
         "asap-yams",
-        "asap-ferg"
+        "asap-ferg",
+        "playboi-carti"
       ]
     },
     {
@@ -32097,20 +32164,6 @@
         "cj-fly",
         "kirk-knight",
         "nyck-caution"
-      ]
-    },
-    {
-      "id": "flatbush",
-      "name": "Flatbush Zombies",
-      "members": [
-        "flatbush-zombies"
-      ]
-    },
-    {
-      "id": "marathon",
-      "name": "Marathon Collective",
-      "members": [
-        "nipsey-hussle"
       ]
     },
     {
@@ -32143,9 +32196,13 @@
         "rome-streetz",
         "stove-god-cooks",
         "daringer",
-        "beat-butcha",
         "boldy-james"
-      ]
+      ],
+      "roles": {
+        "conway-the-machine": "Co-founder; left in 2022",
+        "mach-hommy": "Co-founder; left by 2017",
+        "daringer": "In-house producer"
+      }
     },
     {
       "id": "dreamville",
@@ -32159,7 +32216,10 @@
         "cozz",
         "lute",
         "omen"
-      ]
+      ],
+      "roles": {
+        "ari-lennox": "2015–2025"
+      }
     },
     {
       "id": "g-unit",
@@ -32174,7 +32234,7 @@
     },
     {
       "id": "def-jam",
-      "name": "Def Jam Records",
+      "name": "Def Jam Recordings",
       "members": [
         "rick-rubin",
         "russell-simmons",
@@ -32182,8 +32242,43 @@
         "public-enemy",
         "beastie-boys",
         "dmx",
-        "jay-z"
-      ]
+        "jay-z",
+        "nas",
+        "method-man",
+        "redman",
+        "ghostface-killah",
+        "slick-rick",
+        "foxy-brown",
+        "warren-g",
+        "young-jeezy",
+        "rick-ross",
+        "fabolous",
+        "2-chainz",
+        "common",
+        "big-boi",
+        "jadakiss",
+        "yg",
+        "wale",
+        "benny-the-butcher",
+        "mannie-fresh",
+        "keith-murray",
+        "nore",
+        "cormega",
+        "lil-durk",
+        "lil-reese",
+        "epmd",
+        "clipse",
+        "big-krit",
+        "pusha-t",
+        "vic-mensa",
+        "navy-blue",
+        "erick-sermon"
+      ],
+      "roles": {
+        "jay-z": "Label president (2004–2007)",
+        "rick-rubin": "Co-founder",
+        "russell-simmons": "Co-founder"
+      }
     },
     {
       "id": "ugk",
@@ -32201,7 +32296,10 @@
         "dj-paul",
         "gangsta-boo",
         "lord-infamous"
-      ]
+      ],
+      "roles": {
+        "gangsta-boo": "Left in 2001"
+      }
     },
     {
       "id": "geto-boys",
@@ -32210,13 +32308,6 @@
         "scarface",
         "willie-d",
         "bushwick-bill"
-      ]
-    },
-    {
-      "id": "boogie-down-productions",
-      "name": "Boogie Down Productions",
-      "members": [
-        "krs-one"
       ]
     },
     {
@@ -32229,7 +32320,7 @@
     },
     {
       "id": "run-the-jewels",
-      "name": "Run The Jewels",
+      "name": "Run the Jewels",
       "members": [
         "killer-mike",
         "el-p"
@@ -32272,10 +32363,17 @@
         "cam-ron",
         "the-diplomats",
         "state-property",
-        "just-blaze"
+        "just-blaze",
+        "kanye-west",
+        "juelz-santana",
+        "jim-jones",
+        "jadakiss",
+        "mop",
+        "ol-dirty-bastard"
       ],
       "roles": {
-        "just-blaze": "In-house producer (early 2000s)"
+        "just-blaze": "In-house producer (early 2000s)",
+        "cam-ron": "2001–2005"
       }
     },
     {
@@ -32290,7 +32388,9 @@
         "big-gipp",
         "khujo",
         "t-mo",
-        "killer-mike"
+        "killer-mike",
+        "rico-wade",
+        "future"
       ]
     },
     {
@@ -32300,18 +32400,21 @@
         "xxxtentacion",
         "ski-mask-the-slump-god",
         "wifisfuneral"
-      ]
+      ],
+      "roles": {
+        "wifisfuneral": "2015–2017"
+      }
     },
     {
       "id": "g59-records",
-      "name": "G59 Records",
+      "name": "G*59 Records",
       "members": [
         "suicideboys"
       ]
     },
     {
       "id": "sesh",
-      "name": "Sesh",
+      "name": "TeamSESH",
       "members": [
         "bones"
       ]
@@ -32320,8 +32423,12 @@
       "id": "raider-klan",
       "name": "Raider Klan",
       "members": [
-        "denzel-curry"
-      ]
+        "denzel-curry",
+        "spaceghostpurrp"
+      ],
+      "roles": {
+        "denzel-curry": "Left in 2013"
+      }
     },
     {
       "id": "ditc",
@@ -32345,7 +32452,11 @@
         "foxy-brown",
         "cormega",
         "nature"
-      ]
+      ],
+      "roles": {
+        "cormega": "Replaced by Nature before the album",
+        "nature": "Replaced Cormega (1997)"
+      }
     },
     {
       "id": "def-squad",
@@ -32377,7 +32488,8 @@
         "big-shug",
         "jeru-the-damaja",
         "group-home",
-        "mop"
+        "mop",
+        "bahamadia"
       ]
     },
     {
@@ -32390,7 +32502,9 @@
         "ali-shaheed-muhammad",
         "de-la-soul",
         "jungle-brothers",
-        "queen-latifah"
+        "queen-latifah",
+        "monie-love",
+        "leaders-of-the-new-school"
       ]
     },
     {
@@ -32417,7 +32531,8 @@
         "dj-screw",
         "fat-pat",
         "lil-keke",
-        "big-hawk"
+        "big-hawk",
+        "z-ro"
       ]
     },
     {
@@ -32427,7 +32542,8 @@
         "paul-wall",
         "chamillionaire",
         "slim-thug",
-        "mike-jones"
+        "mike-jones",
+        "lil-keke"
       ]
     },
     {
@@ -32436,7 +32552,8 @@
       "members": [
         "trick-daddy",
         "trina",
-        "plies"
+        "plies",
+        "rick-ross"
       ]
     },
     {
@@ -32455,7 +32572,9 @@
         "eazy-e",
         "above-the-law",
         "the-doc",
-        "bone-thugs-n-harmony"
+        "bone-thugs-n-harmony",
+        "nwa",
+        "mc-ren"
       ]
     },
     {
@@ -32471,7 +32590,8 @@
       "name": "Glory Boyz Entertainment",
       "members": [
         "chief-keef",
-        "lil-reese"
+        "lil-reese",
+        "fredo-santana"
       ]
     },
     {
@@ -32505,8 +32625,12 @@
       "members": [
         "travis-scott",
         "don-toliver",
-        "sheck-wes"
-      ]
+        "sheck-wes",
+        "smokepurpp"
+      ],
+      "roles": {
+        "smokepurpp": "Former act"
+      }
     },
     {
       "id": "cmg",
@@ -32522,7 +32646,8 @@
       "name": "Savemoney",
       "members": [
         "joey-purp",
-        "vic-mensa"
+        "vic-mensa",
+        "chance-the-rapper"
       ]
     },
     {
@@ -32541,7 +32666,7 @@
         "epmd",
         "redman",
         "das-efx",
-        "keith-murray"
+        "erick-sermon"
       ]
     },
     {
@@ -32553,7 +32678,8 @@
         "kool-g-rap",
         "roxanne-shante",
         "masta-ace",
-        "biz-markie"
+        "biz-markie",
+        "tragedy-khadafi"
       ]
     },
     {
@@ -32583,7 +32709,8 @@
         "jadakiss",
         "sheek-louch",
         "styles-p",
-        "swizz-beatz"
+        "swizz-beatz",
+        "fiend"
       ]
     },
     {
@@ -32596,7 +32723,8 @@
         "c-murder",
         "fiend",
         "silkk-the-shocker",
-        "mia-x"
+        "mia-x",
+        "tru"
       ]
     },
     {
@@ -32609,7 +32737,8 @@
         "pimp-c",
         "do-or-die",
         "z-ro",
-        "devin-the-dude"
+        "devin-the-dude",
+        "bushwick-bill"
       ]
     },
     {
@@ -32681,7 +32810,8 @@
       "name": "808 Mafia",
       "members": [
         "lex-luger",
-        "southside"
+        "southside",
+        "ken-carson"
       ]
     },
     {
@@ -32690,8 +32820,15 @@
       "members": [
         "gucci-mane",
         "zaytoven",
-        "southside"
-      ]
+        "southside",
+        "young-thug",
+        "waka-flocka-flame",
+        "chief-keef"
+      ],
+      "roles": {
+        "zaytoven": "In-house producer",
+        "southside": "In-house producer"
+      }
     },
     {
       "id": "ovo",
@@ -32700,7 +32837,10 @@
         "drake",
         "noah-40-shebib",
         "boi-1da"
-      ]
+      ],
+      "roles": {
+        "boi-1da": "In-house producer"
+      }
     },
     {
       "id": "cocaine-80s",
