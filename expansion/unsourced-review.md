@@ -1,6 +1,13 @@
 # Relationships with no stored source
 
-Review of 1 January 2027. Only `sources` were added to `graph.json`. No connection was deleted, retyped, relabelled, redated or reversed; every fix below is a proposal waiting for approval.
+Review of 1 January 2027. **Status: all four sections approved and applied the same day**, always the first option where a fix offered a choice. The tables below are kept as the record of what was stored before. "Stored now" means before the fixes.
+
+Exceptions and details:
+- **rel_057 (Eve → Young M.A) was not deleted:** it is Eve's only connection, so Eve would float alone on the map. Suggested replacement, awaiting approval: Swizz Beatz → Eve, collaborative/produced_by, "Tambourine (2007)", source [Genius](https://genius.com/Eve-tambourine-lyrics).
+- rel_legacy01 was left as it is; both artists are hidden.
+- rel_c22 also became `collaborative`, because a management deal is not mentorship.
+- rel_busta02: the "Arab Money" remix was confirmed on Genius (27 November 2008, with Lil Wayne).
+- Labels that repeated a corrected year were updated with it: 026, 2k15, c18, c27.
 
 ## Result
 
@@ -278,6 +285,6 @@ These already have their source in `graph.json`.
 
 The remaining two-way pairs (for example artist → group "member_of" and group → artist "co_founded": 181–196, 205–210, 223–228) repeat each other by design and are left alone.
 
-## If the fixes are approved
+## Shipping the fixes
 
 Deletions, retyping and reversed arrows change the graph, so they need a new layout (`npm run layout`, `--use <seed>`) and a `GRAPH_CACHE_VERSION` bump. The added sources alone need only the version bump and `npm run layout -- --restamp` so returning visitors see them.

@@ -6717,8 +6717,8 @@
       "subtype": "featured_on",
       "strength": 0.8,
       "verified": true,
-      "year": 2024,
-      "label": "Cousins (2024)",
+      "year": 2013,
+      "label": "Forbidden Fruit (2013)",
       "sources": [
         "https://en.wikipedia.org/wiki/Forbidden_Fruit_(J._Cole_song)"
       ]
@@ -6775,8 +6775,8 @@
       "subtype": "featured_on",
       "strength": 0.65,
       "verified": true,
-      "year": 1996,
-      "label": "East Coast legends",
+      "year": 1999,
+      "label": "I Really Want to Show You (1999, posthumous)",
       "audio_metadata": {
         "track_name": "You're Nobody (Til Somebody Kills You) [Amended]",
         "itunes_track_id": 906586728,
@@ -6900,45 +6900,18 @@
       ]
     },
     {
-      "id": "rel_023",
-      "source": "rza",
-      "target": "rakim",
-      "type": "collaborative",
-      "subtype": "featured_on",
-      "strength": 0.6,
-      "verified": true,
-      "year": 1994,
-      "label": "Mutual influence, East Coast legends"
-    },
-    {
-      "id": "rel_024",
-      "source": "rakim",
-      "target": "ll-cool-j",
-      "type": "collaborative",
-      "subtype": "featured_on",
-      "strength": 0.7,
-      "verified": true,
-      "year": 1987,
-      "label": "Def Jam 80s era",
-      "audio_metadata": {
-        "track_name": "You Better Watch Me",
-        "itunes_track_id": 1443288516,
-        "release_year": 2008,
-        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/00/a6/8a00a6cb-911c-80df-80d7-b53e646cb7e3/mzaf_5883497754771774871.plus.aac.p.m4a",
-        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/00/a6/8a00a6cb-911c-80df-80d7-b53e646cb7e3/mzaf_5883497754771774871.plus.aac.p.m4a",
-        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/99/bb/49/99bb4930-1094-de58-ac7d-452bda8f52d8/08UMGIM19599.rgb.jpg/100x100bb.jpg"
-      }
-    },
-    {
       "id": "rel_025",
       "source": "rakim",
       "target": "busta-rhymes",
-      "type": "mentorship",
-      "subtype": "mentored_by",
+      "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.65,
       "verified": true,
-      "year": 1991,
-      "label": "Leaders of the New School influence"
+      "year": 2020,
+      "label": "E.L.E. 2 Intro (2020)",
+      "sources": [
+        "https://genius.com/Busta-rhymes-chris-rock-rakim-and-pete-rock-ele-2-intro-lyrics"
+      ]
     },
     {
       "id": "rel_026",
@@ -6948,8 +6921,8 @@
       "subtype": "discovered_by",
       "strength": 0.9,
       "verified": true,
-      "year": 1998,
-      "label": "Terror Squad (1998)",
+      "year": 1997,
+      "label": "Terror Squad (1997)",
       "audio_metadata": {
         "track_name": "Feelin' So Good (feat. Big Pun & Fat Joe) [Remix]",
         "itunes_track_id": 265144023,
@@ -6970,8 +6943,8 @@
       "subtype": "featured_on",
       "strength": 0.65,
       "verified": true,
-      "year": 2000,
-      "label": "New York collabs",
+      "year": 1998,
+      "label": "John Blaze (1998)",
       "sources": [
         "https://en.wikipedia.org/wiki/Raekwon"
       ]
@@ -7000,8 +6973,8 @@
     },
     {
       "id": "rel_029",
-      "source": "kid-cudi",
-      "target": "kanye-west",
+      "source": "kanye-west",
+      "target": "kid-cudi",
       "type": "mentorship",
       "subtype": "signed_to",
       "strength": 0.9,
@@ -7022,8 +6995,8 @@
     },
     {
       "id": "rel_030",
-      "source": "big-sean",
-      "target": "kanye-west",
+      "source": "kanye-west",
+      "target": "big-sean",
       "type": "mentorship",
       "subtype": "signed_to",
       "strength": 0.85,
@@ -7050,8 +7023,8 @@
       "subtype": "produced_by",
       "strength": 0.85,
       "verified": true,
-      "year": 2000,
-      "label": "Like Water for Chocolate (2000)",
+      "year": 2005,
+      "label": "Be (2005)",
       "audio_metadata": {
         "track_name": "Funky For You",
         "itunes_track_id": 1443734446,
@@ -7072,8 +7045,8 @@
       "subtype": "featured_on",
       "strength": 0.75,
       "verified": true,
-      "year": 2013,
-      "label": "Chicago connection",
+      "year": 2014,
+      "label": "Fight or Flight (Remix) (2014)",
       "sources": [
         "https://genius.com/G-herbo-fight-or-flight-remix-lyrics"
       ]
@@ -7150,8 +7123,8 @@
       "subtype": "featured_on",
       "strength": 0.75,
       "verified": true,
-      "year": 2006,
-      "label": "The New Atlanta",
+      "year": 2016,
+      "label": "30 Hours (2016)",
       "sources": [
         "https://en.wikipedia.org/wiki/Andr%C3%A9_3000"
       ]
@@ -7164,8 +7137,8 @@
       "subtype": "featured_on",
       "strength": 0.7,
       "verified": true,
-      "year": 2005,
-      "label": "Atlanta trap era",
+      "year": 2012,
+      "label": "Plain Jane (Remix) (2012)",
       "sources": [
         "https://genius.com/Gucci-mane-plain-jane-remix-lyrics"
       ]
@@ -7174,12 +7147,12 @@
       "id": "rel_039",
       "source": "gucci-mane",
       "target": "future",
-      "type": "mentorship",
-      "subtype": "discovered_by",
+      "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.8,
       "verified": true,
       "year": 2011,
-      "label": "Freebandz (2011)",
+      "label": "Free Bricks (2011)",
       "audio_metadata": {
         "track_name": "Gucci Bucket Hat (feat. Herion Young)",
         "itunes_track_id": 1536337948,
@@ -7187,7 +7160,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8e/39/cf/8e39cfd9-38e4-91b9-6584-2740acb0d482/mzaf_13069713065210939386.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/8e/39/cf/8e39cfd9-38e4-91b9-6584-2740acb0d482/mzaf_13069713065210939386.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f9/ff/16/f9ff160d-eb42-a551-2947-1bd2c2d78dd7/cover.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://genius.com/Gucci-mane-and-future-free-brickz-lyrics"
+      ]
     },
     {
       "id": "rel_040",
@@ -7227,14 +7203,14 @@
     },
     {
       "id": "rel_042",
-      "source": "travis-scott",
-      "target": "kanye-west",
+      "source": "kanye-west",
+      "target": "travis-scott",
       "type": "mentorship",
       "subtype": "mentored_by",
       "strength": 0.75,
       "verified": true,
       "year": 2012,
-      "label": "Kanye creative influence",
+      "label": "GOOD Music publishing deal (2012)",
       "audio_metadata": {
         "track_name": "Wash Us in the Blood (feat. Travis Scott)",
         "itunes_track_id": 1521391170,
@@ -7252,10 +7228,10 @@
       "source": "tyler-the-creator",
       "target": "earl-sweatshirt",
       "type": "collective",
-      "subtype": "co_founded",
+      "subtype": "member_of",
       "strength": 1,
       "verified": true,
-      "year": 2007,
+      "year": 2009,
       "label": "Odd Future",
       "audio_metadata": {
         "track_name": "Whoa (feat. Tyler, The Creator) [Instrumental]",
@@ -7264,7 +7240,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/62/fb/c362fbdf-4349-da5a-e2dc-7ed0cf42c13c/mzaf_5498155113747202913.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/62/fb/c362fbdf-4349-da5a-e2dc-7ed0cf42c13c/mzaf_5498155113747202913.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/77/cb/11/77cb11b5-e39f-6b5f-ff27-2fbd44f573cf/196871372428.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Earl_Sweatshirt"
+      ]
     },
     {
       "id": "rel_044",
@@ -7274,7 +7253,7 @@
       "subtype": "member_of",
       "strength": 0.95,
       "verified": true,
-      "year": 2007,
+      "year": 2010,
       "label": "Odd Future",
       "sources": [
         "https://en.wikipedia.org/wiki/Frank_Ocean"
@@ -7288,8 +7267,8 @@
       "subtype": "featured_on",
       "strength": 0.65,
       "verified": true,
-      "year": 2012,
-      "label": "Niggaz in Paris remix era",
+      "year": 2017,
+      "label": "Biking (2017)",
       "audio_metadata": {
         "track_name": "Ni**as in Paris",
         "itunes_track_id": 1440766431,
@@ -7346,8 +7325,8 @@
       "subtype": "featured_on",
       "strength": 0.6,
       "verified": true,
-      "year": 2001,
-      "label": "Cross-era East Coast collab",
+      "year": 1999,
+      "label": "Hot Boyz (Remix) (1999)",
       "sources": [
         "https://en.wikipedia.org/wiki/Eve_(rapper)"
       ]
@@ -7360,8 +7339,8 @@
       "subtype": "featured_on",
       "strength": 0.65,
       "verified": true,
-      "year": 2001,
-      "label": "Early 2000s collab",
+      "year": 1999,
+      "label": "Busa Rhyme (1999)",
       "sources": [
         "https://genius.com/Missy-elliott-busa-rhyme-lyrics"
       ]
@@ -7396,8 +7375,8 @@
       "subtype": "featured_on",
       "strength": 0.7,
       "verified": true,
-      "year": 2001,
-      "label": "My Block remix",
+      "year": 2002,
+      "label": "Guess Who's Back (2002)",
       "audio_metadata": {
         "track_name": "On My Block",
         "itunes_track_id": 1452863323,
@@ -7433,25 +7412,6 @@
       ]
     },
     {
-      "id": "rel_053",
-      "source": "ll-cool-j",
-      "target": "jay-z",
-      "type": "collaborative",
-      "subtype": "featured_on",
-      "strength": 0.65,
-      "verified": true,
-      "year": 1996,
-      "label": "Def Jam legacy",
-      "audio_metadata": {
-        "track_name": "I Need Love",
-        "itunes_track_id": 1443931203,
-        "release_year": 1987,
-        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/3b/10/a73b10f7-248b-ac05-27b0-95a751bf0a3f/mzaf_14161369812853794091.plus.aac.p.m4a",
-        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/3b/10/a73b10f7-248b-ac05-27b0-95a751bf0a3f/mzaf_14161369812853794091.plus.aac.p.m4a",
-        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/35/bc/98/35bc98da-1ef7-ba88-02bf-1d84ca604a57/09UMGIM38227.rgb.jpg/100x100bb.jpg"
-      }
-    },
-    {
       "id": "rel_054",
       "source": "puff-daddy",
       "target": "jay-z",
@@ -7459,8 +7419,8 @@
       "subtype": "featured_on",
       "strength": 0.7,
       "verified": true,
-      "year": 1996,
-      "label": "New York hip-hop scene",
+      "year": 1999,
+      "label": "Do You Like It… Do You Want It… (1999)",
       "audio_metadata": {
         "track_name": "NEW YORK (CONCEPT DE PARIS) [feat. Gil Scott-Heron]",
         "itunes_track_id": 1682808477,
@@ -7571,8 +7531,8 @@
       "subtype": "produced_by",
       "strength": 0.75,
       "verified": true,
-      "year": 1998,
-      "label": "Passed the Course (1998)",
+      "year": 2020,
+      "label": "True Indeed (2020)",
       "audio_metadata": {
         "track_name": "I Know What You Want (feat. Flipmode Squad)",
         "itunes_track_id": 186216603,
@@ -7593,8 +7553,8 @@
       "subtype": "produced_by",
       "strength": 0.8,
       "verified": true,
-      "year": 2002,
-      "label": "The Fix (2002)",
+      "year": 1998,
+      "label": "Betrayal (Gang Starr, 1998)",
       "audio_metadata": {
         "track_name": "The Fix",
         "itunes_track_id": 1452863021,
@@ -7616,7 +7576,7 @@
       "strength": 0.8,
       "verified": true,
       "year": 2009,
-      "label": "Relapse production (2009)",
+      "label": "Chemical Warfare (2009)",
       "sources": [
         "https://genius.com/The-alchemist-chemical-warfare-lyrics"
       ]
@@ -7643,8 +7603,8 @@
       "subtype": "produced_by",
       "strength": 0.82,
       "verified": true,
-      "year": 2012,
-      "label": "Various TDE sessions (2012+)",
+      "year": 2024,
+      "label": "Meet the Grahams (2024)",
       "sources": [
         "https://en.wikipedia.org/wiki/The_Alchemist_(musician)"
       ]
@@ -7657,8 +7617,8 @@
       "subtype": "produced_by",
       "strength": 0.78,
       "verified": true,
-      "year": 2018,
-      "label": "Infrared / various (2018)",
+      "year": 2008,
+      "label": "Lose Your Life (2008)",
       "audio_metadata": {
         "track_name": "Infrared",
         "itunes_track_id": 1389582211,
@@ -7679,8 +7639,8 @@
       "subtype": "produced_by",
       "strength": 0.95,
       "verified": true,
-      "year": 2005,
-      "label": "Be (2005) — near-fully produced by Dilla",
+      "year": 2000,
+      "label": "Like Water for Chocolate (2000)",
       "audio_metadata": {
         "track_name": "Your Side of the Bed",
         "itunes_track_id": 1846672183,
@@ -7701,8 +7661,8 @@
       "subtype": "produced_by",
       "strength": 0.8,
       "verified": true,
-      "year": 1998,
-      "label": "Turn It Up / Fire It Up sessions (1998)",
+      "year": 2007,
+      "label": "Dillagence (2007)",
       "audio_metadata": {
         "track_name": "Turn It Up (Remix) / Fire It Up",
         "itunes_track_id": 727414473,
@@ -7714,44 +7674,6 @@
       "sources": [
         "https://en.wikipedia.org/wiki/J_Dilla"
       ]
-    },
-    {
-      "id": "rel_p13",
-      "source": "j-dilla",
-      "target": "kanye-west",
-      "type": "collaborative",
-      "subtype": "influenced_by",
-      "strength": 0.9,
-      "verified": true,
-      "year": 2005,
-      "label": "Late Registration (2005) — Dilla's soul-flip influence direct",
-      "audio_metadata": {
-        "track_name": "Late",
-        "itunes_track_id": 1440764250,
-        "release_year": 2005,
-        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/b2/c2/dab2c24f-9ac6-dec8-c30d-8a5bafed059a/mzaf_481017147409007476.plus.aac.p.m4a",
-        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/b2/c2/dab2c24f-9ac6-dec8-c30d-8a5bafed059a/mzaf_481017147409007476.plus.aac.p.m4a",
-        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0e/90/3c/0e903c43-9d81-f91b-90f1-727a58f7fb2c/00602498824030.rgb.jpg/100x100bb.jpg"
-      }
-    },
-    {
-      "id": "rel_p14",
-      "source": "j-dilla",
-      "target": "jay-z",
-      "type": "collaborative",
-      "subtype": "produced_by",
-      "strength": 0.7,
-      "verified": true,
-      "year": 2004,
-      "label": "Sunshine (2004)",
-      "audio_metadata": {
-        "track_name": "Crazy (feat. JAŸ-Z)",
-        "itunes_track_id": 1440757726,
-        "release_year": 2007,
-        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/63/80/506380da-1fd7-0e45-f84d-2938d6746f96/mzaf_207480526371008051.plus.aac.p.m4a",
-        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/63/80/506380da-1fd7-0e45-f84d-2938d6746f96/mzaf_207480526371008051.plus.aac.p.m4a",
-        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/56/33/db/5633db2a-23ac-e9e5-684c-fbabf94a8fde/07UMGIM05040.rgb.jpg/100x100bb.jpg"
-      }
     },
     {
       "id": "rel_p15",
@@ -7775,8 +7697,8 @@
       "subtype": "produced_by",
       "strength": 0.72,
       "verified": true,
-      "year": 2007,
-      "label": "Go! (2007) / Crack Music loop inspiration",
+      "year": 2016,
+      "label": "No More Parties in L.A. (2016)",
       "sources": [
         "https://en.wikipedia.org/wiki/Madlib"
       ]
@@ -7789,8 +7711,8 @@
       "subtype": "produced_by",
       "strength": 0.68,
       "verified": true,
-      "year": 2002,
-      "label": "Balls and My Word (2002)",
+      "year": 2014,
+      "label": "Broken (Piñata, 2014)",
       "audio_metadata": {
         "track_name": "Balls and My Word",
         "itunes_track_id": 1813129600,
@@ -7855,8 +7777,8 @@
       "subtype": "produced_by",
       "strength": 0.78,
       "verified": true,
-      "year": 2012,
-      "label": "Marilyn Monroe (2012)",
+      "year": 2018,
+      "label": "the light is coming (Ariana Grande, 2018)",
       "audio_metadata": {
         "track_name": "Marilyn Monroe",
         "itunes_track_id": 1440873174,
@@ -7921,8 +7843,8 @@
       "subtype": "produced_by",
       "strength": 0.82,
       "verified": true,
-      "year": 1996,
-      "label": "Street Dreams remix / NY sessions (1996)",
+      "year": 1994,
+      "label": "The World Is Yours (1994)",
       "audio_metadata": {
         "track_name": "Rest Easy Phife / ID2 (from Brooklyn Summer Sessions, Vol. 2) [Mixed]",
         "itunes_track_id": 1814538304,
@@ -7944,7 +7866,7 @@
       "strength": 0.85,
       "verified": true,
       "year": 1998,
-      "label": "Capital Punishment production (1998)",
+      "label": "Verbal Murder 2 (1998)",
       "sources": [
         "https://genius.com/Pete-rock-verbal-murder-2-lyrics"
       ]
@@ -7958,21 +7880,10 @@
       "strength": 0.75,
       "verified": true,
       "year": 1997,
-      "label": "8th Wonder tribute collab (1997)",
+      "label": "The 18th Letter (1997)",
       "sources": [
         "https://en.wikipedia.org/wiki/The_18th_Letter"
       ]
-    },
-    {
-      "id": "rel_p26",
-      "source": "pete-rock",
-      "target": "fat-joe",
-      "type": "collaborative",
-      "subtype": "produced_by",
-      "strength": 0.7,
-      "verified": true,
-      "year": 1995,
-      "label": "Jealous One's Envy sessions (1995)"
     },
     {
       "id": "rel_p27",
@@ -8039,17 +7950,6 @@
       ]
     },
     {
-      "id": "rel_p31",
-      "source": "mf-doom",
-      "target": "tyler-the-creator",
-      "type": "collaborative",
-      "subtype": "influenced_by",
-      "strength": 0.88,
-      "verified": true,
-      "year": 2013,
-      "label": "Tyler cited DOOM as defining influence on Wolf era"
-    },
-    {
       "id": "rel_p32",
       "source": "mf-doom",
       "target": "earl-sweatshirt",
@@ -8061,20 +7961,6 @@
       "label": "Earl's Doris/I Don't Like Shit era directly indebted to DOOM",
       "sources": [
         "https://en.wikipedia.org/wiki/Earl_Sweatshirt"
-      ]
-    },
-    {
-      "id": "rel_p33",
-      "source": "mf-doom",
-      "target": "madlib",
-      "type": "collaborative",
-      "subtype": "co_produced",
-      "strength": 1,
-      "verified": true,
-      "year": 2004,
-      "label": "Madvillainy (2004) — both architect and MC",
-      "sources": [
-        "https://en.wikipedia.org/wiki/MF_Doom"
       ]
     },
     {
@@ -8128,7 +8014,7 @@
       "strength": 0.9,
       "verified": true,
       "year": 1993,
-      "label": "Cousins — both Staten Island via Brooklyn",
+      "label": "Cousins, with RZA",
       "audio_metadata": {
         "track_name": "Living In the World Today",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e2/87/24/e2872498-edc6-c9a0-6a50-bcd95278d889/mzaf_715280170907054167.plus.aac.p.m4a",
@@ -8237,7 +8123,7 @@
       "subtype": "co_founded",
       "strength": 1,
       "verified": true,
-      "year": 1993,
+      "year": 1990,
       "label": "Mobb Deep co-founders",
       "sources": [
         "https://en.wikipedia.org/wiki/Havoc_(musician)"
@@ -8265,8 +8151,8 @@
       "subtype": "featured_on",
       "strength": 0.8,
       "verified": true,
-      "year": 1996,
-      "label": "New York Mafioso era",
+      "year": 1995,
+      "label": "Eye for a Eye (1995)",
       "sources": [
         "https://en.wikipedia.org/wiki/The_Infamous"
       ]
@@ -8279,8 +8165,8 @@
       "subtype": "produced_by",
       "strength": 0.82,
       "verified": true,
-      "year": 2002,
-      "label": "Hell on Earth era / ALC sessions",
+      "year": 2004,
+      "label": "D Block 2 QB (2004)",
       "sources": [
         "https://genius.com/The-alchemist-d-block-2-qb-lyrics"
       ]
@@ -8293,7 +8179,7 @@
       "subtype": "produced_by",
       "strength": 0.85,
       "verified": true,
-      "year": 2002,
+      "year": 2008,
       "label": "H.N.I.C. Pt. 2 production (2008)",
       "audio_metadata": {
         "track_name": "Without Rhyme or Reason",
@@ -8306,17 +8192,6 @@
       "sources": [
         "https://en.wikipedia.org/wiki/H.N.I.C._Pt._2"
       ]
-    },
-    {
-      "id": "rel_mb06",
-      "source": "dj-premier",
-      "target": "havoc",
-      "type": "collaborative",
-      "subtype": "influenced_by",
-      "strength": 0.8,
-      "verified": true,
-      "year": 1995,
-      "label": "Preemo's boom-bap directly influenced Havoc's production style"
     },
     {
       "id": "rel_qt01",
@@ -8341,26 +8216,18 @@
       ]
     },
     {
-      "id": "rel_qt02",
-      "source": "q-tip",
-      "target": "biggie",
-      "type": "collaborative",
-      "subtype": "featured_on",
-      "strength": 0.7,
-      "verified": true,
-      "year": 1995,
-      "label": "NY boom-bap crossover (1995)"
-    },
-    {
       "id": "rel_qt03",
       "source": "q-tip",
       "target": "busta-rhymes",
       "type": "collective",
-      "subtype": "co_founded",
+      "subtype": "featured_on",
       "strength": 0.9,
       "verified": true,
-      "year": 1991,
-      "label": "Leaders of the New School / ATCQ extended family"
+      "year": 1996,
+      "label": "Ill Vibe (1996)",
+      "sources": [
+        "https://genius.com/Busta-rhymes-ill-vibe-lyrics"
+      ]
     },
     {
       "id": "rel_qt04",
@@ -8383,17 +8250,6 @@
       "sources": [
         "https://en.wikipedia.org/wiki/J_Dilla"
       ]
-    },
-    {
-      "id": "rel_qt05",
-      "source": "q-tip",
-      "target": "joey-badass",
-      "type": "mentorship",
-      "subtype": "mentored_by",
-      "strength": 0.8,
-      "verified": true,
-      "year": 2013,
-      "label": "Q-Tip publicly cosigned Joey at 17 — passed the boom-bap torch"
     },
     {
       "id": "rel_lx01",
@@ -8505,8 +8361,8 @@
       "subtype": "featured_on",
       "strength": 0.8,
       "verified": true,
-      "year": 1999,
-      "label": "NY crossover collabs (1999)",
+      "year": 1998,
+      "label": "John Blaze (1998)",
       "sources": [
         "https://en.wikipedia.org/wiki/Raekwon"
       ]
@@ -8519,8 +8375,8 @@
       "subtype": "produced_by",
       "strength": 0.82,
       "verified": true,
-      "year": 2004,
-      "label": "Consignment / LOX sessions with Preemo",
+      "year": 2001,
+      "label": "Kiss tha Game Goodbye (2001)",
       "sources": [
         "https://en.wikipedia.org/wiki/Kiss_tha_Game_Goodbye"
       ]
@@ -8533,7 +8389,7 @@
       "subtype": "member_of",
       "strength": 0.95,
       "verified": true,
-      "year": 1987,
+      "year": 1988,
       "label": "N.W.A",
       "sources": [
         "https://en.wikipedia.org/wiki/N.W.A"
@@ -8547,7 +8403,7 @@
       "subtype": "member_of",
       "strength": 0.95,
       "verified": true,
-      "year": 1987,
+      "year": 1988,
       "label": "N.W.A",
       "audio_metadata": {
         "track_name": "No Vaseline",
@@ -8569,7 +8425,7 @@
       "subtype": "member_of",
       "strength": 0.95,
       "verified": true,
-      "year": 1987,
+      "year": 1988,
       "label": "N.W.A — Ruthless Records",
       "audio_metadata": {
         "track_name": "No More ?'s",
@@ -8627,8 +8483,8 @@
       "subtype": "featured_on",
       "strength": 0.8,
       "verified": true,
-      "year": 1992,
-      "label": "G-Funk crossover sessions (early 90s)",
+      "year": 2001,
+      "label": "Put It On Me (2001)",
       "sources": [
         "https://genius.com/Dj-quik-put-it-on-me-lyrics"
       ]
@@ -8641,8 +8497,8 @@
       "subtype": "featured_on",
       "strength": 0.78,
       "verified": true,
-      "year": 1994,
-      "label": "West Coast label crossover sessions",
+      "year": 1998,
+      "label": "Medley For A \"V\" (1998)",
       "sources": [
         "https://genius.com/Dj-quik-medley-for-a-v-the-pussy-medley-lyrics"
       ]
@@ -8776,17 +8632,6 @@
       ]
     },
     {
-      "id": "rel_cy04",
-      "source": "dj-muggs",
-      "target": "nas",
-      "type": "collaborative",
-      "subtype": "produced_by",
-      "strength": 0.72,
-      "verified": true,
-      "year": 1998,
-      "label": "Muggs produced tracks for Nas post-Cypress"
-    },
-    {
       "id": "rel_cy05",
       "source": "dj-muggs",
       "target": "gza",
@@ -8799,28 +8644,6 @@
       "sources": [
         "https://en.wikipedia.org/wiki/GZA"
       ]
-    },
-    {
-      "id": "rel_cy06",
-      "source": "b-real",
-      "target": "tyler-the-creator",
-      "type": "collaborative",
-      "subtype": "featured_on",
-      "strength": 0.68,
-      "verified": true,
-      "year": 2014,
-      "label": "Cross-generational West Coast collab"
-    },
-    {
-      "id": "rel_db01",
-      "source": "da-brat",
-      "target": "snoop-dogg",
-      "type": "collaborative",
-      "subtype": "featured_on",
-      "strength": 0.75,
-      "verified": true,
-      "year": 1994,
-      "label": "Funkdafied era West Coast crossover"
     },
     {
       "id": "rel_db02",
@@ -8866,8 +8689,8 @@
       "subtype": "featured_on",
       "strength": 0.8,
       "verified": true,
-      "year": 2012,
-      "label": "Brooklyn/Harlem boom-bap revival crossover",
+      "year": 2013,
+      "label": "1 Train (2013)",
       "sources": [
         "https://en.wikipedia.org/wiki/Joey_Badass"
       ]
@@ -8876,12 +8699,15 @@
       "id": "rel_2k03",
       "source": "rza",
       "target": "joey-badass",
-      "type": "mentorship",
-      "subtype": "mentored_by",
+      "type": "collaborative",
+      "subtype": "produced_by",
       "strength": 0.85,
       "verified": true,
-      "year": 2012,
-      "label": "RZA passed the Wu-Tang torch to Joey publicly in 2012"
+      "year": 2017,
+      "label": "What Happens (A$AP Mob, 2017)",
+      "sources": [
+        "https://genius.com/A-ap-mob-what-happens-lyrics"
+      ]
     },
     {
       "id": "rel_2k04",
@@ -8891,7 +8717,7 @@
       "subtype": "co_founded",
       "strength": 1,
       "verified": true,
-      "year": 2010,
+      "year": 2011,
       "label": "Pro Era co-founders",
       "audio_metadata": {
         "track_name": "Survival Tactics",
@@ -8909,33 +8735,28 @@
       "source": "rza",
       "target": "flatbush-zombies",
       "type": "collaborative",
-      "subtype": "influenced_by",
+      "subtype": "featured_on",
       "strength": 0.78,
       "verified": true,
-      "year": 2015,
-      "label": "Wu-Tang dark mysticism directly informed FBZ's aesthetic"
-    },
-    {
-      "id": "rel_2k06",
-      "source": "mf-doom",
-      "target": "flatbush-zombies",
-      "type": "collaborative",
-      "subtype": "influenced_by",
-      "strength": 0.82,
-      "verified": true,
-      "year": 2016,
-      "label": "FBZ cited DOOM as their single biggest influence"
+      "year": 2012,
+      "label": "Just Blowin' in the Wind (2012)",
+      "sources": [
+        "https://genius.com/Rza-just-blowin-in-the-wind-lyrics"
+      ]
     },
     {
       "id": "rel_2k07",
       "source": "asap-rocky",
       "target": "french-montana",
       "type": "collective",
-      "subtype": "member_of",
+      "subtype": "featured_on",
       "strength": 0.8,
       "verified": true,
-      "year": 2012,
-      "label": "NY rap scene alliance (Bronx/Harlem axis)"
+      "year": 2013,
+      "label": "Work Remix (2013)",
+      "sources": [
+        "https://genius.com/A-ap-ferg-work-remix-lyrics"
+      ]
     },
     {
       "id": "rel_2k08",
@@ -8963,12 +8784,15 @@
       "id": "rel_2k09",
       "source": "50-cent",
       "target": "pop-smoke",
-      "type": "mentorship",
-      "subtype": "mentored_by",
+      "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.85,
       "verified": true,
       "year": 2020,
-      "label": "50 managed Pop Smoke's estate and posthumous debut — curator of his legacy"
+      "label": "The Woo (2020)",
+      "sources": [
+        "https://genius.com/Pop-smoke-the-woo-lyrics"
+      ]
     },
     {
       "id": "rel_2k10",
@@ -8978,8 +8802,8 @@
       "subtype": "featured_on",
       "strength": 0.8,
       "verified": true,
-      "year": 2019,
-      "label": "Brooklyn Drill era crossover",
+      "year": 2020,
+      "label": "Meet the Woo 2 (2020)",
       "audio_metadata": {
         "track_name": "MVP (feat. Myke Towers)",
         "itunes_track_id": 1688811855,
@@ -9022,8 +8846,8 @@
       "subtype": "produced_by",
       "strength": 0.78,
       "verified": true,
-      "year": 2016,
-      "label": "Preemo produced for Dave East in the Harlem tradition",
+      "year": 2018,
+      "label": "Era (PRhyme, 2018)",
       "sources": [
         "https://genius.com/Prhyme-era-lyrics"
       ]
@@ -9037,7 +8861,7 @@
       "strength": 0.88,
       "verified": true,
       "year": 2013,
-      "label": "Bronson's style so closely mirrored Ghostface that the two officially collaborated to address it",
+      "label": "Style widely compared to Ghostface's",
       "sources": [
         "https://en.wikipedia.org/wiki/Action_Bronson"
       ]
@@ -9064,8 +8888,8 @@
       "subtype": "featured_on",
       "strength": 0.7,
       "verified": true,
-      "year": 2018,
-      "label": "MotorSport (2018) with Migos — New York female rap crossover",
+      "year": 2017,
+      "label": "MotorSport (2017) with Migos — New York female rap crossover",
       "audio_metadata": {
         "track_name": "MotorSport",
         "itunes_track_id": 1440914620,
@@ -9080,14 +8904,14 @@
     },
     {
       "id": "rel_2w01",
-      "source": "kendrick-lamar",
-      "target": "dr-dre",
+      "source": "dr-dre",
+      "target": "kendrick-lamar",
       "type": "mentorship",
       "subtype": "signed_to",
       "strength": 0.99,
       "verified": true,
-      "year": 2010,
-      "label": "Signed to Aftermath / Interscope — Dre called Kendrick the best rapper alive",
+      "year": 2012,
+      "label": "Signed to Aftermath / Interscope (2012)",
       "sources": [
         "https://en.wikipedia.org/wiki/Kendrick_Lamar"
       ]
@@ -9100,8 +8924,8 @@
       "subtype": "featured_on",
       "strength": 0.82,
       "verified": true,
-      "year": 2016,
-      "label": "Compton (2015) era sessions — Dre supported Nipsey's independent model",
+      "year": 2021,
+      "label": "Diamond Mind (2021)",
       "audio_metadata": {
         "track_name": "Bullets Rmx",
         "itunes_track_id": 316106418,
@@ -9172,8 +8996,8 @@
       "subtype": "produced_by",
       "strength": 0.8,
       "verified": true,
-      "year": 2012,
-      "label": "Backstreet Freestyle (GKMC, 2012) — Mustard's signature production",
+      "year": 2024,
+      "label": "Not Like Us (2024)",
       "sources": [
         "https://en.wikipedia.org/wiki/Mustard_(music_producer)"
       ]
@@ -9187,7 +9011,7 @@
       "strength": 0.95,
       "verified": true,
       "year": 2019,
-      "label": "The Hillbillies (2021) — Baby Keem × Kendrick Lamar single, pgLang",
+      "label": "Cousins — The Hillbillies (2023)",
       "audio_metadata": {
         "track_name": "The Hillbillies",
         "itunes_track_id": 1691191991,
@@ -9231,7 +9055,7 @@
       "strength": 0.9,
       "verified": true,
       "year": 2013,
-      "label": "TDE labelmates — Ctrl (2017) sessions included Kendrick input",
+      "label": "TDE labelmates",
       "sources": [
         "https://en.wikipedia.org/wiki/90059"
       ]
@@ -9244,22 +9068,11 @@
       "subtype": "featured_on",
       "strength": 0.88,
       "verified": true,
-      "year": 2014,
-      "label": "My Krazy Life feature — the definitive Crenshaw/Compton alliance",
+      "year": 2011,
+      "label": "The Marathon Continues (2011)",
       "sources": [
         "https://en.wikipedia.org/wiki/Nipsey_Hussle"
       ]
-    },
-    {
-      "id": "rel_2w11",
-      "source": "dr-dre",
-      "target": "yg",
-      "type": "collaborative",
-      "subtype": "featured_on",
-      "strength": 0.75,
-      "verified": true,
-      "year": 2016,
-      "label": "Compton/Def Jam era crossover"
     },
     {
       "id": "rel_2w12",
@@ -9269,8 +9082,8 @@
       "subtype": "featured_on",
       "strength": 0.82,
       "verified": true,
-      "year": 2012,
-      "label": "Crenshaw x Leimert Park — LA independent movement",
+      "year": 2011,
+      "label": "The Marathon Continues (2011)",
       "sources": [
         "https://en.wikipedia.org/wiki/Nipsey_Hussle"
       ]
@@ -9296,17 +9109,6 @@
       "sources": [
         "https://en.wikipedia.org/wiki/My_Krazy_Life"
       ]
-    },
-    {
-      "id": "rel_2w14",
-      "source": "mf-doom",
-      "target": "tyler-the-creator",
-      "type": "collaborative",
-      "subtype": "influenced_by",
-      "strength": 0.9,
-      "verified": true,
-      "year": 2011,
-      "label": "Tyler cited DOOM as the defining influence on his Goblin–Wolf era vision"
     },
     {
       "id": "rel_2w15",
@@ -9338,8 +9140,8 @@
       "subtype": "featured_on",
       "strength": 0.82,
       "verified": true,
-      "year": 2016,
-      "label": "Compton mutual respect — Malibu era crossover",
+      "year": 2018,
+      "label": "Tints (2018)",
       "audio_metadata": {
         "track_name": "Compton (feat. Dr. Dre)",
         "itunes_track_id": 1440860592,
@@ -9360,30 +9162,11 @@
       "subtype": "featured_on",
       "strength": 0.78,
       "verified": true,
-      "year": 2015,
-      "label": "West Coast critical rap crossover (2015–2017)",
+      "year": 2018,
+      "label": "Opps (Black Panther, 2018)",
       "sources": [
         "https://en.wikipedia.org/wiki/Black_Panther_(soundtrack)"
       ]
-    },
-    {
-      "id": "rel_2w18",
-      "source": "eazy-e",
-      "target": "dr-dre",
-      "type": "mentorship",
-      "subtype": "co_founded",
-      "strength": 0.98,
-      "verified": true,
-      "year": 1987,
-      "label": "Ruthless Records co-founders — the original West Coast enterprise",
-      "audio_metadata": {
-        "track_name": "Eazy-Er Said Than Dunn",
-        "itunes_track_id": 724199694,
-        "release_year": 1988,
-        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/7a/03/9d7a03a9-d22d-0bd7-8950-2b701aa7e750/mzaf_14025221453048975528.plus.aac.p.m4a",
-        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7f/ef/36/7fef361c-064c-1bb3-33f6-8a0ea845e1e9/00724354206757.jpg/100x100bb.jpg",
-        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/9d/7a/03/9d7a03a9-d22d-0bd7-8950-2b701aa7e750/mzaf_14025221453048975528.plus.aac.p.m4a"
-      }
     },
     {
       "id": "rel_c01",
@@ -9408,17 +9191,6 @@
       ]
     },
     {
-      "id": "rel_c02",
-      "source": "mos-def",
-      "target": "nas",
-      "type": "collaborative",
-      "subtype": "featured_on",
-      "strength": 0.82,
-      "verified": true,
-      "year": 1999,
-      "label": "NY underground crossover (1999)"
-    },
-    {
       "id": "rel_c03",
       "source": "mos-def",
       "target": "jay-z",
@@ -9426,8 +9198,8 @@
       "subtype": "featured_on",
       "strength": 0.75,
       "verified": true,
-      "year": 2000,
-      "label": "Def Jam era crossover (2000)",
+      "year": 2003,
+      "label": "Get By (Remix) (2003)",
       "sources": [
         "https://genius.com/Talib-kweli-get-by-remix-lyrics"
       ]
@@ -9440,8 +9212,8 @@
       "subtype": "featured_on",
       "strength": 0.8,
       "verified": true,
-      "year": 2007,
-      "label": "Graduation era NYC-Chicago crossover",
+      "year": 2004,
+      "label": "Two Words (The College Dropout)",
       "sources": [
         "https://en.wikipedia.org/wiki/Yasiin_Bey"
       ]
@@ -9454,9 +9226,9 @@
       "subtype": "produced_by",
       "strength": 0.88,
       "verified": true,
-      "year": 2001,
+      "year": 2002,
       "year_established": 2001,
-      "label": "Dilla produced Kweli's Quality (2002) sessions",
+      "label": "Quality (2002)",
       "audio_metadata": {
         "track_name": "Love & War (feat. C.S. Armstrong & Talib Kweli)",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/ee/03/31ee0324-7c51-7f5e-05c5-92717a50065e/mzaf_9003996812315858747.plus.aac.p.m4a",
@@ -9492,29 +9264,15 @@
       ]
     },
     {
-      "id": "rel_c07",
-      "source": "talib-kweli",
-      "target": "mos-def",
-      "type": "collective",
-      "subtype": "co_founded",
-      "strength": 1,
-      "verified": true,
-      "year": 1998,
-      "label": "Black Star — Rawkus Records",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Yasiin_Bey"
-      ]
-    },
-    {
       "id": "rel_c08",
       "source": "az",
       "target": "nas",
-      "type": "mentorship",
-      "subtype": "mentored_by",
+      "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.9,
       "verified": true,
       "year": 1994,
-      "label": "Life's a Bitch (Illmatic, 1994) — AZ's landmark guest verse",
+      "label": "Life's a Bitch (Illmatic, 1994)",
       "audio_metadata": {
         "track_name": "Life's a Bitch (feat. AZ & Olu Dara)",
         "itunes_track_id": 856131733,
@@ -9522,7 +9280,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/fb/02/15fb0251-f96b-b29f-1161-17d5ac9f5b12/mzaf_1093136386422797149.plus.aac.p.m4a",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/fb/02/15fb0251-f96b-b29f-1161-17d5ac9f5b12/mzaf_1093136386422797149.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/eb/cc/b9ebccbc-5ba4-2cdb-5332-b065739abd9a/886444567619.jpg/100x100bb.jpg"
-      }
+      },
+      "sources": [
+        "https://genius.com/Nas-lifes-a-bitch-lyrics"
+      ]
     },
     {
       "id": "rel_c09",
@@ -9554,8 +9315,8 @@
       "subtype": "produced_by",
       "strength": 0.78,
       "verified": true,
-      "year": 1995,
-      "label": "Preemo sessions on Doe or Die",
+      "year": 2006,
+      "label": "The Format",
       "sources": [
         "https://en.wikipedia.org/wiki/AZ_(rapper)"
       ]
@@ -9590,8 +9351,8 @@
       "subtype": "featured_on",
       "strength": 0.8,
       "verified": true,
-      "year": 2001,
-      "label": "Roc-A-Fella era / Oh Boy (2002) — before the split",
+      "year": 2002,
+      "label": "Come Home with Me (2002)",
       "audio_metadata": {
         "track_name": "Oh Boy (feat. Juelz Santana)",
         "itunes_track_id": 1443850159,
@@ -9613,7 +9374,7 @@
       "strength": 0.72,
       "verified": true,
       "year": 2002,
-      "label": "Kanye produced Oh Boy (2002) — one of his earliest hits",
+      "label": "Come Home with Me (2002)",
       "audio_metadata": {
         "track_name": "Off The Grid",
         "itunes_track_id": 1587795282,
@@ -9656,8 +9417,8 @@
       "subtype": "featured_on",
       "strength": 0.78,
       "verified": true,
-      "year": 2006,
-      "label": "There It Go (The Whistle Song) era NYC/South crossover",
+      "year": 2008,
+      "label": "You Ain't Got Nuthin (2008)",
       "audio_metadata": {
         "track_name": "There It Go! (The Whistle Song) [Radio Edit]",
         "itunes_track_id": 1445144422,
@@ -9679,7 +9440,7 @@
       "strength": 0.85,
       "verified": true,
       "year": 1995,
-      "label": "7 Minute Freestyle — Harlem cipher legends",
+      "label": "Da Graveyard (1995)",
       "audio_metadata": {
         "track_name": "Put It On",
         "itunes_track_id": 171028516,
@@ -9700,8 +9461,8 @@
       "subtype": "featured_on",
       "strength": 0.75,
       "verified": true,
-      "year": 1995,
-      "label": "NY lyricist era crossover",
+      "year": 2025,
+      "label": "u ain't gotta chance (2025, posthumous)",
       "sources": [
         "https://genius.com/Big-l-and-nas-u-aint-gotta-chance-lyrics"
       ]
@@ -9714,8 +9475,8 @@
       "subtype": "member_of",
       "strength": 0.85,
       "verified": true,
-      "year": 1994,
-      "label": "Children of the Corn — Harlem collective (1994)",
+      "year": 1993,
+      "label": "Children of the Corn — Harlem collective (1993)",
       "audio_metadata": {
         "track_name": "Put It On",
         "itunes_track_id": 171028516,
@@ -9736,60 +9497,21 @@
       "subtype": "produced_by",
       "strength": 0.82,
       "verified": true,
-      "year": 1995,
-      "label": "Lifestylez production sessions with Preemo",
+      "year": 2000,
+      "label": "Platinum Plus (The Big Picture, 2000)",
       "sources": [
         "https://genius.com/Big-l-platinum-plus-lyrics"
       ]
     },
     {
-      "id": "rel_c20",
-      "source": "dead-prez",
-      "target": "nas",
-      "type": "collaborative",
-      "subtype": "featured_on",
-      "strength": 0.72,
-      "verified": true,
-      "year": 2002,
-      "label": "Political rap crossover — NY underground",
-      "audio_metadata": {
-        "track_name": "Life Is Beautiful",
-        "itunes_track_id": 1733285254,
-        "release_year": 2024,
-        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/24/4d/f3/244df34a-4c6a-4198-c169-7b85653ea24e/mzaf_18135125054099370348.plus.aac.p.m4a",
-        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c4/6f/80/c46f80b3-2d42-17d3-e5c6-10f164286bd6/84be4844-7810-45d6-a642-4196fe18edd6.jpg/100x100bb.jpg",
-        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/24/4d/f3/244df34a-4c6a-4198-c169-7b85653ea24e/mzaf_18135125054099370348.plus.aac.p.m4a"
-      }
-    },
-    {
-      "id": "rel_c21",
-      "source": "dead-prez",
-      "target": "kanye-west",
-      "type": "collaborative",
-      "subtype": "influenced_by",
-      "strength": 0.7,
-      "verified": true,
-      "year": 2004,
-      "label": "College Dropout era — Kanye cited DP's political energy",
-      "audio_metadata": {
-        "track_name": "Jesus Walks",
-        "itunes_track_id": 1437467881,
-        "release_year": 2004,
-        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/5c/a4/435ca411-d982-9007-135a-a29422ddee94/mzaf_2097177023941251676.plus.aac.p.m4a",
-        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/15/05/09/15050911-a2f1-9ebc-0d16-6e8faad1cf80/00602567924326.rgb.jpg/100x100bb.jpg",
-        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/5c/a4/435ca411-d982-9007-135a-a29422ddee94/mzaf_2097177023941251676.plus.aac.p.m4a"
-      }
-    },
-    {
       "id": "rel_c22",
       "source": "wale",
       "target": "jay-z",
-      "type": "mentorship",
-      "subtype": "signed_to",
+      "type": "collaborative",
       "strength": 0.82,
       "verified": true,
-      "year": 2008,
-      "label": "Jay-Z signed Wale to Roc Nation (2008)",
+      "year": 2009,
+      "label": "Roc Nation management (2009)",
       "audio_metadata": {
         "track_name": "You Got Me",
         "itunes_track_id": 1443402521,
@@ -9797,7 +9519,10 @@
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/5e/52/615e521f-20d5-be40-6c53-3ec33cc6d723/mzaf_15126050347845340724.plus.aac.p.m4a",
         "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8a/dd/ae/8addae8e-cc2c-3e50-2e5a-da04a5e11908/06UMGIM15242.rgb.jpg/100x100bb.jpg",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/5e/52/615e521f-20d5-be40-6c53-3ec33cc6d723/mzaf_15126050347845340724.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/Wale_(rapper)"
+      ]
     },
     {
       "id": "rel_c23",
@@ -9807,22 +9532,11 @@
       "subtype": "featured_on",
       "strength": 0.8,
       "verified": true,
-      "year": 2011,
-      "label": "Dreamville / MMG era crossover collab",
+      "year": 2009,
+      "label": "Beautiful Bliss (2009)",
       "sources": [
         "https://genius.com/Wale-beautiful-bliss-lyrics"
       ]
-    },
-    {
-      "id": "rel_c24",
-      "source": "wale",
-      "target": "kanye-west",
-      "type": "collaborative",
-      "subtype": "produced_by",
-      "strength": 0.75,
-      "verified": true,
-      "year": 2011,
-      "label": "Yikes era sessions"
     },
     {
       "id": "rel_c25",
@@ -9832,8 +9546,8 @@
       "subtype": "featured_on",
       "strength": 0.78,
       "verified": true,
-      "year": 2003,
-      "label": "Def Jam Brooklyn era",
+      "year": 2007,
+      "label": "Brooklyn (2007)",
       "sources": [
         "https://genius.com/Fabolous-brooklyn-lyrics"
       ]
@@ -9846,8 +9560,8 @@
       "subtype": "featured_on",
       "strength": 0.82,
       "verified": true,
-      "year": 2005,
-      "label": "Make Me Better era / Brooklyn-Yonkers collab",
+      "year": 2017,
+      "label": "Friday on Elm Street (2017)",
       "sources": [
         "https://en.wikipedia.org/wiki/Fabolous"
       ]
@@ -9860,8 +9574,8 @@
       "subtype": "featured_on",
       "strength": 0.78,
       "verified": true,
-      "year": 2013,
-      "label": "NY rap scene crossover (2013)",
+      "year": 2012,
+      "label": "NY rap scene crossover (2012)",
       "sources": [
         "https://en.wikipedia.org/wiki/French_Montana"
       ]
@@ -9888,8 +9602,8 @@
       "subtype": "produced_by",
       "strength": 0.92,
       "verified": true,
-      "year": 1998,
-      "label": "Ruff Ryders era — Party Up (Up in Here) (1998)",
+      "year": 1999,
+      "label": "Party Up (Up in Here) (1999)",
       "audio_metadata": {
         "track_name": "Ruff Ryders Anthem",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/f6/0e/4af60eb1-1a21-4735-cc01-1f94f8786f49/mzaf_6613141070557975112.plus.aac.p.m4a",
@@ -9910,8 +9624,8 @@
       "subtype": "produced_by",
       "strength": 0.88,
       "verified": true,
-      "year": 2017,
-      "label": "DNA. (DAMN., 2017) — Grammy-winning production",
+      "year": 2016,
+      "label": "untitled 07 (2016)",
       "audio_metadata": {
         "track_name": "DNA.",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/9e/3f/2f9e3fae-1e5f-18df-c762-039e3cc13028/mzaf_8715454916909593560.plus.aac.p.m4a",
@@ -9932,8 +9646,8 @@
       "subtype": "produced_by",
       "strength": 0.8,
       "verified": true,
-      "year": 2010,
-      "label": "My Beautiful Dark Twisted Fantasy sessions",
+      "year": 2016,
+      "label": "Ultralight Beam (2016)",
       "audio_metadata": {
         "track_name": "Power",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/ea/83/eeea8340-20cc-0d4f-58ad-1029b6633b8a/mzaf_6199312431211256188.plus.aac.p.m4a",
@@ -9954,8 +9668,8 @@
       "subtype": "produced_by",
       "strength": 0.78,
       "verified": true,
-      "year": 2008,
-      "label": "Tha Carter III era production",
+      "year": 2018,
+      "label": "Uproar (2018)",
       "audio_metadata": {
         "track_name": "A Milli",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/e7/83/f7e78318-65d9-7b8e-cbeb-f2e5ab80076c/mzaf_2797028050074940036.plus.aac.p.m4a",
@@ -9977,7 +9691,7 @@
       "strength": 0.82,
       "verified": true,
       "year": 2015,
-      "label": "DAMN. era West Coast sessions",
+      "label": "LA (Free TC, 2015)",
       "sources": [
         "https://genius.com/Ty-dolla-sign-la-lyrics"
       ]
@@ -10012,8 +9726,8 @@
       "subtype": "featured_on",
       "strength": 0.8,
       "verified": true,
-      "year": 2015,
-      "label": "West Coast R&B-trap crossover",
+      "year": 2014,
+      "label": "Beach House EP (2014)",
       "sources": [
         "https://en.wikipedia.org/wiki/Ty_Dolla_Sign"
       ]
@@ -10026,8 +9740,8 @@
       "subtype": "featured_on",
       "strength": 0.78,
       "verified": true,
-      "year": 2016,
-      "label": "LA cross-scene collab",
+      "year": 2021,
+      "label": "Diamond Mind (2021)",
       "sources": [
         "https://genius.com/Dr-dre-nipsey-hussle-and-ty-dolla-sign-diamond-mind-lyrics"
       ]
@@ -10040,7 +9754,7 @@
       "subtype": "featured_on",
       "strength": 0.88,
       "verified": true,
-      "year": 2018,
+      "year": 2019,
       "label": "Racks in the Middle (Nipsey, 2019) — Grammy-winning song",
       "audio_metadata": {
         "track_name": "Racks In the Middle (feat. Roddy Ricch and Hit-Boy)",
@@ -10062,8 +9776,8 @@
       "subtype": "featured_on",
       "strength": 0.75,
       "verified": true,
-      "year": 2020,
-      "label": "Compton generational crossover",
+      "year": 2024,
+      "label": "Dodger Blue (2024)",
       "sources": [
         "https://en.wikipedia.org/wiki/Roddy_Ricch"
       ]
@@ -10077,7 +9791,7 @@
       "strength": 0.82,
       "verified": true,
       "year": 2019,
-      "label": "Please Excuse Me era production",
+      "label": "High Fashion (2019)",
       "sources": [
         "https://en.wikipedia.org/wiki/Roddy_Ricch"
       ]
@@ -10105,17 +9819,6 @@
       ]
     },
     {
-      "id": "rel_c41",
-      "source": "thundercat",
-      "target": "madlib",
-      "type": "collaborative",
-      "subtype": "co_produced",
-      "strength": 0.82,
-      "verified": true,
-      "year": 2017,
-      "label": "Drunk (2017) — Madlib produced tracks"
-    },
-    {
       "id": "rel_c42",
       "source": "thundercat",
       "target": "anderson-paak",
@@ -10123,8 +9826,8 @@
       "subtype": "featured_on",
       "strength": 0.78,
       "verified": true,
-      "year": 2017,
-      "label": "West Coast jazz-funk crossover",
+      "year": 2021,
+      "label": "An Evening with Silk Sonic (2021)",
       "sources": [
         "https://en.wikipedia.org/wiki/Anderson_.Paak"
       ]
@@ -10158,17 +9861,6 @@
       ]
     },
     {
-      "id": "rel_c45",
-      "source": "freddie-gibbs",
-      "target": "kendrick-lamar",
-      "type": "collaborative",
-      "subtype": "featured_on",
-      "strength": 0.72,
-      "verified": true,
-      "year": 2019,
-      "label": "Bandana era crossover"
-    },
-    {
       "id": "rel_c46",
       "source": "boldy-james",
       "target": "the-alchemist",
@@ -10190,8 +9882,8 @@
       "subtype": "produced_by",
       "strength": 0.82,
       "verified": true,
-      "year": 2021,
-      "label": "Bo Jackson (2020) and Manger on McNichols (2021)",
+      "year": 2025,
+      "label": "Everything Designer (2025)",
       "sources": [
         "https://genius.com/Droogie-otis-madlib-and-your-old-droog-everything-designer-lyrics"
       ]
@@ -10276,8 +9968,8 @@
       "subtype": "produced_by",
       "strength": 0.78,
       "verified": true,
-      "year": 2013,
-      "label": "A$AP Forever / ALLA sessions",
+      "year": 2012,
+      "label": "Goldie",
       "audio_metadata": {
         "track_name": "Bezerk (feat. A$AP Ferg)",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/61/43/5d6143bb-d614-dd3f-4b3f-bea1a1afad18/mzaf_2144551385640647149.plus.aac.p.m4a",
@@ -10298,8 +9990,8 @@
       "subtype": "produced_by",
       "strength": 0.75,
       "verified": true,
-      "year": 2019,
-      "label": "LA ratchet era crossover",
+      "year": 2020,
+      "label": "Traphouse (2020)",
       "sources": [
         "https://genius.com/Blueface-03-greedo-mustard-and-flash-gottii-traphouse-lyrics"
       ]
@@ -10326,8 +10018,8 @@
       "subtype": "featured_on",
       "strength": 0.82,
       "verified": true,
-      "year": 2013,
-      "label": "My Krazy Life writing credits / LA scene",
+      "year": 2012,
+      "label": "Function (2012)",
       "sources": [
         "https://en.wikipedia.org/wiki/JasonMartin"
       ]
@@ -10340,8 +10032,8 @@
       "subtype": "featured_on",
       "strength": 0.78,
       "verified": true,
-      "year": 2014,
-      "label": "Crenshaw / Marathon era Compton collab",
+      "year": 2009,
+      "label": "Upside Down (2009)",
       "sources": [
         "https://en.wikipedia.org/wiki/Nipsey_Hussle"
       ]
@@ -10354,8 +10046,8 @@
       "subtype": "produced_by",
       "strength": 0.88,
       "verified": true,
-      "year": 2022,
-      "label": "The Great Escape (2022) — brought Larry June national attention",
+      "year": 2023,
+      "label": "The Great Escape (2023)",
       "audio_metadata": {
         "track_name": "The Great Escape",
         "itunes_track_id": 1715382024,
@@ -10376,8 +10068,8 @@
       "subtype": "featured_on",
       "strength": 0.78,
       "verified": true,
-      "year": 2019,
-      "label": "Bay/LA West Coast independent rap crossover",
+      "year": 2020,
+      "label": "Orange Juice Wit Dom (2020)",
       "sources": [
         "https://genius.com/Larry-june-and-cardo-got-wings-orange-juice-wit-dom-lyrics"
       ]
@@ -10386,12 +10078,15 @@
       "id": "rel_c59",
       "source": "lupe-fiasco",
       "target": "kanye-west",
-      "type": "mentorship",
-      "subtype": "signed_to",
+      "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.85,
       "verified": true,
-      "year": 2006,
-      "label": "Mentored By / Produced By — Kanye discovered Lupe on 'Touch the Sky' (2005)"
+      "year": 2005,
+      "label": "Touch the Sky (2005)",
+      "sources": [
+        "https://genius.com/Kanye-west-touch-the-sky-lyrics"
+      ]
     },
     {
       "id": "rel_c60",
@@ -10401,8 +10096,8 @@
       "subtype": "featured_on",
       "strength": 0.78,
       "verified": true,
-      "year": 2007,
-      "label": "Superstar / Atlantic era crossover",
+      "year": 2006,
+      "label": "Pressure (2006)",
       "audio_metadata": {
         "track_name": "Daydreamin' (feat. Jill Scott)",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/be/1e/f2/be1ef2e3-f230-a58c-350c-0acdc27b963d/mzaf_10278856370514079713.plus.aac.p.m4a",
@@ -10423,8 +10118,8 @@
       "subtype": "featured_on",
       "strength": 0.8,
       "verified": true,
-      "year": 2006,
-      "label": "Chicago conscious rap crossover — both produced by Kanye",
+      "year": 2014,
+      "label": "Remission (2014)",
       "audio_metadata": {
         "track_name": "8 Minutes to Sunrise (feat. Jill Scott)",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/89/60/ee/8960eedd-047a-505f-8bf7-e6b7ed5a8345/mzaf_10994883702890899362.plus.aac.p.m4a",
@@ -10435,20 +10130,6 @@
       },
       "sources": [
         "https://genius.com/Lupe-fiasco-remission-lyrics"
-      ]
-    },
-    {
-      "id": "rel_c62",
-      "source": "mos-def",
-      "target": "talib-kweli",
-      "type": "collaborative",
-      "subtype": "featured_on",
-      "strength": 0.88,
-      "verified": true,
-      "year": 2004,
-      "label": "The Reflection Eternal era ongoing collab",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Yasiin_Bey"
       ]
     },
     {
@@ -10482,7 +10163,7 @@
       "source": "isaiah-rashad",
       "target": "kendrick-lamar",
       "type": "collaborative",
-      "label": "TDE labelmates — Kendrick cosigned Rashad's signing in 2013",
+      "label": "TDE labelmates",
       "year": 2013,
       "id": "rel_tde_ir01",
       "sources": [
@@ -10523,38 +10204,11 @@
       "source": "westside-gunn",
       "target": "boldy-james",
       "type": "collaborative",
-      "label": "Griselda / Boldy James collaboration — MIBBS (2020) and frequent features",
+      "label": "Griselda Records (2020)",
       "year": 2020,
       "id": "rel_gr_extra01",
       "sources": [
         "https://en.wikipedia.org/wiki/Boldy_James"
-      ]
-    },
-    {
-      "source": "westside-gunn",
-      "target": "pusha-t",
-      "type": "collaborative",
-      "label": "Shared Def Jam era and Buffalo-Virginia underground rap kinship",
-      "year": 2016,
-      "id": "rel_gr_extra02"
-    },
-    {
-      "source": "jid",
-      "target": "j-cole",
-      "type": "mentorship",
-      "label": "Signed to Dreamville — J. Cole personally recruited JID after hearing DiCaprio (2017)",
-      "year": 2017,
-      "id": "rel_dv_extra01",
-      "audio_metadata": {
-        "track_name": "No Role Modelz",
-        "itunes_track_id": 1600773036,
-        "release_year": 2014,
-        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/a5/d6/61a5d60b-e393-10cc-2dea-93084c9c8aca/mzaf_13393257960128944647.plus.aac.p.m4a",
-        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ee/28/67/ee286794-6c33-a8c2-5c37-c04f1cb5e8a6/21UM1IM54415.rgb.jpg/100x100bb.jpg",
-        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/a5/d6/61a5d60b-e393-10cc-2dea-93084c9c8aca/mzaf_13393257960128944647.plus.aac.p.m4a"
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/JID"
       ]
     },
     {
@@ -10588,7 +10242,7 @@
       "subtype": "signed_to",
       "strength": 0.99,
       "verified": true,
-      "year": 2004,
+      "year": 2005,
       "label": "Signed Kendrick as a teen — launched hip-hop's most consequential roster move",
       "audio_metadata": {
         "track_name": "luther",
@@ -10632,8 +10286,8 @@
       "subtype": "signed_to",
       "strength": 0.9,
       "verified": true,
-      "year": 2009,
-      "label": "Signed to TDE (2009)",
+      "year": 2007,
+      "label": "Signed to TDE (2007)",
       "sources": [
         "https://en.wikipedia.org/wiki/Ab-Soul"
       ]
@@ -10716,8 +10370,10 @@
       "subtype": "signed_to",
       "strength": 0.8,
       "verified": true,
-      "year": 2015,
-      "label": "TDE in-house producer"
+      "label": "TDE in-house producer",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Top_Dawg_Entertainment"
+      ]
     },
     {
       "id": "rel_tde11",
@@ -10796,25 +10452,14 @@
       "source": "kendrick-lamar",
       "target": "reason",
       "type": "collaborative",
-      "subtype": "featured_on",
+      "subtype": "produced_by",
       "strength": 0.8,
       "verified": true,
-      "year": 2019,
-      "label": "TDE catalog collab / There You Have It era",
+      "year": 2018,
+      "label": "Seasons (Black Panther, 2018)",
       "sources": [
         "https://genius.com/Mozzy-sjava-and-reason-seasons-lyrics"
       ]
-    },
-    {
-      "id": "rel_tde16",
-      "source": "sounwave",
-      "target": "doechii",
-      "type": "collaborative",
-      "subtype": "produced_by",
-      "strength": 0.78,
-      "verified": true,
-      "year": 2022,
-      "label": "TDE production architecture carries into new era"
     },
     {
       "id": "rel_dv01",
@@ -10905,8 +10550,8 @@
       "subtype": "signed_to",
       "strength": 0.85,
       "verified": true,
-      "year": 2017,
-      "label": "Signed to Dreamville (2017) — Gold Mouf solidified Carolina roots",
+      "year": 2015,
+      "label": "Signed to Dreamville (2015)",
       "audio_metadata": {
         "track_name": "Sleep Deprived (feat. Mez & DaVionne)",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/17/a3/8517a310-7966-1ce4-7cf8-c5e0b719bc9e/mzaf_8316407864514093008.plus.aac.p.m4a",
@@ -11019,7 +10664,7 @@
       "strength": 0.95,
       "verified": true,
       "year": 2017,
-      "label": "J. Cole personally recruited JID after hearing DiCaprio (2017) — seminal signing",
+      "label": "Signed to Dreamville (2017)",
       "audio_metadata": {
         "track_name": "Off Deez",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/67/d1/2967d179-d59a-684f-2ea6-e9ff4eaebf4c/mzaf_14482724022462140312.plus.aac.p.m4a",
@@ -11033,28 +10678,6 @@
       ]
     },
     {
-      "id": "rel_dv13",
-      "source": "lute",
-      "target": "j-cole",
-      "type": "collective",
-      "subtype": "member_of",
-      "strength": 0.85,
-      "verified": true,
-      "year": 2017,
-      "label": "Dreamville — shared Carolinas geography and introspective pen",
-      "audio_metadata": {
-        "track_name": "Under the Sun (feat. DaBaby)",
-        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/ca/d6/5acad650-373d-6a6e-b412-8bfcf1589ac4/mzaf_4819183290818138.plus.aac.p.m4a",
-        "itunes_track_id": 1472639298,
-        "release_year": 2019,
-        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/b5/0f/aa/b50faae6-c2f0-53b3-e921-62a343e20ae7/19UMGIM61945.rgb.jpg/100x100bb.jpg",
-        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/ca/d6/5acad650-373d-6a6e-b412-8bfcf1589ac4/mzaf_4819183290818138.plus.aac.p.m4a"
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/Dreamville_Records"
-      ]
-    },
-    {
       "id": "rel_gr01",
       "source": "westside-gunn",
       "target": "conway-the-machine",
@@ -11062,8 +10685,8 @@
       "subtype": "sibling",
       "strength": 1,
       "verified": true,
-      "year": 2014,
-      "label": "Brothers (Alvin & Damon Lamar Worthy) — co-founded Griselda Records",
+      "year": 2012,
+      "label": "Half-brothers — co-founded Griselda Records",
       "audio_metadata": {
         "track_name": "Waly Fay",
         "itunes_track_id": 1834299247,
@@ -11084,7 +10707,7 @@
       "subtype": "cousin",
       "strength": 0.95,
       "verified": true,
-      "year": 2014,
+      "year": 2012,
       "label": "Cousins — co-founded Griselda Records out of Buffalo, NY",
       "audio_metadata": {
         "track_name": "Burden Of Proof",
@@ -11103,7 +10726,7 @@
       "source": "conway-the-machine",
       "target": "benny-the-butcher",
       "type": "collective",
-      "subtype": "co_founded",
+      "subtype": "member_of",
       "strength": 0.95,
       "verified": true,
       "year": 2014,
@@ -11111,25 +10734,6 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Westside_Gunn"
       ]
-    },
-    {
-      "id": "rel_gr04",
-      "source": "westside-gunn",
-      "target": "mach-hommy",
-      "type": "mentorship",
-      "subtype": "signed_to",
-      "strength": 0.88,
-      "verified": true,
-      "year": 2020,
-      "label": "Released Pray for Haiti via Griselda (2021) — Gunn executive-produced",
-      "audio_metadata": {
-        "track_name": "Griselda Express",
-        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/bb/25/f5bb25a0-ffcd-a7fa-420c-0c4557e679b1/mzaf_6243123065213236524.plus.aac.p.m4a",
-        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0f/7e/c1/0f7ec187-bd42-3097-9b9d-38a458f12cce/23UM1IM31352.rgb.jpg/100x100bb.jpg",
-        "itunes_track_id": 1720030923,
-        "release_year": 2024,
-        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/bb/25/f5bb25a0-ffcd-a7fa-420c-0c4557e679b1/mzaf_6243123065213236524.plus.aac.p.m4a"
-      }
     },
     {
       "id": "rel_gr05",
@@ -11162,7 +10766,7 @@
       "strength": 0.85,
       "verified": true,
       "year": 2021,
-      "label": "Griselda affiliate — Bronx extension of the Buffalo boom-bap empire",
+      "label": "Signed to Griselda (2021)",
       "audio_metadata": {
         "track_name": "Griselda Express",
         "itunes_track_id": 1720030923,
@@ -11184,7 +10788,7 @@
       "strength": 0.9,
       "verified": true,
       "year": 2020,
-      "label": "Westside Gunn exec-produced Reasonable Drought (2020) — sealed the signing",
+      "label": "Signed to Griselda (2020)",
       "sources": [
         "https://en.wikipedia.org/wiki/Stove_God_Cooks"
       ]
@@ -11309,8 +10913,8 @@
       "subtype": "produced_by",
       "strength": 0.88,
       "verified": true,
-      "year": 2020,
-      "label": "Tana Talk 3 + The Plugs I Met (2020) — ALC/Benny is a canonical pairing",
+      "year": 2018,
+      "label": "Tana Talk 3 (2018)",
       "sources": [
         "https://en.wikipedia.org/wiki/Tana_Talk_3"
       ]
@@ -11323,24 +10927,10 @@
       "subtype": "produced_by",
       "strength": 0.85,
       "verified": true,
-      "year": 2021,
-      "label": "Pray for Haiti production — ALC and Mach's singular underground masterwork",
+      "year": 2018,
+      "label": "Sell Me This Pen (Evidence, 2018)",
       "sources": [
         "https://genius.com/Evidence-sell-me-this-pen-lyrics"
-      ]
-    },
-    {
-      "id": "rel_bh01",
-      "source": "kendrick-lamar",
-      "target": "j-cole",
-      "type": "collaborative",
-      "subtype": "featured_on",
-      "strength": 0.88,
-      "verified": true,
-      "year": 2013,
-      "label": "Black Friday — Kendrick's surprise Cole diss/collab mythology (2013); later unified on 'First Person Shooter' (2023)",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Forbidden_Fruit_(J._Cole_song)"
       ]
     },
     {
@@ -11483,12 +11073,15 @@
       "id": "rel_gu08",
       "source": "eminem",
       "target": "lloyd-banks",
-      "type": "mentorship",
-      "subtype": "signed_to",
+      "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.82,
       "verified": true,
-      "year": 2002,
-      "label": "Shady Records / G-Unit trifecta (Shady/Aftermath/G-Unit joint venture)"
+      "year": 2006,
+      "label": "You Don't Know (2006)",
+      "sources": [
+        "https://genius.com/Eminem-50-cent-ca-his-and-lloyd-banks-you-dont-know-lyrics"
+      ]
     },
     {
       "id": "rel_dj01",
@@ -11556,7 +11149,7 @@
       "subtype": "signed_to",
       "strength": 0.95,
       "verified": true,
-      "year": 1985,
+      "year": 1984,
       "label": "Signed to Def Jam — Russell managed LL's early career",
       "audio_metadata": {
         "track_name": "I Need Love",
@@ -11601,7 +11194,7 @@
       "strength": 0.82,
       "verified": true,
       "year": 1987,
-      "label": "Yo! Bum Rush the Show (1987) — Rubin produced; Bomb Squad took over from It Takes a Nation",
+      "label": "Brought Public Enemy to Def Jam",
       "audio_metadata": {
         "track_name": "Yo! Bum Rush the Show",
         "itunes_track_id": 1427782886,
@@ -11623,7 +11216,7 @@
       "strength": 0.88,
       "verified": true,
       "year": 2004,
-      "label": "Jay-Z appointed Def Jam President & CEO (2004-2008) — carried the torch",
+      "label": "Def Jam — Jay-Z was president 2004–2007",
       "sources": [
         "https://en.wikipedia.org/wiki/Russell_Simmons"
       ]
@@ -11636,8 +11229,8 @@
       "subtype": "produced_by",
       "strength": 0.78,
       "verified": true,
-      "year": 2013,
-      "label": "Magna Carta Holy Grail (2013) — Rubin consulted on production direction",
+      "year": 2003,
+      "label": "99 Problems",
       "sources": [
         "https://en.wikipedia.org/wiki/Rick_Rubin"
       ]
@@ -11679,25 +11272,6 @@
       ]
     },
     {
-      "id": "rel_dj11",
-      "source": "rick-rubin",
-      "target": "dmx",
-      "type": "collaborative",
-      "subtype": "produced_by",
-      "strength": 0.75,
-      "verified": true,
-      "year": 2003,
-      "label": "Grand Champ (2003) — Rubin production; continued Def Jam tradition",
-      "audio_metadata": {
-        "track_name": "Where the Hood At",
-        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/eb/17/27eb1731-2732-d623-e80f-1abdfcc745c2/mzaf_1154747549316865314.plus.aac.p.m4a",
-        "itunes_track_id": 1434896078,
-        "release_year": 2003,
-        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4b/14/fe/4b14fee3-e6df-f0bb-2239-cf373f0be053/06UMGIM09878.rgb.jpg/100x100bb.jpg",
-        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/eb/17/27eb1731-2732-d623-e80f-1abdfcc745c2/mzaf_1154747549316865314.plus.aac.p.m4a"
-      }
-    },
-    {
       "id": "rel_pe01",
       "source": "joey-badass",
       "target": "cj-fly",
@@ -11705,7 +11279,7 @@
       "subtype": "co_founded",
       "strength": 0.95,
       "verified": true,
-      "year": 2010,
+      "year": 2011,
       "label": "Pro Era co-founders — Brooklyn boom-bap collective",
       "audio_metadata": {
         "track_name": "Don't Front",
@@ -11723,22 +11297,26 @@
       "source": "joey-badass",
       "target": "kirk-knight",
       "type": "collective",
-      "subtype": "co_founded",
+      "subtype": "member_of",
       "strength": 0.92,
       "verified": true,
-      "year": 2010,
-      "label": "Pro Era — Kirk Knight is the collective's primary in-house producer"
+      "label": "Pro Era — Kirk Knight is the collective's primary in-house producer",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pro_Era"
+      ]
     },
     {
       "id": "rel_pe03",
       "source": "joey-badass",
       "target": "nyck-caution",
       "type": "collective",
-      "subtype": "co_founded",
+      "subtype": "member_of",
       "strength": 0.9,
       "verified": true,
-      "year": 2010,
-      "label": "Pro Era co-founders — Nyck's versatile pen is a collective cornerstone"
+      "label": "Pro Era co-founders — Nyck's versatile pen is a collective cornerstone",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Pro_Era"
+      ]
     },
     {
       "id": "rel_pe04",
@@ -11748,7 +11326,6 @@
       "subtype": "member_of",
       "strength": 0.9,
       "verified": true,
-      "year": 2010,
       "label": "Pro Era collective",
       "sources": [
         "https://en.wikipedia.org/wiki/Pro_Era"
@@ -11762,7 +11339,6 @@
       "subtype": "member_of",
       "strength": 0.9,
       "verified": true,
-      "year": 2010,
       "label": "Pro Era collective",
       "sources": [
         "https://en.wikipedia.org/wiki/Pro_Era"
@@ -11776,7 +11352,6 @@
       "subtype": "member_of",
       "strength": 0.88,
       "verified": true,
-      "year": 2010,
       "label": "Pro Era collective",
       "sources": [
         "https://en.wikipedia.org/wiki/Kirk_Knight"
@@ -11812,22 +11387,11 @@
       "subtype": "produced_by",
       "strength": 0.85,
       "verified": true,
-      "year": 2010,
-      "label": "Statik produced for Nas across multiple projects — legacy continuation",
+      "year": 2019,
+      "label": "Lost Freestyle (2019)",
       "sources": [
         "https://genius.com/Nas-lost-freestyle-lyrics"
       ]
-    },
-    {
-      "id": "rel_pe09",
-      "source": "statik-selektah",
-      "target": "benny-the-butcher",
-      "type": "collaborative",
-      "subtype": "produced_by",
-      "strength": 0.82,
-      "verified": true,
-      "year": 2020,
-      "label": "Griselda/Statik crossover — New York boom-bap continuum"
     },
     {
       "id": "rel_pe10",
@@ -11851,7 +11415,7 @@
       "subtype": "co_founded",
       "strength": 0.9,
       "verified": true,
-      "year": 2010,
+      "year": 2011,
       "label": "Pro Era founding members — Steez and CJ Fly were among the earliest",
       "sources": [
         "https://en.wikipedia.org/wiki/Pro_Era"
@@ -11866,7 +11430,7 @@
       "strength": 0.88,
       "verified": true,
       "year": 2012,
-      "label": "Statik cites Preemo as the primary influence on his SP-1200 aesthetic",
+      "label": "Inspired by hearing Premier on Hot 97",
       "sources": [
         "https://en.wikipedia.org/wiki/Statik_Selektah"
       ]
@@ -11893,8 +11457,7 @@
       "subtype": "signed_to",
       "strength": 0.9,
       "verified": true,
-      "year": 1994,
-      "label": "Cash Money Records (1994)",
+      "label": "Cash Money Records",
       "audio_metadata": {
         "track_name": "Back That Thang Up (with Lil Wayne & Mannie Fresh) [feat. Mannie Fresh & Lil Wayne]",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/28/36/2428366d-ba64-1700-b1a1-b262d2396d5c/mzaf_5205034090034990331.plus.aac.p.m4a",
@@ -12044,7 +11607,7 @@
       "strength": 0.9,
       "verified": true,
       "year": 2002,
-      "label": "B2K (2002) / Cash Money Millionaires collective production",
+      "label": "Big Tymers",
       "audio_metadata": {
         "track_name": "Drop It Like It's Hot",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c6/c4/b4/c6c4b4d7-c46c-60dc-9ff2-b421a769ced5/mzaf_18160496883374622794.plus.aac.p.m4a",
@@ -12247,8 +11810,8 @@
       "subtype": "signed_to",
       "strength": 0.88,
       "verified": true,
-      "year": 1995,
-      "label": "No Limit Records (1995) — Unpredictable (1997)",
+      "year": 1996,
+      "label": "No Limit Records (1996)",
       "audio_metadata": {
         "track_name": "Ain't No Limit (feat. Silkk the Shocker)",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/84/5e/35845ed2-2146-c07f-274d-71cd1067530d/mzaf_8601306119695011263.plus.aac.p.m4a",
@@ -12533,8 +12096,8 @@
       "subtype": "member_of",
       "strength": 0.85,
       "verified": true,
-      "year": 2003,
-      "label": "Dungeon Family extended — Purple Ribbon / Big Boi's creative circle",
+      "year": 2001,
+      "label": "Dungeon Family, second generation (Even in Darkness, 2001)",
       "audio_metadata": {
         "track_name": "Presenting Dungeon Family (feat. Backbone & Killer Mike)",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/3a/74/a4/3a74a484-3e35-a9d0-877e-a38f8b1e7fb7/mzaf_10322258506350316362.plus.aac.p.m4a",
@@ -12573,12 +12136,15 @@
       "id": "rel_ds37",
       "source": "lil-wayne",
       "target": "2-chainz",
-      "type": "mentorship",
+      "type": "collaborative",
       "subtype": "discovered_by",
       "strength": 0.88,
       "verified": true,
-      "year": 2011,
-      "label": "Collegrove brotherhood — Wayne's co-signs elevated 2 Chainz's solo career; Collegrove Vol. 1 (2016) & Vol. 2 (2024)"
+      "year": 2007,
+      "label": "Duffle Bag Boy (2007), ColleGrove (2016)",
+      "sources": [
+        "https://genius.com/Playaz-circle-duffle-bag-boy-lyrics"
+      ]
     },
     {
       "id": "rel_ds38",
@@ -12588,7 +12154,6 @@
       "subtype": "cousin",
       "strength": 0.85,
       "verified": true,
-      "year": 1983,
       "label": "First cousins — Future's bloodline ties to the Dungeon Family through Rico Wade of Organized Noize",
       "sources": [
         "https://en.wikipedia.org/wiki/Future_(rapper)"
@@ -12598,12 +12163,12 @@
       "id": "rel_proto01",
       "source": "damian-marley",
       "target": "protoje",
-      "type": "mentorship",
-      "subtype": "influenced",
+      "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.88,
       "verified": true,
-      "year": 2012,
-      "label": "Reggae Revival mentor — Damian championed Protoje's conscious roots direction",
+      "year": 2026,
+      "label": "At We Feet (2026)",
       "audio_metadata": {
         "track_name": "Reggae Revival (feat. Romain Virgo)",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/db/22/28db225c-76bc-4007-468e-18c10e4e331e/mzaf_6835602079206317405.plus.aac.p.m4a",
@@ -12611,18 +12176,24 @@
         "itunes_track_id": 595027203,
         "release_year": 2013,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/db/22/28db225c-76bc-4007-468e-18c10e4e331e/mzaf_6835602079206317405.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://genius.com/Protoje-at-we-feet-lyrics"
+      ]
     },
     {
       "id": "rel_proto02",
       "source": "damian-marley",
       "target": "chronixx",
-      "type": "mentorship",
-      "subtype": "influenced",
+      "type": "collaborative",
+      "subtype": "produced_by",
       "strength": 0.85,
       "verified": true,
-      "year": 2013,
-      "label": "Reggae Revival mentor — Damian's Welcome to Jamrock blueprint shaped Chronixx's sound"
+      "year": 2015,
+      "label": "Ghetto People (2015)",
+      "sources": [
+        "https://genius.com/Chronixx-ghetto-people-lyrics"
+      ]
     },
     {
       "id": "rel_proto03",
@@ -12663,8 +12234,8 @@
       "type": "collaborative",
       "strength": 0.85,
       "verified": true,
-      "year": 1989,
-      "label": "East Coast contemporaries — both defined the lyrical standard of the Golden Age",
+      "year": 2007,
+      "label": "Classic (Better Than I've Ever Been) (2007)",
       "sources": [
         "https://genius.com/Kanye-west-nas-krs-one-and-rakim-classic-better-than-ive-ever-been-dj-premier-remix-lyrics"
       ]
@@ -12676,8 +12247,8 @@
       "type": "collaborative",
       "strength": 0.8,
       "verified": true,
-      "year": 1990,
-      "label": "Golden Age peers — Stop the Violence Movement, mutual respect across camps",
+      "year": 2000,
+      "label": "Class of '87 (2000)",
       "sources": [
         "https://genius.com/Tony-touch-class-of-87-lyrics"
       ]
@@ -12686,65 +12257,57 @@
       "id": "rel_krs03",
       "source": "krs-one",
       "target": "busta-rhymes",
-      "type": "mentorship",
-      "subtype": "influenced",
+      "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.88,
       "verified": true,
-      "year": 1991,
-      "label": "Leaders of the New School — KRS direct mentor to LONS, Busta's first group"
+      "year": 1995,
+      "label": "Build Ya Skillz (1995)",
+      "sources": [
+        "https://genius.com/Krs-one-build-ya-skillz-lyrics"
+      ]
     },
     {
       "id": "rel_kane01",
       "source": "big-daddy-kane",
       "target": "jay-z",
-      "type": "mentorship",
-      "subtype": "influenced",
+      "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.9,
       "verified": true,
-      "year": 1993,
-      "label": "Jay-Z's primary vocal influence — same Brooklynite swag, both Juice Crew adjacent"
-    },
-    {
-      "id": "rel_kane03",
-      "source": "big-daddy-kane",
-      "target": "slick-rick",
-      "type": "collaborative",
-      "strength": 0.8,
-      "verified": true,
-      "year": 1989,
-      "label": "Golden Age co-signs — Juice Crew era, same moment of East Coast lyrical dominance"
-    },
-    {
-      "id": "rel_kane04",
-      "source": "big-daddy-kane",
-      "target": "rakim",
-      "type": "collaborative",
-      "strength": 0.85,
-      "verified": true,
-      "year": 1989,
-      "label": "Golden Age triarchy — alongside Rakim, redefined technical rapping"
+      "year": 1994,
+      "label": "Show & Prove (1994)",
+      "sources": [
+        "https://genius.com/Big-daddy-kane-show-and-prove-lyrics"
+      ]
     },
     {
       "id": "rel_rick02",
       "source": "slick-rick",
       "target": "nas",
-      "type": "mentorship",
-      "subtype": "influenced",
+      "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.85,
       "verified": true,
-      "year": 1993,
-      "label": "Illmatic storytelling blueprint — Nas credits Slick Rick as the foundation of narrative rap"
+      "year": 1999,
+      "label": "Me & Nas Bring It to You Hardest (1999)",
+      "sources": [
+        "https://genius.com/Slick-rick-me-and-nas-bring-it-to-you-hardest-lyrics"
+      ]
     },
     {
       "id": "rel_rick03",
       "source": "slick-rick",
       "target": "jay-z",
-      "type": "mentorship",
-      "subtype": "influenced",
+      "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.83,
       "verified": true,
-      "year": 1994,
-      "label": "Jay-Z flow cadence origin — La Di Da Di is one of the most sampled Jay-Z references"
+      "year": 2001,
+      "label": "Girls, Girls, Girls (2001)",
+      "sources": [
+        "https://genius.com/Jay-z-girls-girls-girls-lyrics"
+      ]
     },
     {
       "id": "rel_ugk01",
@@ -12780,8 +12343,8 @@
       "type": "collaborative",
       "strength": 0.82,
       "verified": true,
-      "year": 1994,
-      "label": "Texas blueprint — both anchored Southern rap before it crossed over",
+      "year": 1998,
+      "label": "2 Real (Scarface ft. UGK, 1998)",
       "sources": [
         "https://genius.com/Scarface-2-real-lyrics"
       ]
@@ -12814,38 +12377,32 @@
       ]
     },
     {
-      "id": "rel_t6m03",
-      "source": "dj-paul",
-      "target": "scarface",
-      "type": "collaborative",
-      "strength": 0.75,
-      "verified": true,
-      "year": 1997,
-      "label": "Southern contemporaries — Memphis and Houston defining the sub-regional South sound"
-    },
-    {
       "id": "rel_busta02",
       "source": "busta-rhymes",
       "target": "lil-wayne",
       "type": "collaborative",
       "strength": 0.75,
       "verified": true,
-      "year": 2006,
-      "label": "Arab Money era crossover — Southern/East Coast feature exchange",
+      "year": 2008,
+      "label": "Arab Money (Remix)",
       "sources": [
-        "https://en.wikipedia.org/wiki/Busta_Rhymes"
+        "https://en.wikipedia.org/wiki/Busta_Rhymes",
+        "https://genius.com/Busta-rhymes-arab-money-remix-lyrics"
       ]
     },
     {
       "id": "rel_kane02",
       "source": "big-daddy-kane",
       "target": "biggie",
-      "type": "mentorship",
-      "subtype": "influenced",
+      "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.87,
       "verified": true,
       "year": 1993,
-      "label": "Biggie's pen game blueprint — Brooklyn lineage, internal rhyme inheritance"
+      "label": "Budweiser Superfest Freestyle (1993)",
+      "sources": [
+        "https://genius.com/Dj-mister-cee-budweiser-superfest-freestyle-lyrics"
+      ]
     },
     {
       "id": "rel_rick01",
@@ -12868,8 +12425,8 @@
       "type": "collaborative",
       "strength": 0.82,
       "verified": true,
-      "year": 1995,
-      "label": "East Coast peak-era collab — What's It Gonna Be and Bad Boy remix connections",
+      "year": 1994,
+      "label": "Flava in Ya Ear (Remix) (1994)",
       "sources": [
         "https://en.wikipedia.org/wiki/The_Notorious_B.I.G."
       ]
@@ -12911,45 +12468,13 @@
       "id": "rel_058",
       "source": "punch",
       "target": "kendrick-lamar",
-      "type": "mentorship",
-      "subtype": "signed_to",
+      "type": "collaborative",
       "strength": 0.95,
       "verified": true,
-      "year": 2009,
-      "label": "TDE President — co-architect of Kendrick's entire label career from Overly Dedicated to Mr. Morale"
-    },
-    {
-      "id": "rel_059",
-      "source": "punch",
-      "target": "isaiah-rashad",
-      "type": "mentorship",
-      "subtype": "signed_to",
-      "strength": 0.9,
-      "verified": true,
-      "year": 2013,
-      "label": "TDE signing — Punch A&R'd Rashad's Cilvia Demo, one of TDE's most celebrated debut projects"
-    },
-    {
-      "id": "rel_060",
-      "source": "punch",
-      "target": "ray-vaughn",
-      "type": "mentorship",
-      "subtype": "signed_to",
-      "strength": 0.88,
-      "verified": true,
-      "year": 2021,
-      "label": "TDE signing — Punch brought Ray Vaughn in as part of TDE's new West Coast wave"
-    },
-    {
-      "id": "rel_061",
-      "source": "punch",
-      "target": "zacari",
-      "type": "mentorship",
-      "subtype": "signed_to",
-      "strength": 0.85,
-      "verified": true,
-      "year": 2017,
-      "label": "TDE signing — Zacari's Love feature on DAMN. debuted under Punch's A&R vision"
+      "label": "TDE president",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Kendrick_Lamar"
+      ]
     },
     {
       "id": "rel_062",
@@ -12973,27 +12498,13 @@
       ]
     },
     {
-      "id": "rel_063",
-      "source": "ray-vaughn",
-      "target": "kendrick-lamar",
-      "type": "collaborative",
-      "strength": 0.8,
-      "verified": true,
-      "year": 2022,
-      "label": "TDE labelmates — Ray Vaughn's On My Way (2022) follows Kendrick's TDE legacy",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Ray_Vaughn",
-        "https://en.wikipedia.org/wiki/Kendrick_Lamar"
-      ]
-    },
-    {
       "id": "rel_064",
       "source": "rick-ross",
       "target": "jay-z",
       "type": "collaborative",
       "strength": 0.82,
       "verified": true,
-      "year": 2009,
+      "year": 2010,
       "label": "Maybach Music era — Free Mason (2010) and cross-label collab at the pinnacle of both careers",
       "audio_metadata": {
         "track_name": "Maybach Music (feat. JAŸ-Z)",
@@ -13035,8 +12546,8 @@
       "type": "collaborative",
       "strength": 0.8,
       "verified": true,
-      "year": 2009,
-      "label": "Maybach Music (Remix) — defining South crossover, MMG x Cash Money power move",
+      "year": 2011,
+      "label": "Hustle Hard (Remix) (2011)",
       "audio_metadata": {
         "track_name": "Maybach Music VI (feat. John Legend & Lil Wayne)",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/31/1f/7a311f82-de41-38c6-c4ab-9e78d3078301/mzaf_9183612057117013100.plus.aac.p.m4a",
@@ -13172,21 +12683,23 @@
       "source": "asap-ferg",
       "target": "asap-rocky",
       "type": "collective",
-      "subtype": "co_founder",
+      "subtype": "member_of",
       "strength": 0.92,
       "verified": true,
-      "year": 2011,
-      "label": "A$AP Mob co-founders — complementary styles: Rocky's atmospheric cool vs Ferg's Trap Lord aggression"
+      "label": "A$AP Mob",
+      "sources": [
+        "https://en.wikipedia.org/wiki/ASAP_Ferg"
+      ]
     },
     {
       "id": "rel_074",
       "source": "asap-yams",
       "target": "asap-ferg",
-      "type": "mentorship",
+      "type": "collaborative",
       "strength": 0.9,
       "verified": true,
       "year": 2011,
-      "label": "A$AP Mob architect — Yams shaped Ferg's sound and helped develop Trap Lord's aggressive identity",
+      "label": "A$AP Mob",
       "audio_metadata": {
         "track_name": "Yammy Gang (feat. A$AP Mob & Tatiana Paulino)",
         "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/1a/47/441a4752-c530-44e3-3566-23780dc75694/mzaf_11405901591637561977.plus.aac.p.m4a",
@@ -13194,7 +12707,10 @@
         "itunes_track_id": 1126433136,
         "release_year": 2016,
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/44/1a/47/441a4752-c530-44e3-3566-23780dc75694/mzaf_11405901591637561977.plus.aac.p.m4a"
-      }
+      },
+      "sources": [
+        "https://genius.com/A-ap-ferg-let-it-go-lyrics"
+      ]
     },
     {
       "id": "rel_075",
@@ -13222,53 +12738,6 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Young_Thug"
       ]
-    },
-    {
-      "id": "rel_077",
-      "source": "killer-mike",
-      "target": "el-p",
-      "type": "collaborative",
-      "subtype": "co_founder",
-      "strength": 0.97,
-      "verified": true,
-      "year": 2012,
-      "label": "Run The Jewels (2013) — the most critically acclaimed hip-hop duo of the 2010s",
-      "audio_metadata": {
-        "preview_url_us": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/b9/d2/22b9d20e-7a4d-dcf2-1bee-098dc3c8f0c8/mzaf_17704367826533409681.plus.aac.p.m4a",
-        "track_name": "Run The Jewels",
-        "artwork_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7b/44/c2/7b44c2aa-12c4-4617-9fec-8942664e640f/198704918407_Cover.jpg/100x100bb.jpg",
-        "itunes_track_id": 1863305830,
-        "release_year": 2013,
-        "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/b9/d2/22b9d20e-7a4d-dcf2-1bee-098dc3c8f0c8/mzaf_17704367826533409681.plus.aac.p.m4a"
-      },
-      "sources": [
-        "https://en.wikipedia.org/wiki/El-P"
-      ]
-    },
-    {
-      "id": "rel_078",
-      "source": "mos-def",
-      "target": "talib-kweli",
-      "type": "collaborative",
-      "subtype": "co_founder",
-      "strength": 0.97,
-      "verified": true,
-      "year": 1998,
-      "label": "Black Star (1998) — Mos Def & Talib Kweli Are Black Star, a cornerstone of conscious hip-hop",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Yasiin_Bey"
-      ]
-    },
-    {
-      "id": "rel_079",
-      "source": "punch",
-      "target": "lance-skiiiwalker",
-      "type": "mentorship",
-      "subtype": "signed_to",
-      "strength": 0.85,
-      "verified": true,
-      "year": 2015,
-      "label": "TDE signing — Punch A&R'd Lance Skiiiwalker's unique falsetto-rap hybrid"
     },
     {
       "id": "rel_080",
@@ -13351,8 +12820,8 @@
       "type": "collaborative",
       "strength": 0.88,
       "verified": true,
-      "year": 2021,
-      "label": "Feet of Clay (2021) — Alchemist-produced Earl EP, peak of the new NYC underground",
+      "year": 2018,
+      "label": "E. Coli (2018)",
       "sources": [
         "https://en.wikipedia.org/wiki/Earl_Sweatshirt"
       ]
@@ -13378,7 +12847,7 @@
       "type": "collaborative",
       "strength": 0.88,
       "verified": true,
-      "year": 2015,
+      "year": 2017,
       "label": "No Cap (2017) — standout cut from Super Slimey (Future × Young Thug)",
       "audio_metadata": {
         "track_name": "No Cap",
@@ -13399,8 +12868,8 @@
       "type": "collaborative",
       "strength": 0.95,
       "verified": true,
-      "year": 2016,
-      "label": "Runnin — Metro Boomin × 21 Savage (Heroes & Villains, 2022)",
+      "year": 2020,
+      "label": "Runnin (Savage Mode II, 2020)",
       "audio_metadata": {
         "track_name": "Runnin",
         "preview_url_gb": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/b6/dc/97b6dc1e-af09-a2e3-3592-fce74d30cec3/mzaf_8213761409472722913.plus.aac.p.m4a",
@@ -13500,11 +12969,15 @@
       "id": "rel_094",
       "source": "gucci-mane",
       "target": "quavo",
-      "type": "mentorship",
+      "type": "collaborative",
+      "subtype": "featured_on",
       "strength": 0.85,
       "verified": true,
-      "year": 2013,
-      "label": "Brick Squad / 1017 co-sign — Gucci's early platform launched Migos from Gwinnett County to global"
+      "year": 2016,
+      "label": "Good Drank (2 Chainz, 2016)",
+      "sources": [
+        "https://genius.com/2-chainz-good-drank-lyrics"
+      ]
     },
     {
       "id": "rel_095",
@@ -13528,61 +13001,6 @@
       ]
     },
     {
-      "id": "rel_096",
-      "source": "lance-skiiiwalker",
-      "target": "kendrick-lamar",
-      "type": "collaborative",
-      "strength": 0.78,
-      "verified": true,
-      "year": 2017,
-      "label": "TDE labelmates — both on the same label through the DAMN. era creative peak",
-      "sources": [
-        "https://en.wikipedia.org/wiki/90059"
-      ]
-    },
-    {
-      "id": "rel_tde_m97",
-      "source": "isaiah-rashad",
-      "target": "top-dawg",
-      "type": "collective",
-      "subtype": "member_of",
-      "strength": 0.9,
-      "verified": true,
-      "year": 2012,
-      "label": "TDE member",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Isaiah_Rashad"
-      ]
-    },
-    {
-      "id": "rel_tde_m98",
-      "source": "doechii",
-      "target": "top-dawg",
-      "type": "collective",
-      "subtype": "member_of",
-      "strength": 0.9,
-      "verified": true,
-      "year": 2012,
-      "label": "TDE member",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Doechii"
-      ]
-    },
-    {
-      "id": "rel_tde_m99",
-      "source": "sir",
-      "target": "top-dawg",
-      "type": "collective",
-      "subtype": "member_of",
-      "strength": 0.9,
-      "verified": true,
-      "year": 2012,
-      "label": "TDE member",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Sir_(singer)"
-      ]
-    },
-    {
       "id": "rel_tde_m100",
       "source": "zacari",
       "target": "top-dawg",
@@ -13590,7 +13008,7 @@
       "subtype": "member_of",
       "strength": 0.9,
       "verified": true,
-      "year": 2012,
+      "year": 2019,
       "label": "TDE member",
       "sources": [
         "https://en.wikipedia.org/wiki/Zacari"
@@ -13604,7 +13022,7 @@
       "subtype": "member_of",
       "strength": 0.9,
       "verified": true,
-      "year": 2012,
+      "year": 2020,
       "label": "TDE member",
       "sources": [
         "https://en.wikipedia.org/wiki/Ray_Vaughn"
@@ -13618,7 +13036,7 @@
       "subtype": "member_of",
       "strength": 0.9,
       "verified": true,
-      "year": 2012,
+      "year": 2016,
       "label": "TDE member",
       "sources": [
         "https://en.wikipedia.org/wiki/Lance_Skiiiwalker"
@@ -13650,48 +13068,6 @@
       "label": "TDE member",
       "sources": [
         "https://en.wikipedia.org/wiki/Top_Dawg_Entertainment"
-      ]
-    },
-    {
-      "id": "rel_tde_m105",
-      "source": "sza",
-      "target": "top-dawg",
-      "type": "collective",
-      "subtype": "member_of",
-      "strength": 0.9,
-      "verified": true,
-      "year": 2012,
-      "label": "TDE member",
-      "sources": [
-        "https://en.wikipedia.org/wiki/SZA"
-      ]
-    },
-    {
-      "id": "rel_tde_m106",
-      "source": "schoolboy-q",
-      "target": "top-dawg",
-      "type": "collective",
-      "subtype": "member_of",
-      "strength": 0.9,
-      "verified": true,
-      "year": 2012,
-      "label": "TDE member",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Schoolboy_Q"
-      ]
-    },
-    {
-      "id": "rel_tde_m107",
-      "source": "ab-soul",
-      "target": "top-dawg",
-      "type": "collective",
-      "subtype": "member_of",
-      "strength": 0.9,
-      "verified": true,
-      "year": 2012,
-      "label": "TDE member",
-      "sources": [
-        "https://en.wikipedia.org/wiki/Ab-Soul"
       ]
     },
     {
@@ -13742,10 +13118,15 @@
       "source": "mf-doom",
       "target": "joey-badass",
       "type": "collaborative",
+      "subtype": "influenced_by",
       "strength": 0.82,
       "verified": true,
-      "year": 2013,
-      "label": "DOOM's mask-wearing villain aesthetic directly shaped Joey's alter-ego work on B4.DA.$$"
+      "year": 2012,
+      "label": "DOOM beats on 1999 (2012)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Joey_Badass",
+        "https://genius.com/Joey-bada-world-domination-lyrics"
+      ]
     },
     {
       "id": "rel_100",
@@ -13755,7 +13136,7 @@
       "subtype": "co_founder",
       "strength": 0.92,
       "verified": true,
-      "year": 2014,
+      "year": 2015,
       "label": "NxWorries — Yes Lawd! (2016) is a landmark neo-soul/hip-hop fusion album on Stones Throw",
       "sources": [
         "https://en.wikipedia.org/wiki/Anderson_.Paak"
@@ -15001,7 +14382,7 @@
       "source": "griselda",
       "target": "benny-the-butcher",
       "type": "collective",
-      "subtype": "co_founded",
+      "subtype": "signed_to",
       "strength": 1,
       "verified": true,
       "sources": [
@@ -15027,11 +14408,13 @@
       "source": "griselda",
       "target": "mach-hommy",
       "type": "collective",
-      "subtype": "signed_to",
+      "subtype": "co_founded",
       "strength": 0.9,
       "verified": true,
-      "sources": [],
-      "metadata": {}
+      "metadata": {},
+      "sources": [
+        "https://en.wikipedia.org/wiki/Griselda_Records"
+      ]
     },
     {
       "id": "rel_189",
@@ -15153,28 +14536,6 @@
       "metadata": {
         "songs": [
           "Pray for Haiti"
-        ],
-        "count": 1
-      },
-      "audio_metadata": {
-        "preview_not_available": true,
-        "reason": "iTunes search (US & GB storefronts) returned no results with artist match"
-      }
-    },
-    {
-      "id": "rel_198",
-      "source": "westside-gunn",
-      "target": "stove-god-cooks",
-      "type": "mentorship",
-      "subtype": "discovered_by",
-      "label": "Reasonable Drought (2020)",
-      "year": 2020,
-      "strength": 0.9,
-      "verified": true,
-      "sources": [],
-      "metadata": {
-        "songs": [
-          "Reasonable Drought"
         ],
         "count": 1
       },
@@ -15343,25 +14704,16 @@
       "id": "rel_229",
       "source": "jay-z",
       "target": "griselda",
-      "type": "mentorship",
+      "type": "collaborative",
       "strength": 0.7,
       "verified": true,
-      "sources": [],
       "metadata": {},
       "subtype": "influenced",
-      "label": "Boom-bap lineage — Griselda cite Jay-Z's late-90s lyricism as a direct blueprint"
-    },
-    {
-      "id": "rel_230",
-      "source": "nas",
-      "target": "griselda",
-      "type": "mentorship",
-      "strength": 0.7,
-      "verified": true,
-      "sources": [],
-      "metadata": {},
-      "subtype": "influenced",
-      "label": "Illmatic DNA — WSG/Conway/Benny cite Nas as defining the street-poet aesthetic"
+      "year": 2019,
+      "label": "Roc Nation management (2019)",
+      "sources": [
+        "https://en.wikipedia.org/wiki/Griselda_Records"
+      ]
     },
     {
       "id": "rel_231",
@@ -15375,21 +14727,8 @@
       ],
       "metadata": {},
       "subtype": "featured_on",
-      "label": "New York 90s underground — shared DNA of hardcore Queens/Staten Island sound",
+      "label": "The Infamous (1995)",
       "year": 1995
-    },
-    {
-      "id": "rel_232",
-      "source": "cypress-hill",
-      "target": "ice-cube",
-      "type": "collaborative",
-      "strength": 0.7,
-      "verified": true,
-      "sources": [],
-      "metadata": {},
-      "subtype": "featured_on",
-      "label": "West Coast pioneers — both groups defined 90s LA rap aesthetics",
-      "year": 1993
     },
     {
       "id": "rel_233",
@@ -15403,42 +14742,7 @@
       ],
       "metadata": {},
       "subtype": "influenced",
-      "label": "Blueprint influence — Jay-Z's cadence and internal rhyme schemes trace directly to Rakim's innovationsquot;"
-    },
-    {
-      "id": "rel_234",
-      "source": "ll-cool-j",
-      "target": "jay-z",
-      "type": "mentorship",
-      "strength": 0.75,
-      "verified": true,
-      "sources": [],
-      "metadata": {},
-      "subtype": "influenced",
-      "label": "Def Jam elder — LL's crossover blueprint informed Jay's mainstream approach"
-    },
-    {
-      "id": "rel_235",
-      "source": "dr-dre",
-      "target": "kendrick-lamar",
-      "type": "collaborative",
-      "strength": 0.9,
-      "verified": true,
-      "sources": [
-        "genius",
-        "spotify"
-      ],
-      "metadata": {
-        "songs": [
-          "Compton",
-          "The Recipe"
-        ],
-        "count": 2,
-        "startYear": 2012
-      },
-      "subtype": "produced_by",
-      "year": 2012,
-      "label": "Aftermath architect — Dr. Dre produced Kendrick's early Compton features, marking his rise to prominence"
+      "label": "Jay-Z names Rakim as an inspiration"
     },
     {
       "id": "rel_236",
@@ -15507,20 +14811,6 @@
       }
     },
     {
-      "id": "rel_239",
-      "source": "kendrick-lamar",
-      "target": "isaiah-rashad",
-      "type": "collective",
-      "subtype": "member_of",
-      "strength": 0.95,
-      "verified": true,
-      "year": 2011,
-      "label": "TDE labelmates",
-      "sources": [
-        "https://en.wikipedia.org/wiki/90059"
-      ]
-    },
-    {
       "id": "rel_240",
       "source": "kendrick-lamar",
       "target": "zacari",
@@ -15528,7 +14818,7 @@
       "subtype": "member_of",
       "strength": 0.9,
       "verified": true,
-      "year": 2016,
+      "year": 2019,
       "label": "TDE labelmates",
       "sources": [
         "https://en.wikipedia.org/wiki/Zacari",
@@ -15572,7 +14862,7 @@
       "subtype": "member_of",
       "strength": 0.92,
       "verified": true,
-      "year": 2016,
+      "year": 2017,
       "label": "TDE labelmates",
       "sources": [
         "https://en.wikipedia.org/wiki/90059"
@@ -15586,7 +14876,7 @@
       "subtype": "member_of",
       "strength": 0.88,
       "verified": true,
-      "year": 2016,
+      "year": 2020,
       "label": "TDE labelmates",
       "sources": [
         "https://en.wikipedia.org/wiki/Ray_Vaughn",
