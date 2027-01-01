@@ -7,6 +7,7 @@ const { getCached, setCached, isStale, getTransient, setTransient } = require('.
 const { cacheKeyFor, isGraphId } = require('./lib/cache-key');
 const { fetchWikiImage } = require('./lib/image-resolver');
 const { handleProxyImage } = require('./lib/image-proxy');
+const { warmImages } = require('./lib/image-warmup');
 const { findCollaborations, GeniusRateLimitError } = require('./lib/genius-results');
 const { UpstreamUnavailableError } = require('./lib/upstream');
 const { fetchWikidataArtistByQid } = require('./lib/wikidata');
@@ -349,4 +350,8 @@ app.listen(PORT, () => {
   console.log(`   Health:  http://localhost:${PORT}/health`);
   console.log(`   Graph:   http://localhost:${PORT}/api/graph`);
   console.log(`   Search:  http://localhost:${PORT}/api/search?q=kendrick\n`);
+  // On Render only (it sets RENDER), or with WARM_IMAGES=true: nodemon restarts shouldn't refetch 400 photos
+  if (process.env.RENDER || process.env.WARM_IMAGES === 'true') {
+    warmImages().catch(err => console.warn('[WARMUP] stopped:', err.message));
+  }
 });

@@ -223,22 +223,24 @@ async function getImage(url) {
   return pending;
 }
 
+// The 120 px thumbnail; if Wikimedia refuses that size, the URL as given
+async function getSizedImage(url) {
+  const sized = sizedThumbnailUrl(url);
+  const useSized = sized !== url && !sizedFailed.has(sized);
+  const result = await getImage(useSized ? sized : url);
+  if (!(useSized && result.failStatus >= 400 && result.failStatus < 500)) return result;
+  if (sizedFailed.size >= 5000) sizedFailed.clear();
+  sizedFailed.add(sized);
+  return getImage(url);
+}
+
 async function handleProxyImage(req, res) {
   const { url } = req.query;
   if (typeof url !== 'string' || !url) return res.status(400).json({ error: 'No url provided' });
   if (!isAllowedUrl(url)) return res.status(403).json({ error: 'Host not allowed' });
 
-  // Ask for the 120 px thumbnail; if Wikimedia refuses that size, serve the URL as given
-  const sized = sizedThumbnailUrl(url);
-  const useSized = sized !== url && !sizedFailed.has(sized);
-
   try {
-    let result = await getImage(useSized ? sized : url);
-    if (useSized && result.failStatus >= 400 && result.failStatus < 500) {
-      if (sizedFailed.size >= 5000) sizedFailed.clear();
-      sizedFailed.add(sized);
-      result = await getImage(url);
-    }
+    const result = await getSizedImage(url);
     if (result.entry) return sendImage(req, res, result.entry);
     if (result.busyMs !== undefined) {
       console.warn(`[PROXY-IMAGE] Upstream ${result.status} after retries for ${url}`);
@@ -257,4 +259,4 @@ function getProxyStats() {
   return { ...stats, upstream: { ...stats.upstream }, cachedBytes: imageCache.bytes, cachedImages: imageCache.map.size };
 }
 
-module.exports = { handleProxyImage, isAllowedUrl, getProxyStats, sizedThumbnailUrl, THUMB_WIDTH };
+module.exports = { handleProxyImage, getSizedImage, isAllowedUrl, getProxyStats, sizedThumbnailUrl, THUMB_WIDTH };
