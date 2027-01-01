@@ -1193,9 +1193,43 @@ function GraphCanvas({
     };
     let zoomRaf = null;
     cy.on('zoom', () => {
-      if (zoomRaf || starting) return;  // throttle to one pass per animation frame
+      if (zoomRaf || starting || snapshotZoom != null) return;  // (a snapshot is sized when taken); throttle to one pass per animation frame
       zoomRaf = requestAnimationFrame(() => { zoomRaf = null; applyZoomSizing(); });
     });
+    // ── Snapshot while wheel/trackpad zooming (OVERVIEW.snapshot* in graph-styles.js) ──
+    // Cytoscape draws a texture of the map, as it does for a touch pinch, while its wheelZooming flag is set;
+    // our own wheel handler bypasses the code that sets it. Renderer internals: without them, nothing happens
+    // and every frame is drawn in full, as before.
+    let snapshotZoom = null;    // zoom the current snapshot was taken at; null: none
+    let snapshotTimer = null;
+    const endSnapshot = () => {
+      clearTimeout(snapshotTimer);
+      if (snapshotZoom == null || cy.destroyed()) return;
+      snapshotZoom = null;
+      const r = cy.renderer();
+      r.data.wheelZooming = false;
+      r.hideEdgesOnViewport = true;
+      applyZoomSizing();
+      r.redrawHint('eles', true);
+      r.redraw();
+    };
+    const zoomWithSnapshot = () => {
+      const r = cy.renderer();
+      if (!r?.data || !('textureOnViewport' in r)) return;
+      const zoom = cy.zoom();
+      if (zoom >= OVERVIEW.snapshotMaxZoom) { endSnapshot(); return; }
+      const change = snapshotZoom == null ? null : zoom / snapshotZoom;
+      if (change == null || change > OVERVIEW.snapshotIn || change < OVERVIEW.snapshotOut) {
+        snapshotZoom = zoom;
+        r.textureCache = null;            // the next frame takes a new one…
+        r.hideEdgesOnViewport = false;    // …with the lines in it
+        applyZoomSizing();
+      }
+      r.data.wheelZooming = true;
+      clearTimeout(snapshotTimer);
+      snapshotTimer = setTimeout(endSnapshot, OVERVIEW.snapshotIdleMs);
+    };
+
     // ── Label collisions (LABELS in graph-styles.js) ─────────
     // Greedy, by priority: Verified Architects, crew hubs, weight, connections (the selected artist and its
     // neighbours first, and always). A label is drawn unless its box overlaps a label already placed or the
@@ -1309,6 +1343,7 @@ function GraphCanvas({
           level:            cy.zoom() * factor,
           renderedPosition: { x: e.offsetX, y: e.offsetY },
         });
+        zoomWithSnapshot();
       } else {
         // PAN — two-finger scroll
         // Throttle pans to reduce render calls during fast scrolling
@@ -1330,6 +1365,7 @@ function GraphCanvas({
 
     return () => {
       if (zoomRaf) cancelAnimationFrame(zoomRaf);
+      clearTimeout(snapshotTimer);
       labelsTimer = true;           // a queued label pass finds the instance destroyed and returns
       updateLabelsRef.current = null;
       if (hoverClearRef.current) { clearTimeout(hoverClearRef.current); hoverClearRef.current = null; }

@@ -97,6 +97,11 @@ export const OVERVIEW = {
   antsMinDashPx:   3,    // mentorship "marching ants" run only when a dash is at least this long on screen
   arrowMinPx:      2,    // arrowheads are drawn only from this size on screen (fitted overview: ~1 px, a third
                          // of every redraw); GraphView switches them when the view stops moving
+  // Wheel/trackpad pinch zoom below snapshotMaxZoom scales a snapshot of the map (lines included) instead of
+  // redrawing ~490 artists and ~1,400 lines every frame. A new one is taken each time the zoom has changed by
+  // these factors, and the map is redrawn sharp snapshotIdleMs after the last step. From snapshotMaxZoom up,
+  // artists keep their size and zooming is smooth without it.
+  snapshotMaxZoom: 1.6, snapshotIn: 1.5, snapshotOut: 0.9, snapshotIdleMs: 150,
   moveIdleMs:      180,  // photos come back this long after the view stops moving (pan, zoom, fly-to)
   photosPerFrameAfterMove: 120, // …this many per frame, on-screen first (all at once was one long task)
   photoEveryMs:    1000, // photos arriving after Enter are applied at most this often…
