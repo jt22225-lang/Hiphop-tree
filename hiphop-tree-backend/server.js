@@ -8,6 +8,7 @@ const { cacheKeyFor, isGraphId } = require('./lib/cache-key');
 const { fetchWikiImage } = require('./lib/image-resolver');
 const { handleProxyImage } = require('./lib/image-proxy');
 const { warmImages } = require('./lib/image-warmup');
+const { hasNoImage, rememberNoImage } = require('./lib/no-image');
 const { findCollaborations, GeniusRateLimitError } = require('./lib/genius-results');
 const { UpstreamUnavailableError } = require('./lib/upstream');
 const { fetchWikidataArtistByQid } = require('./lib/wikidata');
@@ -176,7 +177,7 @@ app.post('/api/wiki-image-batch', async (req, res) => {
     if (cached?.image_url) {
       entry.ids.forEach(id => { results[id] = cached.image_url; });
       fromCache++;
-    } else {
+    } else if (!(entry.artist && hasNoImage(key))) {
       uncached.push([key, entry]);
     }
   }));
@@ -189,7 +190,7 @@ app.post('/api/wiki-image-batch', async (req, res) => {
         const img = await fetchWikiImage(entry.artist
           ? { name: entry.artist.name, wikipediaUrl: entry.artist.metadata?.wikipediaUrl || null, wikidataId: entry.artist.metadata?.wikidataId || null }
           : { name: entry.name, wikipediaUrl: null, wikidataId: null });
-        if (!img) return;
+        if (!img) { if (entry.artist) rememberNoImage(key); return; }
         entry.ids.forEach(id => { results[id] = img; });
         if (entry.artist) setCached(key, entry.artist.name, { image_url: img }); // memory now, Supabase in background
         else setTransient(key, entry.name, { image_url: img });
