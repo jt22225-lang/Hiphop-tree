@@ -3,7 +3,7 @@
 Review of 1 January 2027. **Status: all four sections approved and applied the same day**, always the first option where a fix offered a choice. The tables below are kept as the record of what was stored before. "Stored now" means before the fixes.
 
 Exceptions and details:
-- **rel_057 (Eve → Young M.A) was not deleted:** it is Eve's only connection, so Eve would float alone on the map. Suggested replacement, awaiting approval: Swizz Beatz → Eve, collaborative/produced_by, "Tambourine (2007)", source [Genius](https://genius.com/Eve-tambourine-lyrics).
+- rel_057 (Eve → Young M.A) was Eve's only connection, so it was replaced by rel_1459: Swizz Beatz → Eve, produced "Tambourine" (2007).
 - rel_legacy01 was left as it is; both artists are hidden.
 - rel_c22 also became `collaborative`, because a management deal is not mentorship.
 - rel_busta02: the "Arab Money" remix was confirmed on Genius (27 November 2008, with Lil Wayne).
@@ -288,3 +288,80 @@ The remaining two-way pairs (for example artist → group "member_of" and group 
 ## Shipping the fixes
 
 Deletions, retyping and reversed arrows change the graph, so they need a new layout (`npm run layout`, `--use <seed>`) and a `GRAPH_CACHE_VERSION` bump. The added sources alone need only the version bump and `npm run layout -- --restamp` so returning visitors see them.
+
+## Song previews removed (72)
+
+Every preview that didn't name both artists or the labelled song was checked against its Genius credits. Rule: for two artists, both must be on the track; for a signing, discovery or group, the person who was signed, discovered or joined must be on it. These failed:
+
+- rel_005: Still D.R.E. (feat. Snoop Dogg)
+- rel_016: One More Chance / Stay With Me (Radio Edit)
+- rel_017: You're Nobody (Til Somebody Kills You) [Amended]
+- rel_028: Heartless
+- rel_029: Hurricane
+- rel_031: Funky For You
+- rel_039: Gucci Bucket Hat (feat. Herion Young)
+- rel_045: Ni**as in Paris
+- rel_051: On My Block
+- rel_054: NEW YORK (CONCEPT DE PARIS) [feat. Gil Scott-Heron]
+- rel_p05: I Know What You Want (feat. Flipmode Squad)
+- rel_p06: The Fix
+- rel_p10: Infrared
+- rel_p11: Your Side of the Bed
+- rel_p12: Turn It Up (Remix) / Fire It Up
+- rel_p17: Balls and My Word
+- rel_p18: Despicable Me
+- rel_p20: Marilyn Monroe
+- rel_p21: Intro
+- rel_p23: Rest Easy Phife / ID2 (from Brooklyn Summer Sessions, Vol. 2) [Mixed]
+- rel_wu04: Living In the World Today
+- rel_qt04: Pause (feat. Frank-N-Dank)
+- rel_lx03: Think We Got a Problem (feat. Bun B & The Game)
+- rel_lx04: I'll Be Missing You (feat. Faith Evans, 112)
+- rel_lx05: I'll Be Missing You (feat. Faith Evans, 112)
+- rel_nw02: No Vaseline
+- rel_nw03: No More ?'s
+- rel_nw05: Qué Maldición
+- rel_nw08: It Ain't Nuthin'
+- rel_nw10: Now Or Never
+- rel_2k10: MVP (feat. Myke Towers)
+- rel_2w02: Bullets Rmx
+- rel_2w05: Don't Take Days Off (feat. DUBB)
+- rel_2w08: Compton (feat. Dr. Dre)
+- rel_2w13: Independent (feat. Allyn)
+- rel_2w16: Compton (feat. Dr. Dre)
+- rel_c01: Let Freedom Reign (feat. Talib Kweli & Black Thought)
+- rel_c06: Heartless
+- rel_c09: Good Life (Group Home Mix)
+- rel_c12: Oh Boy (feat. Juelz Santana)
+- rel_c13: Off The Grid
+- rel_c15: There It Go! (The Whistle Song) [Radio Edit]
+- rel_c16: Put It On
+- rel_c18: Put It On
+- rel_c22: You Got Me
+- rel_c30: DNA.
+- rel_c31: Power
+- rel_c32: A Milli
+- rel_c34: Ultralight Beam
+- rel_c51: Gotta Have It
+- rel_c52: Bezerk (feat. A$AP Ferg)
+- rel_c60: Daydreamin' (feat. Jill Scott)
+- rel_c61: 8 Minutes to Sunrise (feat. Jill Scott)
+- rel_legacy02: Runaway (feat. Pusha T)
+- rel_tde_ir02: X
+- rel_dv03: Stick (feat. Sheck Wes)
+- rel_dv04: No Role Modelz
+- rel_gr01: Waly Fay
+- rel_gr02: Burden Of Proof
+- rel_gr05: Griselda Express
+- rel_gr06: Griselda Express
+- rel_dj02: Luv U  Better
+- rel_ds03: Money to Blow
+- rel_ds04: Money to Blow
+- rel_ds09: Drop It Like It's Hot
+- rel_ds11: You (feat. Lil Wayne)
+- rel_ds13: You (feat. Lil Wayne)
+- rel_ds14: It Ain't My Fault
+- rel_ds15: Down for My N's
+- rel_ds16: Down for My N's
+- rel_proto01: Reggae Revival (feat. Romain Virgo)
+- rel_1013: Run It Up
