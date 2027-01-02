@@ -64,7 +64,8 @@
       "label": "Death Row",
       "metadata": {
         "wikidataId": "Q6107",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Tupac_Shakur"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Tupac_Shakur",
+        "geniusName": "2Pac"
       },
       "bio": "Tupac Amaru Shakur (  TOO-pahk shə-KOOR; born Lesane Parish Crooks; June 16, 1971 – September 13, 1996), also known by his stage names 2Pac and Makaveli, was an American rapper and actor. He was one of the most influential musical artists of the 20th century, and a prominent political activist for Black America.",
       "weight": 2
@@ -142,7 +143,7 @@
       "id": "lil-wayne",
       "name": "Lil Wayne",
       "era": "2000s",
-      "region": "South",
+      "region": "New Orleans",
       "label": "Cash Money",
       "metadata": {
         "wikidataId": "Q15615",
@@ -155,7 +156,7 @@
       "id": "nicki-minaj",
       "name": "Nicki Minaj",
       "era": "2010s",
-      "region": "South",
+      "region": "East Coast",
       "label": "Young Money",
       "metadata": {
         "wikidataId": "Q162202",
@@ -179,7 +180,7 @@
     },
     {
       "id": "chance-the-rapper",
-      "name": "Chance The Rapper",
+      "name": "Chance the Rapper",
       "era": "2010s",
       "region": "Chicago",
       "label": "Independent",
@@ -256,14 +257,14 @@
         "wikidataId": "Q52447",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/RZA"
       },
-      "bio": "Robert Fitzgerald Diggs (born July 5, 1968), better known by his stage name RZA ( RIZ-ə) or the RZA, is an American rapper, record producer, composer, actor, and filmmaker. He is the de facto leader of the hip-hop group Wu-Tang Clan, having produced most of the group's albums and those of its members.",
+      "bio": "Robert Fitzgerald Diggs (born July 5, 1969), better known by his stage name RZA ( RIZ-ə) or the RZA, is an American rapper, record producer, composer, actor, and filmmaker. He is the de facto leader of the hip-hop group Wu-Tang Clan, having produced most of the group's albums and those of its members.",
       "weight": 10
     },
     {
       "id": "scarface",
       "name": "Scarface",
       "era": "90s",
-      "region": "South",
+      "region": "Houston",
       "label": "Rap-A-Lot",
       "metadata": {
         "wikidataId": "Q708158",
@@ -280,7 +281,8 @@
       "label": "Bad Boy",
       "metadata": {
         "wikidataId": "Q216936",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Sean_Combs"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Sean_Combs",
+        "geniusName": "Diddy"
       },
       "bio": "Sean John Combs (born November 4, 1969), also known professionally as Diddy (formerly Puff Daddy and P. Diddy), is an American former rapper, record producer, record executive, and actor. Born in Harlem, Combs worked as a talent director at Uptown Records before founding his own record label, Bad Boy Records, in 1993.",
       "weight": 2
@@ -315,7 +317,7 @@
     {
       "id": "eazy-e",
       "name": "Eazy-E",
-      "era": "90s",
+      "era": "80s",
       "region": "West Coast",
       "label": "Ruthless",
       "metadata": {
@@ -367,7 +369,7 @@
     {
       "id": "dmx",
       "name": "DMX",
-      "era": "2000s",
+      "era": "90s",
       "region": "East Coast",
       "label": "Ruff Ryders",
       "metadata": {
@@ -446,7 +448,7 @@
     {
       "id": "common",
       "name": "Common",
-      "era": "2000s",
+      "era": "90s",
       "region": "Chicago",
       "label": "GOOD Music",
       "metadata": {
@@ -498,7 +500,7 @@
     {
       "id": "andre-3000",
       "name": "André 3000",
-      "era": "2000s",
+      "era": "90s",
       "region": "Atlanta",
       "label": "Outkast",
       "metadata": {
@@ -511,7 +513,7 @@
     {
       "id": "big-boi",
       "name": "Big Boi",
-      "era": "2000s",
+      "era": "90s",
       "region": "Atlanta",
       "label": "Outkast",
       "metadata": {
@@ -629,7 +631,7 @@
       "id": "birdman",
       "name": "Birdman",
       "era": "2000s",
-      "region": "South",
+      "region": "New Orleans",
       "label": "Cash Money",
       "metadata": {
         "wikidataId": "Q361661",
@@ -654,8 +656,8 @@
     {
       "id": "missy-elliott",
       "name": "Missy Elliott",
-      "era": "2000s",
-      "region": "South",
+      "era": "90s",
+      "region": "East Coast",
       "label": "Elektra",
       "metadata": {
         "wikidataId": "Q155079",
@@ -703,7 +705,7 @@
     {
       "id": "j-dilla",
       "name": "J Dilla",
-      "era": "2000s",
+      "era": "90s",
       "region": "Detroit",
       "label": "Pay Jay Productions",
       "role": "producer",
@@ -737,14 +739,14 @@
     {
       "id": "pharrell-williams",
       "name": "Pharrell Williams",
-      "era": "2000s",
+      "era": "90s",
       "region": "East Coast",
       "label": "Star Trak / i am OTHER",
       "role": "producer",
       "isLegend": true,
       "metadata": {
         "personalNote": "Pharrell's ear for melody and groove gave The Neptunes an empire that spanned rap, R&B, and pop simultaneously.",
-        "culturalImpact": "Produced Drop It Like It's Hot (Snoop), Frontin' (Jay-Z), Alright (Kendrick), Grindin' (Clipse/Pusha T). Defined the entire 2000s pop-rap sonic palette.",
+        "culturalImpact": "Produced Drop It Like It's Hot (Snoop), Frontin' (featuring Jay-Z), Alright (Kendrick), Grindin' (Clipse/Pusha T). Defined the entire 2000s pop-rap sonic palette.",
         "wikidataId": "Q14313",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Pharrell_Williams"
       },
@@ -1032,7 +1034,7 @@
       "id": "da-brat",
       "name": "Da Brat",
       "era": "90s",
-      "region": "South",
+      "region": "Chicago",
       "label": "So So Def / Columbia",
       "bio": "Shawntae Harris-Dupart, known professionally as Da Brat, is an American rapper. Born and raised in Chicago, Illinois, she began her career in 1992 and signed with Jermaine Dupri's So So Def Recordings two years later to release her debut studio album, Funkdafied (1994). Receiving platinum certification by the Recording Industry Association of America, it became the first album by a female hip hop solo act to do so. The album was supported by the 1994 lead single of the same name, which peaked at number six on Billboard Hot 100, along with her guest appearance alongside Lisa Lopes, Missy Elliott and Angie Martinez on Lil' Kim's 1997 single \"Not Tonight\". Furthermore, \"Funkdafied\" peaked at number two on the Billboard Hot Rap Songs chart, while \"Not Tonight\" peaked at number three. Her second album, Anuthatantrum (1996) spawned the single \"Ghetto Love\" (featuring T-Boz), while her third, Unrestricted (2000) peaked at number five on the Billboard 200. During the late 1990s–2000s, she guest performed on Dem Franchize Boyz's single \"I Think They Like Me\", the remixes of Mariah Carey's \"Loverboy\", \"Always Be My Baby\", and \"Honey\", and the 1999 mashup \"I Still Believe/Pure Imagination\". With Carey, she released the 2003 duet \"Gotta Thing For You\", a hip hop-inspired version of the Bobby Caldwell song \"What You Won't Do for Love\". Harris has received two Grammy Award nominations.",
       "metadata": {
@@ -1061,12 +1063,11 @@
       "era": "2010s",
       "region": "East Coast",
       "label": "A$AP Mob",
-      "role": "producer",
       "isLegend": true,
       "metadata": {
         "personalNote": "The invisible architect of A$AP Mob — proved that an A&R's vision can shape a generation of rap aesthetics as profoundly as any beatmaker.",
         "culturalImpact": "Died in January 2015. Every cloud rap artist that followed owes him a debt.",
-        "wikidataId": "Q15052901",
+        "wikidataId": "Q18818796",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/ASAP_Mob"
       },
       "bio": "ASAP Mob (stylized as A$AP Mob) is an American hip-hop collective formed in 2006 in Harlem, New York City, that consists of rappers (most of whom carry the \"ASAP\" moniker, except Dash and Playboi Carti), record producers, music video directors, and fashion designers.\nIn August 2012, the collective released the mixtape Lords Never Worry.",
@@ -1226,7 +1227,8 @@
       "bio": "Dijon Isaiah McFarlane, known professionally as Mustard (formerly DJ Mustard), is an American record producer. A frequent collaborator of fellow California-based artists YG and Ty Dolla Sign, he began his career producing singles and albums for both rappers, and has since done so for other acts in hip-hop and R&B. He first saw recognition for having produced Tyga's 2011 single \"Rack City\". Mustard's production style has been described as up-tempo and club-oriented, but also rudimentary and melodic. Most of his works begin or end with the producer tag \"Mustard on the beat, ho!\"—a voice sample of YG (who says it at the end of \"I'm Good\", one of their early collaborations)—and include heavy use of synthesizers, claps, and frequent, reverberated use of a \"hey!\" voice clip. He has been credited as influential in the sound of both mainstream and West Coast hip-hop productions during the early-to-mid 2010s, a style he refers to as \"ratchet music\". Mustard signed with Republic Records and Roc Nation to release his debut studio album, 10 Summers (2014), which narrowly entered the Billboard 200; his second album, Cold Summer (2016), failed to chart. He then signed with Interscope Records to release his third album, Perfect Ten (2019), which peaked within the top ten of the chart and spawned the Billboard Hot 100-top 40 singles \"Ballin'\" (featuring Roddy Ricch) and \"Pure Water\" (with Migos). He produced Kendrick Lamar's 2024 single \"Not Like Us\", which became his first production to peak atop the Billboard Hot 100, won five Grammy Awards, and foresaw the release of Mustard's fourth album, Faith of a Mustard Seed (2024). He founded the record label 10 Summers Records in 2014, through which he has signed musical acts including British singer Ella Mai, as well as fellow California-based artists Kiana Ledé and RJMrLA.",
       "metadata": {
         "wikidataId": "Q15941115",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mustard_(music_producer)"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mustard_(music_producer)",
+        "geniusName": "Mustard"
       },
       "weight": 8
     },
@@ -1316,7 +1318,8 @@
       "label": "Rawkus / Geffen",
       "metadata": {
         "wikidataId": "Q38875",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Yasiin_Bey"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Yasiin_Bey",
+        "geniusName": "Yasiin Bey"
       },
       "bio": "Yasiin Bey, formerly known as Mos Def, is an American rapper, singer, and actor. A prominent figure in conscious hip-hop, he is recognized for his use of wordplay and commentary on social and political issues, such as police brutality, American exceptionalism, and the status of African Americans in the United States. After embarking on his career in 1994, he joined his siblings in the short-lived rap group Urban Thermo Dynamics and guest appeared on albums by Da Bush Babees and De La Soul. In 1996, he and fellow Brooklyn-based rapper Talib Kweli formed the duo Black Star, whose debut album Mos Def & Talib Kweli Are Black Star (1998) spawned the singles \"Definition\" and \"Respiration\" (featuring Common). His debut solo album, Black on Both Sides (1999), was met with critical acclaim, along with his fourth album, The Ecstatic (2009). Bey's 2000 single, \"Oh No\" (with Pharoahe Monch featuring Nate Dogg) remains his sole entry on the Billboard Hot 100 as a solo act. In 2014, About.com listed him 14th on its \"50 Greatest Rappers of All Time\". A former child actor in television films, sitcoms, and theater, Bey has appeared in the films Something the Lord Made, Next Day Air, The Hitchhiker's Guide to the Galaxy, 16 Blocks, Be Kind Rewind, The Italian Job, The Woodsman, Bamboozled, and Brown Sugar and in television series such as Dexter and House. He hosted Def Poetry Jam from 2002 to 2007.",
       "weight": 2
@@ -1350,7 +1353,7 @@
     {
       "id": "cam-ron",
       "name": "Cam'ron",
-      "era": "2000s",
+      "era": "90s",
       "region": "East Coast",
       "label": "Diplomat Records / Roc-A-Fella",
       "metadata": {
@@ -1428,7 +1431,7 @@
     {
       "id": "swizz-beatz",
       "name": "Swizz Beatz",
-      "era": "2000s",
+      "era": "90s",
       "region": "East Coast",
       "label": "Ruff Ryders / Epic",
       "role": "producer",
@@ -1495,7 +1498,7 @@
       "id": "boldy-james",
       "name": "Boldy James",
       "era": "2010s",
-      "region": "East Coast",
+      "region": "Detroit",
       "label": "ALC Records",
       "bio": "James Clay Jones III, better known by his stage name Boldy James, is an American rapper. He is a member of the hip hop collective Griselda. Recognized for his deep voice and laid-back delivery of vivid stories, he often explores themes of drug trade and street life. After his debut album My 1st Chemistry Set (2013), James has since released a wide discography of both studio albums as well as mixtapes and EPs, often releasing multiple projects in a year. His reunion with the Alchemist—who also produced his debut—on The Price of Tea in China (2020) saw him gain significant recognition, along with his jazz-infused collaboration album with Sterling Toles, Manger on McNichols, released that same year. He frequently collaborates with other members of the Griselda collective, and has worked with producers such as Conductor Williams, Jay Versace, Harry Fraud, Nicholas Craven, Real Bad Man, and Futurewave, among others.",
       "metadata": {
@@ -1540,14 +1543,15 @@
       "bio": "Jason L. Martin, formerly known by the stage name Problem, is a German-born American rapper from Compton, California. He is best known for his guest appearance on Rich Homie Quan's 2014 single \"Walk Thru\", which entered the Billboard Hot 100 and received platinum certification by the Recording Industry Association of America. Prior, he appeared on E-40's 2012 single, \"Function\", and Childish Gambino's 2013 single, \"Sweatpants\", both of which received gold certifications by the RIAA and entered the Bubbling Under Hot 100. His 2013 single, \"Like Whaaat\" (featuring Bad Lucc), entered the latter chart and preceded his debut extended play, Understand Me (2013).",
       "metadata": {
         "wikidataId": "Q16223891",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/JasonMartin"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/JasonMartin",
+        "geniusName": "JasonMartin"
       },
       "weight": 1
     },
     {
       "id": "larry-june",
       "name": "Larry June",
-      "era": "2010s",
+      "era": "2020s",
       "region": "West Coast",
       "label": "Cali Fever",
       "bio": "Leonard Eugene Hendricks III, known professionally as Larry June, is an American rapper from San Francisco, California. He is best known for his albums Orange Print (2021), Spaceships on the Blade (2022), and The Great Escape (2023), and has toured with fellow rappers including Cousin Stizz, Berner, Curren$y, and Post Malone. June has self-released 19 projects, and was briefly signed to Warner Records from 2015 to 2017.",
@@ -1587,7 +1591,7 @@
     {
       "id": "protoje",
       "name": "Protoje",
-      "role": "rapper",
+      "role": "singer",
       "year": 2011,
       "location": "Kingston, Jamaica",
       "bio": "Oje Ken Ollivierre, popularly known as Protoje, is a contemporary Jamaican reggae singer and songwriter. Protoje first gained notice for a 2005 mixtape. In 2011, he released his debut album The Seven Year Itch. This was followed by The 8 Year Affair in 2013, Ancient Future in 2015, Royalty Free in 2016, A Matter of Time in 2018, In Search of Lost Time in 2020, Third Time's the Charm in 2022 and The Art of Acceptance in 2026. His albums In Search of Lost Time and Third Time's the Charm both reached the top 10 on the Billboard Reggae Albums chart. Proteje received Grammy nominations for the albums A Matter of Time and Third Time's the Charm.",
@@ -1646,7 +1650,6 @@
       "id": "knucks",
       "name": "Knucks",
       "role": "rapper",
-      "year": 2017,
       "location": "London, UK",
       "bio": "Ashley Afamefuna Nwachukwu, better known by his stage name Knucks, is a British rapper and record producer.",
       "vault_status": "Signed Physical Copy",
@@ -1704,7 +1707,8 @@
       "bio": "Anthony \"Top Dawg\" Tiffith is an American record producer and record executive. He founded Top Dawg Entertainment (TDE) in 2004 and is its chief executive officer; the label's first signing was Jay Rock, in 2005.",
       "metadata": {
         "wikidataId": "Q61830903",
-        "wikipediaUrl": null
+        "wikipediaUrl": null,
+        "geniusName": "Top Dawg"
       },
       "weight": 3
     },
@@ -1724,8 +1728,8 @@
     {
       "id": "doechii",
       "name": "Doechii",
-      "era": "2010s",
-      "region": "South",
+      "era": "2020s",
+      "region": "Florida",
       "label": "TDE / Capitol",
       "bio": "Jaylah Ji'mya Hickmon, known professionally as Doechii, is an American rapper and singer. After her songs went viral on TikTok in 2021, she signed recording contracts with Top Dawg Entertainment and Capitol Records in 2022. Her 2023 single, \"What It Is (Block Boy)\" (featuring Kodak Black), marked her first entry on the Billboard Hot 100 and received platinum certification by the Recording Industry Association of America. That same year, she made her acting debut with the drama film Earth Mama. Doechii's second mixtape, Alligator Bites Never Heal (2024), peaked within the top ten of the Billboard 200 and was met with critical acclaim. It won Best Rap Album at the 67th Annual Grammy Awards—making her the third woman to win the category—and spawned the singles \"Nissan Altima\", \"Boom Bap\", and \"Denial Is a River\". Its bonus single, \"Anxiety\", became her first song to peak within the Billboard Hot 100's top ten; its music video won the Grammy Award for Best Music Video. She also appeared on Tyler, the Creator's song \"Balloon\" in 2024, the remix of the Weeknd and Playboi Carti's single \"Timeless\" in 2025, and Lady Gaga's song \"Runway\" in 2026. Doechii's accolades include two Grammy Awards, two MTV Video Music Awards, a BET Award, and nominations for two Soul Train Music Awards. Additionally, Billboard Women in Music named her a Rising Star in 2023 and Woman of the Year in 2025.",
       "metadata": {
@@ -1814,7 +1818,7 @@
       "id": "lute",
       "name": "Lute",
       "era": "2010s",
-      "region": "East Coast",
+      "region": "South",
       "label": "Dreamville / Interscope",
       "bio": "Luther Nicholson, better known by his stage name Lute, is an American rapper. He is signed to J. Cole's Dreamville Records. He released his first mixtape, West1996, in 2012, his debut album, West1996 pt. 2, in 2017, and his second album Gold Mouf in 2021.",
       "metadata": {
@@ -1878,7 +1882,7 @@
     {
       "id": "armani-caesar",
       "name": "Armani Caesar",
-      "era": "2010s",
+      "era": "2020s",
       "region": "East Coast",
       "label": "Griselda",
       "bio": "Joclynn Clyburn, known professionally as Armani Caesar, is an American rapper. She is signed to Griselda Records.",
@@ -1904,7 +1908,7 @@
     {
       "id": "stove-god-cooks",
       "name": "Stove God Cooks",
-      "era": "2010s",
+      "era": "2020s",
       "region": "East Coast",
       "label": "Griselda",
       "bio": "Aaron Cook, better known by his stage name Stove God Cooks, is an American rapper from Syracuse, New York. He is signed to Babygrande Records.",
@@ -2106,7 +2110,7 @@
       "id": "slim-williams",
       "name": "Slim (Ronald Williams)",
       "era": "90s",
-      "region": "South",
+      "region": "New Orleans",
       "label": "Cash Money",
       "role": "executive",
       "metadata": {
@@ -2121,7 +2125,7 @@
       "id": "juvenile",
       "name": "Juvenile",
       "era": "90s",
-      "region": "South",
+      "region": "New Orleans",
       "label": "Cash Money",
       "metadata": {
         "culturalImpact": "Hot Boys anchor from Uptown New Orleans' Magnolia Projects. '400 Degreez' (1998) went 4x platinum and brought New Orleans rap to the mainstream.",
@@ -2135,7 +2139,7 @@
       "id": "bg",
       "name": "B.G.",
       "era": "90s",
-      "region": "South",
+      "region": "New Orleans",
       "label": "Cash Money",
       "metadata": {
         "culturalImpact": "One of the originators of the Hot Boys, B.G.'s 'Bling Bling' (1999) popularized the term that defined an era of hip-hop aesthetics.",
@@ -2149,7 +2153,7 @@
       "id": "turk",
       "name": "Turk",
       "era": "2000s",
-      "region": "South",
+      "region": "New Orleans",
       "label": "Cash Money",
       "metadata": {
         "culturalImpact": "A Hot Boy whose raw New Orleans street energy was a key thread in Cash Money's early 2000s fabric.",
@@ -2163,7 +2167,7 @@
       "id": "mannie-fresh",
       "name": "Mannie Fresh",
       "era": "90s",
-      "region": "South",
+      "region": "New Orleans",
       "label": "Cash Money",
       "role": "producer",
       "isLegend": true,
@@ -2194,7 +2198,7 @@
       "id": "master-p",
       "name": "Master P",
       "era": "90s",
-      "region": "South",
+      "region": "New Orleans",
       "label": "No Limit",
       "metadata": {
         "culturalImpact": "Founded No Limit Records in Richmond, CA and relocated it to New Orleans — the blueprint for hip-hop entrepreneurship before streaming.",
@@ -2208,7 +2212,7 @@
       "id": "silkk-the-shocker",
       "name": "Silkk the Shocker",
       "era": "90s",
-      "region": "South",
+      "region": "New Orleans",
       "label": "No Limit",
       "metadata": {
         "culturalImpact": "Master P's younger brother, signed to his label No Limit Records. His second album, Charge It 2 da Game (1998), debuted at No. 3 on the Billboard 200 and No. 1 on the Top R&B/Hip-Hop Albums chart, and went platinum.",
@@ -2222,7 +2226,7 @@
       "id": "c-murder",
       "name": "C-Murder",
       "era": "90s",
-      "region": "South",
+      "region": "New Orleans",
       "label": "No Limit",
       "metadata": {
         "culturalImpact": "Master P's younger brother and one of No Limit's most visceral voices. His 'Life or Death' (1998) captured the dangers of the streets that fueled the No Limit narrative.",
@@ -2236,7 +2240,7 @@
       "id": "mystikal",
       "name": "Mystikal",
       "era": "90s",
-      "region": "South",
+      "region": "New Orleans",
       "label": "No Limit",
       "metadata": {
         "culturalImpact": "The kinetic New Orleans MC who brought military-drill energy to No Limit. 'Unpredictable' (1997) and 'Ghetto Fabulous' (1998) are Southern rap cornerstones.",
@@ -2250,7 +2254,7 @@
       "id": "mia-x",
       "name": "Mia X",
       "era": "90s",
-      "region": "South",
+      "region": "New Orleans",
       "label": "No Limit",
       "metadata": {
         "culturalImpact": "The first female MC signed to No Limit Records — one of the most prominent female voices in Southern rap history and a foundational figure in New Orleans hip-hop.",
@@ -2278,7 +2282,7 @@
     {
       "id": "babyface",
       "name": "Babyface",
-      "era": "90s",
+      "era": "80s",
       "region": "Atlanta",
       "label": "LaFace",
       "role": "producer",
@@ -2350,7 +2354,7 @@
       "id": "2-chainz",
       "name": "2 Chainz",
       "era": "2010s",
-      "region": "South",
+      "region": "Atlanta",
       "label": "Def Jam",
       "metadata": {
         "culturalImpact": "Formerly Tity Boi of Playaz Circle, now one of Atlanta's most beloved solo artists. 'ColleGrove' (2016) and, with Lil Wayne, 'Welcome 2 Collegrove' (2023) cement their brotherhood.",
@@ -2497,7 +2501,7 @@
       "name": "Damian Marley",
       "era": "2000s",
       "region": "Caribbean",
-      "role": "rapper",
+      "role": "singer",
       "metadata": {
         "wikidataId": "Q310796",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Damian_Marley"
@@ -2510,7 +2514,7 @@
       "name": "Chronixx",
       "era": "2010s",
       "region": "Caribbean",
-      "role": "rapper",
+      "role": "singer",
       "metadata": {
         "wikidataId": "Q16841911",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Chronixx"
@@ -2536,7 +2540,7 @@
       "name": "Punch",
       "era": "2000s",
       "region": "West Coast",
-      "role": "producer",
+      "role": "executive",
       "weight": 10,
       "metadata": {
         "wikidataId": "Q30122370",
@@ -2547,7 +2551,7 @@
     {
       "id": "ray-vaughn",
       "name": "Ray Vaughn",
-      "era": "2010s",
+      "era": "2020s",
       "region": "West Coast",
       "role": "rapper",
       "weight": 2,
@@ -2574,7 +2578,7 @@
       "id": "rick-ross",
       "name": "Rick Ross",
       "era": "2000s",
-      "region": "South",
+      "region": "Florida",
       "role": "rapper",
       "weight": 5,
       "metadata": {
@@ -2587,7 +2591,7 @@
       "id": "ludacris",
       "name": "Ludacris",
       "era": "2000s",
-      "region": "South",
+      "region": "Atlanta",
       "role": "rapper",
       "weight": 5,
       "metadata": {
@@ -2626,7 +2630,7 @@
       "id": "young-thug",
       "name": "Young Thug",
       "era": "2010s",
-      "region": "South",
+      "region": "Atlanta",
       "role": "rapper",
       "weight": 5,
       "metadata": {
@@ -2640,7 +2644,7 @@
       "name": "Lance Skiiiwalker",
       "era": "2010s",
       "region": "Chicago",
-      "role": "rapper",
+      "role": "singer",
       "weight": 2,
       "metadata": {
         "wikidataId": "Q24572249",
@@ -2665,7 +2669,7 @@
       "id": "metro-boomin",
       "name": "Metro Boomin",
       "era": "2010s",
-      "region": "South",
+      "region": "Atlanta",
       "role": "producer",
       "weight": 8,
       "metadata": {
@@ -2678,7 +2682,7 @@
       "id": "quavo",
       "name": "Quavo",
       "era": "2010s",
-      "region": "South",
+      "region": "Atlanta",
       "role": "rapper",
       "weight": 4,
       "metadata": {
@@ -2691,7 +2695,7 @@
       "id": "offset",
       "name": "Offset",
       "era": "2010s",
-      "region": "South",
+      "region": "Atlanta",
       "role": "rapper",
       "weight": 4,
       "metadata": {
@@ -2704,7 +2708,7 @@
       "id": "takeoff",
       "name": "Takeoff",
       "era": "2010s",
-      "region": "South",
+      "region": "Atlanta",
       "role": "rapper",
       "weight": 3,
       "metadata": {
@@ -2717,7 +2721,7 @@
       "id": "organized-noize",
       "name": "Organized Noize",
       "era": "90s",
-      "region": "South",
+      "region": "Atlanta",
       "role": "producer",
       "weight": 8,
       "metadata": {
@@ -2756,12 +2760,13 @@
       "id": "young-jeezy",
       "name": "Young Jeezy",
       "era": "2000s",
-      "region": "South",
+      "region": "Atlanta",
       "role": "rapper",
       "weight": 5,
       "metadata": {
         "wikidataId": "Q342447",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Jeezy"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Jeezy",
+        "geniusName": "Jeezy"
       },
       "bio": "Jay Wayne Jenkins, known by his stage name Jeezy (formerly Young Jeezy), is an American rapper. He is credited, alongside fellow Georgia-based rappers T.I. and Gucci Mane, with pioneering the hip hop subgenre trap music for mainstream audiences. Jenkins began his career in 2001, releasing two independent albums until signing with Def Jam Recordings to release his major label debut, Let's Get It: Thug Motivation 101 (2005). The album peaked at number two on the Billboard 200, sold 172,000 copies in its first week, and received double platinum certification by the Recording Industry Association of America; its lead single, \"Soul Survivor\" (featuring Akon), peaked at number four on the Billboard Hot 100 and remains his highest-charting song. His second and third albums, Thug Motivation 102: The Inspiration (2006) and The Recession (2008) were met with continued success as both peaked atop the Billboard 200; the latter earned a Grammy Award nomination for its lead single, \"Put On\" (featuring Kanye West). After three follow-up albums, his ninth, Trap or Die 3 (2016) peaked the chart once more. His other platinum-certified singles include \"I Luv It\", \"Go Getta\" (featuring R. Kelly), \"My President\" (featuring Nas), \"Lose My Mind\" (featuring Plies), and \"Leave You Alone\" (featuring Ne-Yo), among others. In addition, Jenkins has guest featured on numerous R&B singles, including \"Say I\" by Christina Milian, \"I'm So Paid\" by Akon, \"Hard\" by Rihanna, and \"Love in This Club\" by Usher; the latter peaked atop the Billboard Hot 100 in 2008. Along with his solo career, Jenkins is the de facto leader of the Southern hip hop group United Streets Dopeboyz of America (U.S.D.A.), and a former member of the Bad Boy Records group Boyz n da Hood. His record label, CTE World, was founded in 2001 and has signed artists including YG and Freddie Gibbs."
     },
@@ -2772,7 +2777,7 @@
       "region": "East Coast",
       "label": "Roc-A-Fella",
       "metadata": {
-        "culturalImpact": "Co-founded by Jay-Z, Damon Dash, and Kareem 'Biggs' Burke in 1994. Home of Jay-Z's classic run and launched Beanie Sigel, Memphis Bleek, Cam'ron, Freeway.",
+        "culturalImpact": "Co-founded by Jay-Z, Damon Dash, and Kareem 'Biggs' Burke in 1994. Home of Jay-Z's classic run and launched Beanie Sigel, Memphis Bleek, Freeway.",
         "wikidataId": "Q1153032",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Roc-A-Fella_Records"
       },
@@ -2782,7 +2787,7 @@
     {
       "id": "beanie-sigel",
       "name": "Beanie Sigel",
-      "era": "90s",
+      "era": "2000s",
       "region": "East Coast",
       "label": "Roc-A-Fella",
       "metadata": {
@@ -2852,7 +2857,8 @@
       "label": "Dungeon Family",
       "metadata": {
         "wikidataId": "Q9081183",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/T-Mo"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/T-Mo",
+        "geniusName": "T-Mo"
       },
       "bio": "Robert Terrance Barnett, better known by his stage name T-Mo Goodie (or simply T-Mo), is an American rapper from Atlanta, Georgia. He is best known for being a member of Southern hip hop quartet Goodie Mob. He is also one-half of the hip hop duo the Lumberjacks (with fellow Goodie Mob groupmate Khujo), and a member of hip hop collective Dungeon Family. He released his first solo project 2 the Fullest on October 31, 2000, via Stronghouse Productions. He earned his Bachelor of Science degree from Morris Brown College in Atlanta, Georgia.",
       "weight": 2
@@ -2901,7 +2907,7 @@
       "id": "sesh",
       "name": "TeamSESH",
       "era": "2010s",
-      "region": "East Coast",
+      "region": "West Coast",
       "metadata": {
         "culturalImpact": "Self-releasing label and music collective founded by Bones, alongside Dylan Ross. Its producers include Greaf, who formed the side project surrenderdorothy with Bones in 2014.",
         "wikidataId": null,
@@ -2918,7 +2924,8 @@
       "metadata": {
         "culturalImpact": "Florida collective founded by SpaceGhostPurrp; Denzel Curry joined after SpaceGhostPurrp shared his mixtape. An early proving ground for the dark, trippy aesthetic of South Florida underground rap.",
         "wikidataId": "Q12640968",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Raider_Klan"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Raider_Klan",
+        "geniusName": "RVIDXR KLVN"
       },
       "bio": "Raider Klan (stylized as RVIDXR KLVN) was an American hip hop collective formed in the Carol City neighborhood of Miami Gardens, in 2008. It grew to include members from other U.S. cities, such as Memphis, Seattle (Thraxxhouse), Atlanta and Houston. They are widely regarded by fans, critics, and fellow artists as one of the most influential hip hop movements of the 2010s. In 2012, the Guardian cited them as one of the key acts bringing back hip hop groups. At its peak, the collective enjoyed a period of rapid growth, emerging alongside groups such as Odd Future and ASAP Mob. Raider Klan originally included rappers SpaceGhostPurrp, Dough Dough Da Don, Kadafi, Muney Junior, and Jitt, before expanding to include Denzel Curry, Chris Travis, Eddy Baker, Xavier Wulf, Ruben Slikk, Lofty305, and dozens more. Many former members went on to pursue successful solo careers or form new groups, such as Seshollowaterboyz and Schemaposse.",
       "weight": 3
@@ -2932,7 +2939,7 @@
         "wikidataId": "Q28561969",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/XXXTentacion"
       },
-      "bio": "Jahseh Dwayne Ricardo Onfroy, known professionally as XXXTentacion, was an American rapper, singer-songwriter, and record producer. Though a controversial figure due to his widely publicized legal troubles, XXXTentacion gained a cult following among his young fan base during his short career with his depression and alienation-themed music. Critics and audiences often credit him for his musical versatility, with his music exploring emo, trap, trap metal, nu metal, indie rock, lo-fi, hip-hop, R&B, and punk rock. He was considered to be a leading figure in the establishment of the emo rap and SoundCloud rap genres, which garnered mainstream attention during the mid-to-late 2010s. In the years after his death, Onfroy's musical style went on to influence the development of rage music. Born in Plantation, Florida, Onfroy spent most of his childhood in Lauderhill. He began writing music after being released from a juvenile detention center and soon started his music career on SoundCloud in 2013, employing styles and techniques that were considered unconventional in rap music such as distortion and heavy guitar-backed instrumentals, drawing inspiration from third-wave emo and grunge. In 2015, he formed the underground collective Members Only and soon became a popular figure in SoundCloud rap, a trap music scene that takes elements of lo-fi music and harsh 808s. Onfroy gained mainstream attention with his 2016 single \"Look at Me!\". His debut studio album, 17 (2017), peaked at number two on the Billboard 200, while his second album, ? (2018), debuted at the top the chart; both received certifications by the Recording Industry Association of America. The latter's lead single, \"Sad!\", posthumously reached number one on the Billboard Hot 100 and received a diamond certification by the RIAA in August 2021. On June 18, 2018, Onfroy, age 20, was murdered when he was shot near a motorcycle dealership in Deerfield Beach, Florida. In 2023, his murderers were found guilty and sentenced to life imprisonment without the possibility of parole. Onfroy has sold 110 million records in the US according to the RIAA, and has BPI-certified sales of over 13 million units in the UK, bringing his total to 123 million certified units sold in the two countries. Since his death, he has won an American Music Award and a BET Hip Hop Award and received 11 Billboard Music Award nominations. Two posthumous albums were released, Skins (2018) and Bad Vibes Forever (2019); the former became his second number-one album on the Billboard 200, while the latter entered the top five.",
+      "bio": "Jahseh Dwayne Ricardo Onfroy, known professionally as XXXTentacion, was an American rapper, singer-songwriter, and record producer. Though a controversial figure due to his widely publicized legal troubles, XXXTentacion gained a cult following among his young fan base during his short career with his depression and alienation-themed music. Critics and audiences often credit him for his musical versatility, with his music exploring emo, trap, trap metal, nu metal, indie rock, lo-fi, hip-hop, R&B, and punk rock. He was considered to be a leading figure in the establishment of the emo rap and SoundCloud rap genres, which garnered mainstream attention during the mid-to-late 2010s. In the years after his death, Onfroy's musical style went on to influence the development of rage music. Born in Plantation, Florida, Onfroy spent most of his childhood in Lauderhill. He began writing music after being released from a juvenile detention center and soon started his music career on SoundCloud in 2013, employing styles and techniques that were considered unconventional in rap music such as distortion and heavy guitar-backed instrumentals, drawing inspiration from third-wave emo and grunge. In 2014, he formed the underground collective Members Only and soon became a popular figure in SoundCloud rap, a trap music scene that takes elements of lo-fi music and harsh 808s. Onfroy gained mainstream attention with his 2016 single \"Look at Me!\". His debut studio album, 17 (2017), peaked at number two on the Billboard 200, while his second album, ? (2018), debuted at the top the chart; both received certifications by the Recording Industry Association of America. The latter's lead single, \"Sad!\", posthumously reached number one on the Billboard Hot 100 and received a diamond certification by the RIAA in August 2021. On June 18, 2018, Onfroy, age 20, was murdered when he was shot near a motorcycle dealership in Deerfield Beach, Florida. In 2023, his murderers were found guilty and sentenced to life imprisonment without the possibility of parole. Onfroy has sold 110 million records in the US according to the RIAA, and has BPI-certified sales of over 13 million units in the UK, bringing his total to 123 million certified units sold in the two countries. Since his death, he has won an American Music Award and a BET Hip Hop Award and received 11 Billboard Music Award nominations. Two posthumous albums were released, Skins (2018) and Bad Vibes Forever (2019); the former became his second number-one album on the Billboard 200, while the latter entered the top five.",
       "weight": 8
     },
     {
@@ -3137,7 +3144,8 @@
       "metadata": {
         "culturalImpact": "Independent Buffalo NY label co-founded by Westside Gunn and Conway the Machine in 2012. Reignited boom-bap hip-hop with uncompromising lyricism and Daringer's raw production palette.",
         "wikidataId": "Q32860383",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Griselda_Records"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Griselda_Records",
+        "geniusName": "Griselda"
       },
       "bio": "Griselda Records (also Griselda x Fashion Rebels; GXFR) is an American independent Hip-hop record label based in Buffalo, New York. It was founded by rapper Westside Gunn, his brother Conway the Machine, and Mach-Hommy in 2012. In addition to the founding members, Benny the Butcher and in-house producer Daringer make up the flagship artists of the Griselda Records roster. The name Griselda comes from drug lord Griselda Blanco. \"Griselda\" also refers to a loose-knit hip-hop collective composed of the core signees of the label, amongst others. The collective's de facto leader is the label's founder Westside Gunn. To date, Griselda has two releases as a collective: the extended play Don't Get Scared Now in 2016 and debut album WWCD in 2019.",
       "weight": 5
@@ -3174,7 +3182,7 @@
       "id": "lil-baby",
       "name": "Lil Baby",
       "era": "2010s",
-      "region": "South",
+      "region": "Atlanta",
       "roles": [
         "rapper"
       ],
@@ -3401,7 +3409,7 @@
     {
       "id": "erick-sermon",
       "name": "Erick Sermon",
-      "era": "90s",
+      "era": "80s",
       "region": "East Coast",
       "role": "producer",
       "weight": 8,
@@ -3667,7 +3675,8 @@
       "weight": 2,
       "metadata": {
         "wikidataId": "Q2572739",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Showbiz_and_A.G."
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Showbiz_and_A.G.",
+        "geniusName": "Showbiz & A.G."
       },
       "bio": "Showbiz and A.G. (also shortened as Show and AG) is an American hip-hop duo from The Bronx borough of New York City, composed of record producer Rodney \"Showbiz\" Lemay and rapper Andre \"A.G.\" Barnes."
     },
@@ -3706,14 +3715,15 @@
       "weight": 2,
       "metadata": {
         "wikidataId": "Q126927",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mase"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Mase",
+        "geniusName": "Ma$e"
       },
       "bio": "Mason Durell Betha, known professionally as Mase (often stylized as Ma$e), is an American rapper. Best known for his work with Sean \"Puff Daddy\" Combs's Bad Boy Records, he signed with the label in 1996 and quickly found mainstream recognition as Combs's hype man."
     },
     {
       "id": "black-rob",
       "name": "Black Rob",
-      "era": "90s",
+      "era": "2000s",
       "region": "East Coast",
       "role": "rapper",
       "weight": 2,
@@ -3821,12 +3831,12 @@
         "wikidataId": "Q3536463",
         "wikipediaUrl": "https://en.wikipedia.org/wiki/Tragedy_Khadafi"
       },
-      "bio": "Percy Lee Chapman, known by his stage name Tragedy Khadafi (formerly Intelligent Hoodlum), is an American rapper and record producer. Hailing from the Queensbridge Housing Projects in Long Island City, Queens, New York City, he is documented with coining the term \"illmatic\" during his appearance on Marley Marl's album In Control, Volume 1 (1988)."
+      "bio": "Percy Lee Chapman (August 13, 1971 – December 22, 2026), known by his stage name Tragedy Khadafi (formerly Intelligent Hoodlum), was an American rapper and record producer. Hailing from the Queensbridge Housing Projects in Long Island City, Queens, New York City, he was documented with coining the term \"illmatic\" during his appearance on Marley Marl's album In Control, Volume 1 (1988)."
     },
     {
       "id": "cormega",
       "name": "Cormega",
-      "era": "90s",
+      "era": "2000s",
       "region": "East Coast",
       "role": "rapper",
       "weight": 2,
@@ -3884,7 +3894,8 @@
       "weight": 4,
       "metadata": {
         "wikidataId": "Q158223",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Too_Short"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Too_Short",
+        "geniusName": "Too $hort"
       },
       "bio": "Todd Anthony Shaw, known professionally as Too Short (stylized as Too $hort), is an American rapper. A pioneer of West Coast hip-hop, Shaw was among the first acts to receive recognition in the genre during the late 1980s. His lyrics were often based on pimping and promiscuity, but also drug culture and street survival; exemplified respectively in his most popular singles \"Blow the Whistle\" and \"The Ghetto\"."
     },
@@ -4291,7 +4302,8 @@
       "weight": 2,
       "metadata": {
         "wikidataId": "Q858908",
-        "wikipediaUrl": "https://en.wikipedia.org/wiki/Big_Hawk"
+        "wikipediaUrl": "https://en.wikipedia.org/wiki/Big_Hawk",
+        "geniusName": "H.A.W.K."
       },
       "bio": "John Edward Hawkins (November 15, 1969 – May 1, 2006), better known by his stage names Big Hawk and H.A.W.K., was an American rapper from Houston, Texas and a founding member of the late DJ Screw's rap group the Screwed Up Click."
     },
@@ -4428,7 +4440,7 @@
       "id": "pastor-troy",
       "name": "Pastor Troy",
       "era": "2000s",
-      "region": "Atlanta",
+      "region": "South",
       "role": "rapper",
       "weight": 2,
       "metadata": {
@@ -4440,7 +4452,7 @@
     {
       "id": "trick-daddy",
       "name": "Trick Daddy",
-      "era": "2000s",
+      "era": "90s",
       "region": "Florida",
       "role": "rapper",
       "weight": 2,
@@ -5310,7 +5322,7 @@
     {
       "id": "irv-gotti",
       "name": "Irv Gotti",
-      "era": "2000s",
+      "era": "90s",
       "region": "East Coast",
       "role": "producer",
       "weight": 1,
@@ -5411,7 +5423,7 @@
     {
       "id": "slum-village",
       "name": "Slum Village",
-      "era": "90s",
+      "era": "2000s",
       "region": "Detroit",
       "weight": 2,
       "metadata": {
@@ -6187,7 +6199,7 @@
       "id": "timbaland",
       "name": "Timbaland",
       "era": "90s",
-      "region": "South",
+      "region": "East Coast",
       "role": "producer",
       "weight": 1,
       "metadata": {
@@ -6252,7 +6264,7 @@
       "id": "lex-luger",
       "name": "Lex Luger",
       "era": "2010s",
-      "region": "South",
+      "region": "Atlanta",
       "role": "producer",
       "weight": 1,
       "metadata": {
@@ -6408,7 +6420,7 @@
       "id": "nottz",
       "name": "Nottz",
       "era": "2000s",
-      "region": "South",
+      "region": "East Coast",
       "role": "producer",
       "weight": 2,
       "metadata": {

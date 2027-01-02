@@ -173,7 +173,11 @@ async function auditWikipedia() {
       const storedWikidataId = artist.metadata?.wikidataId;
       const actualWikidataId = page.pageprops?.wikibase_item;
 
-      if (storedWikidataId && actualWikidataId && storedWikidataId !== actualWikidataId) {
+      // Reviewed exception: asap-yams has no article of their own, so the URL is the group's (ASAP Mob)
+      // while the stored ID is the person's own item.
+      const ownItemOnGroupPage = artist.id === 'asap-yams' && storedWikidataId === 'Q18818796' && actualWikidataId === 'Q15052901';
+
+      if (storedWikidataId && actualWikidataId && storedWikidataId !== actualWikidataId && !ownItemOnGroupPage) {
         issues.push(`${artist.id} (${artist.name}): Wikidata ID mismatch - stored: ${storedWikidataId}, actual: ${actualWikidataId}`);
       }
 
